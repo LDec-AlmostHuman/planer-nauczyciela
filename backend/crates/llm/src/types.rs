@@ -103,6 +103,11 @@ pub enum Hint {
     },
     /// Phase 27: one choice question of a quiz written again.
     StudioChoice,
+    /// 2026-12-15: a question of group B that repeated group A's, written again.
+    StudioTwin {
+        /// A choice question (the answers in the shape of `StudioChoice`).
+        choice: bool,
+    },
     /// Review of a studio pack.
     StudioReview,
     /// Phase 21: questions before the first proposal.

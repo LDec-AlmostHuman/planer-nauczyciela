@@ -124,6 +124,11 @@ pub(crate) fn choice() -> Value {
     json!({ "text": "Które zdanie jest prawdziwe? (demo)", "correct": "Drugie", "wrong": ["Pierwsze", "Trzecie"] })
 }
 
+/// 2026-12-15: an open question for the other group.
+pub(crate) fn twin() -> Value {
+    json!({ "text": "Inne pytanie dla grupy B (demo)", "answer": "Odpowiedź (demo)" })
+}
+
 /// Pack review: one suggestion, so the UI has something to show without an API key.
 pub(crate) fn review() -> Value {
     json!({ "issues": [{ "kind": null, "path": null, "severity": "suggestion",

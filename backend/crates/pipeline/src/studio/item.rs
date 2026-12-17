@@ -79,6 +79,8 @@ fn read(task: &ItemTask, text: &str) -> Result<(Value, Option<Value>), String> {
     let v: Value = serde_json::from_str(text).map_err(|e| e.to_string())?;
     let mut v = super::codes::cleaned(v);
     super::leaked::names(&mut v);
+    super::leaked::apart(&mut v);
+    super::leaked::cut(&mut v);
     let mut item = v.get("item").cloned().ok_or("missing item")?;
     if matches!(task.kind.as_str(), "quiz" | "test") {
         domain::studio::choice::settle(&mut item);

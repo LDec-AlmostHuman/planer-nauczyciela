@@ -18,6 +18,16 @@ const SCRAP_CHARS: usize = 80;
 pub(super) fn fitted(kind: &str, v: Value) -> Value {
     let mut v = super::codes::cleaned(v);
     super::leaked::names(&mut v);
+    // A spreadsheet's rows hold formulas, which have quotes and commas of their own.
+    if kind != "spreadsheet" {
+        super::leaked::apart(&mut v);
+        if kind != "note" {
+            super::leaked::cut(&mut v); // the note's after its parts are joined
+        }
+    }
+    if kind == "worksheet" {
+        super::worksheet::joined(&mut v);
+    }
     match kind {
         "animation" => animation(v),
         "note" => note(v),

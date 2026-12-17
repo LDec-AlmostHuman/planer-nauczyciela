@@ -13,6 +13,7 @@ mod checks_quiz;
 mod checks_sheet;
 pub mod choice;
 pub mod design;
+pub mod groups;
 pub mod impact;
 pub mod items;
 pub mod kinds;

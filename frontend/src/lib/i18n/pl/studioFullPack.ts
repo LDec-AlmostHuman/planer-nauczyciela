@@ -60,6 +60,8 @@ export const studioFullPack = {
 	chk_worksheet_parts: 'Karta pracy ma części, ale brakuje części A\u00a0albo B.',
 	chk_worksheet_points: '{item}: brak punktów przy zadaniu.',
 	chk_worksheet_time: 'Zadania z\u00a0części A\u00a0i\u00a0B trwają razem {minutes}\u00a0min, a\u00a0lekcja ma {duration}\u00a0min.',
+	chk_worksheet_work_time: 'Zadania z\u00a0części A\u00a0i\u00a0B trwają razem {minutes}\u00a0min, a\u00a0na pracę uczniów lekcja ma {work}\u00a0min. Usuń albo skróć część zadań.',
+	chk_worksheet_home_time: 'Zadania z\u00a0części C\u00a0trwają razem {minutes}\u00a0min - to dużo na jedną pracę domową.',
 	chk_note_short: 'Notatka do nauki ma {words}\u00a0słów - pełna notatka ma zwykle 1000-1400. Utwórz ją ponownie albo wybierz krótszy wzór.',
 	chk_note_long: 'Notatka do nauki ma {words}\u00a0słów - to dużo do przeczytania; rozważ skrócenie.'
 };

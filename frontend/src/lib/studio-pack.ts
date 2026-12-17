@@ -47,6 +47,7 @@ const CHECK_KIND: Record<string, MaterialKind> = {
 	choice_answer: 'quiz',
 	quiz_points_unequal: 'quiz',
 	quiz_questions_unequal: 'quiz',
+	quiz_groups_same: 'quiz',
 	grading_missing: 'quiz',
 	vademecum_long: 'vademecum'
 };

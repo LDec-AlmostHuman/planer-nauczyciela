@@ -44,8 +44,9 @@ przykładu - w szkole ponadpodstawowej wymaga analizy, interpretacji lub zastoso
             "Vademecum ucznia: najważniejsze pojęcia, procesy, wzory i przykłady - maksymalnie na dwóch stronach A4."
         }
         "quiz" => {
-            "Sprawdzenie wiedzy (kartkówka): dwie równoważne grupy A i B o tej samej trudności, zadania zgodne z wymaganiami \
-(rozpoznawanie, wyjaśnianie, analiza, obliczanie lub projektowanie), punkty, odpowiedzi do klucza, zasada oceniania. Pytaj o treść lekcji - nigdy o jej cele, kryteria sukcesu ani kody wymagań."
+            "Sprawdzenie wiedzy (kartkówka): na 10-15 minut (minutes), dwie równoważne grupy A i B o tej samej trudności i liczbie punktów, \
+ale z innymi pytaniami - w grupie B żadne pytanie nie powtarza się z grupy A (inna część tematu, inny przykład albo inne dane), zadania zgodne z wymaganiami \
+(rozpoznawanie, wyjaśnianie, analiza, obliczanie lub projektowanie), punkty, odpowiedzi do klucza, zasada oceniania. Pytaj o treść lekcji - nigdy o jej cele, kryteria sukcesu, kody wymagań ani o samo sprawdzenie (punkty, ocenianie). Zadania z liczeniem (calc) tylko wtedy, gdy temat wymaga obliczeń."
         }
         // Phase 21 (the pilot teacher's nine materials).
         "note" => {
@@ -76,11 +77,12 @@ umiejętności co karta pracy (mniej danych naraz, polecenie podzielone na kroki
 zadanie rozwiązane jako przykład - kind worked), part A lub B, minutes, points, odpowiedź do klucza (answer)."
         }
         "test" => {
-            "Sprawdzian: dwie równoważne grupy A i B o tej samej trudności i tej samej liczbie punktów, 8-15 zadań w grupie, \
+            "Sprawdzian: dwie równoważne grupy A i B o tej samej trudności i tej samej liczbie punktów, ale z innymi pytaniami \
+(inne dane, przykłady albo część tematu), 8-15 zadań w grupie, \
 obejmujących wszystkie wymagania (od odtwarzania przez rozumienie do zastosowania i analizy); punkty przy każdym zadaniu; \
 w answer odpowiedź, a przy zadaniach otwartych kryteria przyznawania punktów. Skala ocen (scale) od najwyższej oceny \
 w dół, z progami procentowymi typowymi dla polskiej szkoły, np. celujący (6) 98, bardzo dobry (5) 90, dobry (4) 75, \
-dostateczny (3) 50, dopuszczający (2) 30, niedostateczny (1) 0. Pytaj o treść lekcji - nigdy o jej cele, kryteria sukcesu ani kody wymagań."
+dostateczny (3) 50, dopuszczający (2) 30, niedostateczny (1) 0. Pytaj o treść lekcji - nigdy o jej cele, kryteria sukcesu, kody wymagań ani o samo sprawdzenie (punkty, ocenianie). Zadania z liczeniem (calc) tylko wtedy, gdy temat wymaga obliczeń."
         }
         "exit_ticket" => {
             "Bilet wyjścia: 2-4 krótkie polecenia na koniec lekcji, do wypełnienia w 2-3 minuty: sprawdzenie najważniejszej \

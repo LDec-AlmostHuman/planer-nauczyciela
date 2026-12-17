@@ -3,6 +3,7 @@
 
 use super::checks::{Check, check, s};
 use super::choice;
+use super::groups;
 use super::items::items;
 use serde_json::{Value, json};
 
@@ -73,6 +74,17 @@ pub fn run(kind: &str, q: &Value, out: &mut Vec<Check>) {
                 json!({ "a": a.2, "b": b.2 }),
             ));
         }
+    }
+    // 2026-12-15: group B with group A's questions is no second group.
+    let repeated = groups::repeated(kind, q).len();
+    if groups.len() > 1 && repeated > 0 {
+        out.push(check(
+            "warning",
+            "quiz_groups_same",
+            Some(kind),
+            None,
+            json!({ "count": repeated }),
+        ));
     }
     if kind == "quiz" && s(q, "grading").is_empty() {
         out.push(check(

@@ -155,6 +155,15 @@ pub struct Proposal {
 }
 
 impl Proposal {
+    /// Minutes the pupils have for their own work: the phases between the first and the last one,
+    /// or the longest phase of a lesson with one or two (2026-12-15: the worksheet's time).
+    pub fn work_minutes(&self) -> u16 {
+        match self.phases.as_slice() {
+            [_, middle @ .., _] if !middle.is_empty() => middle.iter().map(|p| p.minutes).sum(),
+            all => all.iter().map(|p| p.minutes).max().unwrap_or(0),
+        }
+    }
+
     /// Force phase minutes to sum to `duration` (scale, then fix rounding on the longest phase).
     pub fn fit_duration(&mut self, duration: u16) {
         let total: u32 = self.phases.iter().map(|p| u32::from(p.minutes)).sum();

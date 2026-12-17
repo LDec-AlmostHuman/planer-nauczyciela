@@ -31,7 +31,8 @@ pub(crate) fn complete(req: &Request) -> Completion {
         } => crate::mock_studio::design(topic, *duration, *variants, tweak.as_deref()),
         Hint::StudioMaterial { topic, kind } => crate::mock_studio::material(topic, kind),
         Hint::StudioItem { kind, split } => crate::mock_studio::item(kind, *split),
-        Hint::StudioChoice => crate::mock_studio::choice(),
+        Hint::StudioChoice | Hint::StudioTwin { choice: true } => crate::mock_studio::choice(),
+        Hint::StudioTwin { choice: false } => crate::mock_studio::twin(),
         Hint::StudioReview => crate::mock_studio::review(),
         Hint::StudioQuestions { topic, notes } => crate::mock_studio::questions(topic, *notes),
         Hint::StudioVersion {

@@ -17,7 +17,9 @@ mod questions;
 mod repair;
 mod review;
 pub mod schemas;
+mod twins;
 mod version;
+mod worksheet;
 
 pub use design::run_design;
 pub use item::run_item;
@@ -37,3 +39,5 @@ mod tests_chat;
 mod tests_counts;
 #[cfg(test)]
 mod tests_pilot27;
+#[cfg(test)]
+mod tests_live;

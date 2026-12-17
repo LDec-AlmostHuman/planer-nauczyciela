@@ -70,3 +70,11 @@ fn test_scope_normalised_in_pack_order() {
     // Phase 21: the pilot teacher's default pack - the note and the answer key instead of the vademecum.
     assert_eq!(p.pack_scope, super::super::kinds::MATERIAL_KINDS);
 }
+
+#[test]
+fn test_the_time_for_the_pupils_own_work() {
+    assert_eq!(proposal(&[5, 30, 10]).work_minutes(), 30);
+    assert_eq!(proposal(&[5, 12, 15, 13]).work_minutes(), 27);
+    assert_eq!(proposal(&[20, 25]).work_minutes(), 25);
+    assert_eq!(proposal(&[]).work_minutes(), 0);
+}

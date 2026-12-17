@@ -12,6 +12,9 @@ pub const NOTE_WORDS_MIN: usize = 500;
 /// More words than this does not fit a lesson's reading any more.
 pub const NOTE_WORDS_MAX: usize = 2200;
 
+/// More minutes than this in part C is too much for one homework (2026-12-15: Bielik gave 90).
+pub const HOME_MINUTES_MAX: u64 = 45;
+
 fn list<'a>(v: &'a Value, key: &str) -> &'a [Value] {
     v.get(key)
         .and_then(Value::as_array)
@@ -19,10 +22,17 @@ fn list<'a>(v: &'a Value, key: &str) -> &'a [Value] {
 }
 
 /// Every Phase 22 check over the pack's materials.
-pub fn run(duration: u16, materials: &[(String, Value)], styles: &Styles, out: &mut Vec<Check>) {
+/// `work` is the proposal's time for the pupils' own work (`Proposal::work_minutes`).
+pub fn run(
+    duration: u16,
+    work: u16,
+    materials: &[(String, Value)],
+    styles: &Styles,
+    out: &mut Vec<Check>,
+) {
     let get = |k: &str| materials.iter().find(|(kind, _)| kind == k).map(|(_, c)| c);
     if let Some(w) = get("worksheet") {
-        worksheet(duration, w, out);
+        worksheet(duration, work, w, out);
     }
     if let Some(e) = get("examples") {
         for (i, q) in list(list_obj(e, "case_study"), "questions")
@@ -69,7 +79,7 @@ fn list_obj<'a>(v: &'a Value, key: &str) -> &'a Value {
 
 /// Parts A and B present, points on every task of a part, and parts A and B within the lesson
 /// (part C may be homework).
-fn worksheet(duration: u16, w: &Value, out: &mut Vec<Check>) {
+fn worksheet(duration: u16, work: u16, w: &Value, out: &mut Vec<Check>) {
     let tasks = items("worksheet", w);
     let parted: Vec<_> = tasks
         .iter()
@@ -99,19 +109,30 @@ fn worksheet(duration: u16, w: &Value, out: &mut Vec<Check>) {
             ));
         }
     }
-    let in_lesson: u64 = parted
-        .iter()
-        .filter(|(_, t)| s(t, "part") != "C")
-        .map(|(_, t)| t.get("minutes").and_then(Value::as_u64).unwrap_or(0))
-        .sum();
+    let minutes = |home: bool| -> u64 {
+        parted
+            .iter()
+            .filter(|(_, t)| (s(t, "part") == "C") == home)
+            .map(|(_, t)| t.get("minutes").and_then(Value::as_u64).unwrap_or(0))
+            .sum()
+    };
+    let (in_lesson, at_home) = (minutes(false), minutes(true));
+    let mut time = |code: &'static str, params: Value| {
+        out.push(check("warning", code, Some("worksheet"), None, params));
+    };
     if in_lesson > u64::from(duration) {
-        out.push(check(
-            "warning",
+        time(
             "worksheet_time",
-            Some("worksheet"),
-            None,
             json!({ "minutes": in_lesson, "duration": duration }),
-        ));
+        );
+    } else if work > 0 && in_lesson > u64::from(work) {
+        time(
+            "worksheet_work_time",
+            json!({ "minutes": in_lesson, "work": work }),
+        );
+    }
+    if at_home > HOME_MINUTES_MAX {
+        time("worksheet_home_time", json!({ "minutes": at_home }));
     }
 }
 
@@ -156,7 +177,7 @@ mod tests {
 
     fn codes(materials: &[(String, Value)], styles: &Styles) -> Vec<&'static str> {
         let mut out = Vec::new();
-        run(45, materials, styles, &mut out);
+        run(45, 30, materials, styles, &mut out);
         out.iter().map(|c| c.code).collect()
     }
 
@@ -171,6 +192,10 @@ mod tests {
         let bad = json!({ "title": "K", "tasks": [task("A", 30, 0), task("A", 20, 2)] });
         let c = codes(&[("worksheet".into(), bad)], &Styles::new());
         assert_eq!(c, ["worksheet_parts", "worksheet_points", "worksheet_time"]);
+        // 2026-12-15: more than the lesson's time for work, and a homework of an hour and a half.
+        let long = json!({ "title": "K", "tasks": [task("A", 15, 2), task("B", 20, 4), task("C", 45, 5), task("C", 45, 5)] });
+        let c = codes(&[("worksheet".into(), long)], &Styles::new());
+        assert_eq!(c, ["worksheet_work_time", "worksheet_home_time"]);
         // An older worksheet without parts is not checked for them.
         let old = json!({ "title": "K", "tasks": [{ "kind": "guided", "instruction": "Z", "answer": "x" }] });
         assert!(codes(&[("worksheet".into(), old)], &Styles::new()).is_empty());
@@ -185,6 +210,7 @@ mod tests {
         let mut out = Vec::new();
         run(
             45,
+            30,
             &[("examples".into(), ex), ("adapted".into(), ad)],
             &Styles::new(),
             &mut out,

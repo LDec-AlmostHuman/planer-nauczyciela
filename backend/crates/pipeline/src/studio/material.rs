@@ -10,13 +10,14 @@ pub(super) fn user(task: &MaterialTask) -> String {
     format!("{}{}{}", head(task), part(task), format_note(task))
 }
 
-/// What only the request with this schema says: the full note's named fields (`note.rs`). The pack
+/// What only the request with this schema says: the full note's named fields (`note.rs`) and the
+/// usual worksheet's three lists (`worksheet.rs`). The pack
 /// for the teacher's chat has its own schema, so `part` does not.
-fn format_note(task: &MaterialTask) -> &'static str {
-    if task.kind == "note" && counted(task) == Some("standard") {
-        super::note::ASK
-    } else {
-        ""
+fn format_note(task: &MaterialTask) -> String {
+    match (task.kind.as_str(), counted(task)) {
+        ("note", Some("standard")) => super::note::ASK.into(),
+        ("worksheet", Some("standard")) => super::worksheet::ask(task),
+        _ => String::new(),
     }
 }
 
@@ -61,6 +62,8 @@ pub(super) fn part(task: &MaterialTask) -> String {
         task.kind,
         prompts::material(&task.kind)
     );
+    // 2026-12-15: the minutes the lesson has for the worksheet, before the teacher's own words.
+    s.push_str(&super::worksheet::time(task));
     // Phase 21 (the pilot teacher: "wybierz wzór"): the teacher's wzór of this material.
     s.push_str(&domain::studio::styles::prompt(
         &task.kind,
@@ -82,7 +85,11 @@ pub(super) fn part(task: &MaterialTask) -> String {
 /// counts of a grammar, not those of a prompt.
 pub(super) fn schema(task: &MaterialTask) -> serde_json::Value {
     match counted(task) {
-        Some(preset) => schemas::material_counted(&task.kind, preset),
+        Some(preset) => {
+            let mut s = schemas::material_counted(&task.kind, preset);
+            super::worksheet::fewer(task, &mut s);
+            s
+        }
         None => schemas::material(&task.kind),
     }
 }
@@ -166,6 +173,13 @@ pub async fn run_material(
             Ok(v) => {
                 let mut content = super::fit::fitted(&task.kind, v);
                 super::fit::drop_repeated_tasks(&task.kind, &mut content);
+                // Not where the teacher's own words may set other times.
+                if task.kind == "quiz" && counted(task).is_some() {
+                    super::twins::short_quiz(&mut content);
+                }
+                if task.kind == "worksheet" && counted(task).is_some() {
+                    super::worksheet::fit_time(task.proposal.work_minutes(), &mut content);
+                }
                 match validate_material(&task.kind, &content)
                     .and_then(|()| filled(&task.kind, &content))
                 {
@@ -189,6 +203,7 @@ pub async fn run_material(
                             &mut usage,
                         )
                         .await;
+                        super::twins::apart(p, task, &mut content, &mut usage).await;
                         return Ok(MaterialResult { content, usage });
                     }
                     Err(e) => last = e,

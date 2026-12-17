@@ -83,7 +83,24 @@ async fn test_the_wzor_counts_go_to_the_schema_unless_a_note_may_differ() {
     t.kind = "presentation".into();
     assert_eq!(schema(&t)["properties"]["slides"]["minItems"], json!(8));
     t.kind = "worksheet".into();
+    // 2026-12-15: the usual worksheet in a list per part, with the lesson's time for work.
+    assert_eq!(schema(&t)["properties"]["czesc_b"]["minItems"], json!(4));
+    t.proposal.phases = t.proposal.phases[..1].to_vec();
+    for (work, most) in [(25, 4), (60, 5)] {
+        t.proposal.phases[0].minutes = work;
+        assert_eq!(schema(&t)["properties"]["czesc_b"]["maxItems"], json!(most));
+    }
+    let work = t.proposal.work_minutes();
+    let text = super::material::user(&t);
+    assert!(text.contains("czesc_a") && text.contains(&format!("jest {work} minut")));
+    assert!(!super::material::part(&t).contains("czesc_a"));
+    t.input
+        .settings
+        .styles
+        .insert("worksheet".into(), style("practice", ""));
     assert_eq!(schema(&t)["properties"]["tasks"]["maxItems"], json!(12));
+    assert!(!super::material::user(&t).contains("czesc_a"));
+    t.input.settings.styles.clear();
     t.kind = "quiz".into();
     assert_eq!(schema(&t), material("quiz"));
 }

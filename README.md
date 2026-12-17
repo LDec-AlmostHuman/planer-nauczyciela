@@ -63,5 +63,10 @@ docker exec planer-node sh -c 'cd /src/frontend && npm ci && npm run check && np
 - Comments in the code carry dates and "Phase" numbers: they say why something is the way it is. The phase documents are not included.
 
 ## Licence
-**Not chosen yet.** Until a licence file is added here, all rights are reserved. The curriculum texts are official documents; the poem
-in the demo class is in the public domain.
+The code is free software under the **GNU Affero General Public License, version 3** (`AGPL-3.0-only`); the full text is in
+`LICENSE`. You may use, study, change and share it. If you change it and let others use it over a network - a school server, a hosted
+service - you must offer them the source of your version under the same licence.
+
+Not covered by this licence: the curriculum texts in `data/podstawa/` are official documents (Polish law, Journal of Laws), which copyright does
+not protect; the poem in the demo class is in the public domain; language models are not part of this code and have licences of
+their own.

@@ -207,3 +207,49 @@ fn test_a_task_written_twice_is_dropped_from_a_new_worksheet() {
     super::fit::drop_repeated_tasks("worksheet", &mut w);
     assert_eq!(w["tasks"].as_array().unwrap().len(), 2);
 }
+
+/// 2026-12-15: group B with group A's questions - only the repeated ones are written again.
+#[tokio::test]
+async fn test_a_question_of_both_groups_is_written_again_for_the_second() {
+    let q = |text: &str| serde_json::json!({ "text": text, "kind": "open", "points": 2, "options": [], "answer": "x" });
+    let mut quiz = serde_json::json!({ "title": "K", "minutes": 10, "grading": "", "variants": [
+        { "name": "A", "questions": [q("Co to rekord?"), q("Co to pole?")] },
+        { "name": "B", "questions": [q("Co to arkusz?"), q("Co to pole?")] }] });
+    let before = quiz.clone();
+    let t = MaterialTask {
+        context: ctx(),
+        input: input(45, vec![]),
+        proposal: proposal().await,
+        sources: vec![],
+        kind: "quiz".into(),
+        related: vec![],
+        revision: None,
+    };
+    let mut usage = domain::generation::Usage::default();
+    super::twins::apart(&Provider::Mock, &t, &mut quiz, &mut usage).await;
+    assert!(domain::studio::groups::repeated("quiz", &quiz).is_empty());
+    assert_eq!(quiz["variants"][1]["questions"][1]["points"], 2);
+    quiz["variants"][1]["questions"][1] = before["variants"][1]["questions"][1].clone();
+    assert_eq!(quiz, before, "nothing else changed");
+
+    // A question about a code of the curriculum is none for the pupils.
+    let mut t = t;
+    t.proposal.requirements[0].code = Some("PGF.08.4.1".into());
+    let mut quiz = before;
+    quiz["variants"][1]["questions"] =
+        serde_json::json!([q("Co oznacza skrót 'PGF.08.4.1'?"), q("Co to arkusz?")]);
+    super::twins::apart(&Provider::Mock, &t, &mut quiz, &mut usage).await;
+    let b = &quiz["variants"][1]["questions"];
+    assert!(!b[0]["text"].as_str().unwrap().contains("PGF"), "{b}");
+    assert_eq!(b[1]["text"], "Co to arkusz?");
+
+    // Nor is one about the quiz itself; as a calculation it becomes an open question.
+    let mut filler = q("Ile punktów można zdobyć w tej kartkówce?");
+    filler["kind"] = "calc".into();
+    quiz["variants"][1]["questions"] = serde_json::json!([filler, q("Ile punktów ma linia?")]);
+    super::twins::apart(&Provider::Mock, &t, &mut quiz, &mut usage).await;
+    let b = &quiz["variants"][1]["questions"];
+    assert!(!b[0]["text"].as_str().unwrap().contains("kartkówce"), "{b}");
+    assert_eq!(b[0]["kind"], "open");
+    assert_eq!(b[1]["text"], "Ile punktów ma linia?");
+}

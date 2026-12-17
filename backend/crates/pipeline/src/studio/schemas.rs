@@ -303,6 +303,10 @@ pub fn material_counted(kind: &str, preset: &str) -> Value {
     if kind == "note" && preset == "standard" {
         super::note::fields(&mut v);
     }
+    // 2026-12-15: the usual worksheet in a list per part (`worksheet.rs`).
+    if kind == "worksheet" && preset == "standard" {
+        super::worksheet::fields(&mut v);
+    }
     v
 }
 
@@ -347,6 +351,11 @@ pub fn choice() -> Value {
         json!({ "text": s(), "correct": s(), "wrong": arr_n(s(), 2, 3) }),
         &["text", "correct", "wrong"],
     )
+}
+
+/// 2026-12-15: an open or calculated question for the other group (`twins`).
+pub fn twin() -> Value {
+    obj(json!({ "text": s(), "answer": s() }), &["text", "answer"])
 }
 
 /// Phase 27: one item made into two (a slide split by the teacher's wish).

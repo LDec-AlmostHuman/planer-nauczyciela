@@ -10,6 +10,7 @@ export const studioChecks = {
 	chk_choice_answer: '{item}: odpowiedź w\u00a0kluczu nie pasuje do żadnej z\u00a0odpowiedzi do wyboru. Przy tym pytaniu wybierz „Zmień z\u00a0asystentem” albo popraw klucz przez „Edytuj”.',
 	chk_quiz_points_unequal: '{item}: grupy mają różną liczbę punktów: A\u00a0- {a}\u00a0pkt, B\u00a0- {b}\u00a0pkt.',
 	chk_quiz_questions_unequal: '{item}: grupy mają różną liczbę pytań: A\u00a0- {a}, B\u00a0- {b}.',
+	chk_quiz_groups_same: '{item}: pytania w\u00a0grupie B, które powtarzają się z\u00a0grupy A: {count}. Przy takim pytaniu wybierz „Zmień z\u00a0asystentem”.',
 	chk_grading_missing: 'Kartkówka nie ma zasad oceniania.',
 	chk_requirement_unchecked: 'W\u00a0pakiecie nie ma materiału z\u00a0zadaniami ani sprawdzenia wiedzy, więc wymagania programowe nie są przećwiczone. Możesz dodać kartę pracy albo arkusz kalkulacyjny („Dodaj materiał do pakietu”).',
 	chk_calc_error: '{item}: obliczenie {expr} powinno dać {expected}.',

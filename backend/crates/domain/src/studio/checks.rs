@@ -119,7 +119,13 @@ pub fn run(
         }
     }
     super::checks_items::run(materials, &mut out);
-    super::checks_pack::run(duration, materials, styles, &mut out);
+    super::checks_pack::run(
+        duration,
+        proposal.work_minutes(),
+        materials,
+        styles,
+        &mut out,
+    );
     // Phase 21: the test has the quiz's checks; any material where pupils answer checks the
     // requirements.
     for k in ["quiz", "test"] {

@@ -55,6 +55,8 @@ export const studioFullPack: Texts = {
 	chk_worksheet_parts: 'The worksheet has parts, but part A or B is missing.',
 	chk_worksheet_points: '{item}: the task has no points.',
 	chk_worksheet_time: 'Tasks of parts A and B take {minutes} min together, and the lesson has {duration} min.',
+	chk_worksheet_work_time: 'Tasks of parts A and B take {minutes}\u00a0min together, and the lesson has {work}\u00a0min for pupils\u2019 work. Remove or shorten some tasks.',
+	chk_worksheet_home_time: 'Tasks of part C take {minutes}\u00a0min together - a lot for one homework.',
 	chk_note_short: 'The study note has {words} words - a full note usually has 1000-1400. Create it again or choose a shorter layout.',
 	chk_note_long: 'The study note has {words} words - a lot to read; consider shortening it.'
 };

@@ -12,6 +12,7 @@ export const studioChecks: Texts = {
 	chk_choice_answer: '{item}: the answer in the key matches none of the options. Use “Change with the assistant” at this question, or correct the key with “Edit”.',
 	chk_quiz_points_unequal: '{item}: the groups have different points: A - {a}\u00a0pts, B - {b}\u00a0pts.',
 	chk_quiz_questions_unequal: '{item}: the groups have different numbers of questions: A - {a}, B - {b}.',
+	chk_quiz_groups_same: '{item}: questions of group B that repeat group A: {count}. At such a question choose “Change with the assistant”.',
 	chk_grading_missing: 'The quiz has no grading rules.',
 	chk_requirement_unchecked: 'The pack has no material with tasks and no knowledge check, so the curriculum requirements are not practised. You can add a worksheet or a spreadsheet (“Add a material to the pack”).',
 	chk_calc_error: '{item}: the calculation {expr} should give {expected}.',

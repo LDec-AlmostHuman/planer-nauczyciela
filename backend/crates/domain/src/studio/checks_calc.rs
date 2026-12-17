@@ -22,6 +22,7 @@ fn is_gap(c: char) -> bool {
 
 /// Wrong calculations as (calculation, correct result).
 pub fn calc_errors(text: &str) -> Vec<(String, String)> {
+    let text = &without_zloty(text);
     let mut out = Vec::new();
     let mut start = 0;
     for (at, _) in text.match_indices('=') {
@@ -30,6 +31,27 @@ pub fn calc_errors(text: &str) -> Vec<(String, String)> {
         }
         start = at + 1;
     }
+    out
+}
+
+/// The text without the "zł" after its amounts. 2026-12-15: a worksheet's key said "900 zł + 150 zł
+/// + 600 zł + 1200 zł = 3000 zł", and with the currency in it the sum was not read.
+fn without_zloty(text: &str) -> String {
+    let mut out = String::with_capacity(text.len());
+    let mut rest = text;
+    while let Some(i) = rest.find("zł") {
+        let (before, after) = (&rest[..i], &rest[i + "zł".len()..]);
+        let amount = before
+            .trim_end_matches(is_gap)
+            .ends_with(|c: char| c.is_ascii_digit());
+        if amount && !after.starts_with(char::is_alphanumeric) {
+            out.push_str(before.trim_end_matches(is_gap));
+        } else {
+            out.push_str(&rest[..i + "zł".len()]);
+        }
+        rest = after;
+    }
+    out.push_str(rest);
     out
 }
 
@@ -213,6 +235,24 @@ impl Parser<'_> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn test_amounts_in_zloty_are_added_up() {
+        let wrong = "900 zł + 150 zł + 600 zł + 1200 zł = 3000 zł";
+        assert_eq!(
+            calc_errors(wrong),
+            [("900 + 150 + 600 + 1200 = 3000".into(), "2850".into())]
+        );
+        for right in [
+            "20 zł + 10 zł = 30 zł.",
+            "1\u{a0}000 zł * 0,4 = 400 zł, reszta: 600 zł",
+            "Złoty (zł) = 100 groszy",
+            "100 zł + 23% = 123 zł",
+            "5 zł za 10 m² = 50 zł",
+        ] {
+            assert!(calc_errors(right).is_empty(), "{right}");
+        }
+    }
 
     #[test]
     fn test_calc_errors_finds_wrong_results_only() {

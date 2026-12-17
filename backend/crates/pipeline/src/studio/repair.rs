@@ -82,7 +82,7 @@ ani \"wszystkie powyższe\".",
 
 /// The question with its new options and key; the correct one's place depends on the question, so
 /// it is not always the first. `None` when the answer cannot be used.
-fn repaired(q: &Value, text: &str) -> Option<Value> {
+pub(super) fn repaired(q: &Value, text: &str) -> Option<Value> {
     let v: Value = serde_json::from_str(text).ok()?;
     let correct = v.get("correct")?.as_str()?.trim().to_string();
     let ask = v.get("text")?.as_str()?.trim().to_string();
