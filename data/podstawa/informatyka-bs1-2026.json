@@ -1,0 +1,93 @@
+{
+ "subject": "informatyka",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - informatyka - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozumienie, analizowanie i rozwiązywanie problemów"
+  },
+  {
+   "code": "II",
+   "title": "Programowanie i rozwiązywanie problemów, z wykorzystaniem komputera oraz innych urządzeń cyfrowych"
+  },
+  {
+   "code": "III",
+   "title": "Posługiwanie się komputerem, urządzeniami cyfrowymi i sieciami komputerowymi"
+  },
+  {
+   "code": "IV",
+   "title": "Rozwijanie kompetencji społecznych"
+  },
+  {
+   "code": "V",
+   "title": "Przestrzeganie prawa i zasad bezpieczeństwa"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "planuje kolejne kroki rozwiązywania problemu, z uwzględnieniem podstawowych etapów myślenia komputacyjnego (określenie problemu, definicja modeli i pojęć, znalezienie rozwiązania, zaprogramowanie i testowanie rozwiązania);"
+  },
+  {
+   "code": "I.2",
+   "text": "stosuje przy rozwiązywaniu problemów z różnych dziedzin algorytmy poznane w szkole podstawowej oraz algorytmy: a) na liczbach: zamiany reprezentacji liczb między pozycyjnymi systemami liczbowymi, działań na ułamkach z wykorzystaniem największego wspólnego dzielnika (NWD) i najmniejszej wspólnej wielokrotności (NWW), b) na tekstach: porównywania tekstów, szyfrowania tekstu metodą Cezara;"
+  },
+  {
+   "code": "I.3",
+   "text": "sprawdza poprawność działania algorytmów dla przykładowych danych."
+  },
+  {
+   "code": "II.1",
+   "text": "projektuje i programuje rozwiązania problemów z różnych dziedzin, stosując: instrukcje wejścia/wyjścia, wyrażenia arytmetyczne i logiczne, instrukcje warunkowe, instrukcje iteracyjne, funkcje z parametrami i bez parametrów, testuje poprawność programów dla różnych danych, w szczególności programuje algorytmy z działu I pkt 2;"
+  },
+  {
+   "code": "II.2",
+   "text": "przygotowuje opracowania rozwiązań problemów, posługując się wybranymi aplikacjami: a) tworzy i edytuje projekty w grafice rastrowej i wektorowej, wykorzystuje różne formaty obrazów, przekształca pliki graficzne, uwzględniając wielkość i jakość obrazów, b) opracowuje dokumenty o rozbudowanej strukturze, dzieli tekst na sekcje i kolumny, tworzy spisy treści, rysunków i tabel, c) gromadzi dane pochodzące z różnych źródeł w tabeli arkusza kalkulacyjnego, korzysta z różnorodnych funkcji arkusza w zależności od rodzaju danych, filtruje dane według kilku kryteriów, dobiera odpowiednie wykresy do zaprezentowania danych, d) tworzy rozbudowane prezentacje, w tym z wykorzystaniem technik multimedialnych;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyszukuje w sieci potrzebne informacje i zasoby, ocenia ich przydatność oraz wykorzystuje w rozwiązywanych problemach."
+  },
+  {
+   "code": "III.1",
+   "text": "zapoznaje się z możliwościami nowych urządzeń cyfrowych i towarzyszącego im oprogramowania;"
+  },
+  {
+   "code": "III.2",
+   "text": "objaśnia funkcje innych niż komputer urządzeń cyfrowych i korzysta z ich możliwości;"
+  },
+  {
+   "code": "III.3",
+   "text": "charakteryzuje sieć Internet, jej ogólną budowę i usługi."
+  },
+  {
+   "code": "IV.1",
+   "text": "aktywnie uczestniczy w realizacji projektów rozwiązujących problemy z różnych dziedzin;"
+  },
+  {
+   "code": "IV.2",
+   "text": "podaje przykłady wpływu informatyki i technologii komputerowej na najważniejsze sfery życia osobistego i zawodowego; korzysta z wybranych e-usług dotyczących e-urzędu;"
+  },
+  {
+   "code": "IV.3",
+   "text": "bezpiecznie buduje swój wizerunek w przestrzeni medialnej."
+  },
+  {
+   "code": "V.1",
+   "text": "postępuje zgodnie z zasadami netykiety oraz regulacjami prawnymi dotyczącymi: ochrony danych osobowych, ochrony informacji oraz prawa autorskiego i ochrony własności intelektualnej w dostępie do informacji; jest świadomy konsekwencji łamania tych zasad;"
+  },
+  {
+   "code": "V.2",
+   "text": "respektuje obowiązujące prawo autorskie dotyczące oprogramowania komputerowego i stosuje się do jego przepisów;"
+  },
+  {
+   "code": "V.3",
+   "text": "opisuje szkody, jakie mogą spowodować działania pirackie w sieci, w odniesieniu do indywidualnych osób i społeczeństwa."
+  }
+ ]
+}

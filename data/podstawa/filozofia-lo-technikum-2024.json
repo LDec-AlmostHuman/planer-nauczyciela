@@ -1,0 +1,725 @@
+{
+ "subject": "filozofia",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - filozofia (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Pojęcie filozofii"
+  },
+  {
+   "code": "II",
+   "title": "Pierwsze pytanie filozoficzne: co stanowi archē świata?"
+  },
+  {
+   "code": "III",
+   "title": "Pierwsze spory filozoficzne"
+  },
+  {
+   "code": "IV",
+   "title": "Atomizm grecki (filozofia Leucypa i Demokryta) jako paradygmat ontologii naturalistycznej"
+  },
+  {
+   "code": "V",
+   "title": "Filozofia Sokratesa jako początki filozofii człowieka i etyki"
+  },
+  {
+   "code": "VI",
+   "title": "Filozofia Platona jako paradygmat antynaturalizmu"
+  },
+  {
+   "code": "VII",
+   "title": "Filozofia Arystotelesa jako próba pogodzenia dotychczasowych opozycji filozoficznych"
+  },
+  {
+   "code": "VIII",
+   "title": "Epikureizm i stoicyzm"
+  },
+  {
+   "code": "IX",
+   "title": "Tropy sceptyckie jako wyzwanie dla epistemologii"
+  },
+  {
+   "code": "X",
+   "title": "Początki filozoficznej teologii"
+  },
+  {
+   "code": "ZR I",
+   "title": "Kultura logiczna"
+  },
+  {
+   "code": "ZR I.1",
+   "title": "Podstawowe kategorie logiczne języka: nazwy i zdania"
+  },
+  {
+   "code": "ZR I.2",
+   "title": "Logiczne wady wypowiedzi: sprzeczność wewnętrzna, nieostrość, wieloznaczność"
+  },
+  {
+   "code": "ZR I.3",
+   "title": "Definicje jako środek uściślania myśli i mowy: typy definicji, kryteria poprawności definicji"
+  },
+  {
+   "code": "ZR I.4",
+   "title": "Uzasadnianie bezpośrednie: spostrzeżenie, introspekcja, intuicja"
+  },
+  {
+   "code": "ZR I.5",
+   "title": "Uzasadnianie pośrednie: wnioskowanie (rozumowanie) niezawodne (oparte na wynikaniu logicznym) i zawodne, wybrane schematy (reguły) wnioskowań"
+  },
+  {
+   "code": "ZR I.6",
+   "title": "Błędy w rozumowaniach: błąd materialny i formalny, błędne koło w rozumowaniu, ekwiwokacja"
+  },
+  {
+   "code": "ZR I.7",
+   "title": "Argumentacja: dyskusja a wymiana poglądów, parlamentarne i logiczne kryteria rzetelnej dyskusji, nieuczciwe chwyty w dyskusji"
+  },
+  {
+   "code": "ZR II",
+   "title": "Elementy historii filozofii"
+  },
+  {
+   "code": "ZR II.1",
+   "title": "Filozofia starożytna"
+  },
+  {
+   "code": "ZR II.2",
+   "title": "Św. Tomasz z Akwinu"
+  },
+  {
+   "code": "ZR II.3",
+   "title": "René Descartes"
+  },
+  {
+   "code": "ZR II.4",
+   "title": "Blaise Pascal"
+  },
+  {
+   "code": "ZR II.5",
+   "title": "Empiryzm brytyjski"
+  },
+  {
+   "code": "ZR II.6",
+   "title": "Immanuel Kant"
+  },
+  {
+   "code": "ZR II.7",
+   "title": "Georg Wilhelm Friedrich Hegel"
+  },
+  {
+   "code": "ZR II.8",
+   "title": "John Stuart Mill"
+  },
+  {
+   "code": "ZR II.9",
+   "title": "Friedrich Nietzsche"
+  },
+  {
+   "code": "ZR II.10",
+   "title": "Pozytywizm"
+  },
+  {
+   "code": "ZR II.11",
+   "title": "Fenomenologia"
+  },
+  {
+   "code": "ZR II.12",
+   "title": "Egzystencjalizm"
+  },
+  {
+   "code": "ZR II.13",
+   "title": "Filozofia analityczna"
+  },
+  {
+   "code": "ZR III",
+   "title": "Wybrane problemy filozofii"
+  },
+  {
+   "code": "ZR III.1",
+   "title": "Dyscypliny filozofii"
+  },
+  {
+   "code": "ZR III.2",
+   "title": "Wybrane spory metafizyczne (ontologiczne). Uczeń, definiując odpowiednie terminy i analizując argumenty, rekonstruuje następujące spory o:"
+  },
+  {
+   "code": "ZR III.3",
+   "title": "Wybrane spory epistemologiczne. Uczeń, definiując odpowiednie terminy i analizując argumenty, rekonstruuje następujące spory o:"
+  },
+  {
+   "code": "ZR III.4",
+   "title": "Wybrane spory antropologiczne. Uczeń, definiując odpowiednie terminy i analizując argumenty, rekonstruuje następujące spory o:"
+  },
+  {
+   "code": "ZR III.5",
+   "title": "Wybrane spory etyczne. Uczeń, definiując odpowiednie terminy i analizując argumenty, rekonstruuje następujące spory o:"
+  },
+  {
+   "code": "ZR III.6",
+   "title": "Wybrane współczesne spory bioetyczne"
+  },
+  {
+   "code": "ZR III.7",
+   "title": "Spór o istnienie i naturę absolutu (Boga)"
+  },
+  {
+   "code": "ZR III.8",
+   "title": "Wybrane spory estetyczne. Uczeń, definiując odpowiednie terminy i analizując argumenty, rekonstruuje następujące spory o:"
+  },
+  {
+   "code": "ZR III.9",
+   "title": "Wybrane spory z zakresu filozofii polityki. Uczeń, definiując odpowiednie terminy i analizując argumenty, rekonstruuje następujące spory o:"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "przedstawia etymologię słowa filozofia;"
+  },
+  {
+   "code": "I.2",
+   "text": "wymienia i charakteryzuje ważniejsze dyscypliny filozofii: metafizyka (ontologia), epistemologia, etyka, filozofia przyrody, antropologia filozoficzna, teologia filozoficzna, filozofia piękna i sztuki (estetyka), filozofia polityki;"
+  },
+  {
+   "code": "I.3",
+   "text": "określa rolę logiki jako narzędzia nauki i filozofii;"
+  },
+  {
+   "code": "I.4",
+   "text": "wskazuje istotne cechy pytań filozoficznych: ogólność (abstrakcyjność), racjonalność, zorientowanie na to, co ostateczne lub najbardziej podstawowe."
+  },
+  {
+   "code": "II.1",
+   "text": "objaśnia znaczenia słowa archē;"
+  },
+  {
+   "code": "II.2",
+   "text": "kojarzy imiona jońskich filozofów przyrody (Tales, Anaksymander, Anaksymenes) z przyjętymi przez nich zasadami (woda, bezkres, powietrze);"
+  },
+  {
+   "code": "II.3",
+   "text": "przedstawia koncepcję czterech żywiołów jako pierwszą próbę rozwiązania naukowego i filozoficznego problemu elementarności;"
+  },
+  {
+   "code": "II.4",
+   "text": "dostrzega w metodzie jońskich filozofów przyrody zalążek empirycznej metody naukowej: obserwacja zjawisk przyrodniczych oraz wysuwanie hipotez wyjaśniających te zjawiska."
+  },
+  {
+   "code": "III.1",
+   "text": "na przykładzie poglądów Talesa i Empedoklesa rekonstruuje spór między monizmem a pluralizmem;"
+  },
+  {
+   "code": "III.2",
+   "text": "na przykładzie poglądów Heraklita i Parmenidesa rekonstruuje spór między wariabilizmem a statyzmem (inwariabilizmem);"
+  },
+  {
+   "code": "III.3",
+   "text": "dostrzega w rozumowaniach eleatów zalążek procedury dowodzenia (Parmenides) oraz argumentacji typu reductio ad absurdum (paradoksy Zenona z Elei)."
+  },
+  {
+   "code": "IV.1",
+   "text": "objaśnia stanowisko atomizmu Demokryta i stojące za nim racje;"
+  },
+  {
+   "code": "IV.2",
+   "text": "podaje przykłady wyjaśniania wybranych zjawisk w świecie w odwołaniu do procesów składania i rozkładania konfiguracji składników prostszych."
+  },
+  {
+   "code": "V.1",
+   "text": "charakteryzuje filozofię Sokratesa w kontekście jego życia i postawy moralnej;"
+  },
+  {
+   "code": "V.2",
+   "text": "objaśnia koncepcję uprawiania filozofii poprzez autorefleksję (hasło „poznaj samego siebie”);"
+  },
+  {
+   "code": "V.3",
+   "text": "objaśnia terminy: psychē, aretē, daimonion jako kluczowe terminy filozofii Sokratesa;"
+  },
+  {
+   "code": "V.4",
+   "text": "objaśnia intelektualizm etyczny i stojące za nim racje."
+  },
+  {
+   "code": "VI.1",
+   "text": "wyjaśnia platońską teorię idei jako niematerialnych, niezmiennych i wiecznych wzorców dla zmiennych i czasowych rzeczy fizycznych;"
+  },
+  {
+   "code": "VI.2",
+   "text": "objaśnia platońską koncepcję człowieka i rekonstruuje argument na rzecz nieśmiertelności duszy z jej podobieństwa do wiecznych idei (Fedon, 78 d – 80 b);"
+  },
+  {
+   "code": "VI.3",
+   "text": "rekonstruuje spór o to, czy ludzkie czynności umysłowe można wyjaśnić wyłącznie w odwołaniu do procesów fizycznych: materializm (naturalizm) vs. dualizm (antynaturalizm);"
+  },
+  {
+   "code": "VI.4",
+   "text": "objaśnia termin anamneza i prezentuje platońskie stanowisko w kwestii źródeł poznania (aprioryzm);"
+  },
+  {
+   "code": "VI.5",
+   "text": "objaśnia sens potoczny i sens źródłowy (Uczta, 209 e – 212 c) pojęcia miłość platoniczna;"
+  },
+  {
+   "code": "VI.6",
+   "text": "przedstawia oraz interpretuje alegorię „jaskini” (Państwo, 514 a – 517 a)."
+  },
+  {
+   "code": "VII.1",
+   "text": "objaśnia teorię możności i aktu jako próbę pogodzenia wariabilizmu i statyzmu;"
+  },
+  {
+   "code": "VII.2",
+   "text": "przedstawia teorię materii i formy (hylemorfizm) jako próbę pogodzenia materializmu (naturalizmu) i platonizmu (antynaturalizmu);"
+  },
+  {
+   "code": "VII.3",
+   "text": "wyjaśnia koncepcję człowieka jako jedności ciała i duszy (jedności psychofizycznej);"
+  },
+  {
+   "code": "VII.4",
+   "text": "omawia koncepcję szczęścia (eudajmonii) jako celu ludzkiego życia;"
+  },
+  {
+   "code": "VII.5",
+   "text": "przedstawia koncepcję cnoty jako trwałej dyspozycji do zachowania właściwej miary i wyjaśnia jej rolę w arystotelesowskiej koncepcji przyjaźni."
+  },
+  {
+   "code": "VIII.1",
+   "text": "przedstawia rolę przyjemności w epikurejskiej koncepcji szczęścia;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "przedstawia rolę cnoty w stoickiej koncepcji szczęścia;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "porównuje epikurejski model szczęścia z modelem stoickim;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "rozpatruje wybrane problemy moralne z punktu widzenia etyki epikurejskiej i stoickiej."
+  },
+  {
+   "code": "IX.1",
+   "text": "wyjaśnia na wybranych przykładach, na czym polega względność spostrzeżeń;"
+  },
+  {
+   "code": "IX.2",
+   "text": "identyfikuje na wybranych przykładach regres, błędne koło oraz arbitralność w uzasadnieniu."
+  },
+  {
+   "code": "X.1",
+   "text": "przedstawia główne starożytne koncepcje absolutu (Boga): demiurg oraz idea dobra (Platon), nieporuszony poruszyciel (Arystoteles), rozumna natura świata (stoicyzm), prajednia (Plotyn);"
+  },
+  {
+   "code": "X.2",
+   "text": "wyjaśnia wpływ filozofii starożytnej na formowanie się teologii i filozofii chrześcijańskiej;"
+  },
+  {
+   "code": "X.3",
+   "text": "rekonstruuje filozoficzno-duchowe poszukiwania św. Augustyna: manicheizm, sceptycyzm, neoplatonizm, chrześcijaństwo."
+  },
+  {
+   "code": "ZR I.1.1",
+   "text": "wskazuje w odpowiednich tekstach nazwy i zdania w sensie logicznym;"
+  },
+  {
+   "code": "ZR I.1.2",
+   "text": "odróżnia zdania w sensie logicznym od imperatywów (nakazów) i interrogatywów (pytań) oraz dostrzega związki między nimi."
+  },
+  {
+   "code": "ZR I.2.1",
+   "text": "odróżnia wyrażenia sprzeczne wewnętrznie od wyrażeń fałszywych i nonsensownych;"
+  },
+  {
+   "code": "ZR I.2.2",
+   "text": "wyjaśnia, czym są wyrażenia nieostre, i podaje ich przykłady;"
+  },
+  {
+   "code": "ZR I.2.3",
+   "text": "wyodrębnia poszczególne znaczenia przykładowych wyrażeń wieloznacznych."
+  },
+  {
+   "code": "ZR I.3.1",
+   "text": "wymienia wybrane odmiany definicji (definicja klasyczna, definicje nieklasyczne: definicja ostensywna, definicja enumeratywna, definicja kontekstowa) i podaje ich przykłady;"
+  },
+  {
+   "code": "ZR I.3.2",
+   "text": "tworzy dla ustalonego wyrażenia definicję klasyczną i wyodrębnia w niej definiendum, łącznik i definiens;"
+  },
+  {
+   "code": "ZR I.3.3",
+   "text": "określa, które z warunków poprawności łamie określona definicja, i usuwa znalezione wady (nieadekwatność, ignotum per ignotum, błędne koło)."
+  },
+  {
+   "code": "ZR I.4.1",
+   "text": "odróżnia zdania, które można uzasadnić w odwołaniu do spostrzeżenia, od zdań, które można uzasadnić w odwołaniu do introspekcji;"
+  },
+  {
+   "code": "ZR I.4.2",
+   "text": "wyróżnia i objaśnia wybrane pojęcia intuicji (intuicja intelektualna, intuicja aksjologiczna, intuicja w sensie potocznym)."
+  },
+  {
+   "code": "ZR I.5.1",
+   "text": "odróżnia w rozumowaniu przesłanki od wniosku oraz formułuje przesłanki pominięte w entymemacie;"
+  },
+  {
+   "code": "ZR I.5.2",
+   "text": "rozstrzyga, czy dane zdanie wynika logicznie z innego zdania lub zbioru zdań;"
+  },
+  {
+   "code": "ZR I.5.3",
+   "text": "zna i stosuje przykładowe schematy wnioskowań (modus ponendo ponens, modus tollendo tollens, modus tollendo ponens, sylogizm hipotetyczny, dylemat konstrukcyjny prosty);"
+  },
+  {
+   "code": "ZR I.5.4",
+   "text": "odtwarza i zapisuje w języku klasycznego rachunku zdań schemat, na którym opiera się określone wnioskowanie;"
+  },
+  {
+   "code": "ZR I.5.5",
+   "text": "z podanej listy wnioskowań wyodrębnia wnioskowania zawodne (niededukcyjne) i niezawodne (dedukcyjne) i wskazuje powody przypisania im odpowiednio zawodności lub niezawodności."
+  },
+  {
+   "code": "ZR I.6.1",
+   "text": "ocenia dane rozumowanie pod względem materialnym i formalnym i wskazuje powody swojej oceny;"
+  },
+  {
+   "code": "ZR I.6.2",
+   "text": "wyjaśnia, na czym polega błędne koło w podanym rozumowaniu;"
+  },
+  {
+   "code": "ZR I.6.3",
+   "text": "wyjaśnia, na czym polega błąd ekwiwokacji w podanym rozumowaniu."
+  },
+  {
+   "code": "ZR I.7.1",
+   "text": "zna listę kryteriów rzetelnej dyskusji – parlamentarnych (ustalony porządek wypowiedzi, prawdomówność i życzliwe nastawienie do siebie dyskutantów) i logicznych (zrozumiałość wypowiedzi, określenie przedmiotu i założeń dyskusji) – i stosuje się do nich w praktyce;"
+  },
+  {
+   "code": "ZR I.7.2",
+   "text": "wskazuje przykładowe chwyty erystyczne (ad vanitatem, ad verecundiam, ad ignorantiam, ad personam, ad populum) stosowane w nieuczciwej dyskusji i opisuje, na czym polega ich nieuczciwość."
+  },
+  {
+   "code": "ZR II.1",
+   "text": "opanowuje wszystkie treści nauczania – wymagania szczegółowe zawarte w podstawie programowej w zakresie przedmiotu filozofia w zakresie podstawowym."
+  },
+  {
+   "code": "ZR II.2.1",
+   "text": "przedstawia św. Tomasza koncepcję Boga i człowieka;"
+  },
+  {
+   "code": "ZR II.2.2",
+   "text": "krytycznie rekonstruuje i porównuje dwie argumentacje za istnieniem Boga – argumentację św. Tomasza („pięć dróg”) z argumentacją św. Anzelma z Canterbury (argument ontologiczny)."
+  },
+  {
+   "code": "ZR II.3.1",
+   "text": "wyjaśnia, na czym polega kartezjański racjonalizm, sceptycyzm metodyczny i dualizm psychofizyczny;"
+  },
+  {
+   "code": "ZR II.3.2",
+   "text": "objaśnia sens formuły „myślę, więc jestem”;"
+  },
+  {
+   "code": "ZR II.3.3",
+   "text": "krytycznie rekonstruuje kartezjański argument na rzecz istnienia świata zewnętrznego;"
+  },
+  {
+   "code": "ZR II.3.4",
+   "text": "omawia poglądy jednego z następujących kontynuatorów filozofii René Descartesa: Gotfrieda Wilhelma Leibniza lub Barucha Spinozy;"
+  },
+  {
+   "code": "ZR II.3.5",
+   "text": "analizuje fragment Rozprawy o metodzie René Descartesa (cz. IV)."
+  },
+  {
+   "code": "ZR II.4.1",
+   "text": "wyjaśnia, na czym w ujęciu Blaise Pascala polega wielkość i nędza człowieka;"
+  },
+  {
+   "code": "ZR II.4.2",
+   "text": "krytycznie rekonstruuje „zakład Pascala”."
+  },
+  {
+   "code": "ZR II.5.1",
+   "text": "przedstawia poglądy Johna Locke’a z zakresu epistemologii i filozofii polityki;"
+  },
+  {
+   "code": "ZR II.5.2",
+   "text": "wskazuje na jedną z możliwych konsekwencji empiryzmu: sceptyczną (na przykładzie filozofii Davida Hume’a) bądź idealistyczną (na przykładzie filozofii George’a Berkeleya);"
+  },
+  {
+   "code": "ZR II.5.3",
+   "text": "analizuje fragment Rozważań dotyczących rozumu ludzkiego Johna Locke’a (t. I, ks. II, rozdz. I, par. 1–6)."
+  },
+  {
+   "code": "ZR II.6.1",
+   "text": "objaśnia, na czym polega kantowski „przewrót kopernikański” w filozofii i przedstawia główne tezy jego epistemologii;"
+  },
+  {
+   "code": "ZR II.6.2",
+   "text": "przedstawia kantowską koncepcję etyki deontologicznej;"
+  },
+  {
+   "code": "ZR II.6.3",
+   "text": "prezentuje i objaśnia treść imperatywu kategorycznego (formuła powszechnego prawa oraz formuła człowieczeństwa jako celu) oraz stosuje jego formuły do analizy i oceny przykładowych problemów moralnych;"
+  },
+  {
+   "code": "ZR II.6.4",
+   "text": "analizuje fragment Uzasadnienia metafizyki moralności Immanuela Kanta (rozdz. 2)."
+  },
+  {
+   "code": "ZR II.7.1",
+   "text": "objaśnia kluczowe tezy heglowskiej historiozofii;"
+  },
+  {
+   "code": "ZR II.7.2",
+   "text": "wyjaśnia heglowską koncepcję wolności jako uświadomionej konieczności oraz koncepcję dziejów jako postępu w uświadomieniu wolności."
+  },
+  {
+   "code": "ZR II.8.1",
+   "text": "przedstawia główne tezy etyki utylitarystycznej;"
+  },
+  {
+   "code": "ZR II.8.2",
+   "text": "omawia dziedziny ludzkiej wolności: wolność przekonań, wolność postępowania, wolność zrzeszania i wyjaśnia zasadę niekrzywdzenia innych;"
+  },
+  {
+   "code": "ZR II.8.3",
+   "text": "rozpatruje wybrane problemy moralne z punktu widzenia utylitaryzmu i zasady niekrzywdzenia innych;"
+  },
+  {
+   "code": "ZR II.8.4",
+   "text": "analizuje fragment O wolności Johna Stuarta Milla (rozdz. I Rozważania wstępne)."
+  },
+  {
+   "code": "ZR II.9.1",
+   "text": "przedstawia motywy nietzscheańskiej krytyki moralności tradycyjnej i chrześcijaństwa;"
+  },
+  {
+   "code": "ZR II.9.2",
+   "text": "wyjaśnia pojęcia woli mocy i nadczłowieka;"
+  },
+  {
+   "code": "ZR II.9.3",
+   "text": "odróżnia i charakteryzuje postawę apollińską i dionizyjską."
+  },
+  {
+   "code": "ZR II.10.1",
+   "text": "przedstawia główne idee filozofii pozytywnej Augusta Comte’a;"
+  },
+  {
+   "code": "ZR II.10.2",
+   "text": "prezentuje poglądy przedstawicieli Koła Wiedeńskiego (neopozytywizm);"
+  },
+  {
+   "code": "ZR II.10.3",
+   "text": "analizuje fragment Metody pozytywnej w szesnastu wykładach Augusta Comte’a (wykład pierwszy)."
+  },
+  {
+   "code": "ZR II.11.1",
+   "text": "wyjaśnia, na czym polega metoda fenomenologiczna Edmunda Husserla;"
+  },
+  {
+   "code": "ZR II.11.2",
+   "text": "charakteryzuje główne idee fenomenologii wartości Maxa Schelera (przedstawia i wyjaśnia schelerowską hierarchię wartości);"
+  },
+  {
+   "code": "ZR II.11.3",
+   "text": "przedstawia Romana Ingardena koncepcję dzieła sztuki."
+  },
+  {
+   "code": "ZR II.12.1",
+   "text": "przedstawia główne idee egzystencjalizmu Jean-Paula Sartre’a;"
+  },
+  {
+   "code": "ZR II.12.2",
+   "text": "objaśnia Karla Jaspersa pojęcie sytuacji granicznych;"
+  },
+  {
+   "code": "ZR II.12.3",
+   "text": "charakteryzuje jeden z następujących kierunków filozofii XX w.: hermeneutyka, personalizm, filozofia dialogu;"
+  },
+  {
+   "code": "ZR II.12.4",
+   "text": "analizuje fragmenty następujących tekstów: Wprowadzenie do filozofii Karla Jaspersa (rozdz. 2 Źródła filozofii) oraz Egzystencjalizm jest humanizmem Jean-Paula Sartre’a."
+  },
+  {
+   "code": "ZR II.13.1",
+   "text": "przedstawia główne idee wczesnej filozofii analitycznej na przykładzie jednego z następujących autorów: George Edward Moore, Bertrand Russell, Ludwig Wittgenstein;"
+  },
+  {
+   "code": "ZR II.13.2",
+   "text": "charakteryzuje Szkołę Lwowsko-Warszawską na przykładzie osiągnięć jednego z jej przedstawicieli: Kazimierz Twardowski, Tadeusz Kotarbiński, Kazimierz Ajdukiewicz, Tadeusz Czeżowski;"
+  },
+  {
+   "code": "ZR II.13.3",
+   "text": "analizuje fragment jednego z następujących tekstów: Problemy filozofii Bertranda Russella, Z głównych zagadnień filozofii George’a Edwarda Moore’a, O tak zwanych prawdach względnych Kazimierza Twardowskiego, Zagadnienia i kierunki filozofii Kazimierza Ajdukiewicza, Medytacje o życiu godziwym Tadeusza Kotarbińskiego."
+  },
+  {
+   "code": "ZR III.1.1",
+   "text": "wymienia następujące dyscypliny filozofii oraz określa przedmioty ich badań: dyscypliny podstawowe (ogólniejsze) – teoria bytu (ontologia, metafizyka), teoria poznania (epistemologia), ogólna teoria wartości (aksjologia) wraz z teorią moralności (etyką);"
+  },
+  {
+   "code": "ZR III.1.2",
+   "text": "wymienia następujące dyscypliny filozofii oraz określa przedmioty ich badań: dyscypliny szczegółowe – filozofia człowieka (antropologia filozoficzna), filozofia przyrody, filozofia nauki, filozofia kultury, filozofia religii (wraz z teologią filozoficzną), filozofia piękna i sztuki (estetyka filozoficzna), filozofia polityki;"
+  },
+  {
+   "code": "ZR III.1.3",
+   "text": "wymienia następujące dyscypliny filozofii oraz określa przedmioty ich badań: dyscypliny pomocnicze – historia filozofii, logika."
+  },
+  {
+   "code": "ZR III.2.1",
+   "text": "stosunek rzeczy do umysłu (realizm – idealizm);"
+  },
+  {
+   "code": "ZR III.2.2",
+   "text": "różnorodność bytów (monizm – pluralizm);"
+  },
+  {
+   "code": "ZR III.2.3",
+   "text": "podłoże rzeczywistości (materializm – hylemorfizm – spirytualizm);"
+  },
+  {
+   "code": "ZR III.2.4",
+   "text": "przyczynowość (determinizm – indeterminizm);"
+  },
+  {
+   "code": "ZR III.2.5",
+   "text": "uniwersalia lub powszechniki (nominalizm – platonizm)."
+  },
+  {
+   "code": "ZR III.3.1",
+   "text": "źródła poznania (empiryzm lub aposterioryzm – aprioryzm);"
+  },
+  {
+   "code": "ZR III.3.2",
+   "text": "rolę rozumu w poznaniu (racjonalizm – irracjonalizm);"
+  },
+  {
+   "code": "ZR III.3.3",
+   "text": "możliwość zdobycia wiedzy pewnej (sceptycyzm – hipotetyzm – dogmatyzm);"
+  },
+  {
+   "code": "ZR III.3.4",
+   "text": "naturę i kryterium prawdy (klasyczna lub korespondencyjna koncepcja prawdy – koncepcje nieklasyczne, zwłaszcza koherencyjna i pragmatyczna)."
+  },
+  {
+   "code": "ZR III.4.1",
+   "text": "istotę człowieka (naturalizm lub redukcjonizm biologiczny lub społeczny – antynaturalizm lub antyredukcjonizm, np. personalizm);"
+  },
+  {
+   "code": "ZR III.4.2",
+   "text": "relację umysł – ciało (dualizm – monizm materialistyczny lub naturalistyczny);"
+  },
+  {
+   "code": "ZR III.4.3",
+   "text": "wolność woli (libertarianizm – fatalizm – kompatybilizm);"
+  },
+  {
+   "code": "ZR III.4.4",
+   "text": "życie po śmierci biologicznej (mortalizm – immortalizm na przykładzie wybranej koncepcji nieśmiertelności)."
+  },
+  {
+   "code": "ZR III.5.1",
+   "text": "naturę wartości lub powinności moralnych (relatywizm – absolutyzm lub uniwersalizm, subiektywizm – obiektywizm);"
+  },
+  {
+   "code": "ZR III.5.2",
+   "text": "sposób formułowania i uzasadniania ocen moralnych (konsekwencjalizm, w szczególności utylitaryzm – nonkonsekwencjalizm, w szczególności deontologizm kantowski);"
+  },
+  {
+   "code": "ZR III.5.3",
+   "text": "źródło moralnych zobowiązań (autonomizm – heteronomizm)."
+  },
+  {
+   "code": "ZR III.6.1",
+   "text": "wymienia ważniejsze współczesne problemy bioetyczne oraz przedstawia ich główne rozwiązania;"
+  },
+  {
+   "code": "ZR III.6.2",
+   "text": "określa związek między tymi rozwiązaniami a przyjętymi założeniami ontologicznymi, antropologicznymi i ogólnoetycznymi;"
+  },
+  {
+   "code": "ZR III.6.3",
+   "text": "podejmuje dyskusję na temat wybranego sporu bioetycznego, korzystając z posiadanej wiedzy filozoficznej i logicznej."
+  },
+  {
+   "code": "ZR III.7.1",
+   "text": "odróżnia i wyjaśnia następujące stanowiska: teizm, deizm, panteizm, agnostycyzm, ateizm;"
+  },
+  {
+   "code": "ZR III.7.2",
+   "text": "krytycznie rekonstruuje następujące argumenty za istnieniem Boga: argument ontologiczny, argument kosmologiczny, argument teleologiczny, argument moralny;"
+  },
+  {
+   "code": "ZR III.7.3",
+   "text": "przedstawia światopoglądowe znaczenie sporu o istnienie Boga i rolę religii w życiu człowieka;"
+  },
+  {
+   "code": "ZR III.7.4",
+   "text": "w kontekście sporu teizm – ateizm omawia wybrane koncepcje genezy zła moralnego i pozamoralnego."
+  },
+  {
+   "code": "ZR III.8.1",
+   "text": "istotę piękna (koncepcja pitagorejska – koncepcje alternatywne);"
+  },
+  {
+   "code": "ZR III.8.2",
+   "text": "istotę sztuki (koncepcja klasyczna – alternatywna definicja sztuki Władysława Tatarkiewicza)."
+  },
+  {
+   "code": "ZR III.9.1",
+   "text": "naturę społeczeństwa (indywidualizm – kolektywizm);"
+  },
+  {
+   "code": "ZR III.9.2",
+   "text": "genezę państwa (koncepcja umowy społecznej – koncepcja samorzutnej ewolucji);"
+  },
+  {
+   "code": "ZR III.9.3",
+   "text": "naczelne wartości życia społecznego (liberalizm kulturowy – konserwatyzm);"
+  },
+  {
+   "code": "ZR III.9.4",
+   "text": "podstawy prawa stanowionego (pozytywizm prawniczy – teoria prawa naturalnego)."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Lektura obowiązkowa",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Platon, Obrona Sokratesa;"
+    },
+    {
+     "code": "L1.2",
+     "text": "Platon, fragmenty z następujących dialogów: Państwo (514 a – 517 a), Fedon (78 d – 80 b, 98 c – 100 b), Uczta (209 e – 212 c);"
+    },
+    {
+     "code": "L1.3",
+     "text": "Arystoteles, Etyka nikomachejska (ks. II, 7–8, 1107 a);"
+    },
+    {
+     "code": "L1.4",
+     "text": "Epikur, List do Menoikeusa (wybrany fragment);"
+    },
+    {
+     "code": "L1.5",
+     "text": "Seneka (wybrany fragment)."
+    }
+   ]
+  }
+ ]
+}

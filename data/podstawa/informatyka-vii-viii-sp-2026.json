@@ -1,0 +1,157 @@
+{
+ "subject": "informatyka.vii-viii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - informatyka, klasy VII i VIII - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Analizowanie, formułowanie i rozwiązywanie sytuacji problemowych z wykorzystaniem myślenia logicznego, abstrakcyjnego i komputacyjnego oraz z zastosowaniem sposobów reprezentowania informacji"
+  },
+  {
+   "code": "2",
+   "title": "Programowanie rozwiązań sytuacji problemowych z różnych dziedzin w środowiskach programistycznych"
+  },
+  {
+   "code": "3",
+   "title": "Rozwiązywanie problemów oraz tworzenie, analizowanie, przetwarzanie i udostępnianie informacji w postaci tekstu, danych liczbowych, grafiki i multimediów z wykorzystaniem narzędzi cyfrowych, także wspomaganych sztuczną inteligencją"
+  },
+  {
+   "code": "4",
+   "title": "Rozwijanie umiejętności bezpiecznego i odpowiedzialnego korzystania z technologii cyfrowych, w tym także narzędzi opartych na sztucznej inteligencji, z uwzględnieniem ich ograniczeń oraz wpływu na człowieka i środowisko"
+  },
+  {
+   "code": "5",
+   "title": "Rozwijanie umiejętności krytycznej oceny informacji oraz kształtowanie kompetencji społecznych w środowisku cyfrowym, w tym komunikacji i współpracy, a także kształtowanie postaw związanych z ochroną danych osobowych oraz przestrzeganiem zasad etycznych i prawnych"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "formułuje problem w postaci specyfikacji przez określenie danych i wyników oraz zależności między nimi;"
+  },
+  {
+   "code": "1.2",
+   "text": "rozwiązuje problem, przechodząc przez kolejne etapy podejścia komputacyjnego, i posługuje się różnymi sposobami przedstawiania rozwiązania;"
+  },
+  {
+   "code": "1.3",
+   "text": "objaśnia oraz stosuje podstawowe algorytmy na liczbach naturalnych: badanie podzielności liczb, rozkład liczby na czynniki pierwsze, algorytm Euklidesa;"
+  },
+  {
+   "code": "1.4",
+   "text": "stosuje podstawowe algorytmy do wyszukiwania, zliczania i porządkowania danych, w tym wyszukiwanie w ciągu uporządkowanym i nieuporządkowanym oraz porządkowanie przez wybór lub metodą bąbelkową;"
+  },
+  {
+   "code": "1.5",
+   "text": "przedstawia sposoby reprezentowania w komputerze wartości logicznych, liczb naturalnych (system binarny), znaków (kody ASCII)."
+  },
+  {
+   "code": "2.1",
+   "text": "projektuje i programuje rozwiązania zgodnie z etapami procesu rozwiązywania problemów;"
+  },
+  {
+   "code": "2.2",
+   "text": "stosuje w programach instrukcje wejścia i wyjścia, zmienne, wyrażenia arytmetyczne oraz logiczne, instrukcje warunkowe, instrukcje iteracyjne;"
+  },
+  {
+   "code": "2.3",
+   "text": "analizuje poprawność działania programu, w tym zgodność ze specyfikacją problemu, i poprawia ewentualne błędy;"
+  },
+  {
+   "code": "2.4",
+   "text": "implementuje w postaci programów wybrane algorytmy na liczbach naturalnych oraz algorytmy do wyszukiwania, zliczania i porządkowania danych."
+  },
+  {
+   "code": "3.1",
+   "text": "projektuje publikacje graficzne z wykorzystaniem narzędzi do edycji grafiki rastrowej i wektorowej, dbając o czytelność oraz spójność wizualną przekazu;"
+  },
+  {
+   "code": "3.2",
+   "text": "analizuje dane z różnych dziedzin z użyciem arkusza kalkulacyjnego, stosując formuły i różne rodzaje adresowania, porządkuje i filtruje dane, uzupełnia obliczenia odpowiednimi wykresami, a następnie interpretuje wyniki, dostrzega zależności i formułuje wnioski;"
+  },
+  {
+   "code": "3.3",
+   "text": "tworzy i edytuje złożone dokumenty tekstowe z tabelami, grafiką i fragmentami innych dokumentów, odpowiednio je formatuje, dostosowując do celu oraz odbiorcy;"
+  },
+  {
+   "code": "3.4",
+   "text": "tworzy prezentacje multimedialne i materiały cyfrowe z wykorzystaniem różnych sposobów reprezentowania informacji i za pomocą różnych narzędzi edytorskich – moduł medialny;"
+  },
+  {
+   "code": "3.5",
+   "text": "wykorzystuje narzędzia sztucznej inteligencji do wspomagania tworzenia treści, edytuje je i ocenia ich trafność oraz zgodność ze specyfikacją problemu;"
+  },
+  {
+   "code": "3.6",
+   "text": "tworzy i wypełnia szablon dokumentu elektronicznego (także on-line), wprowadzając wymagane informacje i zachowując jego strukturę;"
+  },
+  {
+   "code": "3.7",
+   "text": "dobiera formę wypowiedzi cyfrowej (dokument, prezentację, film, raport) odpowiednio do treści i sytuacji komunikacyjnej;"
+  },
+  {
+   "code": "3.8",
+   "text": "opracowuje prostą stronę internetową zawierającą tekst, obrazy i hiperłącza."
+  },
+  {
+   "code": "4.1",
+   "text": "opisuje budowę i funkcje podstawowych podzespołów komputera i urządzeń cyfrowych;"
+  },
+  {
+   "code": "4.2",
+   "text": "przedstawia schemat budowy i funkcjonowania sieci lokalnych i Internetu;"
+  },
+  {
+   "code": "4.3",
+   "text": "trenuje model uczenia maszynowego, analizuje jego działanie oraz modyfikuje dane, aby poprawić precyzję i wiarygodność wyników;"
+  },
+  {
+   "code": "4.4",
+   "text": "stosuje odpowiedzialne praktyki korzystania z technologii, uwzględniając jej wpływ na środowisko i społeczeństwo, oraz wyjaśnia, czym jest ślad węglowy, i omawia sposoby jego ograniczania."
+  },
+  {
+   "code": "5.1",
+   "text": "chroni hasła, używa menedżera haseł oraz świadomie zarządza informacjami o sobie udostępnianymi w Internecie;"
+  },
+  {
+   "code": "5.2",
+   "text": "rozróżnia licencje, zna i stosuje prawo autorskie, korzysta legalnie z zasobów cyfrowych;"
+  },
+  {
+   "code": "5.3",
+   "text": "rozpoznaje próby wyłudzania danych i stosuje działania zapobiegawcze;"
+  },
+  {
+   "code": "5.4",
+   "text": "rozpoznaje manipulacje w środowisku cyfrowym oraz ocenia ich skutki etyczne, społeczne i prawne;"
+  },
+  {
+   "code": "5.5",
+   "text": "próbuje odróżnić treści tworzone przez człowieka od generowanych ze wsparciem sztucznej inteligencji oraz porównuje ich styl, jakość i wartość poznawczą."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z informatyki uczniowie zdobywają doświadczenia edukacyjne, które rozwijają ich myślenie krytyczne i analityczne oraz budują poczucie sprawczości. Mają one charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę. W każdym roku nauki uczeń realizuje jedno doświadczenie, przy czym w klasach VII i VIII obowiązkowe jest doświadczenie edukacyjne z algorytmiką i programowaniem, a spośród pozostałych dwóch nauczyciel wybiera jedno."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas VII i VIII pracując w grupie, projektuje i tworzy interaktywną symulację lub grę edukacyjną na wybrany temat (np. model układu słonecznego lub prostą grę logiczną), planuje algorytmy sterujące zachowaniem obiektów i wdraża je za pomocą poznanych konstrukcji programistycznych, testuje gotowy projekt, dokumentuje kluczowe fragmenty jego kodu, a następnie prezentuje efekty pracy przed klasą, opowiadając o zastosowanych rozwiązaniach i napotkanych trudnościach;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas VII i VIII pracując w grupie, realizuje interdyscyplinarny projekt zakładający wykorzystanie technologii w działaniach na rzecz dobra wspólnego; projekt ma charakter badawczy lub społeczny; działanie ma zdefiniowany cel, harmonogram i podział zadań; projekt zostaje zrealizowany, podsumowany i zaprezentowany;"
+  },
+  {
+   "code": "D.3",
+   "text": "W przypadku klas VII i VIII indywidualnie lub w grupie analizuje komunikaty medialne na wybrany temat, uzgodniony wcześniej z nauczycielem, poszukuje w Internecie przekazów różnorodnych pod względem treści i formy (z mediów tradycyjnych i społecznościowych), ocenia ich wiarygodność i identyfikuje próby manipulacji, wnioski z analizy przedstawia w formie ustalonej z nauczycielem."
+  }
+ ]
+}

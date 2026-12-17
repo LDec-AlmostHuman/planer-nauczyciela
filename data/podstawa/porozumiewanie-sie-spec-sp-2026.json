@@ -1,0 +1,65 @@
+{
+ "subject": "porozumiewanie_sie",
+ "school_type": "spec_sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla uczniów z niepełnosprawnością intelektualną w stopniu umiarkowanym lub znacznym w szkole podstawowej - porozumiewanie się - załącznik nr 3 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Porozumiewanie się"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "reaguje na obecność drugiej osoby, na dotyk, mimikę, dźwięk, używa do komunikacji dźwięków, mowy ciała, mimiki, gestów;"
+  },
+  {
+   "code": "1.2",
+   "text": "zwraca na siebie uwagę, kieruje uwagą drugiej osoby, sygnalizuje, że czegoś potrzebuje lub chce więcej, protestuje, odmawia;"
+  },
+  {
+   "code": "1.3",
+   "text": "reaguje na komunikaty werbalne i niewerbalne kierowane do niego lub do grupy, w tym patrzy na mówiącego, odpowiada słowem lub gestem, wykonuje polecenia, stosuje wokalizacje, pojedyncze słowa, frazy, zdania;"
+  },
+  {
+   "code": "1.4",
+   "text": "rozmawia zgodnie z zasadami interakcji społecznej z drugą osobą lub w grupie, w tym zwraca się w kierunku rozmówcy, nawiązuje kontakt wzrokowy, inicjuje kontakt, zachowuje akceptowalny dystans, rozpoczyna rozmowę, dostosowuje się do rozmówcy i tematu rozmowy, podtrzymuje rozmowę, dopytuje, czeka na swoją kolej, kończy rozmowę;"
+  },
+  {
+   "code": "1.5",
+   "text": "rozmawia z różnymi osobami w różnych sytuacjach, w różnych miejscach w dostępny dla siebie sposób, w tym z pomocą komunikacji wspomagającej i alternatywnej (AAC) i polskiego języka migowego (PJM);"
+  },
+  {
+   "code": "1.6",
+   "text": "przedstawia się, mówi o sobie i swoich planach, wyraża potrzeby, emocje i opinie, uzasadnia swoje zdanie, wyjaśnia zachowania oraz motywacje, opowiada o wydarzeniach z przeszłości, teraźniejszości i przyszłości, stosując odpowiednie określenia czasu;"
+  },
+  {
+   "code": "1.7",
+   "text": "przekazuje informacje, formułuje instrukcje, komentuje, żartuje, mówi komplementy, prosi o pomoc, stosuje formy grzecznościowe, informuje o sytuacjach niebezpiecznych i przekraczających jego granice;"
+  },
+  {
+   "code": "1.8",
+   "text": "używa technologii asystującej w celu wsparcia komunikacji, programów notujących oraz narzędzi komunikacji wspomagającej i alternatywnej (AAC);"
+  },
+  {
+   "code": "1.9",
+   "text": "przepisuje i zapisuje litery, słowa, zdania oraz krótkie teksty – po śladzie, ze słuchu i z pamięci;"
+  },
+  {
+   "code": "1.10",
+   "text": "używa umiejętności pisania w codziennych sytuacjach, w tym podpisuje się, sporządza notatkę, opracowuje proste teksty użytkowe, posługuje się pismem jako narzędziem komunikacji;"
+  },
+  {
+   "code": "1.11",
+   "text": "odczytuje litery, pojedyncze wyrazy, zdania, odczytuje w różnych sytuacjach życiowych dane oraz proste teksty użytkowe, w tym teksty w języku prostym i teksty łatwe do czytania i rozumienia (ETR);"
+  },
+  {
+   "code": "1.12",
+   "text": "wypowiada się na temat wysłuchanego tekstu, w tym krótkich tekstów literackich, tekstów piosenek i tekstów użytkowych, rozpoznaje głównych bohaterów bajek, baśni i legend, wskazuje charakterystyczne elementy utworu oraz porządkuje wydarzenia według kolejności, odróżnia postacie pozytywne i negatywne."
+  }
+ ]
+}

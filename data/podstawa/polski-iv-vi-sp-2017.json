@@ -1,0 +1,700 @@
+{
+ "subject": "polski.iv-vi",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - język polski, klasy IV–VI - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "I.1",
+   "title": "Czytanie utworów literackich"
+  },
+  {
+   "code": "I.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka języka polskiego"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Ortografia i interpunkcja"
+  },
+  {
+   "code": "III",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "III.1",
+   "title": "Elementy retoryki"
+  },
+  {
+   "code": "III.2",
+   "title": "Mówienie i pisanie"
+  },
+  {
+   "code": "IV",
+   "title": "Samokształcenie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "omawia elementy świata przedstawionego, wyodrębnia obrazy poetyckie w poezji;"
+  },
+  {
+   "code": "I.1.2",
+   "text": "rozpoznaje fikcję literacką; rozróżnia elementy realistyczne i fantastyczne w utworach;"
+  },
+  {
+   "code": "I.1.3",
+   "text": "rozpoznaje czytany utwór jako baśń, legendę, bajkę, hymn, przypowieść, mit, opowiadanie, nowelę i powieść oraz wskazuje jego cechy gatunkowe; rozpoznaje odmiany powieści i opowiadania np. obyczajowe, przygodowe, detektywistyczne, fantastycznonaukowe, fantasy;"
+  },
+  {
+   "code": "I.1.4",
+   "text": "zna i rozpoznaje w tekście literackim: epitet, porównanie, przenośnię, uosobienie, ożywienie, wyrazy dźwiękonaśladowcze, zdrobnienie, zgrubienie, apostrofę, pytanie retoryczne, powtórzenie oraz określa ich funkcje;"
+  },
+  {
+   "code": "I.1.5",
+   "text": "omawia funkcje elementów konstrukcyjnych utworu, w tym tytułu, podtytułu, motta, puenty, punktu kulminacyjnego;"
+  },
+  {
+   "code": "I.1.6",
+   "text": "rozpoznaje elementy rytmizujące wypowiedź, w tym wers, rym, strofę i refren;"
+  },
+  {
+   "code": "I.1.7",
+   "text": "opowiada o wydarzeniach fabuły oraz ustala kolejność zdarzeń i rozumie ich wzajemną zależność;"
+  },
+  {
+   "code": "I.1.8",
+   "text": "odróżnia dialog od monologu, rozumie ich funkcje w utworze;"
+  },
+  {
+   "code": "I.1.9",
+   "text": "charakteryzuje podmiot liryczny, narratora i bohaterów w czytanych utworach;"
+  },
+  {
+   "code": "I.1.10",
+   "text": "rozróżnia narrację pierwszoosobową i trzecioosobową oraz wskazuje ich funkcje w utworze;"
+  },
+  {
+   "code": "I.1.11",
+   "text": "wskazuje w utworze bohaterów głównych i drugoplanowych oraz określa ich cechy;"
+  },
+  {
+   "code": "I.1.12",
+   "text": "określa tematykę oraz problematykę utworu;"
+  },
+  {
+   "code": "I.1.13",
+   "text": "wskazuje i omawia wątek główny oraz wątki poboczne;"
+  },
+  {
+   "code": "I.1.14",
+   "text": "nazywa wrażenia, jakie wzbudza w nim czytany tekst;"
+  },
+  {
+   "code": "I.1.15",
+   "text": "objaśnia znaczenia dosłowne i przenośne w tekstach;"
+  },
+  {
+   "code": "I.1.16",
+   "text": "przedstawia własne rozumienie utworu i je uzasadnia;"
+  },
+  {
+   "code": "I.1.17",
+   "text": "wykorzystuje w interpretacji tekstów doświadczenia własne oraz elementy wiedzy o kulturze;"
+  },
+  {
+   "code": "I.1.18",
+   "text": "wyraża własny sąd o postaciach i zdarzeniach oraz określa wartości ważne dla bohatera."
+  },
+  {
+   "code": "I.2.1",
+   "text": "identyfikuje wypowiedź jako tekst informacyjny, publicystyczny lub reklamowy;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "wyszukuje w tekście informacje wyrażone wprost i pośrednio;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "określa temat i główną myśl tekstu;"
+  },
+  {
+   "code": "I.2.4",
+   "text": "dostrzega relacje między częściami wypowiedzi (np. tytuł, wstęp, rozwinięcie, zakończenie);"
+  },
+  {
+   "code": "I.2.5",
+   "text": "odróżnia zawarte w tekście informacje ważne od drugorzędnych;"
+  },
+  {
+   "code": "I.2.6",
+   "text": "odróżnia informacje o faktach od opinii;"
+  },
+  {
+   "code": "I.2.7",
+   "text": "charakteryzuje komiks jako tekst kultury; wskazuje charakterystyczne dla niego cechy;"
+  },
+  {
+   "code": "I.2.8",
+   "text": "rozumie swoistość tekstów kultury przynależnych do: literatury, teatru, filmu, muzyki, sztuk plastycznych i audiowizualnych;"
+  },
+  {
+   "code": "I.2.9",
+   "text": "wyodrębnia elementy składające się na spektakl teatralny i film (reżyseria, gra aktorska, dekoracja, charakteryzacja, kostiumy, rekwizyty, muzyka); wskazuje cechy charakterystyczne przekazów audiowizualnych (filmu, programu informacyjnego, programu rozrywkowego);"
+  },
+  {
+   "code": "I.2.10",
+   "text": "rozumie, czym jest adaptacja utworu literackiego oraz wskazuje różnice między tekstem literackim a jego adaptacją;"
+  },
+  {
+   "code": "I.2.11",
+   "text": "odnosi treści tekstów kultury do własnego doświadczenia;"
+  },
+  {
+   "code": "I.2.12",
+   "text": "dokonuje odczytania tekstów poprzez przekład intersemiotyczny (np. rysunek, drama, spektakl teatralny);"
+  },
+  {
+   "code": "I.2.13",
+   "text": "świadomie i z uwagą odbiera filmy oraz spektakle, zwłaszcza adresowane do dzieci i młodzieży."
+  },
+  {
+   "code": "II.1.1",
+   "text": "rozpoznaje w wypowiedziach części mowy (czasownik, rzeczownik, przymiotnik, przysłówek, liczebnik, zaimek, przyimek, spójnik, partykuła, wykrzyknik) i określa ich funkcje w tekście;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "odróżnia części mowy odmienne od nieodmiennych;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "dostrzega rolę czasownika w wypowiedzi, odróżnia czasowniki dokonane od niedokonanych, rozpoznaje bezosobowe formy czasownika: formy zakończone na -no, -to, konstrukcje z się; rozumie ich znaczenie w wypowiedzeniu oraz funkcje w tekście;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "rozpoznaje formy przypadków, liczby, osoby, czasu, trybu i rodzaju gramatycznego odpowiednio: rzeczownika, przymiotnika, liczebnika, czasownika i zaimka oraz określa ich funkcje w wypowiedzi;"
+  },
+  {
+   "code": "II.1.5",
+   "text": "rozumie konstrukcję strony biernej i czynnej czasownika, przekształca konstrukcję strony biernej i czynnej i odwrotnie, odpowiednio do celu i intencji wypowiedzi;"
+  },
+  {
+   "code": "II.1.6",
+   "text": "stosuje poprawne formy gramatyczne wyrazów odmiennych;"
+  },
+  {
+   "code": "II.1.7",
+   "text": "poprawnie stopniuje przymiotniki i przysłówki oraz używa ich we właściwych kontekstach;"
+  },
+  {
+   "code": "II.1.8",
+   "text": "nazywa części zdania i rozpoznaje ich funkcje składniowe w wypowiedzeniach (podmiot, orzeczenie, dopełnienie, przydawka, okolicznik);"
+  },
+  {
+   "code": "II.1.9",
+   "text": "określa funkcję wyrazów poza zdaniem, rozumie ich znaczenie i poprawnie stosuje w swoich wypowiedziach;"
+  },
+  {
+   "code": "II.1.10",
+   "text": "rozpoznaje związki wyrazów w zdaniu;"
+  },
+  {
+   "code": "II.1.11",
+   "text": "rozpoznaje wypowiedzenia oznajmujące, pytające i rozkazujące oraz stosuje je, uwzględniając cel wypowiedzi;"
+  },
+  {
+   "code": "II.1.12",
+   "text": "rozpoznaje w tekście typy wypowiedzeń: zdanie pojedyncze, zdania złożone (podrzędnie i współrzędnie), równoważniki zdań; rozumie ich funkcje i stosuje w praktyce językowej;"
+  },
+  {
+   "code": "II.1.13",
+   "text": "przekształca konstrukcje składniowe, np. zdania złożone w pojedyncze i odwrotnie, zdania w równoważniki zdań i odwrotnie."
+  },
+  {
+   "code": "II.2.1",
+   "text": "wskazuje główne cechy języka mówionego i języka pisanego;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "posługuje się oficjalną i nieoficjalną odmianą polszczyzny;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "używa stylu stosownego do sytuacji komunikacyjnej;"
+  },
+  {
+   "code": "II.2.4",
+   "text": "rozumie dosłowne i przenośne znaczenie wyrazów w wypowiedzi; rozpoznaje wyrazy wieloznaczne, rozumie ich znaczenie w tekście oraz świadomie wykorzystuje do tworzenia własnych wypowiedzi;"
+  },
+  {
+   "code": "II.2.5",
+   "text": "rozpoznaje w wypowiedziach związki frazeologiczne, rozumie ich znaczenie oraz poprawnie stosuje w wypowiedziach;"
+  },
+  {
+   "code": "II.2.6",
+   "text": "rozpoznaje słownictwo neutralne i wartościujące, rozumie jego funkcje w tekście;"
+  },
+  {
+   "code": "II.2.7",
+   "text": "dostosowuje sposób wyrażania się do zamierzonego celu wypowiedzi;"
+  },
+  {
+   "code": "II.2.8",
+   "text": "rozróżnia synonimy, antonimy, rozumie ich funkcje w tekście i stosuje we własnych wypowiedziach;"
+  },
+  {
+   "code": "II.2.9",
+   "text": "zna i stosuje zasady spójności formalnej i semantycznej tekstu."
+  },
+  {
+   "code": "II.3.1",
+   "text": "identyfikuje tekst jako komunikat;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "identyfikuje nadawcę i odbiorcę wypowiedzi;"
+  },
+  {
+   "code": "II.3.3",
+   "text": "określa sytuację komunikacyjną i rozumie jej wpływ na kształt wypowiedzi;"
+  },
+  {
+   "code": "II.3.4",
+   "text": "rozpoznaje znaczenie niewerbalnych środków komunikacji (np. gest, mimika, postawa ciała);"
+  },
+  {
+   "code": "II.3.5",
+   "text": "rozumie pojęcie głoska, litera, sylaba, akcent; zna i stosuje reguły akcentowania wyrazów;"
+  },
+  {
+   "code": "II.3.6",
+   "text": "stosuje intonację poprawną ze względu na cel wypowiedzi;"
+  },
+  {
+   "code": "II.3.7",
+   "text": "rozumie, na czym polega etykieta językowa i stosuje jej zasady."
+  },
+  {
+   "code": "II.4.1",
+   "text": "pisze poprawnie pod względem ortograficznym oraz stosuje reguły pisowni;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "poprawnie używa znaków interpunkcyjnych: kropki, przecinka, znaku zapytania, znaku wykrzyknika, cudzysłowu, dwukropka, średnika, nawiasu."
+  },
+  {
+   "code": "III.1.1",
+   "text": "uczestniczy w rozmowie na zadany temat;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "rozróżnia argumenty odnoszące się do faktów i logiki oraz odwołujące się do emocji;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "tworzy logiczną, semantycznie pełną i uporządkowaną wypowiedź, stosując odpowiednią do danej formy gatunkowej kompozycję i układ graficzny;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "zna zasady budowania akapitów i rozumie ich rolę w tworzeniu całości myślowej wypowiedzi;"
+  },
+  {
+   "code": "III.1.5",
+   "text": "dokonuje selekcji informacji;"
+  },
+  {
+   "code": "III.1.6",
+   "text": "rozróżnia i wskazuje środki perswazji, rozumie ich funkcję."
+  },
+  {
+   "code": "III.2.1",
+   "text": "tworzy spójne wypowiedzi w formach gatunkowych: dialog, opowiadanie (twórcze, odtwórcze), opis (w tym opis przeżyć wewnętrznych), list, sprawozdanie, dedykacja, zaproszenie, podziękowanie, ogłoszenie, życzenia, charakterystyka, tekst o charakterze argumentacyjnym;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "wygłasza z pamięci tekst, ze zrozumieniem oraz odpowiednią intonacją, dykcją, właściwym akcentowaniem, z odpowiednim napięciem emocjonalnym i z następstwem pauz;"
+  },
+  {
+   "code": "III.2.3",
+   "text": "tworzy plan odtwórczy i twórczy tekstu;"
+  },
+  {
+   "code": "III.2.4",
+   "text": "redaguje notatki;"
+  },
+  {
+   "code": "III.2.5",
+   "text": "opowiada o przeczytanym tekście;"
+  },
+  {
+   "code": "III.2.6",
+   "text": "tworzy opowiadania związane z treścią utworu, np. dalsze losy bohatera, komponowanie początku i zakończenia na podstawie fragmentu tekstu lub na podstawie ilustracji;"
+  },
+  {
+   "code": "III.2.7",
+   "text": "rozróżnia współczesne formy komunikatów i odpowiednio się nimi posługuje, zachowując zasady etykiety językowej;"
+  },
+  {
+   "code": "III.2.8",
+   "text": "wykorzystuje wiedzę o języku w tworzonych wypowiedziach."
+  },
+  {
+   "code": "IV.1",
+   "text": "doskonali ciche i głośne czytanie;"
+  },
+  {
+   "code": "IV.2",
+   "text": "doskonali różne formy zapisywania pozyskanych informacji;"
+  },
+  {
+   "code": "IV.3",
+   "text": "korzysta z informacji zawartych w różnych źródłach, gromadzi wiadomości, selekcjonuje informacje;"
+  },
+  {
+   "code": "IV.4",
+   "text": "zna i stosuje zasady korzystania z zasobów bibliotecznych (np. w bibliotekach szkolnych oraz on-line);"
+  },
+  {
+   "code": "IV.5",
+   "text": "korzysta ze słowników ogólnych języka polskiego, także specjalnych, oraz słownika terminów literackich;"
+  },
+  {
+   "code": "IV.6",
+   "text": "rozwija umiejętność krytycznej oceny pozyskanych informacji;"
+  },
+  {
+   "code": "IV.7",
+   "text": "rozwija umiejętności efektywnego posługiwania się nowymi technologiami oraz zasobami internetowymi;"
+  },
+  {
+   "code": "IV.8",
+   "text": "poznaje życie kulturalne swojego regionu."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Lektury obowiązkowe (pozycje książkowe poznawane w całości)",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Jan Brzechwa, Akademia Pana Kleksa;"
+    },
+    {
+     "code": "L1.2",
+     "text": "Janusz Christa, Kajko i Kokosz. Szkoła latania (komiks);"
+    },
+    {
+     "code": "L1.3",
+     "text": "Clive Staples Lewis, Opowieści z Narnii. Lew, czarownica i stara szafa;"
+    },
+    {
+     "code": "L1.4",
+     "text": "Ferenc Molnár, Chłopcy z Placu Broni;"
+    },
+    {
+     "code": "L1.5",
+     "text": "John Ronald Reuel Tolkien, Hobbit, czyli tam i z powrotem."
+    }
+   ]
+  },
+  {
+   "code": "L2",
+   "list": "Krótkie utwory literackie poznawane w całości, utwory literackie poznawane we fragmentach i utwory poetyckie",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L2.1",
+     "text": "René Goscinny, Jean-Jacques Sempé, Mikołajek (wybór opowiadań);"
+    },
+    {
+     "code": "L2.2",
+     "text": "Ignacy Krasicki, wybrane bajki;"
+    },
+    {
+     "code": "L2.3",
+     "text": "Adam Mickiewicz, Pan Tadeusz (wybrane fragmenty);",
+     "catalog": "pan_tadeusz"
+    },
+    {
+     "code": "L2.4",
+     "text": "Józef Wybicki, Mazurek Dąbrowskiego;"
+    },
+    {
+     "code": "L2.5",
+     "text": "wybrane mity greckie, w tym mit o powstaniu świata oraz mity o Prometeuszu, o Syzyfie, o Demeter i Korze, o Dedalu i Ikarze, o Heraklesie, o Tezeuszu i Ariadnie;"
+    },
+    {
+     "code": "L2.6",
+     "text": "Biblia: stworzenie świata i człowieka oraz wybrane przypowieści ewangeliczne, w tym o talentach, o miłosiernym Samarytaninie;"
+    },
+    {
+     "code": "L2.7",
+     "text": "wybrane podania i legendy polskie;"
+    },
+    {
+     "code": "L2.8",
+     "text": "wybrane baśnie polskie i europejskie;"
+    },
+    {
+     "code": "L2.9",
+     "text": "wybrane wiersze: Jana Brzechwy, Konstantego Ildefonsa Gałczyńskiego, Anny Kamieńskiej, Joanny Kulmowej, Adama Mickiewicza, Juliusza Słowackiego, Leopolda Staffa, Juliana Tuwima, Jana Twardowskiego, oraz pieśni patriotyczne (w tym Rota Marii Konopnickiej)."
+    }
+   ]
+  },
+  {
+   "code": "L3",
+   "list": "Przykładowe lektury uzupełniające dla klas IV–VIII",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L3.1",
+     "text": "Adam Bahdaj, Kapelusz za 100 tysięcy;"
+    },
+    {
+     "code": "L3.2",
+     "text": "Miron Białoszewski, Pamiętnik z powstania warszawskiego (fragmenty);"
+    },
+    {
+     "code": "L3.3",
+     "text": "Justyna Bednarek, Dom nr 5;"
+    },
+    {
+     "code": "L3.4",
+     "text": "Paweł Beręsewicz, Wszystkie lajki Marczuka;"
+    },
+    {
+     "code": "L3.5",
+     "text": "Frances Hodgson Burnett, Tajemniczy ogród lub inna powieść;"
+    },
+    {
+     "code": "L3.6",
+     "text": "Lewis Carroll, Alicja w Krainie Czarów;"
+    },
+    {
+     "code": "L3.7",
+     "text": "Agatha Christie, wybrana powieść kryminalna;"
+    },
+    {
+     "code": "L3.8",
+     "text": "Carlo Collodi, Pinokio;"
+    },
+    {
+     "code": "L3.9",
+     "text": "Lloyd Cassel Douglas, Wielki Rybak;"
+    },
+    {
+     "code": "L3.10",
+     "text": "Aleksander Dumas, Trzej muszkieterowie;"
+    },
+    {
+     "code": "L3.11",
+     "text": "Arkady Fiedler, Dywizjon 303;"
+    },
+    {
+     "code": "L3.12",
+     "text": "John Flanagan, Zwiadowcy. Księga 1. Ruiny Gorlanu;"
+    },
+    {
+     "code": "L3.13",
+     "text": "Olaf Fritsche, Skarb Troi;"
+    },
+    {
+     "code": "L3.14",
+     "text": "Ernest Hemingway, Stary człowiek i morze;"
+    },
+    {
+     "code": "L3.15",
+     "text": "Emilia Kiereś, Rzeka;"
+    },
+    {
+     "code": "L3.16",
+     "text": "Joseph Rudyard Kipling, Księga dżungli;"
+    },
+    {
+     "code": "L3.17",
+     "text": "Janusz Korczak, Król Maciuś Pierwszy, Bankructwo małego Dżeka;"
+    },
+    {
+     "code": "L3.18",
+     "text": "Rafał Kosik, Felix, Net i Nika oraz Gang Niewidzialnych Ludzi;"
+    },
+    {
+     "code": "L3.19",
+     "text": "Barbara Kosmowska, Pozłacana rybka;"
+    },
+    {
+     "code": "L3.20",
+     "text": "Barbara Kosmowska, Paweł Beręsewicz i inni, Gorzka czekolada i inne opowiadania o ważnych sprawach;"
+    },
+    {
+     "code": "L3.21",
+     "text": "Zofia Kossak-Szczucka, Bursztyny (wybrane opowiadanie), Topsy i Lupus;"
+    },
+    {
+     "code": "L3.22",
+     "text": "Marcin Kozioł, Skrzynia Władcy Piorunów;"
+    },
+    {
+     "code": "L3.23",
+     "text": "Selma Lagerlöf, Cudowna podróż;"
+    },
+    {
+     "code": "L3.24",
+     "text": "Karolina Lanckorońska, Wspomnienia wojenne 22 IX 1939–5 IV 1945 (fragmenty);"
+    },
+    {
+     "code": "L3.25",
+     "text": "Stanisław Lem, Cyberiada (fragmenty);"
+    },
+    {
+     "code": "L3.26",
+     "text": "Bolesław Leśmian, Klechdy sezamowe;"
+    },
+    {
+     "code": "L3.27",
+     "text": "Kornel Makuszyński, wybrana powieść;"
+    },
+    {
+     "code": "L3.28",
+     "text": "Andrzej Maleszka, Magiczne drzewo;"
+    },
+    {
+     "code": "L3.29",
+     "text": "Alan Aleksander Milne, Kubuś Puchatek;"
+    },
+    {
+     "code": "L3.30",
+     "text": "Lucy Maud Montgomery, Ania z Zielonego Wzgórza;"
+    },
+    {
+     "code": "L3.31",
+     "text": "Małgorzata Musierowicz, wybrana powieść;"
+    },
+    {
+     "code": "L3.32",
+     "text": "Ewa Nowak, Pajączek na rowerze;"
+    },
+    {
+     "code": "L3.33",
+     "text": "Edmund Niziurski, Sposób na Alcybiadesa;"
+    },
+    {
+     "code": "L3.34",
+     "text": "Sat-Okh, Biały Mustang;"
+    },
+    {
+     "code": "L3.35",
+     "text": "Longin Jan Okoń, Tecumseh;"
+    },
+    {
+     "code": "L3.36",
+     "text": "Raquel Jaramillo Palacio, Cudowny chłopak;"
+    },
+    {
+     "code": "L3.37",
+     "text": "Katherine Paterson, Most do Terabithii;"
+    },
+    {
+     "code": "L3.38",
+     "text": "Sara Pennypacker, Pax;"
+    },
+    {
+     "code": "L3.39",
+     "text": "Jacek Podsiadło, Czerwona kartka dla Sprężyny;"
+    },
+    {
+     "code": "L3.40",
+     "text": "Bolesław Prus, Katarynka, Placówka, Zemsta;"
+    },
+    {
+     "code": "L3.41",
+     "text": "Rick Riordan, Percy Jackson i bogowie olimpijscy;"
+    },
+    {
+     "code": "L3.42",
+     "text": "Henryk Sienkiewicz, Janko Muzykant, Krzyżacy, Sąd Ozyrysa, W pustyni i w puszczy;"
+    },
+    {
+     "code": "L3.43",
+     "text": "Eric-Emmanuel Schmitt, Oskar i pani Róża;"
+    },
+    {
+     "code": "L3.44",
+     "text": "Nicolas Sparks, Jesienna miłość;"
+    },
+    {
+     "code": "L3.45",
+     "text": "Marcin Szczygielski, Teatr Niewidzialnych Dzieci, Arka czasu;"
+    },
+    {
+     "code": "L3.46",
+     "text": "Alfred Szklarski, wybrana powieść;"
+    },
+    {
+     "code": "L3.47",
+     "text": "Mark Twain, Przygody Tomka Sawyera;"
+    },
+    {
+     "code": "L3.48",
+     "text": "Melchior Wańkowicz, Bitwa o Monte Cassino (fragmenty), Ziele na kraterze;"
+    },
+    {
+     "code": "L3.49",
+     "text": "Danuta Wawiłow, Natalia Usenko, Wierzbowa 13. Opowieści z Wierzbowej 13;"
+    },
+    {
+     "code": "L3.50",
+     "text": "Louis de Wohl, Posłaniec króla;"
+    },
+    {
+     "code": "L3.51",
+     "text": "Roksana Jędrzejewska-Wróbel, Stan splątania;"
+    },
+    {
+     "code": "L3.52",
+     "text": "Marcus Zusak, Złodziejka książek;"
+    },
+    {
+     "code": "L3.53",
+     "text": "wybrane pozycje z serii Nazywam się… (np. Mikołaj Kopernik, Fryderyk Chopin, Maria Skłodowska-Curie, Jan Paweł II i inni);"
+    },
+    {
+     "code": "L3.54",
+     "text": "inne utwory literackie i teksty kultury, w tym wiersze poetów współczesnych i reportaże."
+    }
+   ]
+  },
+  {
+   "code": "L4",
+   "list": null,
+   "obligatory": false,
+   "note": "W każdym roku szkolnym są obowiązkowo poznawane: 1) w przypadku klas IV–VI – co najmniej dwie pozycje książkowe, 2) w przypadku klas VII i VIII – co najmniej jedna pozycja książkowa – z listy przykładowych lektur uzupełniających lub spoza tej listy, wybrane przez nauczyciela lub zaproponowane przez uczniów.",
+   "items": []
+  }
+ ]
+}

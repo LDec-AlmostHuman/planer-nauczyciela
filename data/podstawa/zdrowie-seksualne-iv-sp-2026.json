@@ -1,0 +1,25 @@
+{
+ "subject": "zdrowie_seksualne.iv",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja zdrowotna – zdrowie seksualne, klasa IV - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378) w części dodanej rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 958), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/958",
+ "published": "2026-07-17",
+ "sections": [
+  {
+   "code": "IV",
+   "title": "Klasa IV"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "IV.1",
+   "text": "omawia pojęcie zdrowia seksualnego i jego wpływ na harmonijny rozwój człowieka przez całe życie;"
+  },
+  {
+   "code": "IV.2",
+   "text": "wyjaśnia pojęcie tzw. „złego dotyku”; wie, jak reagować i gdzie szukać pomocy w sytuacji przekroczenia granic intymnych przez inną osobę."
+  }
+ ]
+}

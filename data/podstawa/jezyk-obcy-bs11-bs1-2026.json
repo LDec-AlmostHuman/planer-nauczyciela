@@ -1,0 +1,421 @@
+{
+ "subject": "jezyk_obcy.bs11",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - język obcy nowożytny, wariant III.BS1.1 - kontynuacja języka nauczanego jako pierwszy w szkole podstawowej - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Uczeń posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów"
+  },
+  {
+   "code": "II",
+   "title": "Uczeń rozumie proste wypowiedzi ustne, w tym dotyczące wykonywania typowych czynności zawodowych (np. rozmowy, wiadomości, komunikaty, ogłoszenia, instrukcje), artykułowane wyraźnie, w standardowej odmianie języka"
+  },
+  {
+   "code": "III",
+   "title": "Uczeń rozumie proste wypowiedzi pisemne, w tym dotyczące wykonywania typowych czynności zawodowych (np. listy, e-maile, SMS-y, pocztówki, napisy, broszury, ulotki, jadłospisy, ogłoszenia, instrukcje, rozkłady jazdy, historyjki obrazkowe z tekstem, artykuły, recenzje, wywiady, wpisy na forach i blogach, teksty narracyjne i literackie)"
+  },
+  {
+   "code": "IV",
+   "title": "Uczeń tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy"
+  },
+  {
+   "code": "V",
+   "title": "Uczeń tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu)"
+  },
+  {
+   "code": "VI",
+   "title": "Uczeń reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy"
+  },
+  {
+   "code": "VII",
+   "title": "Uczeń reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy"
+  },
+  {
+   "code": "VIII",
+   "title": "Uczeń przetwarza tekst ustnie lub pisemnie, w tym prosty tekst związany z wykonywaniem typowych czynności zawodowych"
+  },
+  {
+   "code": "IX",
+   "title": "Uczeń posiada"
+  },
+  {
+   "code": "X",
+   "title": "Uczeń dokonuje samooceny i wykorzystuje techniki samodzielnej pracy nad językiem (np. korzystanie ze słownika, poprawianie błędów, prowadzenie notatek, stosowanie mnemotechnik, korzystanie z tekstów kultury w języku obcym nowożytnym)"
+  },
+  {
+   "code": "XI",
+   "title": "Uczeń współdziała w grupie (np. w lekcyjnych i pozalekcyjnych językowych pracach projektowych)"
+  },
+  {
+   "code": "XII",
+   "title": "Uczeń korzysta z różnych źródeł informacji w języku obcym nowożytnym, również za pomocą technologii informacyjno-komunikacyjnych"
+  },
+  {
+   "code": "XIII",
+   "title": "Uczeń stosuje strategie komunikacyjne (np. domyślanie się znaczenia wyrazów z kontekstu, identyfikowanie słów kluczy lub internacjonalizmów) i strategie kompensacyjne, w przypadku gdy nie zna lub nie pamięta wyrazu (np. upraszczanie formy wypowiedzi, zastępowanie innym wyrazem, opis, wykorzystywanie środków niewerbalnych)"
+  },
+  {
+   "code": "XIV",
+   "title": "Uczeń posiada świadomość językową (np. podobieństw i różnic między językami)"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: człowiek (np. dane personalne, okresy życia, wygląd zewnętrzny, cechy charakteru, rzeczy osobiste, uczucia i emocje, umiejętności i zainteresowania);"
+  },
+  {
+   "code": "I.2",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: miejsce zamieszkania (np. dom i jego okolica, pomieszczenia i wyposażenie domu, prace domowe, wynajmowanie mieszkania, przeprowadzka);"
+  },
+  {
+   "code": "I.3",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: edukacja (np. szkoła i jej pomieszczenia, przedmioty nauczania, uczenie się, w tym uczenie się przez całe życie, przybory szkolne, oceny szkolne, życie szkoły, zajęcia pozalekcyjne);"
+  },
+  {
+   "code": "I.4",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: praca (np. zawody i związane z nimi czynności i obowiązki, miejsce pracy, praca dorywcza, wybór zawodu, poszukiwanie pracy, warunki pracy i zatrudnienia, w tym elementy wiedzy o bezpieczeństwie i higienie pracy – zakres tematyczny związany z efektami kształcenia wspólnymi dla wszystkich zawodów, określonymi w podstawie programowej kształcenia w zawodach);"
+  },
+  {
+   "code": "I.5",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: życie prywatne (np. rodzina, znajomi i przyjaciele, czynności życia codziennego, określanie czasu, formy spędzania czasu wolnego, święta i uroczystości, problemy);"
+  },
+  {
+   "code": "I.6",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: żywienie (np. artykuły spożywcze, posiłki i ich przygotowywanie, lokale gastronomiczne);"
+  },
+  {
+   "code": "I.7",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: zakupy i usługi (np. rodzaje sklepów, towary i ich cechy, sprzedawanie i kupowanie, środki płatnicze, promocja i reklama, korzystanie z usług, wymiana i zwrot towaru);"
+  },
+  {
+   "code": "I.8",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: podróżowanie i turystyka (np. środki transportu i korzystanie z nich, orientacja w terenie, baza noclegowa, wycieczki, zwiedzanie);"
+  },
+  {
+   "code": "I.9",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: kultura (np. twórcy i ich dzieła, uczestnictwo w kulturze, tradycje i zwyczaje, media);"
+  },
+  {
+   "code": "I.10",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: sport (np. dyscypliny sportu, sprzęt sportowy, obiekty sportowe, imprezy sportowe, uprawianie sportu);"
+  },
+  {
+   "code": "I.11",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: zdrowie (np. tryb życia, samopoczucie, choroby, ich objawy i leczenie);"
+  },
+  {
+   "code": "I.12",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: nauka i technika (np. wynalazki, korzystanie z podstawowych urządzeń technicznych i technologii informacyjno-komunikacyjnych);"
+  },
+  {
+   "code": "I.13",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: świat przyrody (np. pogoda, pory roku, rośliny i zwierzęta, krajobraz, ochrona środowiska naturalnego);"
+  },
+  {
+   "code": "I.14",
+   "text": "posługuje się podstawowym zasobem środków językowych (leksykalnych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów: państwo i społeczeństwo (np. wydarzenia i zjawiska społeczne, problemy współczesnego świata)."
+  },
+  {
+   "code": "II.1",
+   "text": "rozumie proste wypowiedzi ustne, w tym dotyczące wykonywania typowych czynności zawodowych (np. rozmowy, wiadomości, komunikaty, ogłoszenia, instrukcje), artykułowane wyraźnie, w standardowej odmianie języka: reaguje na polecenia;"
+  },
+  {
+   "code": "II.2",
+   "text": "rozumie proste wypowiedzi ustne, w tym dotyczące wykonywania typowych czynności zawodowych (np. rozmowy, wiadomości, komunikaty, ogłoszenia, instrukcje), artykułowane wyraźnie, w standardowej odmianie języka: określa główną myśl wypowiedzi lub fragmentu wypowiedzi;"
+  },
+  {
+   "code": "II.3",
+   "text": "rozumie proste wypowiedzi ustne, w tym dotyczące wykonywania typowych czynności zawodowych (np. rozmowy, wiadomości, komunikaty, ogłoszenia, instrukcje), artykułowane wyraźnie, w standardowej odmianie języka: określa intencje nadawcy lub autora wypowiedzi;"
+  },
+  {
+   "code": "II.4",
+   "text": "rozumie proste wypowiedzi ustne, w tym dotyczące wykonywania typowych czynności zawodowych (np. rozmowy, wiadomości, komunikaty, ogłoszenia, instrukcje), artykułowane wyraźnie, w standardowej odmianie języka: określa kontekst wypowiedzi (np. formę, czas, miejsce, sytuację, uczestników);"
+  },
+  {
+   "code": "II.5",
+   "text": "rozumie proste wypowiedzi ustne, w tym dotyczące wykonywania typowych czynności zawodowych (np. rozmowy, wiadomości, komunikaty, ogłoszenia, instrukcje), artykułowane wyraźnie, w standardowej odmianie języka: znajduje w wypowiedzi określone informacje;"
+  },
+  {
+   "code": "II.6",
+   "text": "rozumie proste wypowiedzi ustne, w tym dotyczące wykonywania typowych czynności zawodowych (np. rozmowy, wiadomości, komunikaty, ogłoszenia, instrukcje), artykułowane wyraźnie, w standardowej odmianie języka: rozróżnia formalny i nieformalny styl wypowiedzi."
+  },
+  {
+   "code": "III.1",
+   "text": "rozumie proste wypowiedzi pisemne, w tym dotyczące wykonywania typowych czynności zawodowych (np. listy, e-maile, SMS-y, pocztówki, napisy, broszury, ulotki, jadłospisy, ogłoszenia, instrukcje, rozkłady jazdy, historyjki obrazkowe z tekstem, artykuły, recenzje, wywiady, wpisy na forach i blogach, teksty narracyjne i literackie): określa główną myśl tekstu lub fragmentu tekstu;"
+  },
+  {
+   "code": "III.2",
+   "text": "rozumie proste wypowiedzi pisemne, w tym dotyczące wykonywania typowych czynności zawodowych (np. listy, e-maile, SMS-y, pocztówki, napisy, broszury, ulotki, jadłospisy, ogłoszenia, instrukcje, rozkłady jazdy, historyjki obrazkowe z tekstem, artykuły, recenzje, wywiady, wpisy na forach i blogach, teksty narracyjne i literackie): określa intencje nadawcy lub autora tekstu;"
+  },
+  {
+   "code": "III.3",
+   "text": "rozumie proste wypowiedzi pisemne, w tym dotyczące wykonywania typowych czynności zawodowych (np. listy, e-maile, SMS-y, pocztówki, napisy, broszury, ulotki, jadłospisy, ogłoszenia, instrukcje, rozkłady jazdy, historyjki obrazkowe z tekstem, artykuły, recenzje, wywiady, wpisy na forach i blogach, teksty narracyjne i literackie): określa kontekst wypowiedzi (np. nadawcę, odbiorcę, formę tekstu, czas, miejsce, sytuację);"
+  },
+  {
+   "code": "III.4",
+   "text": "rozumie proste wypowiedzi pisemne, w tym dotyczące wykonywania typowych czynności zawodowych (np. listy, e-maile, SMS-y, pocztówki, napisy, broszury, ulotki, jadłospisy, ogłoszenia, instrukcje, rozkłady jazdy, historyjki obrazkowe z tekstem, artykuły, recenzje, wywiady, wpisy na forach i blogach, teksty narracyjne i literackie): znajduje w tekście określone informacje;"
+  },
+  {
+   "code": "III.5",
+   "text": "rozumie proste wypowiedzi pisemne, w tym dotyczące wykonywania typowych czynności zawodowych (np. listy, e-maile, SMS-y, pocztówki, napisy, broszury, ulotki, jadłospisy, ogłoszenia, instrukcje, rozkłady jazdy, historyjki obrazkowe z tekstem, artykuły, recenzje, wywiady, wpisy na forach i blogach, teksty narracyjne i literackie): rozpoznaje związki między poszczególnymi częściami tekstu;"
+  },
+  {
+   "code": "III.6",
+   "text": "rozumie proste wypowiedzi pisemne, w tym dotyczące wykonywania typowych czynności zawodowych (np. listy, e-maile, SMS-y, pocztówki, napisy, broszury, ulotki, jadłospisy, ogłoszenia, instrukcje, rozkłady jazdy, historyjki obrazkowe z tekstem, artykuły, recenzje, wywiady, wpisy na forach i blogach, teksty narracyjne i literackie): rozróżnia formalny i nieformalny styl tekstu."
+  },
+  {
+   "code": "IV.1",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: opisuje ludzi, zwierzęta, przedmioty, miejsca i zjawiska;"
+  },
+  {
+   "code": "IV.2",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: opowiada o czynnościach, doświadczeniach i wydarzeniach z przeszłości i teraźniejszości;"
+  },
+  {
+   "code": "IV.3",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: przedstawia fakty z przeszłości i teraźniejszości;"
+  },
+  {
+   "code": "IV.4",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: przedstawia intencje, marzenia, nadzieje i plany na przyszłość;"
+  },
+  {
+   "code": "IV.5",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: opisuje upodobania;"
+  },
+  {
+   "code": "IV.6",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: wyraża i uzasadnia swoje opinie i poglądy, przedstawia opinie i poglądy innych osób;"
+  },
+  {
+   "code": "IV.7",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: wyraża uczucia i emocje;"
+  },
+  {
+   "code": "IV.8",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: przedstawia zalety i wady różnych rozwiązań;"
+  },
+  {
+   "code": "IV.9",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: przedstawia sposób postępowania (np. udziela instrukcji, wskazówek, określa zasady);"
+  },
+  {
+   "code": "IV.10",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy: stosuje formalny lub nieformalny styl wypowiedzi adekwatnie do sytuacji."
+  },
+  {
+   "code": "V.1",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): opisuje ludzi, zwierzęta, przedmioty, miejsca i zjawiska;"
+  },
+  {
+   "code": "V.2",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): opowiada o czynnościach, doświadczeniach i wydarzeniach z przeszłości i teraźniejszości;"
+  },
+  {
+   "code": "V.3",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): przedstawia fakty z przeszłości i teraźniejszości;"
+  },
+  {
+   "code": "V.4",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): przedstawia intencje, marzenia, nadzieje i plany na przyszłość;"
+  },
+  {
+   "code": "V.5",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): opisuje upodobania;"
+  },
+  {
+   "code": "V.6",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): wyraża i uzasadnia swoje opinie i poglądy, przedstawia opinie i poglądy innych osób;"
+  },
+  {
+   "code": "V.7",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): wyraża uczucia i emocje;"
+  },
+  {
+   "code": "V.8",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): przedstawia zalety i wady różnych rozwiązań;"
+  },
+  {
+   "code": "V.9",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): przedstawia sposób postępowania (np. udziela instrukcji, wskazówek, określa zasady);"
+  },
+  {
+   "code": "V.10",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): stosuje zasady konstruowania tekstów o różnym charakterze;"
+  },
+  {
+   "code": "V.11",
+   "text": "tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne, w tym wypowiedzi umożliwiające komunikowanie się w środowisku pracy (np. ogłoszenie, zaproszenie, życzenia, wiadomość, SMS, pocztówkę, e-mail, historyjkę, CV, list motywacyjny, wpis na blogu): stosuje formalny lub nieformalny styl wypowiedzi adekwatnie do sytuacji."
+  },
+  {
+   "code": "VI.1",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: przedstawia siebie i inne osoby;"
+  },
+  {
+   "code": "VI.2",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: nawiązuje kontakty towarzyskie; rozpoczyna, prowadzi i kończy rozmowę; podtrzymuje rozmowę w przypadku trudności w jej przebiegu (np. prosi o wyjaśnienie, powtórzenie, sprecyzowanie; upewnia się, że rozmówca zrozumiał jego wypowiedź);"
+  },
+  {
+   "code": "VI.3",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: uzyskuje i przekazuje informacje i wyjaśnienia;"
+  },
+  {
+   "code": "VI.4",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża swoje opinie i uzasadnia je, pyta o opinie, zgadza się lub nie zgadza się z opiniami innych osób;"
+  },
+  {
+   "code": "VI.5",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża i uzasadnia swoje upodobania, intencje i pragnienia, pyta o upodobania, intencje i pragnienia innych osób;"
+  },
+  {
+   "code": "VI.6",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: składa życzenia i gratulacje, odpowiada na życzenia i gratulacje;"
+  },
+  {
+   "code": "VI.7",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: zaprasza i odpowiada na zaproszenie;"
+  },
+  {
+   "code": "VI.8",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: proponuje, przyjmuje i odrzuca propozycje, zachęca; prowadzi proste negocjacje w sytuacjach życia codziennego;"
+  },
+  {
+   "code": "VI.9",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: prosi o radę i udziela rady;"
+  },
+  {
+   "code": "VI.10",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: pyta o pozwolenie, udziela i odmawia pozwolenia;"
+  },
+  {
+   "code": "VI.11",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: ostrzega, nakazuje, zakazuje, instruuje;"
+  },
+  {
+   "code": "VI.12",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża prośbę oraz zgodę na spełnienie prośby lub odmowę spełnienia prośby;"
+  },
+  {
+   "code": "VI.13",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża uczucia i emocje (np. radość, smutek, niezadowolenie, złość, zdziwienie, nadzieję, obawę);"
+  },
+  {
+   "code": "VI.14",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: stosuje zwroty i formy grzecznościowe;"
+  },
+  {
+   "code": "VI.15",
+   "text": "reaguje ustnie w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: dostosowuje styl wypowiedzi (formalny lub nieformalny) do sytuacji."
+  },
+  {
+   "code": "VII.1",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: przedstawia siebie i inne osoby;"
+  },
+  {
+   "code": "VII.2",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: nawiązuje kontakty towarzyskie; rozpoczyna, prowadzi i kończy rozmowę (np. podczas rozmowy na czacie);"
+  },
+  {
+   "code": "VII.3",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: uzyskuje i przekazuje informacje i wyjaśnienia (np. wypełnia formularz lub ankietę);"
+  },
+  {
+   "code": "VII.4",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża swoje opinie i uzasadnia je, pyta o opinie, zgadza się lub nie zgadza się z opiniami innych osób;"
+  },
+  {
+   "code": "VII.5",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża i uzasadnia swoje upodobania, intencje i pragnienia, pyta o upodobania, intencje i pragnienia innych osób;"
+  },
+  {
+   "code": "VII.6",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: składa życzenia i gratulacje, odpowiada na życzenia i gratulacje;"
+  },
+  {
+   "code": "VII.7",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: zaprasza i odpowiada na zaproszenie;"
+  },
+  {
+   "code": "VII.8",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: proponuje, przyjmuje i odrzuca propozycje, zachęca; prowadzi proste negocjacje w sytuacjach życia codziennego;"
+  },
+  {
+   "code": "VII.9",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: prosi o radę i udziela rady;"
+  },
+  {
+   "code": "VII.10",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: pyta o pozwolenie, udziela i odmawia pozwolenia;"
+  },
+  {
+   "code": "VII.11",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: ostrzega, nakazuje, zakazuje, instruuje;"
+  },
+  {
+   "code": "VII.12",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża prośbę oraz zgodę na spełnienie prośby lub odmowę spełnienia prośby;"
+  },
+  {
+   "code": "VII.13",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: wyraża uczucia i emocje (np. radość, smutek, niezadowolenie, złość, zdziwienie, nadzieję, obawę);"
+  },
+  {
+   "code": "VII.14",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: stosuje zwroty i formy grzecznościowe;"
+  },
+  {
+   "code": "VII.15",
+   "text": "reaguje w formie prostego tekstu pisanego (np. wiadomość, SMS, formularz, e-mail, komentarz, wpis na czacie lub forum) w typowych sytuacjach, w tym związanych z komunikowaniem się w środowisku pracy: dostosowuje styl wypowiedzi (formalny lub nieformalny) do odbiorcy."
+  },
+  {
+   "code": "VIII.1",
+   "text": "przetwarza tekst ustnie lub pisemnie, w tym prosty tekst związany z wykonywaniem typowych czynności zawodowych: przekazuje w języku obcym nowożytnym informacje zawarte w materiałach wizualnych (np. wykresach, mapach, symbolach, piktogramach, schematach) lub audiowizualnych (np. filmach, reklamach);"
+  },
+  {
+   "code": "VIII.2",
+   "text": "przetwarza tekst ustnie lub pisemnie, w tym prosty tekst związany z wykonywaniem typowych czynności zawodowych: przekazuje w języku obcym nowożytnym lub języku polskim informacje sformułowane w tym języku obcym;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "przetwarza tekst ustnie lub pisemnie, w tym prosty tekst związany z wykonywaniem typowych czynności zawodowych: przekazuje w języku obcym nowożytnym informacje sformułowane w języku polskim;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "przetwarza tekst ustnie lub pisemnie, w tym prosty tekst związany z wykonywaniem typowych czynności zawodowych: przedstawia publicznie w języku obcym nowożytnym wcześniej przygotowany materiał, np. prezentację, film."
+  },
+  {
+   "code": "IX.1",
+   "text": "posiada: podstawową wiedzę o krajach, społeczeństwach i kulturach społeczności, które posługują się danym językiem obcym nowożytnym, oraz o kraju ojczystym, z uwzględnieniem kontekstu lokalnego, europejskiego i globalnego;"
+  },
+  {
+   "code": "IX.2",
+   "text": "posiada: świadomość związku między kulturą własną i obcą oraz wrażliwość międzykulturową."
+  },
+  {
+   "code": "X",
+   "text": "dokonuje samooceny i wykorzystuje techniki samodzielnej pracy nad językiem (np. korzystanie ze słownika, poprawianie błędów, prowadzenie notatek, stosowanie mnemotechnik, korzystanie z tekstów kultury w języku obcym nowożytnym)."
+  },
+  {
+   "code": "XI",
+   "text": "współdziała w grupie (np. w lekcyjnych i pozalekcyjnych językowych pracach projektowych)."
+  },
+  {
+   "code": "XII",
+   "text": "korzysta z różnych źródeł informacji w języku obcym nowożytnym, również za pomocą technologii informacyjno-komunikacyjnych."
+  },
+  {
+   "code": "XIII",
+   "text": "stosuje strategie komunikacyjne (np. domyślanie się znaczenia wyrazów z kontekstu, identyfikowanie słów kluczy lub internacjonalizmów) i strategie kompensacyjne, w przypadku gdy nie zna lub nie pamięta wyrazu (np. upraszczanie formy wypowiedzi, zastępowanie innym wyrazem, opis, wykorzystywanie środków niewerbalnych)."
+  },
+  {
+   "code": "XIV",
+   "text": "posiada świadomość językową (np. podobieństw i różnic między językami)."
+  }
+ ]
+}

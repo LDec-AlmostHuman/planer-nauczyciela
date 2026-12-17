@@ -1,0 +1,25 @@
+{
+ "subject": "zdrowie_seksualne.viii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja zdrowotna – zdrowie seksualne, klasa VIII - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378) w części dodanej rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 958), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/958",
+ "published": "2026-07-17",
+ "sections": [
+  {
+   "code": "VIII",
+   "title": "Klasa VIII"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "VIII.1",
+   "text": "zna kryteria świadomej zgody oraz zasady asertywnej odpowiedzi; zauważa przejawy szkodliwych zjawisk (m.in. seksualizacji i presji związanej z podjęciem aktywności seksualnej) obecnych w mediach społecznościowych, środkach masowego przekazu, kulturze młodzieżowej oraz we własnym otoczeniu, a także wymienia sposoby przeciwdziałania im i radzenia sobie z tymi szkodliwymi zjawiskami; rozumie rolę dojrzałego, świadomego i odpowiedzialnego przygotowania się do inicjacji seksualnej, wymienia konsekwencje przedwczesnej inicjacji seksualnej;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "rozumie pojęcie orientacji psychoseksualnej i tożsamości płciowej."
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "subject": "historia",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - historia - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Antyczne dziedzictwo cywilizacji europejskiej"
+  },
+  {
+   "code": "II",
+   "title": "Średniowieczne kręgi kulturowe"
+  },
+  {
+   "code": "III",
+   "title": "Polska Piastów"
+  },
+  {
+   "code": "IV",
+   "title": "Królestwo Polskie u schyłku średniowiecza"
+  },
+  {
+   "code": "V",
+   "title": "Wyzwania czasów nowożytnych"
+  },
+  {
+   "code": "VI",
+   "title": "Rzeczpospolita Obojga Narodów"
+  },
+  {
+   "code": "VII",
+   "title": "Rzeczpospolita a państwa sąsiednie w XVII i na początku XVIII w."
+  },
+  {
+   "code": "VIII",
+   "title": "Upadek Rzeczypospolitej na tle oświeceniowych przełomów"
+  },
+  {
+   "code": "IX",
+   "title": "Sprawa polska w I połowie XIX w."
+  },
+  {
+   "code": "X",
+   "title": "Ziemie polskie w czasach rozwoju cywilizacji przemysłowej"
+  },
+  {
+   "code": "XI",
+   "title": "I wojna światowa"
+  },
+  {
+   "code": "XII",
+   "title": "Ustanowienie i zagrożenia ładu wersalskiego w Europie"
+  },
+  {
+   "code": "XIII",
+   "title": "Problemy i osiągnięcia II Rzeczypospolitej"
+  },
+  {
+   "code": "XIV",
+   "title": "Geneza i charakter II wojny światowej"
+  },
+  {
+   "code": "XV",
+   "title": "Obywatele i władze Rzeczypospolitej Polskiej w czasie II wojny światowej"
+  },
+  {
+   "code": "XVI",
+   "title": "Europa i świat w dobie zimnowojennych podziałów"
+  },
+  {
+   "code": "XVII",
+   "title": "Polska pod dominacją ZSRS"
+  },
+  {
+   "code": "XVIII",
+   "title": "Narodziny III Rzeczypospolitej i jej miejsce w świecie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "sytuuje w czasie i przestrzeni cywilizacje starożytne;"
+  },
+  {
+   "code": "I.2",
+   "text": "charakteryzuje trwałe osiągnięcia cywilizacji grecko-rzymskiej;"
+  },
+  {
+   "code": "I.3",
+   "text": "opisuje genezę i etapy rozwoju chrześcijaństwa."
+  },
+  {
+   "code": "II.1",
+   "text": "charakteryzuje łaciński, bizantyjski i arabski krąg kulturowy;"
+  },
+  {
+   "code": "II.2",
+   "text": "opisuje na wybranych przykładach relacje między Europą a światem islamu w średniowieczu;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyjaśnia, na czym polegał uniwersalny charakter kultury średniowiecza."
+  },
+  {
+   "code": "III.1",
+   "text": "wyjaśnia genezę powstania państwa polskiego i znaczenie jego chrystianizacji;"
+  },
+  {
+   "code": "III.2",
+   "text": "charakteryzuje przykłady wzmacniania i decentralizacji państwa polskiego w okresie monarchii wczesnopiastowskiej;"
+  },
+  {
+   "code": "III.3",
+   "text": "podaje przykłady zmian politycznych, gospodarczych i społecznych na ziemiach polskich w okresie rozbicia dzielnicowego;"
+  },
+  {
+   "code": "III.4",
+   "text": "opisuje proces jednoczenia ziem polskich, ze szczególnym uwzględnieniem roli Władysława Łokietka;"
+  },
+  {
+   "code": "III.5",
+   "text": "charakteryzuje i ocenia rządy Kazimierza Wielkiego w zakresie polityki wewnętrznej i zagranicznej."
+  },
+  {
+   "code": "IV.1",
+   "text": "przedstawia okoliczności zawarcia unii polsko-litewskiej w XIV w. i ocenia jej znaczenie;"
+  },
+  {
+   "code": "IV.2",
+   "text": "charakteryzuje i ocenia stosunki polsko-krzyżackie w XV w.;"
+  },
+  {
+   "code": "IV.3",
+   "text": "ocenia wpływ przywilejów zdobytych przez szlachtę do końca XV w. na życie społeczne, polityczne i gospodarcze w Królestwie Polskim;"
+  },
+  {
+   "code": "IV.4",
+   "text": "charakteryzuje kulturę polską okresu średniowiecza, odwołując się do wybranych przykładów."
+  },
+  {
+   "code": "V.1",
+   "text": "przedstawia przyczyny i skutki zamorskiej ekspansji Europejczyków od czasu wielkich odkryć geograficznych;"
+  },
+  {
+   "code": "V.2",
+   "text": "opisuje podziały wyznaniowe i podaje przykłady wojen na tle religijnym w nowożytnej Europie;"
+  },
+  {
+   "code": "V.3",
+   "text": "charakteryzuje kulturę renesansu oraz baroku, odwołując się do wybranych przykładów."
+  },
+  {
+   "code": "VI.1",
+   "text": "przedstawia postanowienia i ocenia znaczenie unii lubelskiej;"
+  },
+  {
+   "code": "VI.2",
+   "text": "charakteryzuje ustrój polityczny i strukturę społeczną Rzeczypospolitej Obojga Narodów;"
+  },
+  {
+   "code": "VI.3",
+   "text": "porównuje gospodarkę Rzeczypospolitej i krajów Europy Zachodniej;"
+  },
+  {
+   "code": "VI.4",
+   "text": "wyjaśnia specyfikę tolerancji religijnej w Rzeczypospolitej;"
+  },
+  {
+   "code": "VI.5",
+   "text": "charakteryzuje kulturę polskiego renesansu, odwołując się do wybranych przykładów."
+  },
+  {
+   "code": "VII.1",
+   "text": "przedstawia główne przyczyny i następstwa wojen toczonych przez Rzeczpospolitą w XVII w.;"
+  },
+  {
+   "code": "VII.2",
+   "text": "podaje przykłady ingerencji państw ościennych w sprawy wewnętrzne Rzeczypospolitej w XVII i na początku XVIII w."
+  },
+  {
+   "code": "VIII.1",
+   "text": "identyfikuje główne idee oświecenia i charakteryzuje zmiany cywilizacyjne w Europie Zachodniej w XVIII w.;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "wyjaśnia wpływ idei oświeceniowych na powstanie Stanów Zjednoczonych Ameryki oraz wybuch rewolucji francuskiej;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "charakteryzuje reformy oświeceniowe w Rzeczypospolitej, ze szczególnym uwzględnieniem reform Sejmu Wielkiego i postanowień Konstytucji 3 maja;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "charakteryzuje przyczyny i opisuje zasięg terytorialny kolejnych rozbiorów Rzeczypospolitej;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "wyjaśnia zewnętrzne i wewnętrzne przyczyny upadku Rzeczypospolitej."
+  },
+  {
+   "code": "IX.1",
+   "text": "przedstawia politykę Napoleona wobec sprawy polskiej z uwzględnieniem Legionów Polskich we Włoszech;"
+  },
+  {
+   "code": "IX.2",
+   "text": "charakteryzuje postanowienia kongresu wiedeńskiego w sprawie ziem polskich;"
+  },
+  {
+   "code": "IX.3",
+   "text": "wyjaśnia genezę i charakteryzuje następstwa powstania listopadowego."
+  },
+  {
+   "code": "X.1",
+   "text": "wyjaśnia genezę i charakteryzuje następstwa powstania styczniowego;"
+  },
+  {
+   "code": "X.2",
+   "text": "charakteryzuje postawy społeczeństwa polskiego wobec polityki germanizacyjnej i rusyfikacyjnej władz zaborczych;"
+  },
+  {
+   "code": "X.3",
+   "text": "charakteryzuje specyfikę tzw. autonomii galicyjskiej;"
+  },
+  {
+   "code": "X.4",
+   "text": "charakteryzuje zróżnicowanie gospodarcze ziem polskich i główne zmiany społeczne;"
+  },
+  {
+   "code": "X.5",
+   "text": "porównuje programy polityczne ruchu narodowego, socjalistycznego i ludowego;"
+  },
+  {
+   "code": "X.6",
+   "text": "określa kluczowe następstwa ekspansji kolonialnej państw uprzemysłowionych."
+  },
+  {
+   "code": "XI.1",
+   "text": "wyjaśnia przyczyny wybuchu wojny i opisuje charakter działań wojennych na różnych frontach;"
+  },
+  {
+   "code": "XI.2",
+   "text": "wyjaśnia znaczenie przystąpienia USA do wojny;"
+  },
+  {
+   "code": "XI.3",
+   "text": "określa bezpośrednie skutki rewolucji 1917 r. w Rosji;"
+  },
+  {
+   "code": "XI.4",
+   "text": "przedstawia społeczne i gospodarcze następstwa wojny."
+  },
+  {
+   "code": "XII.1",
+   "text": "przedstawia zmiany terytorialne w Europie po I wojnie światowej;"
+  },
+  {
+   "code": "XII.2",
+   "text": "charakteryzuje postanowienia traktatu wersalskiego;"
+  },
+  {
+   "code": "XII.3",
+   "text": "wyjaśnia okoliczności i następstwa objęcia władzy w Niemczech przez Hitlera;"
+  },
+  {
+   "code": "XII.4",
+   "text": "charakteryzuje początki systemu stalinowskiego w ZSRS;"
+  },
+  {
+   "code": "XII.5",
+   "text": "charakteryzuje przemiany gospodarcze i kulturalne oraz osiągnięcia naukowe okresu międzywojennego."
+  },
+  {
+   "code": "XIII.1",
+   "text": "charakteryzuje proces kształtowania się granic niepodległej Polski, z uwzględnieniem powstania wielkopolskiego, powstań śląskich, wojny polsko-bolszewickiej i plebiscytów;"
+  },
+  {
+   "code": "XIII.2",
+   "text": "porównuje ustrój II Rzeczypospolitej przed zamachem majowym i po nim;"
+  },
+  {
+   "code": "XIII.3",
+   "text": "charakteryzuje główne założenia polityki zagranicznej II Rzeczypospolitej;"
+  },
+  {
+   "code": "XIII.4",
+   "text": "ocenia znaczenie głównych osiągnięć gospodarczych niepodległej Polski, uwzględniając zniszczenia wojenne i kryzys ekonomiczny;"
+  },
+  {
+   "code": "XIII.5",
+   "text": "charakteryzuje strukturę społeczną, narodowościową i wyznaniową II Rzeczypospolitej;"
+  },
+  {
+   "code": "XIII.6",
+   "text": "opisuje główne osiągnięcia niepodległej Polski w dziedzinie nauki i kultury."
+  },
+  {
+   "code": "XIV.1",
+   "text": "charakteryzuje międzynarodowe położenie Polski w przededniu wybuchu II wojny światowej;"
+  },
+  {
+   "code": "XIV.2",
+   "text": "wyjaśnia przyczyny przegrania wojny obronnej przez Polskę;"
+  },
+  {
+   "code": "XIV.3",
+   "text": "sytuuje w czasie i przestrzeni przełomowe wydarzenia II wojny światowej (polityczne i militarne);"
+  },
+  {
+   "code": "XIV.4",
+   "text": "omawia przykłady eksterminacji narodów, z uwzględnieniem eksterminacji polskiej warstwy przywódczej, Holokaustu i zagłady Romów;"
+  },
+  {
+   "code": "XIV.5",
+   "text": "przedstawia przykłady bohaterstwa żołnierzy polskich na frontach II wojny światowej;"
+  },
+  {
+   "code": "XIV.6",
+   "text": "opisuje uwarunkowania militarne i polityczne konferencji Wielkiej Trójki oraz przedstawia ich ustalenia."
+  },
+  {
+   "code": "XV.1",
+   "text": "charakteryzuje podział ziem polskich dokonany przez Niemcy i ZSRR;"
+  },
+  {
+   "code": "XV.2",
+   "text": "porównuje politykę okupantów wobec obywateli Rzeczypospolitej Polskiej i wymienia przykłady największych zbrodni niemieckich i sowieckich;"
+  },
+  {
+   "code": "XV.3",
+   "text": "wyjaśnia znaczenie funkcjonowania władz Rzeczypospolitej Polskiej na obczyźnie;"
+  },
+  {
+   "code": "XV.4",
+   "text": "charakteryzuje cele i organizację Polskiego Państwa Podziemnego;"
+  },
+  {
+   "code": "XV.5",
+   "text": "charakteryzuje genezę i następstwa powstania warszawskiego."
+  },
+  {
+   "code": "XVI.1",
+   "text": "charakteryzuje polityczne, społeczne, gospodarcze i kulturowe skutki II wojny światowej;"
+  },
+  {
+   "code": "XVI.2",
+   "text": "wyjaśnia genezę zimnej wojny i identyfikuje główne kryzysy międzynarodowe okresu zimnowojennego;"
+  },
+  {
+   "code": "XVI.3",
+   "text": "charakteryzuje politykę ZSRS wobec państw bloku wschodniego (z uwzględnieniem interwencji zbrojnej na Węgrzech i w Czechosłowacji);"
+  },
+  {
+   "code": "XVI.4",
+   "text": "wyjaśnia genezę i charakter integracji europejskiej;"
+  },
+  {
+   "code": "XVI.5",
+   "text": "przedstawia cele i rolę Organizacji Narodów Zjednoczonych w powojennym świecie;"
+  },
+  {
+   "code": "XVI.6",
+   "text": "charakteryzuje przemiany społeczne i gospodarcze w II połowie XX w., z uwzględnieniem zjawiska kultury masowej."
+  },
+  {
+   "code": "XVII.1",
+   "text": "porównuje kształt terytorialny Polski przed wybuchem II wojny światowej i po jej zakończeniu;"
+  },
+  {
+   "code": "XVII.2",
+   "text": "charakteryzuje proces przejmowania przez komunistów władzy w Polsce i opisuje postawy Polaków wobec terroru komunistycznego;"
+  },
+  {
+   "code": "XVII.3",
+   "text": "charakteryzuje przemiany gospodarcze, społeczne i kulturowe w powojennej Polsce;"
+  },
+  {
+   "code": "XVII.4",
+   "text": "przedstawia kryzysy społeczne w PRL, uwzględniając ich charakter i następstwa;"
+  },
+  {
+   "code": "XVII.5",
+   "text": "ocenia rolę Kościoła katolickiego w powojennej Polsce;"
+  },
+  {
+   "code": "XVII.6",
+   "text": "charakteryzuje ruch społeczny „Solidarność” i rozpoznaje jego przywódców;"
+  },
+  {
+   "code": "XVII.7",
+   "text": "opisuje następstwa wprowadzenia stanu wojennego w Polsce."
+  },
+  {
+   "code": "XVIII.1",
+   "text": "charakteryzuje przemiany w Polsce w 1989 r. i ocenia ich wpływ na przemiany w Europie Środkowo-Wschodniej;"
+  },
+  {
+   "code": "XVIII.2",
+   "text": "przedstawia najważniejsze zmiany polityczne, gospodarcze i społeczne w Polsce w latach 90. XX w. i w pierwszych dekadach XXI w.;"
+  },
+  {
+   "code": "XVIII.3",
+   "text": "wyjaśnia znaczenie przystąpienia Polski do NATO i do Unii Europejskiej;"
+  },
+  {
+   "code": "XVIII.4",
+   "text": "charakteryzuje nowe zagrożenia dla ładu międzynarodowego."
+  }
+ ]
+}

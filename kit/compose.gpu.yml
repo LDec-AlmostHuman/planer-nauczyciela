@@ -1,0 +1,19 @@
+# Mac with Docker Model Runner (Phase 15): Bielik runs on the Mac itself - with the Apple GPU -
+# instead of in the CPU container, which cannot reach the GPU. Added by kit.sh when
+# `docker model status` works; the model is pulled by kit.sh (KIT_DMR_MODEL). Checked on Linux
+# with the docker/model-runner container (CPU); the GPU itself only on a real M-series Mac.
+services:
+  fetch:
+    profiles: ["cpu"]
+  model:
+    profiles: ["cpu"]
+  gateway:
+    environment:
+      LLM_BASE_URL: http://model-runner.docker.internal/engines
+      LLM_MODEL_OUTLINE: ${KIT_DMR_MODEL:?}
+      LLM_MODEL_LESSONS: ${KIT_DMR_MODEL:?}
+      LLM_MODEL_BULK: ${KIT_DMR_MODEL:?}
+      MODELS_DIR: ""
+      # Model Runner offers the chat API only: the gateway turns each request's JSON Schema into a
+      # llama.cpp grammar (Phase 16), so required fields are enforced on the Mac's GPU too.
+      LLM_JSON_MODE: grammar

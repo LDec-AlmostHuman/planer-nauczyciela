@@ -1,0 +1,45 @@
+{
+ "subject": "zdrowie_seksualne",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - edukacja zdrowotna - zdrowie seksualne - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "W pierwszym roku nauczania"
+  },
+  {
+   "code": "II",
+   "title": "W drugim roku nauczania"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "dokonuje pogłębionej analizy informacji dotyczących zdrowia seksualnego, weryfikuje ich rzetelność, w tym identyfikuje dezinformację i treści niezgodne z aktualnym stanem wiedzy naukowej, oraz wykorzystuje je do podejmowania świadomych decyzji;"
+  },
+  {
+   "code": "I.2",
+   "text": "omawia profilaktykę infekcji i chorób przenoszonych drogą płciową; wymienia miejsca, w których można wykonać testy i badania;"
+  },
+  {
+   "code": "I.3",
+   "text": "omawia metody antykoncepcji, mechanizm ich działania i kryteria wyboru odpowiedniej metody; rozumie istotę świadomego i odpowiedzialnego przygotowania się do rodzicielstwa."
+  },
+  {
+   "code": "II.1",
+   "text": "wymienia czynniki wpływające na płodność człowieka i sposoby dbania o nią; omawia zjawisko niepłodności, określa jej możliwe przyczyny, w tym związane ze stylem życia, a także omawia jej skutki i metody leczenia;"
+  },
+  {
+   "code": "II.2",
+   "text": "omawia kwestie związane ze świadomym i odpowiedzialnym rodzicielstwem, ciążą, porodem, połogiem, karmieniem i opieką nad niemowlęciem oraz ich wpływ na zdrowie i rozwój człowieka; omawia rolę wsparcia dla osób oczekujących na dziecko, sposób organizacji opieki okołoporodowej i prawa kobiet w tym zakresie; wyjaśnia pojęcia: poronienie, aborcja;"
+  },
+  {
+   "code": "II.3",
+   "text": "wymienia i charakteryzuje czynniki wpływające na trwałość związku; rozumie rolę szacunku, odpowiedzialności, miłości i komunikacji dla budowania i utrzymania zdrowych oraz bezpiecznych relacji; wskazuje źródła wsparcia i wie, gdzie można szukać pomocy w przypadku trudności w relacjach oraz problemów związanych ze zdrowiem seksualnym."
+  }
+ ]
+}

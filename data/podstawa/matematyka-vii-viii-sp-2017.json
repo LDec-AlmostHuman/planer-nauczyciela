@@ -1,0 +1,325 @@
+{
+ "subject": "matematyka.vii-viii",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - matematyka, klasy VII i VIII - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Potęgi o podstawach wymiernych"
+  },
+  {
+   "code": "II",
+   "title": "Pierwiastki"
+  },
+  {
+   "code": "III",
+   "title": "Tworzenie wyrażeń algebraicznych z jedną i wieloma zmiennymi"
+  },
+  {
+   "code": "IV",
+   "title": "Przekształcanie wyrażeń algebraicznych. Sumy algebraiczne i działania na nich"
+  },
+  {
+   "code": "V",
+   "title": "Obliczenia procentowe"
+  },
+  {
+   "code": "VI",
+   "title": "Równania z jedną niewiadomą"
+  },
+  {
+   "code": "VII",
+   "title": "Proporcjonalność prosta"
+  },
+  {
+   "code": "VIII",
+   "title": "Własności figur geometrycznych na płaszczyźnie"
+  },
+  {
+   "code": "IX",
+   "title": "Wielokąty"
+  },
+  {
+   "code": "X",
+   "title": "Oś liczbowa. Układ współrzędnych na płaszczyźnie"
+  },
+  {
+   "code": "XI",
+   "title": "Geometria przestrzenna"
+  },
+  {
+   "code": "XII",
+   "title": "Wprowadzenie do kombinatoryki i rachunku prawdopodobieństwa"
+  },
+  {
+   "code": "XIII",
+   "title": "Odczytywanie danych i elementy statystyki opisowej"
+  },
+  {
+   "code": "XIV",
+   "title": "Długość okręgu i pole koła"
+  },
+  {
+   "code": "XV",
+   "title": "Symetrie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "zapisuje iloczyn jednakowych czynników w postaci potęgi o wykładniku całkowitym dodatnim;"
+  },
+  {
+   "code": "I.2",
+   "text": "mnoży i dzieli potęgi o wykładnikach całkowitych dodatnich;"
+  },
+  {
+   "code": "I.3",
+   "text": "mnoży potęgi o różnych podstawach i jednakowych wykładnikach;"
+  },
+  {
+   "code": "I.4",
+   "text": "podnosi potęgę do potęgi;"
+  },
+  {
+   "code": "I.5",
+   "text": "odczytuje i zapisuje liczby w notacji wykładniczej a ⋅ 10ᵏ, gdy 1 ≤ a < 10, k jest liczbą całkowitą."
+  },
+  {
+   "code": "II.1",
+   "text": "oblicza wartości pierwiastków kwadratowych i sześciennych z liczb, które są odpowiednio kwadratami lub sześcianami liczb wymiernych;"
+  },
+  {
+   "code": "II.2",
+   "text": "szacuje wielkość danego pierwiastka kwadratowego lub sześciennego oraz wyrażenia arytmetycznego zawierającego pierwiastki;"
+  },
+  {
+   "code": "II.3",
+   "text": "porównuje wartość wyrażenia arytmetycznego zawierającego pierwiastki z daną liczbą wymierną oraz znajduje liczby wymierne większe lub mniejsze od takiej wartości, np. znajduje liczbę całkowitą a taką, że: a ≤ √137 < a + 1;"
+  },
+  {
+   "code": "II.4",
+   "text": "oblicza pierwiastek z iloczynu i ilorazu dwóch liczb, wyłącza liczbę przed znak pierwiastka i włącza liczbę pod znak pierwiastka;"
+  },
+  {
+   "code": "II.5",
+   "text": "mnoży i dzieli pierwiastki tego samego stopnia."
+  },
+  {
+   "code": "III.1",
+   "text": "zapisuje wyniki podanych działań w postaci wyrażeń algebraicznych jednej lub kilku zmiennych;"
+  },
+  {
+   "code": "III.2",
+   "text": "oblicza wartości liczbowe wyrażeń algebraicznych;"
+  },
+  {
+   "code": "III.3",
+   "text": "zapisuje zależności przedstawione w zadaniach w postaci wyrażeń algebraicznych jednej lub kilku zmiennych;"
+  },
+  {
+   "code": "III.4",
+   "text": "zapisuje rozwiązania zadań w postaci wyrażeń algebraicznych jak w przykładzie: Bartek i Grześ zbierali kasztany. Bartek zebrał n kasztanów, Grześ zebrał 7 razy więcej. Następnie Grześ w drodze do domu zgubił 10 kasztanów, a połowę pozostałych oddał Bartkowi. Ile kasztanów ma teraz Bartek, a ile ma Grześ?"
+  },
+  {
+   "code": "IV.1",
+   "text": "porządkuje jednomiany i dodaje jednomiany podobne (tzn. różniące się jedynie współczynnikiem liczbowym);"
+  },
+  {
+   "code": "IV.2",
+   "text": "dodaje i odejmuje sumy algebraiczne, redukując wyrazy podobne;"
+  },
+  {
+   "code": "IV.3",
+   "text": "mnoży sumy algebraiczne przez jednomian i dodaje wyrażenia powstałe z mnożenia sum algebraicznych przez jednomiany;"
+  },
+  {
+   "code": "IV.4",
+   "text": "mnoży dwumian przez dwumian, redukując wyrazy podobne."
+  },
+  {
+   "code": "V.1",
+   "text": "przedstawia część wielkości jako procent tej wielkości;"
+  },
+  {
+   "code": "V.2",
+   "text": "oblicza liczbę a równą p procent danej liczby b;"
+  },
+  {
+   "code": "V.3",
+   "text": "oblicza, jaki procent danej liczby b stanowi liczba a;"
+  },
+  {
+   "code": "V.4",
+   "text": "oblicza liczbę b, której p procent jest równe a;"
+  },
+  {
+   "code": "V.5",
+   "text": "stosuje obliczenia procentowe do rozwiązywania problemów w kontekście praktycznym, również w przypadkach dwukrotnych podwyżek lub obniżek danej wielkości."
+  },
+  {
+   "code": "VI.1",
+   "text": "sprawdza, czy dana liczba jest rozwiązaniem równania (stopnia pierwszego, drugiego lub trzeciego) z jedną niewiadomą, np. sprawdza, które liczby całkowite niedodatnie i większe od −8 są rozwiązaniami równania x³/8 + x²/2 = 0;"
+  },
+  {
+   "code": "VI.2",
+   "text": "rozwiązuje równania pierwszego stopnia z jedną niewiadomą metodą równań równoważnych;"
+  },
+  {
+   "code": "VI.3",
+   "text": "rozwiązuje równania, które po prostych przekształceniach wyrażeń algebraicznych sprowadzają się do równań pierwszego stopnia z jedną niewiadomą;"
+  },
+  {
+   "code": "VI.4",
+   "text": "rozwiązuje zadania tekstowe za pomocą równań pierwszego stopnia z jedną niewiadomą, w tym także z obliczeniami procentowymi;"
+  },
+  {
+   "code": "VI.5",
+   "text": "przekształca proste wzory, aby wyznaczyć zadaną wielkość we wzorach geometrycznych (np. pól figur) i fizycznych (np. dotyczących prędkości, drogi i czasu)."
+  },
+  {
+   "code": "VII.1",
+   "text": "podaje przykłady wielkości wprost proporcjonalnych;"
+  },
+  {
+   "code": "VII.2",
+   "text": "wyznacza wartość przyjmowaną przez wielkość wprost proporcjonalną w przypadku konkretnej zależności proporcjonalnej, np. wartość zakupionego towaru w zależności od liczby sztuk towaru;"
+  },
+  {
+   "code": "VII.3",
+   "text": "stosuje podział proporcjonalny."
+  },
+  {
+   "code": "VIII.1",
+   "text": "zna i stosuje twierdzenie o równości kątów wierzchołkowych (z wykorzystaniem zależności między kątami przyległymi);"
+  },
+  {
+   "code": "VIII.2",
+   "text": "przedstawia na płaszczyźnie dwie proste w różnych położeniach względem siebie, w szczególności proste prostopadłe i proste równoległe;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "korzysta z własności prostych równoległych, w szczególności stosuje równość kątów odpowiadających i naprzemianległych;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "zna i stosuje cechy przystawania trójkątów;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "zna nierówność trójkąta AB + BC ≥ AC i wie, kiedy zachodzi równość;"
+  },
+  {
+   "code": "VIII.6",
+   "text": "wykonuje proste obliczenia geometryczne, wykorzystując sumę kątów wewnętrznych trójkąta i własności trójkątów równoramiennych;"
+  },
+  {
+   "code": "VIII.7",
+   "text": "zna i stosuje w sytuacjach praktycznych twierdzenie Pitagorasa (bez twierdzenia odwrotnego);"
+  },
+  {
+   "code": "VIII.8",
+   "text": "przeprowadza dowody geometryczne nie trudniejsze niż w przykładach: a) dany jest ostrokątny trójkąt równoramienny ABC, w którym AC = BC. W tym trójkącie poprowadzono wysokość AD. Udowodnij, że kąt ACB jest dwa razy większy od kąta BAD, b) na bokach BC i CD prostokąta ABCD zbudowano, na zewnątrz prostokąta, dwa trójkąty równoboczne BCE i CDF. Udowodnij, że AE = AF."
+  },
+  {
+   "code": "IX.1",
+   "text": "zna pojęcie wielokąta foremnego;"
+  },
+  {
+   "code": "IX.2",
+   "text": "stosuje wzory na pole trójkąta, prostokąta, kwadratu, równoległoboku, rombu, trapezu, a także do wyznaczania długości odcinków w zadaniach nie trudniejszych niż w przykładach: a) oblicz najkrótszą wysokość trójkąta prostokątnego o bokach długości: 5 cm, 12 cm i 13 cm, b) przekątne rombu ABCD mają długości AC = 8 dm i BD = 10 dm. Przekątną BD rombu przedłużono do punktu E w taki sposób, że odcinek BE jest dwa razy dłuższy od tej przekątnej. Oblicz pole trójkąta CDE. (Zadanie ma dwie odpowiedzi.)"
+  },
+  {
+   "code": "X.1",
+   "text": "zaznacza na osi liczbowej zbiory liczb spełniających warunek taki jak x ≥ 1,5 lub taki jak x < −4/7;"
+  },
+  {
+   "code": "X.2",
+   "text": "znajduje współrzędne danych (na rysunku) punktów kratowych w układzie współrzędnych na płaszczyźnie;"
+  },
+  {
+   "code": "X.3",
+   "text": "rysuje w układzie współrzędnych na płaszczyźnie punkty kratowe o danych współrzędnych całkowitych (dowolnego znaku);"
+  },
+  {
+   "code": "X.4",
+   "text": "znajduje środek odcinka, którego końce mają dane współrzędne (całkowite lub wymierne) oraz znajduje współrzędne drugiego końca odcinka, gdy dany jest jeden koniec i środek;"
+  },
+  {
+   "code": "X.5",
+   "text": "oblicza długość odcinka, którego końce są danymi punktami kratowymi w układzie współrzędnych;"
+  },
+  {
+   "code": "X.6",
+   "text": "dla danych punktów kratowych A i B znajduje inne punkty kratowe należące do prostej AB."
+  },
+  {
+   "code": "XI.1",
+   "text": "rozpoznaje graniastosłupy i ostrosłupy – w tym proste i prawidłowe;"
+  },
+  {
+   "code": "XI.2",
+   "text": "oblicza objętości i pola powierzchni graniastosłupów prostych, prawidłowych i takich, które nie są prawidłowe o poziomie trudności nie większym niż w przykładowym zadaniu: Podstawą graniastosłupa prostego jest trójkąt równoramienny, którego dwa kąty mają miarę po 45°, a najdłuższy bok ma długość 6√2 dm. Jeden z boków prostokąta, który jest w tym graniastosłupie ścianą boczną o największej powierzchni, ma długość 4 dm. Oblicz objętość i pole powierzchni całkowitej tego graniastosłupa."
+  },
+  {
+   "code": "XI.3",
+   "text": "oblicza objętości ostrosłupów i pola powierzchni ostrosłupów prawidłowych, i takich, które nie są prawidłowe w zadaniach nie trudniejszych niż w przykładzie: Prostokąt ABCD jest podstawą ostrosłupa ABCDS, punkt M jest środkiem krawędzi AD, odcinek MS jest wysokością ostrosłupa. Dane są następujące długości krawędzi: AD = 10 cm, AS = 13 cm oraz AB = 20 cm. Oblicz objętość ostrosłupa."
+  },
+  {
+   "code": "XII.1",
+   "text": "wyznacza zbiory obiektów, analizuje i oblicza, ile jest obiektów, mających daną własność, w przypadkach niewymagających stosowania reguł mnożenia i dodawania;"
+  },
+  {
+   "code": "XII.2",
+   "text": "przeprowadza proste doświadczenia losowe, polegające na rzucie monetą, rzucie sześcienną kostką do gry, rzucie kostką wielościenną lub losowaniu kuli spośród zestawu kul, analizuje je i oblicza prawdopodobieństwa zdarzeń w doświadczeniach losowych."
+  },
+  {
+   "code": "XIII.1",
+   "text": "interpretuje dane przedstawione za pomocą tabel, diagramów słupkowych i kołowych, wykresów, w tym także wykresów w układzie współrzędnych;"
+  },
+  {
+   "code": "XIII.2",
+   "text": "tworzy diagramy słupkowe i kołowe oraz wykresy liniowe na podstawie zebranych przez siebie danych lub danych pochodzących z różnych źródeł;"
+  },
+  {
+   "code": "XIII.3",
+   "text": "oblicza średnią arytmetyczną kilku liczb."
+  },
+  {
+   "code": "XIV.1",
+   "text": "oblicza długość okręgu o danym promieniu lub danej średnicy;"
+  },
+  {
+   "code": "XIV.2",
+   "text": "oblicza promień lub średnicę okręgu o danej długości okręgu;"
+  },
+  {
+   "code": "XIV.3",
+   "text": "oblicza pole koła o danym promieniu lub danej średnicy;"
+  },
+  {
+   "code": "XIV.4",
+   "text": "oblicza promień lub średnicę koła o danym polu."
+  },
+  {
+   "code": "XV.1",
+   "text": "rozpoznaje symetralną odcinka i dwusieczną kąta;"
+  },
+  {
+   "code": "XV.2",
+   "text": "zna i stosuje w zadaniach podstawowe własności symetralnej odcinka i dwusiecznej kąta jak w przykładzie: Wierzchołek C rombu ABCD leży na symetralnych boków AB i AD. Oblicz miary kątów tego rombu;"
+  },
+  {
+   "code": "XV.3",
+   "text": "rozpoznaje figury osiowosymetryczne i wskazuje ich osie symetrii oraz uzupełnia figurę do figury osiowosymetrycznej przy danych: osi symetrii figury i części figury;"
+  },
+  {
+   "code": "XV.4",
+   "text": "rozpoznaje figury środkowosymetryczne i wskazuje ich środki symetrii."
+  }
+ ]
+}

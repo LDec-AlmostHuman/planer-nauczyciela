@@ -1,0 +1,173 @@
+{
+ "subject": "historia.iv",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - historia, klasa IV - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Elementy historii rodzinnej i regionalnej"
+  },
+  {
+   "code": "II",
+   "title": "Najważniejsze elementy polskiego dziedzictwa kulturowego"
+  },
+  {
+   "code": "III",
+   "title": "Refleksja nad historią jako nauką"
+  },
+  {
+   "code": "IV",
+   "title": "Postacie i wydarzenia o doniosłym znaczeniu dla kształtowania polskiej tożsamości kulturowej"
+  },
+  {
+   "code": "F",
+   "title": "Treści dodatkowe, nieobowiązkowe, do wyboru przez nauczyciela w porozumieniu z uczniami"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "zbiera informacje na temat historii swojej rodziny, gromadzi pamiątki rodzinne i opowiada o nich;"
+  },
+  {
+   "code": "I.2",
+   "text": "poznaje historię i tradycje swojej okolicy i ludzi dla niej szczególnie zasłużonych; zna lokalne zabytki i opisuje ich dzieje."
+  },
+  {
+   "code": "II.1",
+   "text": "zna symbole narodowe (barwy, godło, hymn państwowy), najważniejsze święta narodowe i państwowe, potrafi wytłumaczyć ich znaczenie;"
+  },
+  {
+   "code": "II.2",
+   "text": "wiąże najważniejsze zabytki i symbole kultury polskiej z właściwymi regionami."
+  },
+  {
+   "code": "III.1",
+   "text": "wyjaśnia, na czym polega praca historyka;"
+  },
+  {
+   "code": "III.2",
+   "text": "wskazuje sposoby mierzenia czasu w historii i posługuje się pojęciami chronologicznymi;"
+  },
+  {
+   "code": "III.3",
+   "text": "rozpoznaje rodzaje źródeł historycznych;"
+  },
+  {
+   "code": "III.4",
+   "text": "odróżnia historię od dziejów legendarnych."
+  },
+  {
+   "code": "IV.1",
+   "text": "sytuuje w czasie i opowiada o: księciu Mieszku i czeskiej Dobrawie – chrzcie Polski;"
+  },
+  {
+   "code": "IV.2",
+   "text": "sytuuje w czasie i opowiada o: Bolesławie Chrobrym – pierwszym królu – i zjeździe w Gnieźnie;"
+  },
+  {
+   "code": "IV.3",
+   "text": "sytuuje w czasie i opowiada o: Kazimierzu Wielkim – ostatnim z Piastów;"
+  },
+  {
+   "code": "IV.4",
+   "text": "sytuuje w czasie i opowiada o: królowej Jadwidze, Władysławie Jagielle, unii polsko-litewskiej i zwycięstwie grunwaldzkim;"
+  },
+  {
+   "code": "IV.5",
+   "text": "sytuuje w czasie i opowiada o: Mikołaju Koperniku i krakowskich żakach;"
+  },
+  {
+   "code": "IV.6",
+   "text": "sytuuje w czasie i opowiada o: Janie Zamoyskim – wodzu i mężu stanu;"
+  },
+  {
+   "code": "IV.7",
+   "text": "sytuuje w czasie i opowiada o: królu Janie III Sobieskim i innych bohaterach wojen XVII w.;"
+  },
+  {
+   "code": "IV.8",
+   "text": "sytuuje w czasie i opowiada o: Tadeuszu Kościuszce i kosynierach spod Racławic;"
+  },
+  {
+   "code": "IV.9",
+   "text": "sytuuje w czasie i opowiada o: Janie Henryku Dąbrowskim i Józefie Wybickim oraz polskim hymnie;"
+  },
+  {
+   "code": "IV.10",
+   "text": "sytuuje w czasie i opowiada o: Romualdzie Traugutcie i powstańczym państwie;"
+  },
+  {
+   "code": "IV.11",
+   "text": "sytuuje w czasie i opowiada o: Marii Skłodowskiej-Curie – laureatce Nagrody Nobla;"
+  },
+  {
+   "code": "IV.12",
+   "text": "sytuuje w czasie i opowiada o: Józefie Piłsudskim i jego żołnierzach;"
+  },
+  {
+   "code": "IV.13",
+   "text": "sytuuje w czasie i opowiada o: Eugeniuszu Kwiatkowskim i budowie Gdyni;"
+  },
+  {
+   "code": "IV.14",
+   "text": "sytuuje w czasie i opowiada o: „Zośce”, „Alku”, „Rudym” i „Szarych Szeregach”;"
+  },
+  {
+   "code": "IV.15",
+   "text": "sytuuje w czasie i opowiada o: Witoldzie Pileckimi – jego wojennych i powojennych wyborach, Danucie Siedzikównie „Ince”;"
+  },
+  {
+   "code": "IV.16",
+   "text": "sytuuje w czasie i opowiada o: papieżu Janie Pawle II i jego pierwszej pielgrzymce do Polski;"
+  },
+  {
+   "code": "IV.17",
+   "text": "sytuuje w czasie i opowiada o: „Solidarności” i jej bohaterach."
+  },
+  {
+   "code": "F",
+   "text": "Nauczyciel może zaproponować także inną tematykę, ważną dla jego uczniów."
+  },
+  {
+   "code": "F.1",
+   "text": "Plemiona słowiańskie."
+  },
+  {
+   "code": "F.2",
+   "text": "Misja św. Wojciecha. Zakony w Polsce. Rozwój piśmiennictwa i rolnictwa."
+  },
+  {
+   "code": "F.3",
+   "text": "Zamki i rycerze. Znaczenie, uzbrojenie, obyczaje."
+  },
+  {
+   "code": "F.4",
+   "text": "Złoty wiek kultury polskiej. Osiągnięcia architektury i sztuki – Wawel."
+  },
+  {
+   "code": "F.5",
+   "text": "Gdańsk – Polska spichlerzem Europy. Miasto, port, rozwój handlu zbożem."
+  },
+  {
+   "code": "F.6",
+   "text": "Zygmunt III Waza. Warszawa stolicą Polski."
+  },
+  {
+   "code": "F.7",
+   "text": "Obiady czwartkowe króla Stanisława Augusta Poniatowskiego. Rozkwit kultury za ostatniego króla."
+  },
+  {
+   "code": "F.8",
+   "text": "Strajk dzieci we Wrześni. Germanizacja, rusyfikacja."
+  },
+  {
+   "code": "F.9",
+   "text": "Bitwa Warszawska 1920 r."
+  }
+ ]
+}

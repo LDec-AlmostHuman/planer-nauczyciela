@@ -1,0 +1,525 @@
+{
+ "subject": "historia.vii-viii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - historia, klasy VII i VIII - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "I wojna światowa, jej charakter i następstwa"
+  },
+  {
+   "code": "2",
+   "title": "Sprawa polska i losy Polaków w czasie I wojny światowej"
+  },
+  {
+   "code": "3",
+   "title": "Europa w okresie międzywojennym"
+  },
+  {
+   "code": "4",
+   "title": "Narodziny II Rzeczypospolitej Polskiej (II RP)"
+  },
+  {
+   "code": "5",
+   "title": "II RP w okresie rządów parlamentarnych"
+  },
+  {
+   "code": "6",
+   "title": "II RP pod rządami sanacji"
+  },
+  {
+   "code": "7",
+   "title": "Europa na drodze do II wojny światowej"
+  },
+  {
+   "code": "8",
+   "title": "Wojna obronna II RP 1939 r."
+  },
+  {
+   "code": "9",
+   "title": "II wojna światowa i jej charakter"
+  },
+  {
+   "code": "10",
+   "title": "Ziemie polskie pod okupacją"
+  },
+  {
+   "code": "11",
+   "title": "Sprawa polska w czasie II wojny światowej"
+  },
+  {
+   "code": "12",
+   "title": "Dwubiegunowy świat w II połowie XX w."
+  },
+  {
+   "code": "13",
+   "title": "Europa Zachodnia w II połowie XX w."
+  },
+  {
+   "code": "14",
+   "title": "„Kraje demokracji ludowej”"
+  },
+  {
+   "code": "15",
+   "title": "Jesień Narodów w Europie"
+  },
+  {
+   "code": "16",
+   "title": "Narodziny Polski „ludowej” (1944–1956)"
+  },
+  {
+   "code": "17",
+   "title": "Polska Rzeczpospolita Ludowa w latach 1956–1979"
+  },
+  {
+   "code": "18",
+   "title": "Kryzys i zmierzch PRL (1980–1988)"
+  },
+  {
+   "code": "19",
+   "title": "Narodziny i rozwój III Rzeczypospolitej Polskiej (III RP)"
+  },
+  {
+   "code": "20",
+   "title": "Miejsce Polski w Europie i świecie współczesnym"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "przedstawia sytuację polityczną na przełomie XIX i XX w., używając pojęć: imperia kolonialne, kocioł bałkański, trójprzymierze, trójporozumienie;"
+  },
+  {
+   "code": "1.2",
+   "text": "wyjaśnia specyfikę i skutki I wojny światowej, używając pojęć: front wschodni i zachodni, gospodarka wojenna, okopy, wojna manewrowa, wojna pozycyjna, wojna totalna i wyjaśnia znaczenie terminu Wielka Wojna;"
+  },
+  {
+   "code": "1.3",
+   "text": "podaje daty wybuchu i zakończenia I wojny światowej oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "1.4",
+   "text": "analizując mapy historyczne, przedstawia zasięg działań wojennych w czasie I wojny światowej;"
+  },
+  {
+   "code": "1.5",
+   "text": "wyjaśnia wpływ rewolucji rosyjskich na przebieg I wojny światowej oraz na późniejsze losy Europy;"
+  },
+  {
+   "code": "1.6",
+   "text": "analizując źródła, na wybranych przykładach przedstawia przemiany społeczno-gospodarcze wywołane przez I wojnę światową, używając pojęć i opisując zjawiska: gospodarka wojenna, praca kobiet, trauma wojenna, kombatanci;"
+  },
+  {
+   "code": "1.7",
+   "text": "analizując teksty kultury, porównuje obraz I wojny światowej w pamięci wybranych narodów i polityce historycznej wybranych państw."
+  },
+  {
+   "code": "2.1",
+   "text": "przedstawia losy ziem polskich i ich mieszkańców podczas I wojny światowej, używając pojęć: akt 5 listopada, Legiony Polskie, okupacja, Rada Regencyjna;"
+  },
+  {
+   "code": "2.2",
+   "text": "analizując mapę historyczną i źródła, przedstawia losy własnej lub wybranej miejscowości w okresie I wojny światowej;"
+  },
+  {
+   "code": "2.3",
+   "text": "porównuje koncepcje niepodległościowe Romana Dmowskiego i Józefa Piłsudskiego oraz wymienia szanse i zagrożenia wynikające z ich realizacji dla formującego się państwa polskiego;"
+  },
+  {
+   "code": "2.4",
+   "text": "analizując źródła, przedstawia zmiany stosunku państw zaborczych i aliantów do sprawy polskiej w czasie I wojny światowej;"
+  },
+  {
+   "code": "2.5",
+   "text": "analizując teksty kultury, przedstawia formy i wyjaśnia powody aktywności militarno-dyplomatycznej Polaków po obu stronach konfliktu."
+  },
+  {
+   "code": "3.1",
+   "text": "przedstawia zmiany warunków życia codziennego w Europie w okresie międzywojennym, używając pojęć: emancypacja i kultura masowa – moduł kultura;"
+  },
+  {
+   "code": "3.2",
+   "text": "przedstawia kształtowanie się systemów totalitarnych, używając pojęć: faszyzm, indoktrynacja, komunizm, kryzys gospodarczy, nazizm, propaganda;"
+  },
+  {
+   "code": "3.3",
+   "text": "analizując mapy historyczne, przedstawia zmiany polityczne i terytorialne w Europie po I wojnie światowej;"
+  },
+  {
+   "code": "3.4",
+   "text": "analizując źródła, na wybranych przykładach przedstawia metody i wyjaśnia cele aparatu propagandy w państwach totalitarnych w okresie międzywojennym."
+  },
+  {
+   "code": "4.1",
+   "text": "przedstawia proces formowania się polskiej państwowości po I wojnie światowej, używając pojęć Naczelnik Państwa, traktat wersalski, w tym uwzględniając postacie: Ignacego Daszyńskiego, Romana Dmowskiego, Józefa Hallera, Wojciecha Korfantego, Ignacego Jana Paderewskiego, Józefa Piłsudskiego, Wincentego Witosa;"
+  },
+  {
+   "code": "4.2",
+   "text": "podaje datę uznawaną za symboliczny początek odrodzonej Rzeczypospolitej, porządkuje chronologicznie: powstanie wielkopolskie, „bunt” Żeligowskiego, wojnę polsko-bolszewicką, III powstanie śląskie oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "4.3",
+   "text": "analizując mapę historyczną, przedstawia proces kształtowania granic Polski w latach 1918–1922, używając pojęć: konflikt polsko-czechosłowacki, konflikt polsko-litewski, konflikt polsko-ukraiński, plebiscyty, powstania śląskie, powstanie wielkopolskie, wojna polsko-bolszewicka, i wyjaśnia wpływ tych wydarzeń na współczesne relacje Polski z sąsiadami;"
+  },
+  {
+   "code": "4.4",
+   "text": "analizując wybrane teksty historiograficzne, ocenia znaczenie działań militarnych i dyplomatycznych dla odrodzenia państwa polskiego;"
+  },
+  {
+   "code": "4.5",
+   "text": "analizując teksty kultury, przedstawia postać Jerzego Bitschana jako symbol małoletniego obrońcy Ojczyzny, podejmuje próbę oceny jego postawy z perspektywy własnego i ówczesnego systemu wartości oraz formułuje opinię i podejmuje dyskusję na ten temat."
+  },
+  {
+   "code": "5.1",
+   "text": "przedstawia kształtowanie się ustroju społeczno-politycznego i gospodarki II RP do 1926 r., używając pojęć: demokracja, konstytucja marcowa z 1921 r., mniejszości narodowe, prawa kobiet, reforma walutowa, i opisując te przemiany;"
+  },
+  {
+   "code": "5.2",
+   "text": "podaje datę uchwalenia konstytucji marcowej i wyjaśnia znaczenie tego aktu prawnego;"
+  },
+  {
+   "code": "5.3",
+   "text": "analizując źródła, przedstawia zasady ustrojowe zawarte w konstytucji marcowej, używając pojęć: prawa obywatelskie, prezydent, Sejm, Senat, trójpodział władzy;"
+  },
+  {
+   "code": "5.4",
+   "text": "przedstawia zmiany warunków życia codziennego w II RP w okresie międzywojennym, z uwzględnieniem własnej lub wybranej miejscowości;"
+  },
+  {
+   "code": "5.5",
+   "text": "analizując źródła, na wybranych przykładach ocenia zasadność zarzutów o niestabilności politycznej państwa w latach 1918–1926 oraz podejmuje dyskusję na ten temat;"
+  },
+  {
+   "code": "5.6",
+   "text": "analizując teksty kultury, wyjaśnia szanse i zagrożenia oraz identyfikuje osiągnięcia procesu integracji państwa polskiego w zakresie gospodarczym, kulturalnym, narodowym i społecznym – moduł kultura."
+  },
+  {
+   "code": "6.1",
+   "text": "przedstawia realia polityczne II RP od 1926 r., używając pojęć: konstytucja kwietniowa, przewrót majowy, rządy autorytarne, sanacja;"
+  },
+  {
+   "code": "6.2",
+   "text": "podaje daty przewrotu majowego i uchwalenia konstytucji kwietniowej oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "6.3",
+   "text": "wyjaśnia założenia polityki gospodarczej i kulturalnej, uwzględniając postać Eugeniusza Kwiatkowskiego, i przedstawia przykłady jej realizacji, w tym we własnym lub wybranym regionie;"
+  },
+  {
+   "code": "6.4",
+   "text": "analizując źródła, na wybranych przykładach przedstawia postawy reprezentantów różnych grup społecznych wobec rządów sanacji;"
+  },
+  {
+   "code": "6.5",
+   "text": "analizując teksty kultury, na wybranych przykładach przedstawia zmiany położenia kobiet z różnych grup społecznych i ich formy aktywności w życiu społecznym, gospodarczym i kulturalnym w II RP – moduł kultura;"
+  },
+  {
+   "code": "6.6",
+   "text": "przedstawia rozwój kultury i nauki w II RP oraz wpływ Polaków na rozwój kultury i nauki światowej, w tym uwzględniając postacie: Stefana Banacha, Jana Czochralskiego, Kazimierza Funka, Jana Kiepury, Haliny Konopackiej, Janusza Korczaka, Poli Negri i Alfreda Tarskiego – moduł filozoficzny, moduł kultura;"
+  },
+  {
+   "code": "6.7",
+   "text": "ocenia trafność posługiwania się terminem „autorytaryzm” w wybranych współczesnych tekstach lub wystąpieniach w przestrzeni publicznej."
+  },
+  {
+   "code": "7.1",
+   "text": "przedstawia specyfikę sytuacji międzynarodowej w Europie lat 30. XX w., używając pojęć: Anschluss Austrii, appeasement, rozbiór Czechosłowacji, wojna domowa w Hiszpanii;"
+  },
+  {
+   "code": "7.2",
+   "text": "analizując źródła, przedstawia relacje niemiecko-sowieckie i wyjaśnia przyczyny oraz warunki sojuszu obu państw z 1939 r.;"
+  },
+  {
+   "code": "7.3",
+   "text": "analizując teksty kultury, wskazuje różnice w postrzeganiu sytuacji międzynarodowej w Europie u schyłku lat 30. XX w. z perspektywy polityków wybranych państw."
+  },
+  {
+   "code": "8.1",
+   "text": "przedstawia specyfikę działań wojennych z 1939 r., używając terminów: bitwa nad Bzurą, obrona Grodna, obrona Poczty Polskiej w Gdańsku, obrona Warszawy, obrona Westerplatte, wojna graniczna;"
+  },
+  {
+   "code": "8.2",
+   "text": "podaje daty agresji Niemiec oraz Związku Sowieckiego na Polskę i wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "8.3",
+   "text": "analizując teksty kultury, na wybranych przykładach przedstawia losy ludności cywilnej i różne postawy wobec wybuchu wojny, z uwzględnieniem własnego lub wybranego regionu;"
+  },
+  {
+   "code": "8.4",
+   "text": "przedstawia przykłady zachowań mieszkańców Polski, które można określić mianem heroicznych, i uzasadnia ich znaczenie dla polityki pamięci państwa i narodu polskiego."
+  },
+  {
+   "code": "9.1",
+   "text": "przedstawia specyfikę II wojny światowej, używając pojęć: bomba atomowa, Holokaust, Samudaripen, kapitulacja, koalicja antyhitlerowska, ludobójstwo, obozy koncentracyjne, okupacja, państwa Osi, Wielka Trójka, wojna totalna;"
+  },
+  {
+   "code": "9.2",
+   "text": "podaje daty wybuchu i zakończenia II wojny światowej w Europie oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "9.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg działań wojennych w trakcie II wojny światowej;"
+  },
+  {
+   "code": "9.4",
+   "text": "analizując źródła, porównuje warunki życia różnych grup społecznych w wybranych krajach, które znajdowały się pod okupacją, w czasie II wojny światowej;"
+  },
+  {
+   "code": "9.5",
+   "text": "analizując teksty kultury, porównuje obraz II wojny światowej w pamięci wybranych narodów i polityce historycznej wybranych państw – moduł kultura."
+  },
+  {
+   "code": "10.1",
+   "text": "przedstawia realia okupowanych ziem polskich w czasie II wojny światowej, używając terminów: Armia Krajowa, deportacje, Generalne Gubernatorstwo, mały sabotaż, Polskie Państwo Podziemne, Szare Szeregi, powstanie warszawskie, rzeź wołyńska, zbrodnia katyńska, w tym uwzględniając postacie: ks. Maksymiliana Kolbego, Elżbiety Zahorskiej, Elżbiety Zawackiej, oraz przedstawia zagładę Żydów, Romów i Sinti dokonaną przez Niemcy i ocenia postawy polskiego społeczeństwa wobec Holokaustu, używając pojęć: getto, obóz koncentracyjny, obóz zagłady, powstanie w getcie warszawskim, szmalcownik, Żegota, w tym uwzględniając postacie: Mordechaja Anielewicza, Witolda Pileckiego i Ireny Sendlerowej oraz rodzinę Ulmów;"
+  },
+  {
+   "code": "10.2",
+   "text": "podaje datę wybuchu powstania warszawskiego i wyjaśnia jego znaczenie;"
+  },
+  {
+   "code": "10.3",
+   "text": "analizując mapę historyczną, przedstawia podział administracyjny ziem polskich przez okupantów oraz przynależność własnej lub wybranej miejscowości podczas II wojny światowej;"
+  },
+  {
+   "code": "10.4",
+   "text": "porównuje działania okupantów niemieckiego i sowieckiego podczas II wojny światowej wobec mieszkańców ziem polskich;"
+  },
+  {
+   "code": "10.5",
+   "text": "analizując źródła, na wybranych przykładach porównuje warunki życia codziennego różnych grup społecznych podczas okupacji w czasie II wojny światowej i różne postawy wobec działań okupantów – moduł kultura;"
+  },
+  {
+   "code": "10.6",
+   "text": "analizując wybrane teksty historiograficzne na temat powstania warszawskiego, formułuje opinię na jego temat oraz podejmuje dyskusję na ten temat;"
+  },
+  {
+   "code": "10.7",
+   "text": "analizując teksty kultury, przedstawia postać Jana Bytnara jako symbol młodego obrońcy Ojczyzny, podejmuje próbę oceny jego postawy z perspektywy własnego i ówczesnego systemu wartości oraz formułuje opinię i podejmuje dyskusję na ten temat."
+  },
+  {
+   "code": "11.1",
+   "text": "przedstawia działalność rządu Rzeczypospolitej Polskiej na uchodźstwie, używając pojęć: armia Andersa, rząd na uchodźstwie, układ Sikorski – Majski, w tym uwzględniając postacie Władysława Sikorskiego i Stanisława Mikołajczyka;"
+  },
+  {
+   "code": "11.2",
+   "text": "przedstawia działania władz Związku Sowieckiego zmierzające do przejęcia kontroli nad Polską, używając pojęć: Manifest Polskiego Komitetu Wyzwolenia Narodowego (PKWN) i armia Berlinga;"
+  },
+  {
+   "code": "11.3",
+   "text": "porządkuje chronologicznie: powstanie rządu polskiego na uchodźstwie, zawarcie układu Sikorski – Majski, powstanie PKWN, konferencję Wielkiej Trójki w Jałcie i wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "11.4",
+   "text": "analizując mapę historyczną, przedstawia zasięg działania polskich formacji wojskowych podczas II wojny światowej;"
+  },
+  {
+   "code": "11.5",
+   "text": "analizując źródła, przedstawia zmianę postaw aliantów wobec sprawy polskiej podczas II wojny światowej;"
+  },
+  {
+   "code": "11.6",
+   "text": "analizując teksty kultury, na wybranych przykładach wyjaśnia wkład Polaków w pokonanie Niemiec w II wojnie światowej, uwzględnia przy tym działania formacji zbrojnych, pomocniczej służby kobiet, wywiadu i naukowców."
+  },
+  {
+   "code": "12.1",
+   "text": "przedstawia specyfikę realiów okresu zimnowojennego, używając pojęć: konflikt arabsko-izraelski, Organizacja Narodów Zjednoczonych (ONZ), Organizacja Paktu Północnoatlantyckiego (NATO), Układ Warszawski, wojna w Korei, wyścig zbrojeń, zimna wojna, żelazna kurtyna;"
+  },
+  {
+   "code": "12.2",
+   "text": "porządkuje chronologicznie: powstanie ONZ, powstanie NATO, wojnę w Korei, powstanie Układu Warszawskiego i wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "12.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg bloków militarnych NATO i Układu Warszawskiego w momencie ich utworzenia;"
+  },
+  {
+   "code": "12.4",
+   "text": "wyjaśnia przyczyny ukształtowania się ładu dwubiegunowego na świecie i jego wpływ na sytuację międzynarodową w latach 1945–1989 i współcześnie;"
+  },
+  {
+   "code": "12.5",
+   "text": "analizując źródła, na wybranych przykładach przedstawia zimnowojenną rywalizację na polach nauki, sportu i kultury – moduł kultura;"
+  },
+  {
+   "code": "12.6",
+   "text": "analizując teksty kultury dotyczące wybranego konfliktu okresu zimnej wojny, ocenia wiarygodność przekazu i identyfikuje punkt widzenia autorów – moduł kultura."
+  },
+  {
+   "code": "13.1",
+   "text": "przedstawia specyfikę przeobrażeń w Europie Zachodniej po 1945 r., używając terminów: integracja, kontrkultury młodzieżowe, kultura masowa, plan Marshalla, postęp technologiczny, prawa człowieka, ruchy feministyczne i ekologiczne, upadek imperiów kolonialnych, zmiany obyczajowe, i identyfikuje współczesne przejawy wybranych procesów;"
+  },
+  {
+   "code": "13.2",
+   "text": "analizując źródła, na wybranych przykładach przedstawia przemiany społeczne i kulturowe w krajach Europy Zachodniej po II wojnie światowej – moduł kultura;"
+  },
+  {
+   "code": "13.3",
+   "text": "analizując teksty kultury, przedstawia zmiany warunków życia codziennego w Europie Zachodniej po II wojnie światowej – moduł kultura."
+  },
+  {
+   "code": "14.1",
+   "text": "przedstawia specyfikę funkcjonowania państw podporządkowanych Związkowi Sowieckiemu, używając terminów: doktryna Breżniewa, mur berliński, powstanie węgierskie, Praska Wiosna, Rada Wzajemnej Pomocy Gospodarczej (RWPG);"
+  },
+  {
+   "code": "14.2",
+   "text": "porządkuje chronologicznie: powstanie węgierskie, budowę muru berlińskiego, Praską Wiosnę i wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "14.3",
+   "text": "analizując teksty kultury, przedstawia życie codzienne w wybranych krajach bloku wschodniego i porównuje je z życiem w zachodniej części kontynentu – moduł kultura;"
+  },
+  {
+   "code": "14.4",
+   "text": "wyjaśnia znaczenie terminu „kraje demokracji ludowej” i jego propagandowy charakter."
+  },
+  {
+   "code": "15.1",
+   "text": "przedstawia specyfikę Jesieni Narodów w Europie, używając pojęć: aksamitna rewolucja, Okrągły Stół, pieriestrojka, podział Czechosłowacji, rozpad Związku Sowieckiego, upadek muru berlińskiego, zjednoczenie Niemiec;"
+  },
+  {
+   "code": "15.2",
+   "text": "porządkuje chronologicznie: pieriestrojkę, obrady Okrągłego Stołu, upadek muru berlińskiego, aksamitną rewolucję, zjednoczenie Niemiec, rozpad Związku Sowieckiego, podział Czechosłowacji i wyjaśnia znaczenie tych wydarzeń oraz związki przyczynowo-skutkowe między tymi wydarzeniami;"
+  },
+  {
+   "code": "15.3",
+   "text": "analizując źródła, na wybranych przykładach przedstawia charakter przemian okresu Jesieni Narodów i wyjaśnia znaczenie tych wydarzeń dla Europy Środkowo-Wschodniej pod koniec XX w. i obecnie."
+  },
+  {
+   "code": "16.1",
+   "text": "przedstawia zmiany terytorialne i ludnościowe w powojennej Polsce, używając pojęć: akcja „Wisła”, państwo narodowe, przesiedlenia, szabrownicy, Ziemie Zachodnie i Północne;"
+  },
+  {
+   "code": "16.2",
+   "text": "przedstawia realia życia w powojennej Polsce, używając pojęć i opisując zjawiska: cenzura, degradacja i ochrona środowiska, deklasacja i awans społeczny, gospodarka centralnie sterowana, industrializacja, kolektywizacja, Konstytucja Polskiej Rzeczypospolitej Ludowej, kult jednostki, nacjonalizacja, pozycja kobiet, pozycja osób z niepełnosprawnościami, reforma rolna, represje, socrealizm, stalinizm, system monopartyjny, żołnierze niezłomni, w tym uwzględniając postać Danuty Siedzikówny „Inki”;"
+  },
+  {
+   "code": "16.3",
+   "text": "analizując źródła, na wybranych przykładach przedstawia różne postawy obywateli wobec rządzących w okresie do 1956 r., podejmuje próby ich oceny, formułuje opinię i poddaje ją pod dyskusję;"
+  },
+  {
+   "code": "16.4",
+   "text": "analizując teksty kultury, wyjaśnia wpływ powojennej migracji ludności na tworzenie się społeczeństwa Polski, w tym we własnym regionie."
+  },
+  {
+   "code": "17.1",
+   "text": "przedstawia specyfikę sytuacji gospodarczej, społecznej i politycznej w PRL w latach 1956–1979, używając terminów: obchody milenijne, opozycja demokratyczna, „polskie miesiące”, propaganda sukcesu, w tym uwzględniając postacie: Jacka Kuronia, Jana Olszewskiego, Karola Wojtyły (Jana Pawła II), Stefana Wyszyńskiego – moduł filozoficzny;"
+  },
+  {
+   "code": "17.2",
+   "text": "przedstawia podobieństwa i różnice między charakterem wydarzeń w czerwcu i październiku 1956 r., marcu 1968 r., grudniu 1970 r. i czerwcu 1976 r.;"
+  },
+  {
+   "code": "17.3",
+   "text": "analizując źródła, wyjaśnia wpływ Kościoła katolickiego na funkcjonowanie środowisk opozycyjnych wobec rządzących i przedstawia przykłady antykościelnych działań władz w latach 1956–1979;"
+  },
+  {
+   "code": "17.4",
+   "text": "analizując teksty kultury, przedstawia życie codzienne w Polsce latach 1956–1979, uwzględniając role społeczne kobiet i mężczyzn – moduł kultura;"
+  },
+  {
+   "code": "17.5",
+   "text": "analizując źródła, porównuje faktyczne i prezentowane przez władze partyjno-państwowe przyczyny wybranego wybuchu niezadowolenia społecznego;"
+  },
+  {
+   "code": "17.6",
+   "text": "analizując teksty kultury, przedstawia postać Zbigniewa Godlewskiego jako symbol oporu społecznego wobec władz partyjno-państwowych, podejmuje próbę oceny jego postawy z perspektywy własnego i ówczesnego systemu wartości oraz formułuje opinię i podejmuje dyskusję w tej sprawie;"
+  },
+  {
+   "code": "17.7",
+   "text": "identyfikuje i opisuje w swoim regionie miejsca pamięci związane z wybranymi wydarzeniami z lat 1956–1979 oraz formułuje i uzasadnia opinię na temat konieczności ich ochrony – moduł kultura."
+  },
+  {
+   "code": "18.1",
+   "text": "przedstawia sytuację w PRL w latach 80. XX w., używając terminów: kryzys gospodarczy, „karnawał Solidarności”, porozumienia sierpniowe, stan wojenny, strajki, w tym uwzględniając postacie: Jerzego Popiełuszki, Anny Walentynowicz, Lecha Wałęsy;"
+  },
+  {
+   "code": "18.2",
+   "text": "podaje datę wprowadzenia stanu wojennego i wyjaśnia znaczenie tego wydarzenia;"
+  },
+  {
+   "code": "18.3",
+   "text": "analizując źródła, przedstawia przejawy oporu społecznego wobec władzy komunistycznej w Polsce w latach 1980–1988, w tym w swoim regionie;"
+  },
+  {
+   "code": "18.4",
+   "text": "analizując teksty kultury, przedstawia życie codzienne w Polsce w latach 1980–1988, uwzględniając role społeczne kobiet i mężczyzn – moduł kultura;"
+  },
+  {
+   "code": "18.5",
+   "text": "analizując wybrane teksty historiograficzne na temat wprowadzenia stanu wojennego, formułuje opinię na jego temat i poddaje ją pod dyskusję;"
+  },
+  {
+   "code": "18.6",
+   "text": "identyfikuje w swoim regionie i opisuje miejsca pamięci związane z wybranymi wydarzeniami z lat 1980–1988 oraz formułuje i uzasadnia opinię na temat konieczności ich ochrony – moduł kultura."
+  },
+  {
+   "code": "19.1",
+   "text": "przedstawia sytuację w III RP, używając terminów: lustracja, obrady Okrągłego Stołu, plan Balcerowicza, pluralizm polityczny, „powódź tysiąclecia 1997”, prywatyzacja, samorząd, transformacja systemowa, wybory czerwcowe, w tym uwzględniając postać Tadeusza Mazowieckiego;"
+  },
+  {
+   "code": "19.2",
+   "text": "podaje datę pierwszych częściowo wolnych wyborów parlamentarnych i wyjaśnia ich znaczenie;"
+  },
+  {
+   "code": "19.3",
+   "text": "wyjaśnia znaczenie dekomunizacji, m.in. nazewnictwa w przestrzeni publicznej oraz zmian nazwy i godła państwa;"
+  },
+  {
+   "code": "19.4",
+   "text": "analizując źródła, na wybranych przykładach przedstawia wpływ transformacji systemowej na własny region oraz różne grupy społeczne;"
+  },
+  {
+   "code": "19.5",
+   "text": "analizując teksty kultury, porównuje różne pamięci o przemianach po 1989 r. – moduł kultura;"
+  },
+  {
+   "code": "19.6",
+   "text": "przedstawia rozwój kultury i nauki w III RP oraz wpływ Polaków na rozwój kultury i nauki światowej, uwzględniając postacie: Czesława Miłosza, Krzysztofa Pendereckiego, Józefa Rotblata, Wisławy Szymborskiej, Olgi Tokarczuk – moduł kultura;"
+  },
+  {
+   "code": "19.7",
+   "text": "analizując wybrane teksty historiograficzne dotyczące przemian społeczno-gospodarczo-ustrojowych w Polsce po 1989 r., formułuje i uzasadniania własną opinię oraz podejmuje dyskusję na ten temat."
+  },
+  {
+   "code": "20.1",
+   "text": "przedstawia specyfikę współczesnego świata, używając terminów: degradacja i ochrona środowiska, globalizacja, migracje, NATO, rewolucja naukowo-techniczna, rozpad ładu międzynarodowego, Unia Europejska, zmiana klimatu, zagrożenie wojną;"
+  },
+  {
+   "code": "20.2",
+   "text": "podaje daty: przystąpienia Polski do NATO i wstąpienia Polski do Unii Europejskiej oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "20.3",
+   "text": "analizując mapy historyczne, przedstawia zmiany zasięgu NATO oraz Unii Europejskiej;"
+  },
+  {
+   "code": "20.4",
+   "text": "wskazuje przejawy globalizacji w swoim otoczeniu i ocenia to zjawisko z perspektywy różnych grup społecznych i mieszkańców wybranych krajów;"
+  },
+  {
+   "code": "20.5",
+   "text": "analizując źródła, na wybranych przykładach ukazuje korzyści i wyzwania wynikające z członkostwa Polski w Unii Europejskiej i NATO, formułuje i uzasadnia własną opinię oraz podejmuje dyskusję na jej temat."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z historii uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę. Doświadczenia edukacyjne są podzielone na indywidualne i grupowe. Nauczyciel wraz z uczniami wybiera co najmniej jedno doświadczenie edukacyjne do realizacji w każdym roku nauki."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas VII i VIII: uczeń indywidualnie: a) analizuje wybrany tekst kultury (np. grę historyczną, film albo serial fabularny, komiks, mural, piosenkę), oceniając wiarygodność informacji i zgodność faktografii z realiami epoki, i przedstawia wnioski w formie ustalonej z nauczycielem, b) planuje i przeprowadza wywiad ze świadkiem historii na ustalony z nauczycielem temat, dokumentuje wywiad i relacjonuje najważniejsze ustalenia w formie ustalonej z nauczycielem, c) znajduje relacje uczestników wybranego wydarzenia z przeszłości, porównuje je i prezentuje wyniki analizy postrzegania tego samego wydarzenia w ustalonej z nauczycielem formie;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas VII i VIII: uczniowie w grupie: a) identyfikują lokalne miejsce pamięci, a następnie planują i realizują działania związane z opieką nad nim oraz podtrzymywaniem pamięci o nim wśród lokalnej społeczności, b) planują wycieczkę historyczną, projektują jej cel i przygotowują program obejmujący odwiedzane zabytki i instytucje kultury, a następnie biorą w niej udział i oceniają jej rezultaty w formie ustalonej z nauczycielem, c) przygotowują debatę dotyczącą wpływu wydarzeń historycznych na życie współczesne i biorą w niej udział, a następnie przedstawiają wnioski w formie ustalonej z nauczycielem, d) przygotowują wystąpienie na temat tzw. historii alternatywnej wybranego wydarzenia historycznego, a następnie w formie ustalonej z nauczycielem przedstawiają możliwy przebieg zdarzeń, uzasadniają przyjęte założenia i poddają pod dyskusję jego realność, e) tworzą tekst kultury (np. film, komiks, piosenkę, podcast, słuchowisko) przedstawiający przykłady dezinformacji dotyczące wydarzeń historycznych, a następnie prezentują go w formie ustalonej z nauczycielem, f) wybierają święto państwowe lub lokalne albo rocznicę ważnego wydarzenia, planują sposób jego celebrowania w szkole, przygotowują materiały do realizacji przedsięwzięcia, biorą aktywny udział w obchodach, a następnie dzielą się swoimi doświadczeniami i refleksjami z udziału w uroczystości w formie ustalonej z nauczycielem."
+  }
+ ]
+}

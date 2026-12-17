@@ -1,0 +1,20 @@
+[package]
+name = "export"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+domain.workspace = true
+catalog.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+docx-rs = "0.4.22"
+icalendar = "0.17.14"
+typst-as-lib = "0.17.0"
+typst-pdf = "0.15.1"
+typst = "0.15.1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]

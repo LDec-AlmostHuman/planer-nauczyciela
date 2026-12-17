@@ -1,0 +1,293 @@
+{
+ "subject": "przyroda",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - przyroda - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Sposoby poznawania przyrody"
+  },
+  {
+   "code": "II",
+   "title": "Orientacja w terenie"
+  },
+  {
+   "code": "III",
+   "title": "Pogoda, składniki pogody, obserwacje pogody"
+  },
+  {
+   "code": "IV",
+   "title": "Ja i moje ciało"
+  },
+  {
+   "code": "V",
+   "title": "Ja i moje otoczenie"
+  },
+  {
+   "code": "VI",
+   "title": "Środowisko przyrodnicze najbliższej okolicy"
+  },
+  {
+   "code": "VII",
+   "title": "Środowisko antropogeniczne i krajobraz najbliższej okolicy szkoły"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "opisuje sposoby poznawania przyrody, podaje różnice między eksperymentem doświadczeniem a obserwacją;"
+  },
+  {
+   "code": "I.2",
+   "text": "podaje nazwy przyrządów stosowanych w poznawaniu przyrody, określa ich przeznaczenie (lupa, kompas, taśma miernicza);"
+  },
+  {
+   "code": "I.3",
+   "text": "podaje przykłady wykorzystania zmysłów do prowadzenia obserwacji przyrodniczych;"
+  },
+  {
+   "code": "I.4",
+   "text": "stosuje zasady bezpieczeństwa podczas obserwacji i doświadczeń przyrodniczych;"
+  },
+  {
+   "code": "I.5",
+   "text": "wymienia różne źródła wiedzy o przyrodzie;"
+  },
+  {
+   "code": "I.6",
+   "text": "korzysta z różnych źródeł wiedzy o przyrodzie."
+  },
+  {
+   "code": "II.1",
+   "text": "opisuje przebieg linii widnokręgu, wymienia nazwy kierunków głównych;"
+  },
+  {
+   "code": "II.2",
+   "text": "wyznacza kierunki główne za pomocą kompasu oraz kierunek północny za pomocą gnomonu i wskazuje je w terenie;"
+  },
+  {
+   "code": "II.3",
+   "text": "podaje różnice między planem a mapą;"
+  },
+  {
+   "code": "II.4",
+   "text": "rysuje plan różnych przedmiotów;"
+  },
+  {
+   "code": "II.5",
+   "text": "wykonuje i opisuje szkic okolicy szkoły;"
+  },
+  {
+   "code": "II.6",
+   "text": "odczytuje informacje z planu i mapy posługując się legendą;"
+  },
+  {
+   "code": "II.7",
+   "text": "wskazuje na planie i mapie miejsce obserwacji i obiekty w najbliższym otoczeniu szkoły;"
+  },
+  {
+   "code": "II.8",
+   "text": "korzysta z planu i mapy wielkoskalowej podczas planowania wycieczki;"
+  },
+  {
+   "code": "II.9",
+   "text": "wyjaśnia zależność między wysokością Słońca a długością i kierunkiem cienia;"
+  },
+  {
+   "code": "II.10",
+   "text": "opisuje zmiany w położeniu Słońca nad widnokręgiem w ciągu doby i w ciągu roku;"
+  },
+  {
+   "code": "II.11",
+   "text": "wskazuje w terenie oraz na schemacie (lub horyzontarium) miejsca wschodu, zachodu i górowania Słońca w ciągu dnia i w różnych porach roku;"
+  },
+  {
+   "code": "III.1",
+   "text": "wymienia składniki pogody i podaje nazwy przyrządów służących do ich pomiaru (temperatura powietrza, zachmurzenie, opady i osady atmosferyczne, ciśnienie atmosferyczne, kierunek wiatru);"
+  },
+  {
+   "code": "III.2",
+   "text": "odczytuje wartości pomiaru składników pogody stosując właściwe jednostki;"
+  },
+  {
+   "code": "III.3",
+   "text": "prowadzi obserwacje składników pogody, zapisuje i analizuje ich wyniki oraz dostrzega zależności;"
+  },
+  {
+   "code": "III.4",
+   "text": "podaje przykłady opadów i osadów atmosferycznych oraz wskazuje ich stan skupienia;"
+  },
+  {
+   "code": "III.5",
+   "text": "podaje przykłady zastosowania termometru w różnych sytuacjach życia codziennego;"
+  },
+  {
+   "code": "III.6",
+   "text": "nazywa zjawiska pogodowe: burza, tęcza, deszcze nawalne, huragan, zawieja śnieżna i opisuje ich następstwa;"
+  },
+  {
+   "code": "III.7",
+   "text": "opisuje zasady bezpiecznego zachowania się podczas występowania niebezpiecznych zjawisk pogodowych (burzy, huraganu, zamieci śnieżnej);"
+  },
+  {
+   "code": "III.8",
+   "text": "opisuje i porównuje cechy pogody w różnych porach roku."
+  },
+  {
+   "code": "IV.1",
+   "text": "wymienia układy budujące organizm człowieka: układ kostny, oddechowy, pokarmowy, krwionośny, rozrodczy, nerwowy i podaje ich podstawowe funkcje;"
+  },
+  {
+   "code": "IV.2",
+   "text": "wskazuje na planszy, modelu i własnym ciele układy budujące organizm człowieka oraz narządy zmysłów;"
+  },
+  {
+   "code": "IV.3",
+   "text": "opisuje zmiany zachodzące w organizmach podczas dojrzewania płciowego;"
+  },
+  {
+   "code": "IV.4",
+   "text": "wymienia podstawowe zasady ochrony zmysłów wzroku i słuchu;"
+  },
+  {
+   "code": "IV.5",
+   "text": "bada współdziałanie zmysłu smaku i węchu."
+  },
+  {
+   "code": "IV.6",
+   "text": "opisuje podstawowe zasady dbałości o ciało i otoczenie."
+  },
+  {
+   "code": "V.1",
+   "text": "proponuje rodzaje wypoczynku i określa zasady bezpieczeństwa z nimi związane;"
+  },
+  {
+   "code": "V.2",
+   "text": "opisuje drogi wnikania czynników chorobotwórczych do organizmu człowieka, opisuje sposoby zapobiegania chorobom;"
+  },
+  {
+   "code": "V.3",
+   "text": "podaje przykłady przedmiotów wykonanych z substancji sprężystych, kruchych i plastycznych oraz uzasadnia ich zastosowanie w przedmiotach codziennego użytku;"
+  },
+  {
+   "code": "V.4",
+   "text": "interpretuje oznaczenia substancji szkodliwych dla zdrowia: drażniących, trujących, żrących i wybuchowych;"
+  },
+  {
+   "code": "V.5",
+   "text": "podaje zasady zachowania się i udzielania pierwszej pomocy w wypadku ugryzienia, użądlenia, oraz spożycia lub kontaktu z roślinami trującymi;"
+  },
+  {
+   "code": "V.6",
+   "text": "rozpoznaje rośliny trujące oraz zwierzęta jadowite i inne stanowiące zagrożenie dla życia i zdrowia."
+  },
+  {
+   "code": "V.7",
+   "text": "prezentuje podstawowe zasady opatrywania uszkodzeń skóry;"
+  },
+  {
+   "code": "V.8",
+   "text": "wyjaśnia, co to są uzależnienia, podaje ich przykłady i opisuje konsekwencje; uzasadnia, dlaczego nie należy przyjmować używek i środków energetyzujących oraz zbyt długo korzystać z telefonów komórkowych;"
+  },
+  {
+   "code": "V.9",
+   "text": "odszukuje na opakowaniach oznaczenia substancji szkodliwych dla zdrowia: drażniących, trujących, żrących i wybuchowych i wyjaśnia ich znaczenie;"
+  },
+  {
+   "code": "V.10",
+   "text": "opisuje zasady zdrowego stylu życia (w tym zdrowego odżywiania się)."
+  },
+  {
+   "code": "VI.1",
+   "text": "rozpoznaje składniki przyrody ożywionej i nieożywionej w najbliższej okolicy szkoły;"
+  },
+  {
+   "code": "VI.2",
+   "text": "rozpoznaje główne formy ukształtowania powierzchni w najbliższej okolicy szkoły i miejsca zamieszkania;"
+  },
+  {
+   "code": "VI.3",
+   "text": "tworzy model pagórka i doliny rzecznej oraz wskazuje ich elementy"
+  },
+  {
+   "code": "VI.4",
+   "text": "rozpoznaje skały występujące w okolicy swojego miejsca zamieszkania;"
+  },
+  {
+   "code": "VI.5",
+   "text": "rozróżnia wody stojące i płynące, podaje ich nazwy oraz wskazuje naturalne i sztuczne zbiorniki wodne;"
+  },
+  {
+   "code": "VI.6",
+   "text": "wymienia i opisuje czynniki warunkujące życie na lądzie oraz przystosowania organizmów do życia;"
+  },
+  {
+   "code": "VI.7",
+   "text": "rozpoznaje i nazywa pospolite organizmy występujące w najbliższej okolicy szkoły;"
+  },
+  {
+   "code": "VI.8",
+   "text": "podaje nazwy warstw lasu, porównuje warunki abiotyczne w nich panujące; rozpoznaje podstawowe gatunki roślin i zwierząt żyjących w lesie oraz przyporządkowuje je do odpowiednich warstw lasu; wymienia zasady właściwego zachowania się w lesie;"
+  },
+  {
+   "code": "VI.9",
+   "text": "odróżnia organizmy samożywne i cudzożywne, podaje podstawowe różnice w sposobie ich odżywiania się, wskazuje przystosowania w budowie organizmów do zdobywania pokarmu;"
+  },
+  {
+   "code": "VI.10",
+   "text": "rozpoznaje pospolite grzyby jadalne i trujące, opisuje znaczenie grzybów w przyrodzie i życiu człowieka;"
+  },
+  {
+   "code": "VI.11",
+   "text": "obserwuje i podaje nazwy typowych organizmów łąki i pola uprawnego, podaje ich znaczenie dla człowieka;"
+  },
+  {
+   "code": "VI.12",
+   "text": "określa warunki życia w wodzie (nasłonecznienie, zawartość tlenu, opór wody) i wskazuje przystosowania organizmów (np. ryby) do środowiska życia;"
+  },
+  {
+   "code": "VI.13",
+   "text": "rozpoznaje i nazywa organizmy żyjące w wodzie."
+  },
+  {
+   "code": "VII.1",
+   "text": "wskazuje w terenie składniki środowiska antropogenicznego w najbliższej okolicy;"
+  },
+  {
+   "code": "VII.2",
+   "text": "rozpoznaje w terenie i nazywa składniki środowiska antropogenicznego i określa ich funkcje;"
+  },
+  {
+   "code": "VII.3",
+   "text": "określa zależności między składnikami środowiska przyrodniczego i antropogenicznego"
+  },
+  {
+   "code": "VII.4",
+   "text": "charakteryzuje współczesny krajobraz najbliższej okolicy;"
+  },
+  {
+   "code": "VII.5",
+   "text": "opisuje dawny krajobraz najbliższej okolicy, np. na podstawie opowiadań rodzinnych, starych fotografii;"
+  },
+  {
+   "code": "VII.6",
+   "text": "ocenia zmiany zagospodarowania terenu wpływające na wygląd krajobrazu najbliższej okolicy;"
+  },
+  {
+   "code": "VII.7",
+   "text": "wyjaśnia pochodzenie nazwy własnej miejscowości;"
+  },
+  {
+   "code": "VII.8",
+   "text": "wskazuje miejsca występowania obszarów chronionych, pomników przyrody, obiektów zabytkowych w najbliższej okolicy, uzasadnia potrzebę ich ochrony;"
+  },
+  {
+   "code": "VII.9",
+   "text": "ocenia krajobraz pod względem jego piękna oraz dziedzictwa kulturowego i przyrodniczego „ małej ojczyzny”."
+  }
+ ]
+}

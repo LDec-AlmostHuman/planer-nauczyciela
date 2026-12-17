@@ -1,0 +1,100 @@
+# Production-style stack: portal + Postgres. Configuration comes from deploy/.env.
+name: planer-nauczyciela
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18-trixie
+    container_name: planer-db
+    environment:
+      POSTGRES_USER: portal_owner
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:?}
+      POSTGRES_DB: portal
+      PORTAL_APP_PASSWORD: ${DB_APP_PASSWORD:?}
+    volumes:
+      - db-data:/var/lib/postgresql
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal_owner -d portal"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+  gateway:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: gateway
+    image: planer-gateway:${APP_IMAGE_VERSION:-0.1.0}
+    container_name: planer-gateway
+    environment:
+      PORTAL_LICENCE_PUBKEYS: ${PORTAL_LICENCE_PUBKEYS:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.anthropic.com}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL_OUTLINE: ${LLM_MODEL_OUTLINE:-claude-opus-5-5}
+      LLM_MODEL_LESSONS: ${LLM_MODEL_LESSONS:-claude-sonnet-5-5}
+      LLM_MODEL_BULK: ${LLM_MODEL_BULK:-claude-haiku-5-5}
+      GATEWAY_DAILY_TOKENS: ${GATEWAY_DAILY_TOKENS:-5000000}
+      # Phase 21: tasks may bring a school's / teacher's own Claude or OpenAI key.
+      ALLOW_OWN_KEYS: ${ALLOW_OWN_KEYS:-true}
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 256
+    mem_limit: 512m
+    restart: unless-stopped
+  portal:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: portal
+    image: planer-portal:${APP_IMAGE_VERSION:-0.1.0}
+    container_name: planer-portal
+    depends_on:
+      db:
+        condition: service_healthy
+      gateway:
+        condition: service_started
+    ports:
+      - "${PORTAL_PORT:-5190}:5190"
+    environment:
+      DATABASE_URL: postgres://portal_owner:${DB_OWNER_PASSWORD}@db:5432/portal
+      APP_DATABASE_URL: postgres://portal_app:${DB_APP_PASSWORD}@db:5432/portal
+      PORTAL_LICENCE_PUBKEYS: ${PORTAL_LICENCE_PUBKEYS:-}
+      PORTAL_FAKE_TODAY: ${PORTAL_FAKE_TODAY:-}
+      APP_VERSION: ${APP_VERSION:-1}
+      APP_BUILD: ${APP_BUILD:-001}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      GATEWAY_URL: ${GATEWAY_URL:-http://gateway:5192}
+      # Phase 21: secret the own AI keys are encrypted with; empty = own keys cannot be saved.
+      AI_KEY_SECRET: ${AI_KEY_SECRET:-}
+      PORTAL_DEMO_ACCOUNTS: ${PORTAL_DEMO_ACCOUNTS:-}
+      # COMPLIANCE-REVIEW: CR-04 - co-creation with students; off unless enabled (demo only for now).
+      FEATURE_STUDENT_INPUT: ${FEATURE_STUDENT_INPUT:-false}
+      # COMPLIANCE-REVIEW: CR-03 / CR-01 / CR-02 - multimedia, roster, grading; off unless enabled.
+      FEATURE_MULTIMEDIA: ${FEATURE_MULTIMEDIA:-false}
+      FEATURE_STUDENT_ROSTER: ${FEATURE_STUDENT_ROSTER:-false}
+      FEATURE_GRADING: ${FEATURE_GRADING:-false}
+      # Phase 16 (the pilot teacher): lesson statuses, reserve, dates, weekly timetable - off by default.
+      FEATURE_PLAN_TRACKING: ${FEATURE_PLAN_TRACKING:-false}
+      # Phase 22 (D3) / Phase 23 Stage 1: the pupils' module (class code, shared lessons) - off
+      # unless enabled; PUPIL_BASE_URL only when pupils use another address than the portal's.
+      FEATURE_PUPIL_MODULE: ${FEATURE_PUPIL_MODULE:-false}
+      # Phase 23 Stage 2: homework (register number + PIN) - off unless enabled; needs the module.
+      FEATURE_HOMEWORK: ${FEATURE_HOMEWORK:-false}
+      # Phase 23 Stage 3: adapting lessons to each pupil (zalecenia per register number, no
+      # names or diagnoses) - off unless enabled; needs homework.
+      FEATURE_ADAPTATION: ${FEATURE_ADAPTATION:-false}
+      PUPIL_BASE_URL: ${PUPIL_BASE_URL:-}
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 512
+    mem_limit: 1g
+    restart: unless-stopped
+volumes:
+  db-data:

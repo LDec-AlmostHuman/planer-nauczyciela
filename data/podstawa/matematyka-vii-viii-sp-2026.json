@@ -1,0 +1,249 @@
+{
+ "subject": "matematyka.vii-viii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - matematyka, klasy VII i VIII - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Liczby"
+  },
+  {
+   "code": "2",
+   "title": "Algebra"
+  },
+  {
+   "code": "3",
+   "title": "Figury"
+  },
+  {
+   "code": "4",
+   "title": "Dane i zdarzenia losowe"
+  },
+  {
+   "code": "5",
+   "title": "Myślenie matematyczne"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "prowadzi obliczenia i rozumowania, w których korzysta z zapisu procentowego, w tym oblicza: a) jakim procentem jednej liczby jest druga liczba, b) podany procent danej liczby, c) liczbę na podstawie danego jej procentu;"
+  },
+  {
+   "code": "1.2",
+   "text": "stosuje obliczenia procentowe do rozwiązywania problemów w kontekście praktycznym, w tym finansowym, takie jak obliczanie: cen po podwyżce lub przed jej podwyżką albo obniżką, odsetek dla rocznej lokaty, kosztów kredytu, wysokości podatków – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "1.3",
+   "text": "oblicza potęgi liczb wymiernych o wykładnikach naturalnych;"
+  },
+  {
+   "code": "1.4",
+   "text": "zamienia potęgi o wykładniku całkowitym ujemnym na odpowiednie potęgi o wykładnikach naturalnych;"
+  },
+  {
+   "code": "1.5",
+   "text": "stosuje własności działań na potęgach o podstawach naturalnych i wykładnikach całkowitych, w tym: a) mnoży i dzieli potęgi o takich samych podstawach, b) mnoży i dzieli potęgi o takich samych wykładnikach, c) podnosi potęgę do potęgi;"
+  },
+  {
+   "code": "1.6",
+   "text": "zapisuje liczby w notacji wykładniczej i porównuje liczby zapisane w ten sposób;"
+  },
+  {
+   "code": "1.7",
+   "text": "oblicza wartości pierwiastków kwadratowych i sześciennych z liczb, które są odpowiednio kwadratami lub sześcianami liczb wymiernych, a przybliżone wartości pierwiastków z innych liczb oblicza za pomocą kalkulatora;"
+  },
+  {
+   "code": "1.8",
+   "text": "szacuje wartość prostego wyrażenia arytmetycznego zawierającego pierwiastki;"
+  },
+  {
+   "code": "1.9",
+   "text": "stosuje własności działań na pierwiastkach dla pierwiastków kwadratowych i sześciennych, w tym: a) oblicza pierwiastki z iloczynu i ilorazu dwóch liczb, b) mnoży i dzieli pierwiastki tego samego stopnia, c) wyłącza liczbę przed znak pierwiastka i włącza liczbę pod znak pierwiastka;"
+  },
+  {
+   "code": "1.10",
+   "text": "rozpoznaje zależności wprost proporcjonalne, stosuje je do wyznaczania wartości jednej wielkości na podstawie drugiej oraz wykorzystuje podział proporcjonalny na dwie lub trzy części w kontekście praktycznym;"
+  },
+  {
+   "code": "1.11",
+   "text": "stosuje regułę mnożenia do zliczania par elementów w sytuacjach wymagających dwukrotnego wyboru;"
+  },
+  {
+   "code": "1.12",
+   "text": "używa kalkulatora i aplikacji komputerowych do wykonywania obliczeń przy rozwiązywaniu problemów osadzonych w kontekście praktycznym."
+  },
+  {
+   "code": "2.1",
+   "text": "tworzy wyrażenia algebraiczne, także wyrażenia dwóch zmiennych, opisujące związki między wielkościami przedstawionymi w zadaniu oraz używa ich do rozwiązywania zadań, w tym osadzonych w kontekście praktycznym;"
+  },
+  {
+   "code": "2.2",
+   "text": "oblicza wartość liczbową wyrażenia algebraicznego będącego sumą co najwyżej trzech jednomianów dla podanych całkowitych wartości zmiennych;"
+  },
+  {
+   "code": "2.3",
+   "text": "porządkuje jednomiany i redukuje wyrazy podobne w sumach algebraicznych;"
+  },
+  {
+   "code": "2.4",
+   "text": "dodaje i odejmuje sumy algebraiczne składające się z kilku jednomianów o współczynnikach całkowitych;"
+  },
+  {
+   "code": "2.5",
+   "text": "mnoży jednomian przez sumę algebraiczną co najwyżej trzech jednomianów o współczynnikach całkowitych;"
+  },
+  {
+   "code": "2.6",
+   "text": "wyłącza poza nawias jednomian z sumy algebraicznej złożonej z dwóch jednomianów o współczynnikach całkowitych;"
+  },
+  {
+   "code": "2.7",
+   "text": "mnoży przez siebie dwa dwumiany o współczynnikach całkowitych;"
+  },
+  {
+   "code": "2.8",
+   "text": "przekształca proste wzory, aby wyznaczyć zadaną wielkość, w tym we wzorach geometrycznych i fizycznych;"
+  },
+  {
+   "code": "2.9",
+   "text": "sprawdza, czy dana liczba całkowita jest rozwiązaniem równania (stopnia pierwszego, drugiego lub trzeciego) z jedną niewiadomą;"
+  },
+  {
+   "code": "2.10",
+   "text": "sprawdza, czy dana liczba wymierna jest rozwiązaniem równania stopnia pierwszego;"
+  },
+  {
+   "code": "2.11",
+   "text": "rozwiązuje równania pierwszego stopnia, a także równania, które dają się w prosty sposób sprowadzić do równania pierwszego stopnia;"
+  },
+  {
+   "code": "2.12",
+   "text": "rozwiązuje zadania tekstowe za pomocą równań pierwszego stopnia z jedną niewiadomą lub dwóch równań pierwszego stopnia z dwiema niewiadomymi, które dają się w prosty sposób sprowadzić do jednego równania pierwszego stopnia."
+  },
+  {
+   "code": "3.1",
+   "text": "rozpoznaje na rysunku i rysuje symetralną odcinka oraz dwusieczną kąta, posługuje się ich własnościami;"
+  },
+  {
+   "code": "3.2",
+   "text": "rozpoznaje i rysuje figury osiowosymetryczne i środkowosymetryczne, wskazuje ich osie symetrii i środek symetrii;"
+  },
+  {
+   "code": "3.3",
+   "text": "oblicza miarę kąta wewnętrznego wielokąta foremnego;"
+  },
+  {
+   "code": "3.4",
+   "text": "dostrzega trójkąty prostokątne w różnych sytuacjach geometrycznych, stosuje twierdzenie Pitagorasa;"
+  },
+  {
+   "code": "3.5",
+   "text": "korzysta z własności trójkątów prostokątnych szczególnych, to jest trójkątów prostokątnych o kątach ostrych 30° i 60° oraz trójkątów prostokątnych równoramiennych;"
+  },
+  {
+   "code": "3.6",
+   "text": "stosuje cechy przystawania trójkątów;"
+  },
+  {
+   "code": "3.7",
+   "text": "oblicza długość okręgu i pole koła;"
+  },
+  {
+   "code": "3.8",
+   "text": "dzieli wielokąty na części lub dostrzega figury jako części innej figury w celu obliczania, porównywania lub szacowania pól oraz dostrzegania innych zależności;"
+  },
+  {
+   "code": "3.9",
+   "text": "rozwiązuje problemy dotyczące rzeczywistych obiektów, które dają się przedstawić za pomocą modelu geometrycznego, również w sytuacji wymagającej koniecznych uproszczeń;"
+  },
+  {
+   "code": "3.10",
+   "text": "rysuje w układzie współrzędnych wielokąty o wierzchołkach w punktach kratowych;"
+  },
+  {
+   "code": "3.11",
+   "text": "oblicza pola i obwody trójkątów i czworokątów o wierzchołkach w punktach kratowych;"
+  },
+  {
+   "code": "3.12",
+   "text": "rozpoznaje graniastosłupy proste i prawidłowe oraz ostrosłupy prawidłowe;"
+  },
+  {
+   "code": "3.13",
+   "text": "wskazuje wysokość ścian bocznych i wysokość ostrosłupa;"
+  },
+  {
+   "code": "3.14",
+   "text": "oblicza pola powierzchni i objętości graniastosłupów prostych oraz ostrosłupów prawidłowych."
+  },
+  {
+   "code": "4.1",
+   "text": "pozyskuje i selekcjonuje dane z różnych źródeł, porządkuje je i ocenia ich wiarygodność;"
+  },
+  {
+   "code": "4.2",
+   "text": "dobiera sposób przedstawienia danych ułatwiający ich analizę, posługując się odpowiednimi aplikacjami komputerowymi;"
+  },
+  {
+   "code": "4.3",
+   "text": "interpretuje zależność między dwiema wielkościami opisaną za pomocą wykresu, przykładowo zmianę pewnej wielkości w czasie, w tym: przebyta droga, wysokość wynagrodzeń, koszty życia, inflacja – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "4.4",
+   "text": "stosuje średnią arytmetyczną i medianę w kontekście praktycznym do porównania zestawów danych, w tym danych finansowych – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "4.5",
+   "text": "krytycznie interpretuje dane, w tym dane finansowe, wyciąga z nich wnioski i uzasadnia je, odwołując się do własności zestawu danych;"
+  },
+  {
+   "code": "4.6",
+   "text": "przeprowadza proste doświadczenia losowe polegające przykładowo na jednokrotnym lub dwukrotnym rzucie monetą lub kostką do gry oraz na losowaniu kuli spośród zestawu kul, analizuje doświadczenia losowe i określa, jakie jest prawdopodobieństwo rozważanych zdarzeń."
+  },
+  {
+   "code": "5.1",
+   "text": "stosuje ogólne metody rozwiązywania problemów matematycznych, w tym: a) zapisuje związki między danymi występującymi w zadaniu w sposób ułatwiający analizę problemu, b) analizuje swoje rozwiązanie problemu i – jeśli to możliwe – upraszcza rozwiązanie, c) stawia dodatkowe pytania wynikające z otrzymanego rozwiązania, d) dostrzega podobieństwa między metodami rozwiązywania różnych problemów matematycznych;"
+  },
+  {
+   "code": "5.2",
+   "text": "wyjaśnia swój sposób myślenia przy rozwiązywaniu problemu matematycznego przez: a) podawanie argumentów matematycznych uzasadniających kolejne kroki rozumowania, b) budowanie uzasadnienia odwołującego się tylko do niezbędnych argumentów, c) formułowanie wniosków wynikających z rozumowania;"
+  },
+  {
+   "code": "5.3",
+   "text": "prowadzi rozumowania matematyczne, wykazując przy tym umiejętność: a) odróżniania twierdzenia od twierdzenia odwrotnego, b) stosowania nieskomplikowanych, jednokrokowych rozumowań nie wprost, c) uogólniania zaobserwowanych przypadków szczególnych, d) uzasadniania, np. przez podanie kontrprzykładu, że dana własność nie zachodzi."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z matematyki uczniowie zdobywają doświadczenia edukacyjne, które rozwija ich myślenie krytyczne i analityczne, a także buduje poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas VII i VIII podejmuje próbę opisu i analizy wybranego elementu architektury lub innego dzieła sztuki, wykorzystując język matematyki, dokonując obliczeń pozwalających na opis obiektu i analizę jego właściwości, prezentuje wyniki swojej pracy;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas VII i VIII pracując w grupie, zbiera informacje na temat wybranego typu produktu lub wybranej usługi finansowej oferowanej przez różne podmioty, wykorzystuje obliczenia matematyczne oraz narzędzia cyfrowe do porównania tych produktów lub usług, wyciąga wnioski i prezentuje je;"
+  },
+  {
+   "code": "D.3",
+   "text": "W przypadku klas VII i VIII pracując w grupie, analizuje nieskomplikowaną grę strategiczną, opisuje możliwe strategie, sprawdza, czy gra ma strategię wygrywającą, opisuje w języku matematycznym, która decyzja ruchu w grze daje większe szanse wygranej;"
+  },
+  {
+   "code": "D.4",
+   "text": "W przypadku klas VII i VIII indywidualnie lub w grupie bada wpływ sposobu przedstawiania danych na ich interpretację, wyszukując lub samodzielnie przygotowując kilka różnych wykresów lub diagramów ilustrujących ten sam zestaw danych, oraz formułuje wnioski na temat możliwej manipulacji wizualnej i jej konsekwencji;"
+  },
+  {
+   "code": "D.5",
+   "text": "W przypadku klas VII i VIII w toku realizacji wymagań szczegółowych każdego z działów, indywidualnie lub w grupie, rozwiązuje interdyscyplinarny problem z życia codziennego, który wymaga zastosowania wiedzy i umiejętności matematycznych z tego działu oraz dotychczasowego toku nauki, problem definiuje sam lub z pomocą nauczyciela, prezentuje wyniki swojej pracy."
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "subject": "geografia",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - geografia - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Źródła informacji geograficznych oraz metody prezentacji danych przestrzennych: obserwacje, pomiary, mapy, fotografie, zdjęcia satelitarne, dane liczbowe oraz graficzna i kartograficzna ich prezentacja"
+  },
+  {
+   "code": "II",
+   "title": "Ziemia we Wszechświecie: Ziemia jako planeta, następstwa ruchów Ziemi, ciała niebieskie, Układ Słoneczny"
+  },
+  {
+   "code": "III",
+   "title": "Atmosfera: czynniki klimatotwórcze, ogólna cyrkulacja atmosferyczna, rozkład temperatury powietrza i opadów atmosferycznych, strefy klimatyczne i typy klimatów"
+  },
+  {
+   "code": "IV",
+   "title": "Hydrosfera: zasoby wód na Ziemi, prądy morskie, sieć rzeczna, lodowce"
+  },
+  {
+   "code": "V",
+   "title": "Litosfera: związek budowy wnętrza Ziemi z tektoniką płyt litosfery, procesy wewnętrzne i zewnętrzne kształtujące powierzchnię Ziemi i ich skutki, skały"
+  },
+  {
+   "code": "VI",
+   "title": "Pedosfera i biosfera: typy gleb, strefowość roślinności"
+  },
+  {
+   "code": "VII",
+   "title": "Regionalne zróżnicowanie środowiska przyrodniczego Polski: podział na regiony fizycznogeograficzne, zasoby surowcowe, warunki klimatyczne, sieć wodna, formy ochrony przyrody"
+  },
+  {
+   "code": "VIII",
+   "title": "Podział polityczny i zróżnicowanie poziomu rozwoju społeczno-gospodarczego świata: mapa podziału politycznego, procesy integracyjne na świecie, konflikty zbrojne, podstawowe wskaźniki rozwoju"
+  },
+  {
+   "code": "IX",
+   "title": "Przemiany struktur demograficznych i społecznych oraz procesy osadnicze: rozmieszczenie i liczba ludności, przemiany demograficzne, migracje, zróżnicowanie narodowościowe i etniczne, procesy urbanizacji"
+  },
+  {
+   "code": "X",
+   "title": "Uwarunkowania rozwoju gospodarki światowej: rola poszczególnych sektorów gospodarki w rozwoju cywilizacyjnym, procesy globalizacji, gospodarka oparta na wiedzy, społeczeństwo informacyjne"
+  },
+  {
+   "code": "XI",
+   "title": "Rolnictwo, leśnictwo i rybactwo: czynniki rozwoju rolnictwa, obszary upraw i chów zwierząt, leśnictwo, rybactwo (morskie i śródlądowe, akwakultura)"
+  },
+  {
+   "code": "XII",
+   "title": "Przemysł i budownictwo: czynniki lokalizacji przemysłu, przemysł tradycyjny i zaawansowanych technologii, dezindustrializacja i reindustrializacja, struktura produkcji energii, rola budownictwa w gospodarce"
+  },
+  {
+   "code": "XIII",
+   "title": "Usługi: zróżnicowanie sektora usług, rola usług komunikacyjnych, edukacyjnych, finansowych i turystycznych w rozwoju społeczno-gospodarczym świata, rodzaje transportu, atrakcyjność regionów turystycznych świata"
+  },
+  {
+   "code": "XIV",
+   "title": "Społeczeństwo i gospodarka Polski: rozmieszczenie ludności i struktura demograficzna, saldo migracji, struktura zatrudnienia i bezrobocie, urbanizacja, warunki rozwoju rolnictwa, restrukturyzacja przemysłu, sieć transportowa"
+  },
+  {
+   "code": "XV",
+   "title": "Zróżnicowanie społeczno-kulturowe Polski: poziom życia, zaangażowanie w działalność społeczną, ubóstwo i wykluczenie społeczne"
+  },
+  {
+   "code": "XVI",
+   "title": "Uwarunkowania przyrodnicze gospodarczej działalności człowieka na przykładzie wybranych obszarów: związki rolnictwa z klimatem, ukształtowaniem powierzchni, żyznością gleb i zasobami wodnymi, związek przemysłu i struktury towarowej handlu zagranicznego z zasobami surowców mineralnych, wpływ sposobów pokonywania przez człowieka przyrodniczych ograniczeń na zrównoważony rozwój obszarów"
+  },
+  {
+   "code": "XVII",
+   "title": "Człowiek a środowisko geograficzne – konflikty interesów: wpływ działalności człowieka na atmosferę na przykładzie smogu, inwestycji hydrologicznych na środowisko geograficzne, rolnictwa i górnictwa na środowisko przyrodnicze, konflikt interesów człowiek – środowisko, działania proekologiczne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "przedstawia możliwości wykorzystywania różnych źródeł informacji geograficznej i ocenia ich przydatność;"
+  },
+  {
+   "code": "I.2",
+   "text": "czyta i interpretuje treści różnych map;"
+  },
+  {
+   "code": "I.3",
+   "text": "interpretuje dane liczbowe przedstawione w postaci tabel i wykresów."
+  },
+  {
+   "code": "II.1",
+   "text": "charakteryzuje Ziemię jako planetę Układu Słonecznego;"
+  },
+  {
+   "code": "II.2",
+   "text": "podaje cechy ruchów Ziemi i charakteryzuje ich następstwa;"
+  },
+  {
+   "code": "II.3",
+   "text": "na podstawie zdjęć i innych materiałów źródłowych przedstawia i porównuje ciała niebieskie tworzące Układ Słoneczny."
+  },
+  {
+   "code": "III.1",
+   "text": "przedstawia czynniki klimatotwórcze decydujące o zróżnicowaniu klimatu na Ziemi;"
+  },
+  {
+   "code": "III.2",
+   "text": "omawia mechanizm cyrkulacji atmosferycznej;"
+  },
+  {
+   "code": "III.3",
+   "text": "wyjaśnia nierównomierny rozkład temperatury powietrza i opadów atmosferycznych na Ziemi;"
+  },
+  {
+   "code": "III.4",
+   "text": "wykazuje zróżnicowanie stref klimatycznych i typów klimatów na Ziemi na podstawie map."
+  },
+  {
+   "code": "IV.1",
+   "text": "wyjaśnia zróżnicowanie rodzajów i wielkości zasobów wód na Ziemi;"
+  },
+  {
+   "code": "IV.2",
+   "text": "omawia układ powierzchniowych prądów morskich oraz przedstawia ich wpływ na życie i gospodarkę człowieka;"
+  },
+  {
+   "code": "IV.3",
+   "text": "wyjaśnia zróżnicowanie sieci rzecznej na Ziemi;"
+  },
+  {
+   "code": "IV.4",
+   "text": "podaje przykłady miejsc występowania lodowców na świecie i ocenia wpływ współczesnych zmian klimatycznych na ich zasięg."
+  },
+  {
+   "code": "V.1",
+   "text": "wyjaśnia związek budowy wnętrza Ziemi z ruchem płyt litosfery;"
+  },
+  {
+   "code": "V.2",
+   "text": "wyjaśnia przebieg głównych procesów wewnętrznych prowadzących do urozmaicenia powierzchni Ziemi (ruchy górotwórcze, wulkanizm, trzęsienia ziemi);"
+  },
+  {
+   "code": "V.3",
+   "text": "charakteryzuje główne procesy zewnętrzne modelujące powierzchnię Ziemi (erozja, transport, akumulacja) oraz skutki rzeźbotwórczej działalności rzek, wiatru, lodowców górskich, lądolodu i mórz oraz wietrzenia;"
+  },
+  {
+   "code": "V.4",
+   "text": "rozpoznaje wybrane rodzaje skał oraz przedstawia przykłady ich gospodarczego zastosowania."
+  },
+  {
+   "code": "VI.1",
+   "text": "wyróżnia cechy głównych typów gleb w Polsce oraz ocenia ich przydatność rolniczą;"
+  },
+  {
+   "code": "VI.2",
+   "text": "wyjaśnia zależności między klimatem a występowaniem formacji roślinnych w układzie strefowym na Ziemi."
+  },
+  {
+   "code": "VII.1",
+   "text": "wskazuje na mapie główne regiony fizycznogeograficzne Polski;"
+  },
+  {
+   "code": "VII.2",
+   "text": "wskazuje na mapie rozmieszczenie głównych zasobów surowców mineralnych Polski oraz określa ich znaczenie gospodarcze;"
+  },
+  {
+   "code": "VII.3",
+   "text": "charakteryzuje klimat Polski na podstawie map elementów klimatu i danych klimatycznych;"
+  },
+  {
+   "code": "VII.4",
+   "text": "charakteryzuje sieć wodną Polski;"
+  },
+  {
+   "code": "VII.5",
+   "text": "wyjaśnia przyczyny i skutki niedoboru wody w wybranych regionach Polski;"
+  },
+  {
+   "code": "VII.6",
+   "text": "uzasadnia konieczność działań na rzecz ochrony środowiska przyrodniczego w Polsce oraz przedstawia różne formy ochrony przyrody w Polsce."
+  },
+  {
+   "code": "VIII.1",
+   "text": "posługuje się mapą podziału politycznego świata do analizy procesów społeczno-ekonomicznych;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "przedstawia skutki procesów integracji politycznej i gospodarczej na świecie, ze szczególnym uwzględnieniem Unii Europejskiej;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "wskazuje na mapie miejsca ważniejszych konfliktów zbrojnych w Europie i na Bliskim Wschodzie w XXI wieku;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "analizuje zróżnicowanie przestrzenne państw świata według wskaźników rozwoju – PKB na jednego mieszkańca, wskaźnika rozwoju społecznego (HDI)."
+  },
+  {
+   "code": "IX.1",
+   "text": "obszary koncentracji ludności i małej gęstości zaludnienia oraz określa czynniki i prawidłowości w zakresie rozmieszczenia ludności świata;"
+  },
+  {
+   "code": "IX.2",
+   "text": "analizuje i wyjaśnia zmiany liczby ludności świata oraz przestrzenne zróżnicowanie wielkości wskaźników: urodzeń, zgonów i przyrostu naturalnego;"
+  },
+  {
+   "code": "IX.3",
+   "text": "wykazuje znaczenie struktury wieku i wykształcenia ludności w rozwoju gospodarczym państw;"
+  },
+  {
+   "code": "IX.4",
+   "text": "omawia przyczyny procesu starzenia się ludności oraz zróżnicowanie tego procesu na świecie;"
+  },
+  {
+   "code": "IX.5",
+   "text": "charakteryzuje główne kierunki, przyczyny i konsekwencje migracji ludności na świecie;"
+  },
+  {
+   "code": "IX.6",
+   "text": "charakteryzuje strukturę narodowościową ludności świata i Polski, zróżnicowanie etniczne w wybranych regionach świata oraz uzasadnia potrzebę przeciwdziałania dyskryminacji rasowej, ksenofobii i pokrewnym formom nietolerancji na świecie;"
+  },
+  {
+   "code": "IX.7",
+   "text": "określa główne przyczyny i skutki urbanizacji oraz analizuje zróżnicowanie wskaźnika urbanizacji na świecie i w Polsce."
+  },
+  {
+   "code": "X.1",
+   "text": "wyjaśnia przyczyny zmiany roli sektorów gospodarki (rolnictwa, przemysłu i usług) w rozwoju cywilizacyjnym dla wybranych krajów świata, w tym Polski;"
+  },
+  {
+   "code": "X.2",
+   "text": "charakteryzuje przejawy procesów globalizacji w aspekcie gospodarczym, społecznym i politycznym, dyskutuje na temat skutków tego procesu dla Polski i podaje ich przykłady na podstawie własnych obserwacji;"
+  },
+  {
+   "code": "X.3",
+   "text": "wnioskuje na podstawie dostarczonych informacji o kierunkach rozwoju gospodarczego Polski;"
+  },
+  {
+   "code": "X.4",
+   "text": "dyskutuje na temat problemów rynku pracy w Polsce;"
+  },
+  {
+   "code": "X.5",
+   "text": "charakteryzuje główne cechy gospodarki opartej na wiedzy oraz społeczeństwa informacyjnego;"
+  },
+  {
+   "code": "X.6",
+   "text": "uzasadnia znaczenie kapitału ludzkiego w rozwoju gospodarczym;"
+  },
+  {
+   "code": "X.7",
+   "text": "poddaje refleksji problem wpływu konsumpcjonizmu, pracoholizmu i presji gospodarczej związanej z maksymalizacją zysków na zdrowie i życie człowieka oraz jego więzi rodzinne."
+  },
+  {
+   "code": "XI.1",
+   "text": "wyjaśnia wpływ czynników przyrodniczych i pozaprzyrodniczych na rozwój rolnictwa na świecie;"
+  },
+  {
+   "code": "XI.2",
+   "text": "wyjaśnia na podstawie map zasięg geograficzny głównych upraw i chowu zwierząt na świecie;"
+  },
+  {
+   "code": "XI.3",
+   "text": "wyjaśnia zróżnicowanie przestrzenne wskaźnika lesistości na świecie i w Polsce oraz uzasadnia konieczność racjonalnego gospodarowania zasobami leśnymi;"
+  },
+  {
+   "code": "XI.4",
+   "text": "dyskutuje na temat możliwości wykorzystania zasobów biologicznych morza i wód śródlądowych, rozwoju akwakultury w kontekście zachowania równowagi ekosystemów wodnych."
+  },
+  {
+   "code": "XII.1",
+   "text": "wyjaśnia wpływ czynników lokalizacji przemysłu na rozmieszczenie i rozwój wybranych jego działów;"
+  },
+  {
+   "code": "XII.2",
+   "text": "porównuje cechy przemysłu tradycyjnego i przemysłu zaawansowanych technologii oraz analizuje gospodarcze i społeczne skutki rozwoju nowoczesnego przemysłu;"
+  },
+  {
+   "code": "XII.3",
+   "text": "analizuje przebieg i konsekwencje procesów dezindustrializacji w wybranych państwach świata oraz uzasadnia rolę procesów reindustrializacji na świecie, ze szczególnym uwzględnieniem Europy i Polski;"
+  },
+  {
+   "code": "XII.4",
+   "text": "charakteryzuje zmiany w strukturze zużycia energii, z uwzględnieniem podziału na źródła odnawialne i nieodnawialne, porównuje strukturę produkcji energii w Polsce ze strukturą w innych krajach oraz wyjaśnia wpływ struktury przemysłu i źródeł energii na środowisko przyrodnicze;"
+  },
+  {
+   "code": "XII.5",
+   "text": "przedstawia rolę budownictwa w gospodarce Polski i podaje argumenty przemawiające za koniecznością dostosowania stylu budownictwa do danego krajobrazu."
+  },
+  {
+   "code": "XIII.1",
+   "text": "charakteryzuje zróżnicowanie sektora usługowego w Polsce i innych wybranych krajach świata;"
+  },
+  {
+   "code": "XIII.2",
+   "text": "wyjaśnia znaczenie usług komunikacyjnych (transportu i łączności), edukacyjnych, finansowych i turystycznych w rozwoju społeczno-gospodarczym świata;"
+  },
+  {
+   "code": "XIII.3",
+   "text": "przedstawia zalety i wady różnych rodzajów transportu oraz charakteryzuje uwarunkowania ich rozwoju w Polsce;"
+  },
+  {
+   "code": "XIII.4",
+   "text": "na podstawie zebranych informacji, danych statystycznych i map formułuje wnioski dotyczące atrakcyjności wybranych regionów turystycznych świata."
+  },
+  {
+   "code": "XIV.1",
+   "text": "wyjaśnia rozmieszczenie ludności w Polsce;"
+  },
+  {
+   "code": "XIV.2",
+   "text": "analizuje strukturę demograficzną ludności Polski na podstawie danych liczbowych oraz piramidy wieku i płci oraz wyjaśnia zmiany liczby ludności, przyrostu naturalnego oraz rzeczywistego ludności Polski;"
+  },
+  {
+   "code": "XIV.3",
+   "text": "podaje przyczyny migracji wewnętrznych i zewnętrznych, główne kierunki emigracji Polaków;"
+  },
+  {
+   "code": "XIV.4",
+   "text": "wyjaśnia zmiany w strukturze zatrudnienia, podaje przyczyny bezrobocia i analizuje przestrzenne zróżnicowanie rynku pracy w Polsce;"
+  },
+  {
+   "code": "XIV.5",
+   "text": "omawia procesy urbanizacyjne, wiążąc je z przemianami społecznymi i gospodarczymi;"
+  },
+  {
+   "code": "XIV.6",
+   "text": "analizuje wpływ czynników przyrodniczych i pozaprzyrodniczych na rozwój i rozmieszczenie produkcji rolnej w Polsce;"
+  },
+  {
+   "code": "XIV.7",
+   "text": "podaje przyczyny i kierunki przemian strukturalnych w przemyśle Polski po 1989 r. oraz ocenia możliwości rozwoju przemysłu zaawansowanych technologii w Polsce;"
+  },
+  {
+   "code": "XIV.8",
+   "text": "analizuje przyczyny zmian i zróżnicowanie sieci transportu w Polsce."
+  },
+  {
+   "code": "XV.1",
+   "text": "porównuje poziom życia ludności (w zakresie stanu środowiska, warunków mieszkaniowych, infrastruktury komunalnej, dostępu do kultury, oświaty i ochrony zdrowia) w wybranych regionach Polski;"
+  },
+  {
+   "code": "XV.2",
+   "text": "dostrzega wartość partycypacji społecznej w działaniach na rzecz rozwoju lokalnego i regionalnego, w tym poprawy jakości życia;"
+  },
+  {
+   "code": "XV.3",
+   "text": "analizuje dane dotyczące regionalnego zróżnicowania ubóstwa, wykazuje znaczenie solidarności społecznej oraz proponuje działania na rzecz ograniczania biedy i wykluczenia społecznego w Polsce."
+  },
+  {
+   "code": "XVI.1",
+   "text": "wykazuje związki kierunków produkcji rolnej, w tym struktury upraw i chowu zwierząt, z klimatem, ukształtowaniem powierzchni, żyznością gleb i zasobami wodnymi;"
+  },
+  {
+   "code": "XVI.2",
+   "text": "wyjaśnia związki między występowaniem surowców mineralnych a kierunkami rozwoju przemysłu i strukturą towarową handlu zagranicznego;"
+  },
+  {
+   "code": "XVI.3",
+   "text": "prezentuje przykłady sposobów pokonywania przyrodniczych ograniczeń działalności gospodarczej człowieka i ocenia ich zgodność z zasadami zrównoważonego rozwoju."
+  },
+  {
+   "code": "XVII.1",
+   "text": "wykazuje na przykładzie wybranych miejscowości wpływ działalności człowieka na powstawanie smogu, podaje przyczyny jego powstawania oraz proponuje sposoby zapobiegania jego występowaniu;"
+  },
+  {
+   "code": "XVII.2",
+   "text": "ocenia korzyści i negatywny wpływ wielkich inwestycji hydrologicznych na środowisko geograficzne;"
+  },
+  {
+   "code": "XVII.3",
+   "text": "analizuje na przykładach ze świata i z Polski wpływ działalności rolniczej, w tym monokultury rolnej, chemizacji i mechanizacji rolnictwa, melioracji i nadmiernego wypasu zwierząt, na środowisko przyrodnicze;"
+  },
+  {
+   "code": "XVII.4",
+   "text": "wyjaśnia wpływ górnictwa na środowisko przyrodnicze na przykładzie odkrywkowych i głębinowych kopalni w Polsce i na świecie oraz dostrzega konieczność rekultywacji terenów pogórniczych;"
+  },
+  {
+   "code": "XVII.5",
+   "text": "analizuje przykłady degradacji krajobrazu kulturowego miast i terenów wiejskich oraz wyjaśnia rolę planowania przestrzennego w jego kształtowaniu i ochronie;"
+  },
+  {
+   "code": "XVII.6",
+   "text": "identyfikuje konflikty interesów w relacjach człowiek – środowisko oraz podaje przykłady proekologicznych rozwiązań w działalności rolniczej, przemysłowej i usługowej."
+  }
+ ]
+}

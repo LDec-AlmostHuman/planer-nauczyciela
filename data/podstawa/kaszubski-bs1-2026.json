@@ -1,0 +1,165 @@
+{
+ "subject": "kaszubski",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - język regionalny - język kaszubski - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Świadomość własnego dziedzictwa regionalnego"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Odbiór przekazu językowego"
+  },
+  {
+   "code": "III",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "III.1",
+   "title": "Analiza i interpretacja utworów literackich"
+  },
+  {
+   "code": "III.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "IV",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "IV.1",
+   "title": "Mówienie"
+  },
+  {
+   "code": "IV.2",
+   "title": "Pisanie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "analizuje różne wzorce postaw i w ich kontekście kształtuje swoją tożsamość;"
+  },
+  {
+   "code": "I.2",
+   "text": "rozumie tematy, motywy, toposy charakterystyczne dla literatury kaszubskiej;"
+  },
+  {
+   "code": "I.3",
+   "text": "rozumie kontekst kulturowy poznawanych utworów literackich."
+  },
+  {
+   "code": "II.1.1",
+   "text": "wykazuje się wiedzą z zakresu fonetyki, fleksji, słowotwórstwa i składni;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "odnosi się z szacunkiem do lokalnych odmian języka regionalnego;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "stosuje w tekście zasady ortografii i interpunkcji."
+  },
+  {
+   "code": "II.2.1",
+   "text": "wie, że język jest systemem znaków, a komunikacja odbywa się na poziomie werbalnym i niewerbalnym;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "rozpoznaje wyrazy wieloznaczne i rozumie ich znaczenia w tekście;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "rozumie pojęcie stylu i potrafi rozpoznać różne jego rodzaje;"
+  },
+  {
+   "code": "II.2.4",
+   "text": "rozpoznaje funkcje języka w tekście."
+  },
+  {
+   "code": "II.3.1",
+   "text": "posługuje się literacką odmianą języka w piśmie oraz literacką lub lokalną odmianą w mowie;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "stosuje poprawne formy wyrazów w komunikowaniu się za pomocą środków elektronicznych;"
+  },
+  {
+   "code": "II.3.3",
+   "text": "świadomie korzysta z zasobów Internetu oraz krytycznie ocenia ich wartość;"
+  },
+  {
+   "code": "II.3.4",
+   "text": "stosuje zasady etyki i etykiety językowej, wie, w jaki sposób zwracać się do rozmówcy w zależności od sytuacji i relacji z rozmówcą."
+  },
+  {
+   "code": "II.4",
+   "text": "odczytuje sens tekstu (np. znaczenia wyrazów, związków frazeologicznych, zdań, grup zdań porządkowanych w akapicie), potrafi wydzielić jego fragmenty i objaśnić ich sens oraz funkcję na tle całości."
+  },
+  {
+   "code": "III.1.1",
+   "text": "rozpoznaje rodzaje i gatunki literackie, potrafi wymienić ich cechy;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "rozpoznaje zastosowane w utworze językowe środki wyrazu artystycznego oraz inne wyznaczniki poetyki danego utworu i określa ich funkcje;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "rozpoznaje w utworze sposoby kreowania bohatera i świata przedstawionego;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "rozpoznaje podstawowe motywy i toposy (np. ojczyzny, poety, matki, ziemi, wędrówki) oraz ich funkcje w utworze."
+  },
+  {
+   "code": "III.2.1",
+   "text": "interpretuje dzieła sztuki;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "określa wartości poznawanych tekstów kultury."
+  },
+  {
+   "code": "IV.1.1",
+   "text": "tworzy samodzielną wypowiedź argumentacyjną według podstawowych zasad logiki i retoryki;"
+  },
+  {
+   "code": "IV.1.2",
+   "text": "wypowiada się na tematy poruszane w toku edukacji;"
+  },
+  {
+   "code": "IV.1.3",
+   "text": "publicznie wygłasza przygotowaną przez siebie wypowiedź."
+  },
+  {
+   "code": "IV.2.1",
+   "text": "hierarchizuje informacje zawarte w tekście;"
+  },
+  {
+   "code": "IV.2.2",
+   "text": "tworzy tekst własny, stosując adekwatną do tematu formę wypowiedzi."
+  }
+ ]
+}

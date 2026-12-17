@@ -1,0 +1,129 @@
+{
+ "subject": "wf.i-iii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja wczesnoszkolna, klasy I–III: wychowanie fizyczne - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "10",
+   "title": "Wychowanie fizyczne"
+  },
+  {
+   "code": "10.1",
+   "title": "aktywność fizyczna i bezpieczeństwo"
+  },
+  {
+   "code": "10.2",
+   "title": "sprawność fizyczna"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "10.1.a",
+   "text": "podejmuje działania na rzecz utrzymania zdrowia, takie jak: dbanie o higienę ciała, wybór stroju sportowego odpowiedniego do miejsca zajęć i pogody, zdrowa dieta, regularny kontakt z przyrodą,"
+  },
+  {
+   "code": "10.1.b",
+   "text": "wymienia i rozpoznaje przykłady aktywności fizycznej możliwej do wykonania w domu, w szkole i na świeżym powietrzu,"
+  },
+  {
+   "code": "10.1.c",
+   "text": "podejmuje aktywność fizyczną w celu utrzymania zdrowia i zapobiegania wadom postawy, wykonuje systematycznie ćwiczenia fizyczne,"
+  },
+  {
+   "code": "10.1.d",
+   "text": "wykonuje rozgrzewkę i wyjaśnia jej cel,"
+  },
+  {
+   "code": "10.1.e",
+   "text": "przestrzega zasad zabaw i gier ruchowych oraz zespołowych,"
+  },
+  {
+   "code": "10.1.f",
+   "text": "stosuje zasady bezpiecznego poruszania się pieszo, na rowerze, hulajnodze i rolkach, a także zna główne znaki drogowe – moduł bezpieczeństwo i obrona,"
+  },
+  {
+   "code": "10.1.g",
+   "text": "stosuje zasady bezpieczeństwa w czasie aktywności plenerowych, w tym nad wodą, w lesie i górach – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "10.2.a",
+   "text": "chodzi, maszeruje, biega ze zmianą kierunku i tempa, zachowując rytm i koordynację,"
+  },
+  {
+   "code": "10.2.b",
+   "text": "skacze, podskakuje i przeskakuje – obunóż, jednonóż, w miejscu i w ruchu, przez przeszkody, w dal z miejsca i rozbiegu, przez skakankę lub gumę,"
+  },
+  {
+   "code": "10.2.c",
+   "text": "wspina się na niskich wysokościach,"
+  },
+  {
+   "code": "10.2.d",
+   "text": "czołga się w różnych kierunkach i pod przeszkodami,"
+  },
+  {
+   "code": "10.2.e",
+   "text": "rzuca jednorącz małymi przyborami do celu nieruchomego i ruchomego,"
+  },
+  {
+   "code": "10.2.f",
+   "text": "podaje przybory oburącz sprzed klatki piersiowej i znad głowy, w miejscu i w ruchu, a także chwyta je w miejscu i w ruchu,"
+  },
+  {
+   "code": "10.2.g",
+   "text": "uderza piłkę nogą w miejscu i w ruchu, do partnera lub celu, z różną siłą i w różnych kierunkach,"
+  },
+  {
+   "code": "10.2.h",
+   "text": "odbija piłkę oburącz lub jednorącz w górę i w kierunku partnera,"
+  },
+  {
+   "code": "10.2.i",
+   "text": "wykonuje podstawowe ćwiczenia techniczne z piłką lub innym przyborem charakterystycznym dla gier zespołowych: kozłuje w miejscu i w ruchu, podaje i chwyta, odbija, uderza, prowadzi, rzuca, uderza do celu,"
+  },
+  {
+   "code": "10.2.j",
+   "text": "toczy, podnosi i przenosi przybory,"
+  },
+  {
+   "code": "10.2.k",
+   "text": "utrzymuje równowagę w pozycjach statycznych i dynamicznych, z przyborem i bez,"
+  },
+  {
+   "code": "10.2.l",
+   "text": "wykonuje rotacje ciała wokół osi pionowej i poziomej, w tym obroty w miejscu i w ruchu, przewroty w przód z przysiadu podpartego,"
+  },
+  {
+   "code": "10.2.m",
+   "text": "przenosi ciężar ciała z jednej strony na drugą,"
+  },
+  {
+   "code": "10.2.n",
+   "text": "utrzymuje prawidłową postawę ciała w różnych pozycjach,"
+  },
+  {
+   "code": "10.2.o",
+   "text": "wykonuje ćwiczenia rytmiczne przy muzyce,"
+  },
+  {
+   "code": "10.2.p",
+   "text": "uczestniczy w zabawach i grach ruchowych oraz grach zespołowych,"
+  },
+  {
+   "code": "10.2.q",
+   "text": "korzysta z dostępnego sprzętu sportowego, zachowując zasady bezpieczeństwa,"
+  },
+  {
+   "code": "10.2.r",
+   "text": "współpracuje z innymi przy planowaniu i realizacji zabaw ruchowych,"
+  },
+  {
+   "code": "10.2.s",
+   "text": "przestrzega zasad fair play w zabawach i grach ruchowych oraz grach zespołowych."
+  }
+ ]
+}

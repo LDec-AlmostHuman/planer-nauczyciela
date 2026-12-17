@@ -1,0 +1,60 @@
+import type { studioFullPack as source } from '../pl/studioFullPack';
+
+type Texts = { [K in keyof typeof source]: string };
+
+/** English - Phase 22 (the pilot teacher's prototype): the examples, the adapted version, the
+ * full study note, the worksheet's parts, the review and their checks (merged into `studio`). */
+export const studioFullPack: Texts = {
+	kind_examples: 'Examples and case study',
+	kind_adapted: 'Adapted version',
+	itemExample: 'Example {n}',
+	itemAdaptedTask: 'Adapted version, task {n}',
+	forPupils: 'for pupils',
+	forTeacher: 'teacher only',
+	noteText: 'Explanation (separate paragraphs with an empty line)',
+	part_A: 'Part A - basics',
+	part_B: 'Part B - application',
+	part_C: 'Part C - extension or homework',
+	part_: 'No part',
+	taskPart: 'Part',
+	taskMinutes: 'Time (min)',
+	taskPoints: 'Points',
+	taskMin: '{n} min',
+	totalPoints: 'Total: {n} pts',
+	exitReviewTitle: 'Review',
+	checklist: 'Checklist ("Can I…?")',
+	checklistEdit: 'Checklist (one sentence per line)',
+	checkQuestion: 'Check question',
+	checkOptions: 'Options (one per line)',
+	checkAnswer: 'Correct answer (copied from the list, or a letter)',
+	checkHint: 'Hint',
+	checkFeedback: 'Feedback',
+	checkAdd: 'Add a check question',
+	checkRemove: 'Remove the check question',
+	exSituation: 'Situation',
+	exAnalysis: 'Analysis',
+	exShows: 'What the example shows',
+	caseStudy: 'Case study',
+	caseDescription: 'Description',
+	caseTable: 'Data (first row: column names; cells separated by tabs)',
+	caseQuestions: 'Questions for analysis',
+	caseQuestionNo: 'Question {n}',
+	adaptedLead: 'The same lesson in simpler words - for the whole class, no data about pupils.',
+	adaptedSteps: 'How to work - step by step',
+	adaptedStepsEdit: 'Steps (one per line)',
+	adaptedTasks: 'Tasks',
+	keyCase: 'Case study: {title}',
+	keyCheck: 'Review: check question',
+	// D1: the pupils' materials as one offline page (the link to the pupils' module, Phase 23).
+	pupilTitle: 'For pupils',
+	pupilDownload: 'Download the pupils\' materials',
+	pupilDownloadAdapted: 'Download the adapted version',
+	pupilHint:
+		'One HTML page: it opens without the internet and can be sent to pupils or printed on A4. Without the scenario, the answer key, the quiz and the test.',
+	chk_case_answer_missing: 'Case study, question {n}: no answer in the key.',
+	chk_worksheet_parts: 'The worksheet has parts, but part A or B is missing.',
+	chk_worksheet_points: '{item}: the task has no points.',
+	chk_worksheet_time: 'Tasks of parts A and B take {minutes} min together, and the lesson has {duration} min.',
+	chk_note_short: 'The study note has {words} words - a full note usually has 1000-1400. Create it again or choose a shorter layout.',
+	chk_note_long: 'The study note has {words} words - a lot to read; consider shortening it.'
+};

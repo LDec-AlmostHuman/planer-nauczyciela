@@ -1,0 +1,665 @@
+{
+ "subject": "historia.iv-vi",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - historia, klasy IV–VI - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Refleksja nad historią jako nauką"
+  },
+  {
+   "code": "2",
+   "title": "Elementy historii rodzinnej, lokalnej i regionalnej"
+  },
+  {
+   "code": "3",
+   "title": "Wspólnota państwowa"
+  },
+  {
+   "code": "4",
+   "title": "Czas i miejsce wydarzeń historycznych"
+  },
+  {
+   "code": "5",
+   "title": "Od jaskiń do miast – początki cywilizacji"
+  },
+  {
+   "code": "6",
+   "title": "Dziedzictwo starożytnej Grecji"
+  },
+  {
+   "code": "7",
+   "title": "Dziedzictwo starożytnego Rzymu"
+  },
+  {
+   "code": "8",
+   "title": "Narodziny chrześcijaństwa"
+  },
+  {
+   "code": "9",
+   "title": "Średniowieczna Europa"
+  },
+  {
+   "code": "10",
+   "title": "Od plemienia do królestwa – narodziny Polski"
+  },
+  {
+   "code": "11",
+   "title": "Ziemie polskie w okresie rozbicia dzielnicowego"
+  },
+  {
+   "code": "12",
+   "title": "Zjednoczone królestwo – Polska ostatnich Piastów"
+  },
+  {
+   "code": "13",
+   "title": "Początki państwa polsko-litewskiego i relacje z Krzyżakami"
+  },
+  {
+   "code": "14",
+   "title": "Ku nowej epoce"
+  },
+  {
+   "code": "15",
+   "title": "Złoty wiek państwa polsko-litewskiego"
+  },
+  {
+   "code": "16",
+   "title": "Początki Rzeczypospolitej Obojga Narodów"
+  },
+  {
+   "code": "17",
+   "title": "Rzeczpospolita Obojga Narodów w XVII w."
+  },
+  {
+   "code": "18",
+   "title": "Blaski i cienie Rzeczypospolitej Obojga Narodów"
+  },
+  {
+   "code": "19",
+   "title": "Idee oświecenia i przykłady ich realizacji"
+  },
+  {
+   "code": "20",
+   "title": "Próby ocalenia Rzeczypospolitej Obojga Narodów"
+  },
+  {
+   "code": "21",
+   "title": "Powstanie kościuszkowskie i upadek Rzeczypospolitej Obojga Narodów"
+  },
+  {
+   "code": "22",
+   "title": "Świat w XIX w."
+  },
+  {
+   "code": "23",
+   "title": "Europa w I połowie XIX w."
+  },
+  {
+   "code": "24",
+   "title": "Europa w latach 1848–1900"
+  },
+  {
+   "code": "25",
+   "title": "Społeczeństwo Europy w II połowie XIX w."
+  },
+  {
+   "code": "26",
+   "title": "Legiony Polskie i Księstwo Warszawskie"
+  },
+  {
+   "code": "27",
+   "title": "Ziemie dawnej Rzeczypospolitej po kongresie wiedeńskim"
+  },
+  {
+   "code": "28",
+   "title": "Powstanie listopadowe i Wielka Emigracja"
+  },
+  {
+   "code": "29",
+   "title": "Powstanie styczniowe"
+  },
+  {
+   "code": "30",
+   "title": "Ziemie polskie w II połowie XIX w."
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "przedstawia różne znaczenia terminu historia, używając pojęć: przeszłość, nauka o przeszłości, opowieść;"
+  },
+  {
+   "code": "1.2",
+   "text": "wyjaśnia przydatność znajomości historii dla życia ludzi we współczesności;"
+  },
+  {
+   "code": "1.3",
+   "text": "wskazuje podobieństwa i różnice między historią a fikcją literacką i dziejami legendarnymi – moduł kultura;"
+  },
+  {
+   "code": "1.4",
+   "text": "wyjaśnia, na czym polega praca historyka i skąd czerpiemy wiedzę o przeszłości, używając pojęć: źródło historyczne i wiarygodność źródła;"
+  },
+  {
+   "code": "1.5",
+   "text": "podaje przykłady źródeł historycznych – moduł kultura;"
+  },
+  {
+   "code": "1.6",
+   "text": "podejmuje próby zdobycia informacji o przeszłości, korzystając ze źródeł historycznych."
+  },
+  {
+   "code": "2.1",
+   "text": "zbiera i przedstawia informacje oraz pamiątki na temat swojej rodziny – moduł kultura;"
+  },
+  {
+   "code": "2.2",
+   "text": "analizując mapę, wymienia regiony Polski oraz wskazuje swój region zamieszkania;"
+  },
+  {
+   "code": "2.3",
+   "text": "przedstawia historię swojej okolicy, wymienia postacie szczególnie dla niej zasłużone i identyfikuje formy ich upamiętnienia – moduł kultura;"
+  },
+  {
+   "code": "2.4",
+   "text": "wskazuje wybrane zabytki historyczne w swoim regionie, wyjaśnia ich znaczenie i konieczność ich ochrony – moduł kultura;"
+  },
+  {
+   "code": "2.5",
+   "text": "przedstawia legendy związane ze swoją okolicą i wskazuje w nich elementy poświadczone historycznie i fikcyjne."
+  },
+  {
+   "code": "3.1",
+   "text": "identyfikuje symbole państwowe: barwy, godło, hymn państwowy oraz wyjaśnia ich znaczenie dla wspólnoty narodowej i państwowej;"
+  },
+  {
+   "code": "3.2",
+   "text": "wyjaśnia znaczenie świąt państwowych dla budowania wspólnoty i podaje przykłady świąt;"
+  },
+  {
+   "code": "3.3",
+   "text": "wyjaśnia znaczenie obrzędów, tradycji i zwyczajów regionalnych dla budowania wspólnoty i wskazuje ich odmienność w różnych częściach Polski;"
+  },
+  {
+   "code": "3.4",
+   "text": "identyfikuje symbole Unii Europejskiej: flagę i hymn oraz wyjaśnia ich znaczenie dla mieszkańców Polski."
+  },
+  {
+   "code": "4.1",
+   "text": "posługuje się pojęciami związanymi z chronologią: data, epoka, nasza era, przed naszą erą, rok, stulecie, tysiąclecie, wiek oraz stosuje zasady określania wieku wydarzeń przed naszą erą i naszej ery;"
+  },
+  {
+   "code": "4.2",
+   "text": "oblicza upływ czasu między wydarzeniami historycznymi;"
+  },
+  {
+   "code": "4.3",
+   "text": "porządkuje chronologicznie wydarzenia z wykorzystaniem osi czasu;"
+  },
+  {
+   "code": "4.4",
+   "text": "wyjaśnia, czym są mapa historyczna i plan, oraz odczytuje z nich informacje, posługując się legendą."
+  },
+  {
+   "code": "5.1",
+   "text": "przedstawia proces rewolucji neolitycznej, używając pojęć: koczowniczy i osiadły tryb życia i wyjaśnia wpływ warunków naturalnych na proces zmian;"
+  },
+  {
+   "code": "5.2",
+   "text": "przedstawia życie w starożytnym Egipcie, używając pojęć: faraon, hieroglify, piramidy, politeizm, życie pozagrobowe;"
+  },
+  {
+   "code": "5.3",
+   "text": "przedstawia osiągnięcia cywilizacji egipskiej, używając pojęć: astronomia, matematyka, medycyna i wyjaśnia jej wpływ na współczesną Europę – moduł kultura;"
+  },
+  {
+   "code": "5.4",
+   "text": "wyjaśnia rolę pisma dla rozwoju cywilizacji oraz ocenia jego znaczenie w życiu współczesnego człowieka – moduł kultura."
+  },
+  {
+   "code": "6.1",
+   "text": "opisuje społeczeństwo ateńskiej polis w czasach Peryklesa, używając pojęć: agora, Akropol, demokracja, miasto-państwo, obywatele;"
+  },
+  {
+   "code": "6.2",
+   "text": "analizując mapę historyczną, wyjaśnia wpływ warunków naturalnych Grecji na funkcjonowanie społeczeństwa, a także wskazuje na mapie współczesnego świata zasięg cywilizacji greckiej;"
+  },
+  {
+   "code": "6.3",
+   "text": "przedstawia osiągnięcia cywilizacji greckiej, używając pojęć: demokracja, filozofia, igrzyska olimpijskie, mitologia, teatr, i wyjaśnia jej wpływ na współczesną Europę – moduł filozoficzny, moduł kultura."
+  },
+  {
+   "code": "7.1",
+   "text": "opisuje społeczeństwo starożytnego Rzymu w czasach Juliusza Cezara, używając pojęć: cesarstwo, niewolnicy, obywatele;"
+  },
+  {
+   "code": "7.2",
+   "text": "analizując mapę historyczną, wskazuje położenie Rzymu i największy zasięg cesarstwa rzymskiego, a także wskazuje na mapie współczesnego świata zasięg cywilizacji rzymskiej;"
+  },
+  {
+   "code": "7.3",
+   "text": "przedstawia osiągnięcia cywilizacji rzymskiej, używając pojęć: akwedukt, amfiteatr, cesarstwo, łacina, łuk triumfalny, prawo rzymskie, republika, i wyjaśnia jej wpływ na współczesną Europę – moduł kultura."
+  },
+  {
+   "code": "8.1",
+   "text": "przedstawia założenia religii chrześcijańskiej, używając pojęć: dekalog, judaizm, Mesjasz, monoteizm – moduł kultura;"
+  },
+  {
+   "code": "8.2",
+   "text": "podaje wiek powstania religii chrześcijańskiej i uznania jej za religię panującą w Rzymie oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "8.3",
+   "text": "analizując mapę historyczną, wskazuje miejsce narodzin i kierunki rozprzestrzenienia się chrześcijaństwa w imperium rzymskim;"
+  },
+  {
+   "code": "8.4",
+   "text": "wyjaśnia powody przyjmowania chrześcijaństwa przez członków różnych grup społecznych w imperium rzymskim i wyjaśnia wpływ chrześcijaństwa na współczesną Europę."
+  },
+  {
+   "code": "9.1",
+   "text": "przedstawia charakterystykę wspólnot społecznych w średniowieczu, używając pojęć: chrześcijaństwo, monarchia, plemię, samorząd, senior, stan, wasal;"
+  },
+  {
+   "code": "9.2",
+   "text": "analizując mapy historyczne Europy, porównuje zasięg chrześcijaństwa między wczesnym i późnym średniowieczem;"
+  },
+  {
+   "code": "9.3",
+   "text": "analizując źródła, na wybranych przykładach porównuje warunki życia codziennego mieszkańców wsi, miast, zamków i klasztorów;"
+  },
+  {
+   "code": "9.4",
+   "text": "przedstawia osiągnięcia średniowiecznej Europy, używając pojęć: sztuka gotycka, sztuka romańska, uniwersytet, i wyjaśnia ich wpływ na współczesną Europę – moduł kultura."
+  },
+  {
+   "code": "10.1",
+   "text": "przedstawia państwo Mieszka I, używając pojęć: drużyna, gród, książę, w tym uwzględniając postać Dobrawy;"
+  },
+  {
+   "code": "10.2",
+   "text": "podaje daty: chrztu Mieszka I i koronacji królewskiej Bolesława Chrobrego oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "10.3",
+   "text": "analizując mapę historyczną, przedstawia rozwój terytorialny państwa pierwszych Piastów;"
+  },
+  {
+   "code": "10.4",
+   "text": "opisuje różne metody poznawania przeszłości wykorzystywane do badań nad okresem wczesnopiastowskim."
+  },
+  {
+   "code": "11.1",
+   "text": "przedstawia przyczyny i skutki rozbicia dzielnicowego po śmierci Bolesława Krzywoustego, używając pojęć: pryncypat, zasada senioratu;"
+  },
+  {
+   "code": "11.2",
+   "text": "wyjaśnia przyczyny i skutki sprowadzenia Zakonu Krzyżackiego do Polski;"
+  },
+  {
+   "code": "11.3",
+   "text": "przedstawia przemiany społeczno-gospodarcze w okresie rozbicia dzielnicowego i wyjaśnia ich wpływ na losy własnego lub wybranego regionu;"
+  },
+  {
+   "code": "11.4",
+   "text": "wskazuje zabytki sztuki romańskiej i gotyckiej w Polsce, w tym we własnym lub wybranym regionie, oraz formułuje i uzasadnia opinię na temat konieczności ich ochrony – moduł kultura."
+  },
+  {
+   "code": "12.1",
+   "text": "przedstawia dokonania Władysława Łokietka i Kazimierza Wielkiego, używając pojęć: Akademia Krakowska, koronacja, monarchia stanowa;"
+  },
+  {
+   "code": "12.2",
+   "text": "podaje daty: koronacji królewskiej Władysława Łokietka i wygaśnięcia dynastii Piastów na tronie Polski oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "12.3",
+   "text": "analizując mapę historyczną, przedstawia zmiany terytorialne państwa ostatnich Piastów."
+  },
+  {
+   "code": "13.1",
+   "text": "przedstawia przyczyny i skutki sporu polsko-krzyżackiego oraz unii polsko-litewskiej, używając pojęć: chrystianizacja, unia personalna;"
+  },
+  {
+   "code": "13.2",
+   "text": "podaje datę bitwy pod Grunwaldem i porządkuje chronologicznie umowę w Krewie i II pokój toruński oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "13.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg Polski i Litwy oraz zmiany granic na mocy II pokoju toruńskiego;"
+  },
+  {
+   "code": "13.4",
+   "text": "wyjaśnia wpływ rządów Jadwigi i Władysława Jagiełły na odnowienie Akademii Krakowskiej – moduł kultura;"
+  },
+  {
+   "code": "13.5",
+   "text": "analizując teksty kultury, przedstawia Zawiszę Czarnego jako ideał rycerza średniowiecznego, formułuje i uzasadnia opinię na temat aktualności etosu rycerskiego i poddaje ją pod dyskusję – moduł kultura."
+  },
+  {
+   "code": "14.1",
+   "text": "przedstawia i ocenia przyczyny i skutki wypraw odkrywczych z perspektywy Europejczyków i ludów pozaeuropejskich, używając pojęć: handel międzykontynentalny, kolonizacja, niewolnictwo, Nowy Świat, Stary Świat, wyprawy dalekomorskie, rozwój techniki morskiej;"
+  },
+  {
+   "code": "14.2",
+   "text": "przedstawia przemiany światopoglądowe w epoce renesansu, używając pojęć: humanizm, reformacja, renesans – moduł kultura;"
+  },
+  {
+   "code": "14.3",
+   "text": "podaje datę dotarcia Krzysztofa Kolumba do Ameryki, porządkuje chronologicznie wynalezienie druku przez Jana Gutenberga i wystąpienie Marcina Lutra oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "14.4",
+   "text": "analizując mapy historyczne, porównuje obraz świata Europejczyków z połowy XV w. i połowy XVI w."
+  },
+  {
+   "code": "15.1",
+   "text": "przedstawia działalność gospodarczą polskiej szlachty w XV w. i XVI w., używając pojęć: folwark, magnateria, pańszczyzna, spław rzeczny, i ocenia jej wpływ na położenie mieszczan i chłopów;"
+  },
+  {
+   "code": "15.2",
+   "text": "przedstawia dominującą rolę szlachty w XIV–XVI w., używając pojęć: pospolite ruszenie, przywilej, sejm walny, stan społeczny;"
+  },
+  {
+   "code": "15.3",
+   "text": "porządkuje chronologicznie hołd pruski i wygaśnięcie dynastii Jagiellonów oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "15.4",
+   "text": "ocenia zasadność określenia „złoty wiek” dla Polski i Litwy w XVI w. z perspektywy reprezentantów różnych grup mieszkańców – moduł kultura;"
+  },
+  {
+   "code": "15.5",
+   "text": "wskazuje zabytki sztuki renesansowej w państwie polsko-litewskim, w tym we własnym lub w wybranym regionie, formułuje i uzasadnia opinię na temat konieczności ich ochrony oraz przedstawia rozwój kultury i nauki, w tym uwzględniając postacie: Mikołaja Gomółki, Jana Kochanowskiego, Mikołaja Kopernika i Mikołaja Reja – moduł kultura, moduł filozoficzny."
+  },
+  {
+   "code": "16.1",
+   "text": "przedstawia przyczyny i skutki zawiązania unii lubelskiej, używając pojęć: Korona Królestwa Polskiego, Rzeczpospolita Obojga Narodów, unia realna, Wielkie Księstwo Litewskie;"
+  },
+  {
+   "code": "16.2",
+   "text": "przedstawia zasady wyboru króla w Rzeczypospolitej Obojga Narodów, używając pojęć: pacta conventa, wolna elekcja;"
+  },
+  {
+   "code": "16.3",
+   "text": "porządkuje chronologicznie unię lubelską i pierwszą wolną elekcję oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "16.4",
+   "text": "przedstawia okoliczności powstania aktu konfederacji warszawskiej i artykułów henrykowskich oraz wyjaśnia znaczenie tych dokumentów;"
+  },
+  {
+   "code": "16.5",
+   "text": "analizując mapę historyczną, przedstawia położenie geopolityczne Rzeczypospolitej Obojga Narodów oraz jej stosunki wyznaniowe i etniczne."
+  },
+  {
+   "code": "17.1",
+   "text": "przedstawia przyczyny konfliktów zbrojnych z udziałem Rzeczypospolitej w XVII w., używając pojęć: dymitriady, odsiecz wiedeńska, potop szwedzki i powstanie Chmielnickiego;"
+  },
+  {
+   "code": "17.2",
+   "text": "analizując mapę historyczną, przedstawia obszary działań militarnych i straty terytorialne Rzeczypospolitej na rzecz sąsiadów oraz ocenia wpływ tych działań na własny lub wybrany region;"
+  },
+  {
+   "code": "17.3",
+   "text": "wyjaśnia wpływ wojen z XVII w. oraz przemian klimatycznych tego okresu na system polityczny Rzeczypospolitej, jej gospodarkę, społeczeństwo i kulturę;"
+  },
+  {
+   "code": "17.4",
+   "text": "wskazuje zabytki sztuki barokowej w Polsce, w tym we własnym lub w wybranym regionie, formułuje i uzasadnia opinię na temat konieczności ich ochrony oraz przedstawia kulturę sarmacką, używając pojęć: dwór, kontusz, portret trumienny – moduł kultura."
+  },
+  {
+   "code": "18.1",
+   "text": "przedstawia różnice między pozycją społeczno-polityczną szlachty i magnaterii oraz ocenia korzyści i zagrożenia związane z funkcjonowaniem zasad wolnej elekcji i liberum veto;"
+  },
+  {
+   "code": "18.2",
+   "text": "porządkuje chronologicznie okresy rządów na tronie Rzeczypospolitej władców z dynastii Jagiellonów, Wazów i Sasów;"
+  },
+  {
+   "code": "18.3",
+   "text": "ocenia walory i mankamenty ustroju Rzeczypospolitej Obojga Narodów z perspektywy monarchy i poddanych z różnych stanów społecznych;"
+  },
+  {
+   "code": "18.4",
+   "text": "analizując źródła, na wybranych przykładach przedstawia warunki życia codziennego i obyczaje różnych warstw społecznych Rzeczypospolitej w XVIII w. – moduł kultura."
+  },
+  {
+   "code": "19.1",
+   "text": "przedstawia idee epoki oświecenia, używając pojęć: filozofia, trójpodział władzy, umowa społeczna, wiek rozumu – moduł filozoficzny;"
+  },
+  {
+   "code": "19.2",
+   "text": "porównuje przyczyny i skutki amerykańskiej wojny o niepodległość i rewolucji francuskiej oraz wyjaśnia znaczenie tych wydarzeń dla zmiany stosunków społeczno-politycznych na świecie;"
+  },
+  {
+   "code": "19.3",
+   "text": "porównuje realizację idei oświeceniowych w Rzeczypospolitej Obojga Narodów i Królestwie Prus, używając pojęć: absolutyzm oświecony, Komisja Edukacji Narodowej, militaryzm – moduł kultura;"
+  },
+  {
+   "code": "19.4",
+   "text": "przedstawia rozwój kultury i nauki w Rzeczypospolitej okresie oświecenia, w tym uwzględniając postacie: Izabeli Czartoryskiej, Hugona Kołłątaja, Stanisława Augusta Poniatowskiego, Jana i Jędrzeja Śniadeckich – moduł kultura, moduł filozoficzny."
+  },
+  {
+   "code": "20.1",
+   "text": "przedstawia okoliczności uchwalenia Konstytucji 3 maja i jej obalenia, używając pojęć: czarna procesja, konfederacja targowicka, Sejm Wielki;"
+  },
+  {
+   "code": "20.2",
+   "text": "podaje daty: I rozbioru Rzeczypospolitej i uchwalenia Konstytucji 3 maja, porządkuje chronologicznie I i II rozbiór Rzeczypospolitej, uchwalenie Konstytucji 3 maja i zawiązanie konfederacji targowickiej oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "20.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg I i II rozbioru Rzeczypospolitej, w tym losy własnej lub wybranej miejscowości;"
+  },
+  {
+   "code": "20.4",
+   "text": "ocenia, w jaki sposób Konstytucja 3 maja miała wpłynąć na zmianę sytuacji różnych grup społecznych w Rzeczypospolitej, i wyjaśnia powody świętowania rocznicy tego wydarzenia współcześnie;"
+  },
+  {
+   "code": "20.5",
+   "text": "podejmuje próbę oceny trafności posługiwania się terminem „targowica” w wybranych współczesnych tekstach lub wystąpieniach w przestrzeni publicznej."
+  },
+  {
+   "code": "21.1",
+   "text": "wyjaśnia specyfikę i skutki powstania kościuszkowskiego, używając pojęć: insurekcja, kosynierzy, Naczelnik Powstania, w tym uwzględniając postać Tadeusza Kościuszki;"
+  },
+  {
+   "code": "21.2",
+   "text": "podaje daty wybuchu powstania kościuszkowskiego i III rozbioru Rzeczypospolitej oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "21.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg powstania kościuszkowskiego, III rozbioru Rzeczypospolitej oraz losy własnej lub wybranej miejscowości w okresie rozbiorów Rzeczypospolitej;"
+  },
+  {
+   "code": "21.4",
+   "text": "analizując teksty kultury, przedstawia program społeczny insurekcji kościuszkowskiej i podejmuje próbę oceny jego atrakcyjności dla różnych grup społecznych;"
+  },
+  {
+   "code": "21.5",
+   "text": "analizując źródła, na wybranych przykładach ocenia postawy różnych grup społecznych wobec powstania kościuszkowskiego;"
+  },
+  {
+   "code": "21.6",
+   "text": "analizując teksty kultury, ocenia znaczenie powstania kościuszkowskiego w polskiej pamięci historycznej – moduł kultura."
+  },
+  {
+   "code": "22.1",
+   "text": "przedstawia przemiany polityczno-społeczno-gospodarcze w Stanach Zjednoczonych, używając pojęć: migracje, niewolnictwo, podbój Dzikiego Zachodu;"
+  },
+  {
+   "code": "22.2",
+   "text": "przedstawia przyczyny i skutki ekspansji kolonialnej w II połowie XIX w. dla ludności w koloniach i dla Europejczyków, używając pojęć: imperium, kolonia;"
+  },
+  {
+   "code": "22.3",
+   "text": "analizując mapy historyczne, przedstawia rozwój terytorialny Stanów Zjednoczonych Ameryki oraz zasięg kolonizacji w Afryce i Azji w XIX w.;"
+  },
+  {
+   "code": "22.4",
+   "text": "analizując źródła, na wybranych przykładach przedstawia postawy Europejczyków i Amerykanów wobec ludności rdzennej terenów kolonizowanych w XIX w. w Afryce, Azji i Amerykach, podejmuje próby ich oceny z perspektywy własnego i ówczesnego systemu wartości oraz prowadzi dyskusję na ten temat."
+  },
+  {
+   "code": "23.1",
+   "text": "przedstawia wpływ epoki napoleońskiej na losy Europy, używając pojęć: cesarz Francuzów, Kodeks Napoleona, kongres wiedeński, legitymizm, restauracja, Święte Przymierze;"
+  },
+  {
+   "code": "23.2",
+   "text": "podaje datę zakończenia kongresu wiedeńskiego i wyjaśnia znaczenie tego wydarzenia;"
+  },
+  {
+   "code": "23.3",
+   "text": "analizując mapy historyczne, porównuje Europę w epoce napoleońskiej i Europę pokongresową;"
+  },
+  {
+   "code": "23.4",
+   "text": "przedstawia przyczyny i skutki rewolucji przemysłowej, używając pojęć: degradacja środowiska, kapitalizm, maszyna parowa, pozycja kobiet, robotnicy, uprzemysłowienie, urbanizacja;"
+  },
+  {
+   "code": "23.5",
+   "text": "analizując źródła, na wybranych przykładach wskazuje wpływ wynalazków z I połowy XIX w. na życie codzienne różnych warstw społeczeństwa, opisuje budzone przez nie nadzieje i obawy, formułuje opinię i podejmuje dyskusję o wpływie technologii na życie ludzi w przeszłości i obecnie."
+  },
+  {
+   "code": "24.1",
+   "text": "przedstawia specyfikę Wiosny Ludów, używając pojęć: niepodległość, liberalizacja, uwłaszczenie, zjednoczenie;"
+  },
+  {
+   "code": "24.2",
+   "text": "porządkuje chronologicznie wybuch Wiosny Ludów oraz zakończenie procesów zjednoczeniowych Włoch i Niemiec oraz wyjaśnia znaczenie tych wydarzeń;"
+  },
+  {
+   "code": "24.3",
+   "text": "analizując mapy historyczne, przedstawia proces zjednoczenia Niemiec i Włoch."
+  },
+  {
+   "code": "25.1",
+   "text": "przedstawia przemiany w życiu społecznym w II połowie XIX w., używając pojęć: emancypacja kobiet, filozofia pozytywizmu, higiena, postęp naukowo-techniczny, powszechność nauczania, urbanizacja, oraz identyfikuje wpływ wybranych procesów na współczesność – moduł filozoficzny;"
+  },
+  {
+   "code": "25.2",
+   "text": "określa wybrane różnice w programach ruchów politycznych II połowy XIX w.;"
+  },
+  {
+   "code": "25.3",
+   "text": "analizując źródła, na wybranych przykładach wyjaśnia wpływ rozwoju edukacji, prasy i instytucji kultury w II połowie XIX w. na kształtowanie tożsamości i postaw Europejczyków, formułuje opinię na ten temat i poddaje ją pod dyskusję – moduł kultura;"
+  },
+  {
+   "code": "25.4",
+   "text": "analizując teksty kultury, ocenia przemiany w życiu codziennym różnych grup ludności, zmiany w wyglądzie i funkcjach przestrzeni miejskiej w II połowie XIX w. oraz identyfikuje przykłady tych zmian widoczne współcześnie – moduł kultura."
+  },
+  {
+   "code": "26.1",
+   "text": "przedstawia losy Legionów Polskich i Księstwa Warszawskiego, używając pojęć: Legiony Polskie, wojny napoleońskie, w tym uwzględniając postacie: Jana Henryka Dąbrowskiego, Józefa Poniatowskiego, Józefa Wybickiego;"
+  },
+  {
+   "code": "26.2",
+   "text": "podaje datę utworzenia Księstwa Warszawskiego i wyjaśnia znaczenie tego wydarzenia;"
+  },
+  {
+   "code": "26.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg terytorialny Księstwa Warszawskiego oraz losy własnej lub wybranej miejscowości w epoce napoleońskiej;"
+  },
+  {
+   "code": "26.4",
+   "text": "analizując źródła, wskazuje odwołania historyczne obecne w Mazurku Dąbrowskiego i wyjaśnia wpływ tekstu na budowanie wspólnoty narodowej i państwowej – moduł kultura."
+  },
+  {
+   "code": "27.1",
+   "text": "analizując mapę historyczną, przedstawia zmiany terytorialne wprowadzone na ziemiach dawnej Rzeczypospolitej w wyniku postanowień kongresu wiedeńskiego, w tym przynależność państwową własnej lub wybranej miejscowości;"
+  },
+  {
+   "code": "27.2",
+   "text": "analizując teksty kultury, na wybranych przykładach porównuje sytuację gospodarczą, kulturalną i społeczną w zaborach, politykę zaborców wobec mieszkańców ziem dawnej Rzeczypospolitej oraz postawy mieszkańców wobec polityki zaborców – moduł kultura."
+  },
+  {
+   "code": "28.1",
+   "text": "przedstawia specyfikę i skutki powstania listopadowego, używając pojęć: detronizacja, łamanie konstytucji, noc listopadowa, represje, w tym uwzględniając postacie Emilii Plater i Piotra Wysockiego;"
+  },
+  {
+   "code": "28.2",
+   "text": "podaje datę wybuchu powstania listopadowego i wyjaśnia znaczenie tego wydarzenia;"
+  },
+  {
+   "code": "28.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg działań wojennych podczas powstania listopadowego, w tym losy własnej lub wybranej miejscowości;"
+  },
+  {
+   "code": "28.4",
+   "text": "analizując źródła, na wybranych przykładach przedstawia różne postawy wobec powstania listopadowego, podejmuje próbę ich oceny z perspektywy własnego i ówczesnego systemu wartości oraz formułuje opinię i podejmuje dyskusję na ten temat;"
+  },
+  {
+   "code": "28.5",
+   "text": "wyjaśnia znaczenie terminu Wielka Emigracja oraz wskazuje jej polityczną i kulturową rolę, w tym uwzględniając postacie: Fryderyka Chopina, Joachima Lelewela, Adama Mickiewicza i Juliusza Słowackiego – moduł filozoficzny, moduł kultura;"
+  },
+  {
+   "code": "28.6",
+   "text": "analizując teksty kultury, ocenia znaczenie powstania listopadowego w polskiej pamięci historycznej – moduł kultura."
+  },
+  {
+   "code": "29.1",
+   "text": "przedstawia specyfikę i skutki powstania styczniowego, używając pojęć: branka, rusyfikacja, Sybir, uwłaszczenie, wojna partyzancka, w tym uwzględniając postaci Anny Pustowójtówny i Romualda Traugutta;"
+  },
+  {
+   "code": "29.2",
+   "text": "podaje datę wybuchu powstania styczniowego i wyjaśnia znaczenie tego wydarzenia;"
+  },
+  {
+   "code": "29.3",
+   "text": "analizując mapę historyczną, przedstawia zasięg działań wojennych w czasie powstania styczniowego, w tym losy własnej lub wybranej miejscowości;"
+  },
+  {
+   "code": "29.4",
+   "text": "analizując źródła, na wybranych przykładach przedstawia różne postawy wobec powstania styczniowego, podejmuje próbę ich oceny z perspektywy własnego i ówczesnego systemu wartości oraz formułuje opinię i podejmuje dyskusję na ten temat;"
+  },
+  {
+   "code": "29.5",
+   "text": "analizując teksty kultury, ocenia znaczenie powstania styczniowego w polskiej pamięci historycznej – moduł kultura."
+  },
+  {
+   "code": "30.1",
+   "text": "przedstawia zróżnicowanie rozwoju społeczno-gospodarczego ziem polskich w II połowie XIX w., używając pojęć i opisując zjawiska: industrializacja, pozycja kobiet, praca organiczna, uwłaszczenie chłopów, zacofanie gospodarcze Galicji;"
+  },
+  {
+   "code": "30.2",
+   "text": "ocenia wpływ industrializacji ziem polskich w II połowie XIX w. na życie codzienne różnych grup mieszkańców oraz na środowisko;"
+  },
+  {
+   "code": "30.3",
+   "text": "analizując źródła, na wybranych przykładach porównuje koncepcje zmian politycznych i społeczno-gospodarczych, głoszone w programach ruchów społeczno-politycznych w II połowie XIX w.;"
+  },
+  {
+   "code": "30.4",
+   "text": "analizując teksty kultury, na wybranych przykładach przedstawia rolę kobiet w procesie kształtowania polskiej świadomości narodowej;"
+  },
+  {
+   "code": "30.5",
+   "text": "analizując teksty kultury, na wybranych przykładach porównuje sytuację gospodarczą, kulturalną i społeczną ziem polskich, politykę władz wobec mieszkańców ziem polskich i postawy mieszkańców wobec polityki władz w II połowie XIX w. oraz identyfikuje współczesne konsekwencje tych zjawisk – moduł kultura;"
+  },
+  {
+   "code": "30.6",
+   "text": "wyjaśnia wpływ braku własnego państwa na działalność kulturalno-naukową, w tym uwzględniając dokonania Marii Skłodowskiej-Curie, Ignacego Łukasiewicza oraz twórczość Marii Konopnickiej, Jana Matejki i Henryka Sienkiewicza – moduł filozoficzny, moduł kultura."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z historii uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę. Doświadczenia edukacyjne są podzielone na indywidualne i grupowe. Nauczyciel wraz z uczniami wybiera co najmniej jedno doświadczenie edukacyjne do realizacji w każdym roku nauki."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas IV–VI: uczeń indywidualnie: a) angażuje się w organizację obchodów upamiętniających ważną rocznicę lub święto państwowe w wybrany przez siebie sposób, b) gromadzi informacje na temat wybranej postaci historycznej z aktualnie omawianego okresu historycznego, dokonuje analizy jej działalności, formułuje własną ocenę i przedstawia ją w formie ustalonej z nauczycielem, c) poszukuje informacji i śladów materialnych dotyczących zabytku lub wydarzenia z historii lokalnej, a następnie przedstawia wyniki swoich badań w formie ustalonej z nauczycielem;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas IV–VI: uczniowie w grupie: a) grają w grę historyczną, a następnie oceniają ją pod kątem zgodności ukazanego świata i wydarzeń z realiami historycznymi, po czym przedstawiają wnioski w formie ustalonej z nauczycielem, b) przygotowują i przeprowadzają debatę, wcielając się w wybrane postacie historyczne, c) wybierają element tradycji regionalnej lub lokalnej (np. obrzęd, zwyczaj, potrawę), analizują jego historię, prezentują w sposób ustalony z nauczycielem jego genezę i znaczenie we współczesnym życiu lokalnej społeczności."
+  }
+ ]
+}

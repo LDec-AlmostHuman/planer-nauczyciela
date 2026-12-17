@@ -1,0 +1,629 @@
+{
+ "subject": "biologia",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - biologia - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Chemizm życia"
+  },
+  {
+   "code": "I.1",
+   "title": "Składniki nieorganiczne"
+  },
+  {
+   "code": "I.2",
+   "title": "Składniki organiczne"
+  },
+  {
+   "code": "II",
+   "title": "Komórka"
+  },
+  {
+   "code": "III",
+   "title": "Energia i metabolizm"
+  },
+  {
+   "code": "IV",
+   "title": "Budowa i fizjologia człowieka"
+  },
+  {
+   "code": "IV.1",
+   "title": "Podstawowe zasady budowy i funkcjonowania organizmu człowieka"
+  },
+  {
+   "code": "IV.2",
+   "title": "Odżywianie się"
+  },
+  {
+   "code": "IV.3",
+   "title": "Odporność"
+  },
+  {
+   "code": "IV.4",
+   "title": "Wymiana gazowa i krążenie"
+  },
+  {
+   "code": "IV.5",
+   "title": "Wydalanie i osmoregulacja"
+  },
+  {
+   "code": "IV.6",
+   "title": "Regulacja hormonalna"
+  },
+  {
+   "code": "IV.7",
+   "title": "Regulacja nerwowa"
+  },
+  {
+   "code": "IV.8",
+   "title": "Poruszanie się"
+  },
+  {
+   "code": "IV.9",
+   "title": "Skóra i termoregulacja"
+  },
+  {
+   "code": "IV.10",
+   "title": "Rozmnażanie i rozwój"
+  },
+  {
+   "code": "V",
+   "title": "Genetyka"
+  },
+  {
+   "code": "VI",
+   "title": "Zmienność i ewolucja organizmów"
+  },
+  {
+   "code": "VII",
+   "title": "Biotechnologia"
+  },
+  {
+   "code": "VIII",
+   "title": "Ekologia"
+  },
+  {
+   "code": "IX",
+   "title": "Różnorodność biologiczna, jej zagrożenia i ochrona"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "przedstawia znaczenie biologiczne makroelementów, w tym pierwiastków biogennych;"
+  },
+  {
+   "code": "I.1.2",
+   "text": "przedstawia znaczenie biologiczne wybranych mikroelementów (Fe, I, F);"
+  },
+  {
+   "code": "I.1.3",
+   "text": "wyjaśnia rolę wody w życiu organizmów w oparciu o jej właściwości fizyczne i chemiczne."
+  },
+  {
+   "code": "I.2.1",
+   "text": "rozróżnia monosacharydy (glukoza, fruktoza, galaktoza, ryboza, deoksyryboza), disacharydy (sacharoza, laktoza, maltoza), polisacharydy (skrobia, glikogen, celuloza) i określa znaczenie biologiczne węglowodanów; planuje i przeprowadza doświadczenie wykazujące obecność skrobi w materiale biologicznym;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "rozróżnia białka proste i złożone; przedstawia wpływ czynników fizycznych i chemicznych na białko (zjawisko koagulacji i denaturacji); określa biologiczne znaczenie białek (kolagen, keratyna, hemoglobina, mioglobina); przeprowadza obserwacje wpływu wybranych czynników fizycznych i chemicznych na białko;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "rozróżnia lipidy proste i złożone, przedstawia właściwości lipidów oraz określa ich znaczenie biologiczne;"
+  },
+  {
+   "code": "I.2.4",
+   "text": "przedstawia strukturę cząsteczek DNA i RNA; określa ich znaczenie biologiczne."
+  },
+  {
+   "code": "II.1",
+   "text": "rozpoznaje, pod mikroskopem, na mikrofotografii, rysunku lub na schemacie, elementy budowy komórki eukariotycznej;"
+  },
+  {
+   "code": "II.2",
+   "text": "przedstawia budowę i funkcje błony biologicznej i jądra komórkowego; przedstawia funkcję rybosomów i mitochondriów;"
+  },
+  {
+   "code": "II.3",
+   "text": "przedstawia organizację materiału genetycznego w jądrze komórkowym;"
+  },
+  {
+   "code": "II.4",
+   "text": "określa znaczenie podziałów komórkowych w rozmnażaniu i funkcjonowaniu organizmu człowieka."
+  },
+  {
+   "code": "III.1",
+   "text": "przedstawia charakterystyczne cechy budowy i rolę enzymów;"
+  },
+  {
+   "code": "III.2",
+   "text": "przedstawia wpływ czynników fizycznych i chemicznych na aktywność enzymu; planuje i przeprowadza doświadczenie badające wpływ temperatury na aktywność wybranych enzymów (katalaza);"
+  },
+  {
+   "code": "III.3",
+   "text": "wyróżnia substraty i produkty oddychania komórkowego; przedstawia znaczenie oddychania komórkowego w pozyskiwaniu energii użytecznej biologicznie;"
+  },
+  {
+   "code": "III.4",
+   "text": "wyróżnia substraty i produkty fermentacji mleczanowej oraz określa warunki jej przebiegu."
+  },
+  {
+   "code": "IV.1.1",
+   "text": "rozpoznaje na preparacie mikroskopowym, na schemacie, mikrofotografii, na podstawie opisu, tkanki organizmu człowieka i określa ich funkcje;"
+  },
+  {
+   "code": "IV.1.2",
+   "text": "przedstawia powiązania funkcjonalne między narządami w obrębie układu;"
+  },
+  {
+   "code": "IV.1.3",
+   "text": "przedstawia powiązania funkcjonalne między układami narządów w obrębie organizmu;"
+  },
+  {
+   "code": "IV.1.4",
+   "text": "przedstawia procesy warunkujące homeostazę (termoregulacja, osmoregulacja, ciśnienie krwi)."
+  },
+  {
+   "code": "IV.2.1",
+   "text": "przedstawia rolę nieorganicznych i organicznych składników pokarmowych w odżywianiu, w szczególności białek pełnowartościowych i niepełnowartościowych, NNKT, błonnika, witamin;"
+  },
+  {
+   "code": "IV.2.2",
+   "text": "przedstawia związek budowy odcinków przewodu pokarmowego z pełnioną przez nie funkcją;"
+  },
+  {
+   "code": "IV.2.3",
+   "text": "przedstawia rolę wydzielin gruczołów i komórek gruczołowych w obróbce pokarmu;"
+  },
+  {
+   "code": "IV.2.4",
+   "text": "przedstawia proces trawienia poszczególnych składników pokarmowych w przewodzie pokarmowym człowieka; planuje i przeprowadza doświadczenie sprawdzające warunki trawienia skrobi;"
+  },
+  {
+   "code": "IV.2.5",
+   "text": "przedstawia wpływ mikrobiomu na funkcjonowanie organizmu człowieka;"
+  },
+  {
+   "code": "IV.2.6",
+   "text": "przedstawia proces wchłaniania poszczególnych produktów trawienia składników pokarmowych w przewodzie pokarmowym;"
+  },
+  {
+   "code": "IV.2.7",
+   "text": "przedstawia rolę wątroby w przemianach substancji wchłoniętych w przewodzie pokarmowym;"
+  },
+  {
+   "code": "IV.2.8",
+   "text": "przedstawia zasady racjonalnego żywienia;"
+  },
+  {
+   "code": "IV.2.9",
+   "text": "przedstawia zaburzenia odżywiania (anoreksja, bulimia) i przewiduje ich skutki zdrowotne;"
+  },
+  {
+   "code": "IV.2.10",
+   "text": "podaje przyczyny otyłości oraz sposoby jej profilaktyki;"
+  },
+  {
+   "code": "IV.2.11",
+   "text": "przedstawia znaczenie badań diagnostycznych (gastroskopia, kolonoskopia, USG) w profilaktyce chorób układu pokarmowego, w tym raka żołądka, raka jelita grubego."
+  },
+  {
+   "code": "IV.3.1",
+   "text": "rozróżnia odporność wrodzoną (nieswoistą) i nabytą (swoistą); opisuje sposoby nabywania odporności swoistej (czynny i bierny);"
+  },
+  {
+   "code": "IV.3.2",
+   "text": "przedstawia narządy i komórki układu odpornościowego;"
+  },
+  {
+   "code": "IV.3.3",
+   "text": "wyjaśnia, na czym polega zgodność tkankowa, i przedstawia jej znaczenie w transplantologii;"
+  },
+  {
+   "code": "IV.3.4",
+   "text": "wyjaśnia istotę konfliktu serologicznego;"
+  },
+  {
+   "code": "IV.3.5",
+   "text": "analizuje zaburzenia funkcjonowania układu odpornościowego (nadmierna i osłabiona odpowiedź immunologiczna) oraz podaje sytuacje wymagające immunosupresji (przeszczepy, alergie, choroby autoimmunologiczne)."
+  },
+  {
+   "code": "IV.4.1",
+   "text": "wykazuje związek między budową a funkcją elementów układu oddechowego człowieka;"
+  },
+  {
+   "code": "IV.4.2",
+   "text": "wyjaśnia mechanizm wentylacji płuc;"
+  },
+  {
+   "code": "IV.4.3",
+   "text": "opisuje wymianę gazową w tkankach i płucach;"
+  },
+  {
+   "code": "IV.4.4",
+   "text": "analizuje wpływ czynników zewnętrznych na funkcjonowanie układu oddechowego (tlenek węgla, pyłowe zanieczyszczenie powietrza, dym tytoniowy, smog);"
+  },
+  {
+   "code": "IV.4.5",
+   "text": "przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu oddechowego (RTG klatki piersiowej);"
+  },
+  {
+   "code": "IV.4.6",
+   "text": "przedstawia rolę krwi w transporcie gazów oddechowych;"
+  },
+  {
+   "code": "IV.4.7",
+   "text": "wykazuje związek między budową a funkcją naczyń krwionośnych;"
+  },
+  {
+   "code": "IV.4.8",
+   "text": "przedstawia budowę serca oraz krążenie krwi w obiegu płucnym i ustrojowym;"
+  },
+  {
+   "code": "IV.4.9",
+   "text": "przedstawia automatyzm pracy serca;"
+  },
+  {
+   "code": "IV.4.10",
+   "text": "wykazuje związek między stylem życia i chorobami układu krążenia (miażdżyca, zawał mięśnia sercowego, choroba wieńcowa serca, nadciśnienie tętnicze, udar, żylaki); przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu krążenia (EKG, pomiar ciśnienia tętniczego);"
+  },
+  {
+   "code": "IV.4.11",
+   "text": "przedstawia funkcje elementów układu limfatycznego i rolę limfy."
+  },
+  {
+   "code": "IV.5.1",
+   "text": "przedstawia związek między budową a funkcją narządów układu moczowego;"
+  },
+  {
+   "code": "IV.5.2",
+   "text": "przedstawia istotę procesu wydalania oraz wymienia substancje, które są wydalane z organizmu;"
+  },
+  {
+   "code": "IV.5.3",
+   "text": "przedstawia proces tworzenia moczu oraz wyjaśnia znaczenie regulacji hormonalnej w tym procesie;"
+  },
+  {
+   "code": "IV.5.4",
+   "text": "analizuje znaczenie badań diagnostycznych w profilaktyce chorób układu moczowego (badanie ogólne moczu);"
+  },
+  {
+   "code": "IV.5.5",
+   "text": "przedstawia dializę jako metodę postępowania medycznego przy niewydolności nerek."
+  },
+  {
+   "code": "IV.6.1",
+   "text": "podaje lokalizacje gruczołów dokrewnych i wymienia nazwy hormonów przez nie produkowanych;"
+  },
+  {
+   "code": "IV.6.2",
+   "text": "wyjaśnia mechanizm sprzężenia zwrotnego ujemnego na osi podwzgórze – przysadka – gruczoł na przykładzie regulacji wydzielania hormonów tarczycy;"
+  },
+  {
+   "code": "IV.6.3",
+   "text": "przedstawia antagonistyczne działanie hormonów na przykładzie regulacji poziomu glukozy we krwi;"
+  },
+  {
+   "code": "IV.6.4",
+   "text": "wyjaśnia rolę hormonów w reakcji na stres;"
+  },
+  {
+   "code": "IV.6.5",
+   "text": "przedstawia rolę hormonów w regulacji wzrostu i tempa metabolizmu;"
+  },
+  {
+   "code": "IV.6.6",
+   "text": "określa skutki niedoczynności i nadczynności tarczycy."
+  },
+  {
+   "code": "IV.7.1",
+   "text": "wyjaśnia istotę powstawania i przewodzenia impulsu nerwowego;"
+  },
+  {
+   "code": "IV.7.2",
+   "text": "przedstawia działanie synapsy chemicznej;"
+  },
+  {
+   "code": "IV.7.3",
+   "text": "przedstawia drogę impulsu nerwowego w łuku odruchowym;"
+  },
+  {
+   "code": "IV.7.4",
+   "text": "porównuje rodzaje odruchów i przedstawia rolę odruchów warunkowych w procesie uczenia się;"
+  },
+  {
+   "code": "IV.7.5",
+   "text": "przedstawia budowę i funkcje mózgu, rdzenia kręgowego i nerwów;"
+  },
+  {
+   "code": "IV.7.6",
+   "text": "przedstawia rolę autonomicznego układu nerwowego w utrzymaniu homeostazy;"
+  },
+  {
+   "code": "IV.7.7",
+   "text": "wyróżnia rodzaje receptorów ze względu na rodzaj odbieranego bodźca;"
+  },
+  {
+   "code": "IV.7.8",
+   "text": "przedstawia budowę oraz działanie oka i ucha; omawia podstawowe zasady higieny wzroku i słuchu;"
+  },
+  {
+   "code": "IV.7.9",
+   "text": "przedstawia budowę i rolę zmysłu smaku i węchu;"
+  },
+  {
+   "code": "IV.7.10",
+   "text": "wykazuje biologiczne znaczenie snu;"
+  },
+  {
+   "code": "IV.7.11",
+   "text": "określa wpływ substancji psychoaktywnych, w tym dopalaczy, na funkcjonowanie organizmu;"
+  },
+  {
+   "code": "IV.7.12",
+   "text": "przedstawia wybrane choroby układu nerwowego (depresja, choroba Alzheimera, choroba Parkinsona) oraz znaczenie ich wczesnej diagnostyki dla ograniczenia społecznych skutków tych chorób."
+  },
+  {
+   "code": "IV.8.1",
+   "text": "rozpoznaje (na modelu, schemacie, rysunku) rodzaje połączeń kości i określa ich funkcje;"
+  },
+  {
+   "code": "IV.8.2",
+   "text": "rozpoznaje (na modelu, schemacie, rysunku) kości szkieletu osiowego, obręczy i kończyn;"
+  },
+  {
+   "code": "IV.8.3",
+   "text": "opisuje współdziałanie mięśni, ścięgien, stawów i kości w ruchu;"
+  },
+  {
+   "code": "IV.8.4",
+   "text": "przedstawia budowę mięśnia szkieletowego;"
+  },
+  {
+   "code": "IV.8.5",
+   "text": "podaje źródła energii niezbędnej do pracy mięśni;"
+  },
+  {
+   "code": "IV.8.6",
+   "text": "przedstawia antagonizm i współdziałanie mięśni w wykonywaniu ruchów;"
+  },
+  {
+   "code": "IV.8.7",
+   "text": "wyjaśnia wpływ odżywiania się (w tym suplementacji) i aktywności fizycznej na rozwój oraz stan kości i mięśni człowieka;"
+  },
+  {
+   "code": "IV.8.8",
+   "text": "przedstawia wpływ substancji stosowanych w dopingu na organizm człowieka."
+  },
+  {
+   "code": "IV.9.1",
+   "text": "wykazuje związek między budową a funkcją skóry;"
+  },
+  {
+   "code": "IV.9.2",
+   "text": "przedstawia rolę skóry w syntezie prowitaminy D; określa związek między nadmierną ekspozycją na promieniowanie UV a procesem starzenia się skóry oraz zwiększonym ryzykiem wystąpienia chorób i zmian skórnych."
+  },
+  {
+   "code": "IV.10.1",
+   "text": "przedstawia budowę i funkcje narządów układu rozrodczego męskiego i żeńskiego;"
+  },
+  {
+   "code": "IV.10.2",
+   "text": "analizuje na podstawie schematu przebieg cyklu menstruacyjnego, z uwzględnieniem działania hormonów przysadkowych i jajnikowych w jego regulacji;"
+  },
+  {
+   "code": "IV.10.3",
+   "text": "przedstawia rolę syntetycznych hormonów (progesteronu i estrogenów) w regulacji cyklu menstruacyjnego;"
+  },
+  {
+   "code": "IV.10.4",
+   "text": "przedstawia przebieg ciąży, z uwzględnieniem funkcji łożyska i błon płodowych; analizuje wpływ czynników wewnętrznych i zewnętrznych na przebieg ciąży; wyjaśnia istotę i znaczenie badań prenatalnych;"
+  },
+  {
+   "code": "IV.10.5",
+   "text": "przedstawia wybrane choroby układu rozrodczego (rak szyjki macicy, rak jądra, rak jajnika, przerost gruczołu krokowego) oraz znaczenie ich wczesnej diagnostyki;"
+  },
+  {
+   "code": "IV.10.6",
+   "text": "przedstawia wybrane choroby przenoszone drogą płciową (kiła, rzeżączka, chlamydioza, rzęsistkowica, zakażenia HPV, grzybice narządów płciowych) oraz sposoby ich profilaktyki;"
+  },
+  {
+   "code": "IV.10.7",
+   "text": "przedstawia etapy ontogenezy, uwzględniając skutki wydłużającego się okresu starości."
+  },
+  {
+   "code": "V.1",
+   "text": "wyjaśnia pojęcie genu;"
+  },
+  {
+   "code": "V.2",
+   "text": "rozróżnia kod genetyczny od informacji genetycznej; przedstawia cechy kodu genetycznego;"
+  },
+  {
+   "code": "V.3",
+   "text": "opisuje przebieg ekspresji informacji genetycznej; przedstawia istotę regulacji ekspresji genów;"
+  },
+  {
+   "code": "V.4",
+   "text": "zapisuje i analizuje krzyżówki (w tym krzyżówki testowe) oraz określa prawdopodobieństwo wystąpienia określonych genotypów i fenotypów oraz stosunek fenotypowy w pokoleniach potomnych, w tym cech warunkowanych przez allele wielokrotne;"
+  },
+  {
+   "code": "V.5",
+   "text": "przedstawia dziedziczenie jednogenowe i dwugenowe (dominacja pełna, dominacja niepełna, kodominacja);"
+  },
+  {
+   "code": "V.6",
+   "text": "przedstawia determinację płci u człowieka oraz dziedziczenie płci i cech sprzężonych płcią;"
+  },
+  {
+   "code": "V.7",
+   "text": "analizuje rodowody i na ich podstawie ustala sposób dziedziczenia danej cechy."
+  },
+  {
+   "code": "VI.1",
+   "text": "opisuje zmienność jako różnorodność fenotypową osobników w populacji;"
+  },
+  {
+   "code": "VI.2",
+   "text": "przedstawia typy zmienności genetycznej (rekombinacyjna i mutacyjna);"
+  },
+  {
+   "code": "VI.3",
+   "text": "przedstawia źródła zmienności rekombinacyjnej;"
+  },
+  {
+   "code": "VI.4",
+   "text": "określa przyczyny i skutki mutacji genowych oraz aberracji chromosomowych;"
+  },
+  {
+   "code": "VI.5",
+   "text": "określa, na podstawie analizy rodowodu lub kariotypu, podłoże genetyczne chorób człowieka (pląsawica Huntingtona, hemofilia, zespół Downa);"
+  },
+  {
+   "code": "VI.6",
+   "text": "przedstawia transformację nowotworową komórek jako następstwo uszkodzenia genów;"
+  },
+  {
+   "code": "VI.7",
+   "text": "przedstawia podstawowe źródła wiedzy o mechanizmach i przebiegu ewolucji;"
+  },
+  {
+   "code": "VI.8",
+   "text": "wyjaśnia mechanizm działania doboru naturalnego; wykazuje, że dzięki doborowi naturalnemu organizmy zyskują nowe cechy adaptacyjne; wyjaśnia, dlaczego mimo działania doboru naturalnego w populacji ludzkiej utrzymują się allele warunkujące choroby genetyczne;"
+  },
+  {
+   "code": "VI.9",
+   "text": "przedstawia gatunek jako izolowaną pulę genową;"
+  },
+  {
+   "code": "VI.10",
+   "text": "przedstawia istotę mechanizmów powstawania gatunków;"
+  },
+  {
+   "code": "VI.11",
+   "text": "przedstawia podobieństwa między człowiekiem i innymi naczelnymi;"
+  },
+  {
+   "code": "VI.12",
+   "text": "przedstawia cechy odróżniające człowieka od małp człekokształtnych."
+  },
+  {
+   "code": "VII.1",
+   "text": "rozróżnia biotechnologię tradycyjną i molekularną;"
+  },
+  {
+   "code": "VII.2",
+   "text": "przedstawia współczesne zastosowania metod biotechnologii tradycyjnej w przemyśle farmaceutycznym, spożywczym, rolnictwie, biodegradacji i oczyszczaniu ścieków;"
+  },
+  {
+   "code": "VII.3",
+   "text": "wyjaśnia, czym jest organizm transgeniczny i GMO;"
+  },
+  {
+   "code": "VII.4",
+   "text": "przedstawia potencjalne korzyści i zagrożenia wynikające z zastosowania organizmów modyfikowanych genetycznie w rolnictwie, przemyśle, medycynie i badaniach naukowych; podaje przykłady produktów otrzymanych z wykorzystaniem modyfikowanych genetycznie organizmów;"
+  },
+  {
+   "code": "VII.5",
+   "text": "przedstawia sytuacje, w których zasadne jest korzystanie z poradnictwa genetycznego;"
+  },
+  {
+   "code": "VII.6",
+   "text": "przedstawia ogólną zasadę działania terapii genowej;"
+  },
+  {
+   "code": "VII.7",
+   "text": "przedstawia szanse i zagrożenia wynikające z zastosowań biotechnologii molekularnej;"
+  },
+  {
+   "code": "VII.8",
+   "text": "dyskutuje o problemach społecznych i etycznych związanych z rozwojem biotechnologii molekularnej oraz formułuje własne opinie w tym zakresie."
+  },
+  {
+   "code": "VIII.1",
+   "text": "rozróżnia czynniki biotyczne i abiotyczne oddziałujące na organizmy;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "przedstawia elementy niszy ekologicznej organizmu; rozróżnia niszę ekologiczną od siedliska;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "wyjaśnia, czym jest tolerancja ekologiczna;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "wykazuje znaczenie organizmów o wąskim zakresie tolerancji ekologicznej w bioindykacji;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "charakteryzuje populację, określając jej cechy (liczebność, zagęszczenie, struktura przestrzenna, wiekowa i płciowa); dokonuje obserwacji cech populacji wybranego gatunku;"
+  },
+  {
+   "code": "VIII.6",
+   "text": "wyjaśnia znaczenie zależności nieantagonistycznych (mutualizm obligatoryjny i fakultatywny, komensalizm) w ekosystemie i podaje ich przykłady;"
+  },
+  {
+   "code": "VIII.7",
+   "text": "przedstawia skutki konkurencji wewnątrzgatunkowej i międzygatunkowej;"
+  },
+  {
+   "code": "VIII.8",
+   "text": "przedstawia zmiany liczebności populacji w układzie zjadający i zjadany;"
+  },
+  {
+   "code": "VIII.9",
+   "text": "przedstawia adaptacje drapieżników, pasożytów i roślinożerców do zdobywania pokarmu;"
+  },
+  {
+   "code": "VIII.10",
+   "text": "przedstawia obronne adaptacje ofiar drapieżników, żywicieli pasożytów oraz zjadanych roślin;"
+  },
+  {
+   "code": "VIII.11",
+   "text": "określa zależności pokarmowe w ekosystemie, na podstawie analizy fragmentów sieci pokarmowych; przedstawia zależności pokarmowe w biocenozie w postaci łańcuchów pokarmowych;"
+  },
+  {
+   "code": "VIII.12",
+   "text": "przedstawia przepływ energii i obieg materii w ekosystemie."
+  },
+  {
+   "code": "IX.1",
+   "text": "przedstawia typy różnorodności biologicznej: genetyczną, gatunkową i ekosystemową;"
+  },
+  {
+   "code": "IX.2",
+   "text": "wymienia główne czynniki geograficzne kształtujące różnorodność gatunkową i ekosystemową Ziemi (klimat, ukształtowanie powierzchni); podaje przykłady miejsc charakteryzujących się szczególnym bogactwem gatunkowym;"
+  },
+  {
+   "code": "IX.3",
+   "text": "wyjaśnia związek między rozmieszczeniem biomów a warunkami klimatycznymi na kuli ziemskiej;"
+  },
+  {
+   "code": "IX.4",
+   "text": "wykazuje wpływ działalności człowieka na różnorodność biologiczną;"
+  },
+  {
+   "code": "IX.5",
+   "text": "wyjaśnia znaczenie restytucji i reintrodukcji gatunków dla zachowania różnorodności biologicznej; podaje przykłady restytuowanych gatunków;"
+  },
+  {
+   "code": "IX.6",
+   "text": "uzasadnia konieczność stosowania różnych form ochrony przyrody, w tym Natura 2000;"
+  },
+  {
+   "code": "IX.7",
+   "text": "uzasadnia konieczność współpracy międzynarodowej (CITES, Konwencja o Różnorodności Biologicznej, Agenda 21) dla ochrony różnorodności biologicznej;"
+  },
+  {
+   "code": "IX.8",
+   "text": "przedstawia istotę zrównoważonego rozwoju."
+  }
+ ]
+}

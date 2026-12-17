@@ -1,0 +1,85 @@
+{
+ "subject": "informatyka",
+ "school_type": "bs2",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły II stopnia - informatyka - załącznik nr 3 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozumienie, analizowanie i rozwiązywanie problemów"
+  },
+  {
+   "code": "II",
+   "title": "Programowanie i rozwiązywanie problemów z wykorzystaniem komputera oraz innych urządzeń cyfrowych"
+  },
+  {
+   "code": "III",
+   "title": "Posługiwanie się komputerem, urządzeniami cyfrowymi i sieciami komputerowymi"
+  },
+  {
+   "code": "IV",
+   "title": "Rozwijanie kompetencji społecznych"
+  },
+  {
+   "code": "V",
+   "title": "Przestrzeganie prawa i zasad bezpieczeństwa"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "stosuje przy rozwiązywaniu problemów z różnych dziedzin algorytmy poznane na wcześniejszych etapach edukacyjnych oraz algorytmy: a) badania pierwszości liczby, naiwnego wyszukiwania wzorca w tekście, porządkowania ciągu liczb metodą przez wstawianie i metodą bąbelkową, b) obliczania wartości elementów ciągu zadanego metodą iteracyjną, w tym wartości wyrazów ciągu Fibonacciego;"
+  },
+  {
+   "code": "I.2",
+   "text": "analizuje algorytmy na podstawie ich gotowych implementacji."
+  },
+  {
+   "code": "II.1",
+   "text": "projektuje i programuje rozwiązania problemów z różnych dziedzin; w szczególności programuje algorytmy wskazane w bloku tematycznym I;"
+  },
+  {
+   "code": "II.2",
+   "text": "dobiera odpowiednie środowiska informatyczne, aplikacje oraz zasoby do realizacji rozwiązań problemów, wykorzystuje również elementy robotyki;"
+  },
+  {
+   "code": "II.3",
+   "text": "przygotowuje opracowania rozwiązań problemów, posługując się wybranymi aplikacjami: a) projektuje modele dwuwymiarowe i trójwymiarowe, stosuje właściwe formaty plików graficznych, b) opracowuje dokumenty o różnorodnej tematyce, pracuje nad dokumentem w trybie recenzji, definiuje korespondencję seryjną, c) analizuje dane, korzystając z dodatkowych narzędzi arkusza kalkulacyjnego, w tym z tabel i wykresów przestawnych, d) wyszukuje informacje, korzystając z bazy danych opartej na co najmniej dwóch tabelach, definiuje relacje, stosuje filtrowanie, formułuje kwerendy, e) tworzy stronę internetową zgodnie ze standardami, wzbogaconą tabelami, listami, posługuje się arkuszem stylów, korzysta z oprogramowania i serwisów dedykowanych tworzeniu stron; publikuje własną stronę w Internecie."
+  },
+  {
+   "code": "III.1",
+   "text": "rozwiązuje problemy korzystając z różnych systemów operacyjnych;"
+  },
+  {
+   "code": "III.2",
+   "text": "opisuje sposoby identyfikowania komputerów w sieci."
+  },
+  {
+   "code": "IV.1",
+   "text": "realizuje projekty zespołowo, korzysta ze środowisk umieszczonych w chmurze i prezentuje efekty wspólnej pracy;"
+  },
+  {
+   "code": "IV.2",
+   "text": "przedstawia wpływ technologii na dobrobyt społeczeństw i komunikację społeczną; korzysta z wybranych e-usług;"
+  },
+  {
+   "code": "IV.3",
+   "text": "objaśnia konsekwencje wykluczenia i pozytywne aspekty włączenia cyfrowego; przedstawia korzyści, jakie przynosi informatyka i technologia komputerowa osobom o specjalnych potrzebach;"
+  },
+  {
+   "code": "IV.4",
+   "text": "poszerza i uzupełnia swoją wiedzę korzystając z zasobów udostępnionych na platformach do e-nauczania."
+  },
+  {
+   "code": "V.1",
+   "text": "objaśnia rolę szyfrowania, technik uwierzytelniania, kryptografii i podpisu elektronicznego w ochronie i dostępie do informacji;"
+  },
+  {
+   "code": "V.2",
+   "text": "stosuje dobre praktyki w zakresie ochrony informacji wrażliwych (np. hasła, pin), danych i bezpieczeństwa systemu operacyjnego."
+  }
+ ]
+}

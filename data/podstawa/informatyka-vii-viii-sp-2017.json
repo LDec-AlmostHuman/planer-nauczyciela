@@ -1,0 +1,97 @@
+{
+ "subject": "informatyka.vii-viii",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - informatyka, klasy VII i VIII - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozumienie, analizowanie i rozwiązywanie problemów"
+  },
+  {
+   "code": "II",
+   "title": "Programowanie i rozwiązywanie problemów z wykorzystaniem komputera i innych urządzeń cyfrowych"
+  },
+  {
+   "code": "III",
+   "title": "Posługiwanie się komputerem, urządzeniami cyfrowymi i sieciami komputerowymi"
+  },
+  {
+   "code": "IV",
+   "title": "Rozwijanie kompetencji społecznych"
+  },
+  {
+   "code": "V",
+   "title": "Przestrzeganie prawa i zasad bezpieczeństwa"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "formułuje problem w postaci specyfikacji (czyli opisuje dane i wyniki) oraz wyróżnia kroki w algorytmicznym rozwiązywaniu problemów. Stosuje różne sposoby przedstawiania algorytmów, w tym w języku naturalnym, w postaci listy kroków;"
+  },
+  {
+   "code": "I.2",
+   "text": "stosuje przy rozwiązywaniu problemów podstawowe algorytmy: a) na liczbach naturalnych: bada podzielność liczb, wyodrębnia cyfry danej liczby, przedstawia działanie algorytmu Euklidesa, b) wyszukiwania i porządkowania: wyszukuje element w zbiorze nieuporządkowanym oraz porządkuje elementy w zbiorze metodą przez proste wybieranie;"
+  },
+  {
+   "code": "I.3",
+   "text": "przedstawia sposoby reprezentowania w komputerze wartości logicznych, liczb naturalnych (system binarny), znaków (kody ASCII) i tekstów."
+  },
+  {
+   "code": "II.1",
+   "text": "projektuje, tworzy i testuje programy w procesie rozwiązywania problemów. W programach stosuje: instrukcje wejścia / wyjścia, wyrażenia arytmetyczne i logiczne, instrukcje warunkowe, instrukcje iteracyjne, funkcje oraz zmienne i tablice. W szczególności programuje algorytmy z działu I pkt 2;"
+  },
+  {
+   "code": "II.2",
+   "text": "steruje robotem lub innym obiektem na ekranie;"
+  },
+  {
+   "code": "II.3",
+   "text": "korzystając z aplikacji komputerowych, przygotowuje dokumenty i prezentacje, także w chmurze, na pożytek rozwiązywanych problemów i własnych prac z różnych dziedzin (przedmiotów), dostosowuje format i wygląd opracowań do ich treści i przeznaczenia, wykazując się przy tym umiejętnościami: a) tworzenia i podstawowej obróbki cyfrowej plików multimedialnych (zdjęć, filmów), b) tworzenia różnych dokumentów: formatuje teksty, wstawia symbole, obrazy, tabele, dłuższe dokumenty dzieli na strony, c) rozwiązywania zadań rachunkowych z programu nauczania z różnych przedmiotów w zakresie szkoły podstawowej, z codziennego życia w arkuszu kalkulacyjnym: umieszcza dane w tabeli arkusza kalkulacyjnego, posługuje się podstawowymi funkcjami, stosuje adresowanie względne, bezwzględne i mieszane, przedstawia dane w postaci różnego typu wykresów, porządkuje i filtruje dane, d) tworzenia prezentacji multimedialnej oraz prostej strony internetowej zawierającej tekst i grafikę;"
+  },
+  {
+   "code": "II.4",
+   "text": "zapisuje efekty swojej pracy w różnych formatach i przygotowuje wydruki;"
+  },
+  {
+   "code": "II.5",
+   "text": "wyszukuje w sieci informacje potrzebne do realizacji wykonywanego zadania."
+  },
+  {
+   "code": "III.1",
+   "text": "przedstawia funkcjonowanie sieci komputerowej i sieci Internet;"
+  },
+  {
+   "code": "III.2",
+   "text": "rozwija umiejętności korzystania z różnych urządzeń do tworzenia elektronicznych wersji tekstów, obrazów, dźwięków, filmów i animacji;"
+  },
+  {
+   "code": "III.3",
+   "text": "poprawnie posługuje się terminologią związaną z informatyką i technologią."
+  },
+  {
+   "code": "IV.1",
+   "text": "bierze udział w różnych formach współpracy, jak: programowanie w parach lub w zespole, realizacja projektów, uczestnictwo w zorganizowanej grupie uczących się, projektuje, tworzy i prezentuje efekty wspólnej pracy;"
+  },
+  {
+   "code": "IV.2",
+   "text": "ocenia krytycznie informacje i ich źródła, w szczególności w sieci, pod względem rzetelności i wiarygodności w odniesieniu do rzeczywistych sytuacji, docenia znaczenie otwartych zasobów w sieci i korzysta z nich."
+  },
+  {
+   "code": "V.1",
+   "text": "opisuje kwestie etyczne związane z wykorzystaniem komputerów i sieci komputerowych, takie jak: bezpieczeństwo, cyfrowa tożsamość, prywatność, własność intelektualna, równy dostęp do informacji i dzielenie się informacją;"
+  },
+  {
+   "code": "V.2",
+   "text": "postępuje etycznie w pracy z informacjami;"
+  },
+  {
+   "code": "V.3",
+   "text": "rozróżnia typy licencji na oprogramowanie oraz na zasoby w sieci."
+  }
+ ]
+}

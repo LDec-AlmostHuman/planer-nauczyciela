@@ -1,0 +1,34 @@
+import { admin } from './admin';
+import { ai } from './ai';
+import { apikeys } from './apikeys';
+import { auth } from './auth';
+import { calendar } from './calendar';
+import { catalog } from './catalog';
+import { classes } from './classes';
+import { common } from './common';
+import { curriculum } from './curriculum';
+import { dashboard } from './dashboard';
+import { exports } from './exports';
+import { grading } from './grading';
+import { licence } from './licence';
+import { materials } from './materials';
+import { plan } from './plan';
+import { programme } from './programme';
+import { readings } from './readings';
+import { roster } from './roster';
+import { kit } from './kit';
+import { level } from './level';
+import { live } from './live';
+import { pupil } from './pupil';
+import { pupilPage } from './pupilPage';
+import { pupilClass } from './pupilClass';
+import { pupils } from './pupils';
+import { homework } from './homework';
+import { adaptation } from './adaptation';
+import { versions } from './versions';
+import { report } from './report';
+import { round } from './round';
+import { studio } from './studio';
+
+/** Polish is the source language: its shape defines the translation keys. */
+export const pl = { common, auth, licence, admin, dashboard, catalog, classes, calendar, programme, exports, materials, apikeys, readings, studio, plan, curriculum, round, pupil, pupilPage, pupilClass, pupils, homework, adaptation, versions, report, roster, grading, kit, live, ai, level };

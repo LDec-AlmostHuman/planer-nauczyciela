@@ -1,0 +1,293 @@
+{
+ "subject": "wos",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - wiedza o społeczeństwie - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Społeczna natura człowieka"
+  },
+  {
+   "code": "II",
+   "title": "Rodzina"
+  },
+  {
+   "code": "III",
+   "title": "Szkoła i edukacja"
+  },
+  {
+   "code": "IV",
+   "title": "Prawa człowieka"
+  },
+  {
+   "code": "V",
+   "title": "Nieletni wobec prawa"
+  },
+  {
+   "code": "VI",
+   "title": "Społeczność lokalna"
+  },
+  {
+   "code": "VII",
+   "title": "Społeczność regionalna"
+  },
+  {
+   "code": "VIII",
+   "title": "Wspólnoty narodowe / etniczne i ojczyzna"
+  },
+  {
+   "code": "IX",
+   "title": "Udział obywateli w życiu publicznym – społeczeństwo obywatelskie"
+  },
+  {
+   "code": "X",
+   "title": "Środki masowego przekazu"
+  },
+  {
+   "code": "XI",
+   "title": "Demokracja w Rzeczypospolitej Polskiej"
+  },
+  {
+   "code": "XII",
+   "title": "Sprawy międzynarodowe"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "uzasadnia, że człowiek jest istotą społeczną; wyjaśnia znaczenie potrzeb społecznych człowieka (kontaktu, przynależności, uznania);"
+  },
+  {
+   "code": "I.2",
+   "text": "wymienia cechy grup społecznych; charakteryzuje grupę koleżeńską i grupę nastawioną na realizację określonego zadania; uzasadnia, że efektywna współpraca przynosi różne korzyści;"
+  },
+  {
+   "code": "I.3",
+   "text": "rozpoznaje sytuacje wymagające podjęcia decyzji indywidualnej i grupowej; wyjaśnia i stosuje podstawowe sposoby podejmowania wspólnych decyzji;"
+  },
+  {
+   "code": "I.4",
+   "text": "podaje przykłady trudnych społecznie sytuacji, w których należy zachować się asertywnie; uzasadnia, że można zachować dystans wobec nieaprobowanych przez siebie zachowań innych ludzi lub przeciwstawić się im;"
+  },
+  {
+   "code": "I.5",
+   "text": "uzasadnia, że konflikt w grupie może wynikać z różnych przyczyn (sprzeczne interesy, inne cele); przedstawia sposoby rozwiązywania konfliktów oraz analizuje ich zalety i wady."
+  },
+  {
+   "code": "II.1",
+   "text": "charakteryzuje rodzinę jako grupę społeczną; przedstawia rolę rodziców i osób starszych w rodzinie; analizuje wartości ważne dla jego rodziny;"
+  },
+  {
+   "code": "II.2",
+   "text": "analizuje wpływ, jaki rodzina wywiera na dzieci; przedstawia prawa i obowiązki dzieci w rodzinie;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyjaśnia, jak funkcjonuje gospodarstwo domowe; wymienia główne źródła jego dochodów i kategorie wydatków, planuje jego budżet."
+  },
+  {
+   "code": "III.1",
+   "text": "przedstawia funkcje szkoły;"
+  },
+  {
+   "code": "III.2",
+   "text": "charakteryzuje klasę szkolną i życie szkolnej społeczności; przedstawia działania samorządu uczniowskiego;"
+  },
+  {
+   "code": "III.3",
+   "text": "wymienia prawa i obowiązki ucznia; rozpoznaje przypadki naruszania praw uczniów oraz pracowników szkoły; przedstawia sposoby dochodzenia praw, które zostały naruszone."
+  },
+  {
+   "code": "IV.1",
+   "text": "uzasadnia, że godność człowieka jest podstawą różnych systemów moralnych; wyjaśnia, że jest ona źródłem powszechnych, przyrodzonych, nienaruszalnych i niezbywalnych wolności i praw człowieka; analizuje sformułowania preambuły Powszechnej Deklaracji Praw Człowieka;"
+  },
+  {
+   "code": "IV.2",
+   "text": "wykazuje różnice między prawami a wolnościami człowieka (na przykładzie praw i wolności osobistych zawartych w Konstytucji Rzeczypospolitej Polskiej);"
+  },
+  {
+   "code": "IV.3",
+   "text": "wymienia prawa dzieci i analizuje przepisy Konwencji o prawach dziecka;"
+  },
+  {
+   "code": "IV.4",
+   "text": "podaje przykłady działań Rzecznika Praw Dziecka;"
+  },
+  {
+   "code": "IV.5",
+   "text": "wymienia prawa i wolności polityczne zawarte w Konstytucji Rzeczypospolitej Polskiej; wykazuje, że dzięki nim człowiek może mieć wpływ na życie publiczne;"
+  },
+  {
+   "code": "IV.6",
+   "text": "wykazuje, że prawa człowieka muszą być chronione; wyjaśnia rolę Rzecznika Praw Obywatelskich i podaje przykłady jego działań;"
+  },
+  {
+   "code": "IV.7",
+   "text": "przedstawia przykłady działań organizacji pozarządowych na rzecz ochrony praw człowieka; uzasadnia potrzebę przeciwstawiania się zjawiskom braku tolerancji wobec różnych mniejszości."
+  },
+  {
+   "code": "V.1",
+   "text": "rozpoznaje zachowania związane z przemocą fizyczną i psychiczną, w tym werbalną, wobec siebie i innych; wymienia osoby i instytucje, które należy powiadomić w takich sytuacjach;"
+  },
+  {
+   "code": "V.2",
+   "text": "przedstawia korzyści i zagrożenia wynikające z korzystania z zasobów Internetu; rozpoznaje przemoc w cyberprzestrzeni i wyjaśnia, jak należy na nią reagować;"
+  },
+  {
+   "code": "V.3",
+   "text": "wyjaśnia, na jakich zasadach nieletni odpowiadają za popełnienie wykroczeń i przestępstw;"
+  },
+  {
+   "code": "V.4",
+   "text": "przedstawia uprawnienia policjantów i funkcjonariuszy innych służb porządkowych oraz swoje prawa w kontakcie z tymi służbami."
+  },
+  {
+   "code": "VI.1",
+   "text": "wymienia zadania samorządu gminnego;"
+  },
+  {
+   "code": "VI.2",
+   "text": "przedstawia, jak zorganizowany jest urząd gminy (miasta / dzielnicy);"
+  },
+  {
+   "code": "VI.3",
+   "text": "wymienia organy stanowiące i wykonawcze w gminie (mieście / dzielnicy); przedstawia, jak są one wybierane i jak mogą zostać odwołane; podaje uprawnienia tych organów;"
+  },
+  {
+   "code": "VI.4",
+   "text": "podaje, kto pełni funkcje wójta / burmistrza / prezydenta miasta i przewodniczącego rady gminy / miasta; znajduje w mediach lokalnych informacje na temat publicznych działań osób pełniących funkcje w organach samorządu terytorialnego;"
+  },
+  {
+   "code": "VI.5",
+   "text": "znajduje i przedstawia informacje na temat swojej gminy, wydarzeń i postaci z jej dziejów;"
+  },
+  {
+   "code": "VI.6",
+   "text": "rozpoznaje problemy społeczne swojej społeczności lokalnej (np. wynikające z sytuacji demograficznej, gospodarczej, infrastrukturalnej); formułuje sądy dotyczące tych problemów."
+  },
+  {
+   "code": "VII.1",
+   "text": "znajduje i przedstawia podstawowe informacje o swoim regionie, wydarzenia i postaci z jego dziejów; lokalizuje własne województwo i powiaty wchodzące w jego skład oraz pozostałe województwa;"
+  },
+  {
+   "code": "VII.2",
+   "text": "wymienia przykładowe zadania samorządu powiatowego i województwa;"
+  },
+  {
+   "code": "VII.3",
+   "text": "wymienia organy stanowiące i wykonawcze samorządu powiatowego i województwa; przedstawia, jak są one wybierane i jak mogą zostać odwołane; podaje zadania tych organów;"
+  },
+  {
+   "code": "VII.4",
+   "text": "przedstawia tradycje i zwyczaje swojej społeczności regionalnej."
+  },
+  {
+   "code": "VIII.1",
+   "text": "wyjaśnia, co oznacza być Polakiem lub członkiem innej wspólnoty narodowej / etnicznej oraz co łączy człowieka z ojczyzną – Polską; przedstawia te więzi na własnym przykładzie;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "wyjaśnia, czym obywatelstwo różni się od narodowości; wymienia konstytucyjne obowiązki obywatela;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "analizuje symbole Rzeczypospolitej Polskiej; wyjaśnia, czym powinna przejawiać się postawa patriotyczna młodego i dorosłego człowieka;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "wymienia mieszkające w Polsce mniejszości narodowe i etniczne, grupę posługującą się językiem regionalnym oraz grupy migrantów (w tym uchodźców) i lokalizuje miejsca ich zwartego zamieszkiwania; przedstawia – za Konstytucją Rzeczypospolitej Polskiej – prawa przysługujące etnicznym grupom mniejszościowym;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "uzasadnia, że można pogodzić różne tożsamości społeczno-kulturowe (regionalną, narodową / etniczną, państwową / obywatelską, europejską); rozpoznaje przejawy ksenofobii, w tym rasizmu, szowinizmu i antysemityzmu, oraz uzasadnia potrzebę przeciwstawiania się tym zjawiskom."
+  },
+  {
+   "code": "IX.1",
+   "text": "podaje cnoty obywatelskie (np. odpowiedzialność, troska o dobro wspólne, aktywność, przedsiębiorczość, solidarność, roztropność, tolerancja, odwaga cywilna); wykazuje, odwołując się do działań wybitnych Polek i Polaków, znaczenie ich urzeczywistnienia dla pożytku publicznego;"
+  },
+  {
+   "code": "IX.2",
+   "text": "przedstawia cele i formy działań organizacji pozarządowych aktywnych w społeczności lokalnej i regionie; wykazuje, że działalność tego typu prowadzi do realizacji różnorodnych potrzeb;"
+  },
+  {
+   "code": "IX.3",
+   "text": "przedstawia cele i przykłady działania organizacji społecznych skupiających młodych ludzi w Polsce; wyjaśnia ideę wolontariatu i przedstawia formy działalności wolontariuszy;"
+  },
+  {
+   "code": "IX.4",
+   "text": "przedstawia formy wpływania obywateli na decyzje władz samorządowych, przykłady realizacji lokalnych inicjatyw mieszkańców finansowanych z budżetów obywatelskich oraz przedsięwzięć podejmowanych przez młodzieżowe rady gminy / miasta;"
+  },
+  {
+   "code": "IX.5",
+   "text": "uzasadnia potrzebę przestrzegania zasad etycznych w życiu publicznym; rozpoznaje przejawy ich łamania i podaje skutki takich działań."
+  },
+  {
+   "code": "X.1",
+   "text": "przedstawia funkcje i rodzaje środków masowego przekazu; wyjaśnia znaczenie środków masowego przekazu dla wolności słowa;"
+  },
+  {
+   "code": "X.2",
+   "text": "znajduje w mediach wiadomości na wskazany temat; odróżnia informacje o faktach od komentarzy i opinii; wyjaśnia, na czym powinna polegać rzetelność dziennikarzy;"
+  },
+  {
+   "code": "X.3",
+   "text": "wskazuje cele kampanii społecznych; analizuje materiały z wybranej kampanii tego rodzaju;"
+  },
+  {
+   "code": "X.4",
+   "text": "wykazuje znaczenie opinii publicznej; znajduje w Internecie komunikaty z badań opinii publicznej oraz odczytuje i interpretuje proste wyniki takich badań."
+  },
+  {
+   "code": "XI.1",
+   "text": "wymienia podstawowe cechy i funkcje państwa; wyjaśnia, czym zajmuje się władza państwowa;"
+  },
+  {
+   "code": "XI.2",
+   "text": "wyjaśnia zasadę suwerenności narodu; przedstawia sprawy, które mogą być poddane pod referendum;"
+  },
+  {
+   "code": "XI.3",
+   "text": "wyjaśnia zasadę przedstawicielstwa (demokracji pośredniej); przedstawia zasady wyborów do Sejmu Rzeczypospolitej Polskiej i Senatu Rzeczypospolitej Polskiej oraz zasady działania i najważniejsze kompetencje izb parlamentu;"
+  },
+  {
+   "code": "XI.4",
+   "text": "wyjaśnia zasadę pluralizmu politycznego; wymienia partie polityczne, których przedstawiciele zasiadają w Sejmie Rzeczypospolitej Polskiej ; przedstawia cele działania partii politycznych oraz wykazuje, że konkurują one w życiu publicznym; znajduje informacje na temat działań wybranej partii (jej struktur regionalnych lub centralnych);"
+  },
+  {
+   "code": "XI.5",
+   "text": "wyjaśnia zasadę republikańskiej formy rządu; przedstawia sposób wyboru i podstawowe kompetencje Prezydenta Rzeczypospolitej Polskiej; znajduje informacje o działaniach urzędującego Prezydenta Rzeczypospolitej Polskiej;"
+  },
+  {
+   "code": "XI.6",
+   "text": "wyjaśnia zasadę państwa prawa, w tym zasady niezależności sądów i niezawisłości sędziów; wyjaśnia zasadę dwuinstancyjności postępowania sądowego;"
+  },
+  {
+   "code": "XI.7",
+   "text": "wyjaśnia zasadę konstytucjonalizmu; podaje szczególne cechy konstytucji; znajduje w Konstytucji Rzeczypospolitej Polskiej przepisy dotyczące wskazanej kwestii; podaje kompetencje Trybunału Konstytucyjnego Rzeczypospolitej Polskiej;"
+  },
+  {
+   "code": "XI.8",
+   "text": "wyjaśnia zasadę trójpodziału władzy; objaśnia konieczność poparcia większości sejmowej dla Rady Ministrów Rzeczypospolitej Polskiej (bądź jej działań); przedstawia podstawowe kompetencje Rady Ministrów Rzeczypospolitej Polskiej; podaje imię i nazwisko urzędującego prezesa Rady Ministrów Rzeczypospolitej Polskiej; wykazuje, że decyzje podejmowane w wybranym ministerstwie mają wpływ na życie jego rodziny."
+  },
+  {
+   "code": "XII.1",
+   "text": "wymienia cele i przejawy działania Organizacji Narodów Zjednoczonych i Organizacji Paktu Północnoatlantyckiego;"
+  },
+  {
+   "code": "XII.2",
+   "text": "wymienia cele działania Unii Europejskiej; przedstawia podstawowe korzyści związane z obecnością Polski w tej organizacji dla pracowników i osób podróżujących; znajduje informacje o wykorzystaniu funduszy unijnych w swojej gminie lub swoim regionie;"
+  },
+  {
+   "code": "XII.3",
+   "text": "przedstawia działalność Polski w Organizacji Narodów Zjednoczonych, Unii Europejskiej i Organizacji Paktu Północnoatlantyckiego;"
+  },
+  {
+   "code": "XII.4",
+   "text": "formułuje sądy w sprawach wybranych problemów społecznych współczesnego świata; rozważa propozycje działań w kierunku poprawy warunków życia innych ludzi na świecie."
+  }
+ ]
+}

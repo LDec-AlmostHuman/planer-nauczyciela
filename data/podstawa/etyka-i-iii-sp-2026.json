@@ -1,0 +1,101 @@
+{
+ "subject": "etyka.i-iii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja wczesnoszkolna, klasy I–III: etyka - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "11",
+   "title": "Etyka"
+  },
+  {
+   "code": "11.1",
+   "title": "ja i etyka"
+  },
+  {
+   "code": "11.2",
+   "title": "ja i moje życie"
+  },
+  {
+   "code": "11.3",
+   "title": "ja wśród ludzi"
+  },
+  {
+   "code": "11.4",
+   "title": "ja i przyroda"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "11.1.a",
+   "text": "odróżnia ocenę etyczną, w tym dobre i złe działania, postawy, cele, od innych ocen, w tym: estetycznej – piękne i brzydkie wytwory kultury praktycznej – użyteczne i nieużyteczne przedmioty, działania, a także poznawczej – prawdziwe i fałszywe sądy,"
+  },
+  {
+   "code": "11.1.b",
+   "text": "formułuje proste oceny etyczne w odniesieniu do codziennych doświadczeń oraz poznanych tekstów kultury i uzasadnia je w dyskusji – moduł kultura,"
+  },
+  {
+   "code": "11.1.c",
+   "text": "posługuje się nazwami postaw etycznie wartościowych, takimi jak: sprawiedliwość, szacunek, życzliwość, uczciwość, odpowiedzialność, odwaga, solidarność, troska, przyjaźń, miłość, a także wskazuje przykłady działań będących ich przejawem,"
+  },
+  {
+   "code": "11.1.d",
+   "text": "odróżnia działania, postawy i cele etycznie wartościowe od nieetycznych – moduł kultura,"
+  },
+  {
+   "code": "11.1.e",
+   "text": "na podstawie codziennych doświadczeń i poznanych tekstów kultury formułuje normy moralne, w tym obowiązki moralne, wynikające z tych doświadczeń i tekstów – moduł kultura;"
+  },
+  {
+   "code": "11.2.a",
+   "text": "ocenia pod względem etycznym własne postawy, cele i działania oraz określa konsekwencje tych działań dla siebie i innych,"
+  },
+  {
+   "code": "11.2.b",
+   "text": "wskazuje i podejmuje działania będące przejawem szacunku dla siebie i troski o samego siebie,"
+  },
+  {
+   "code": "11.2.c",
+   "text": "wskazuje przykłady swoich praw i obowiązków – dziecka, ucznia, człowieka – i korzysta z nich we własnym codziennym doświadczeniu;"
+  },
+  {
+   "code": "11.3.a",
+   "text": "ocenia pod względem etycznym postawy innych osób, ich cele i działania oraz określa konsekwencje tych działań dla siebie i pozostałych członków społeczności,"
+  },
+  {
+   "code": "11.3.b",
+   "text": "wskazuje postawy etycznie wartościowe wobec innych, w tym szacunek, życzliwość, solidarność, troskę, odpowiedzialność, oraz podejmuje działania będące ich przejawem, zwłaszcza wobec słabszych, wykluczanych, należących do mniejszości,"
+  },
+  {
+   "code": "11.3.c",
+   "text": "wskazuje i ocenia pod względem etycznym normy moralne ustanawiane przez grupy i wspólnoty, do których należy, w tym także nieformalne grupy rówieśnicze,"
+  },
+  {
+   "code": "11.3.d",
+   "text": "wskazuje postawy służące współpracy, zaufaniu, integracji w grupie i wspólnocie i podejmuje działanie będące ich przejawem,"
+  },
+  {
+   "code": "11.3.e",
+   "text": "przeciwstawia się w sposób etycznie wartościowy działaniom agresywnym wobec siebie i innych;"
+  },
+  {
+   "code": "11.4.a",
+   "text": "ocenia pod względem etycznym postawy, cele i działania wobec przyrody oraz określa konsekwencje tych działań dla środowiska,"
+  },
+  {
+   "code": "11.4.b",
+   "text": "wskazuje i podejmuje działania będące przejawem odpowiedzialności za środowisko i troski o przyrodę,"
+  },
+  {
+   "code": "11.4.c",
+   "text": "wskazuje przykłady zachowań zwierząt jako istot czujących,"
+  },
+  {
+   "code": "11.4.d",
+   "text": "przeciwstawia się w sposób etycznie wartościowy działaniom szkodliwym dla środowiska i krzywdzącym zwierzęta."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "subject": "technika",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - technika - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Kultura pracy"
+  },
+  {
+   "code": "II",
+   "title": "Wychowanie komunikacyjne"
+  },
+  {
+   "code": "III",
+   "title": "Inżynieria materiałowa"
+  },
+  {
+   "code": "IV",
+   "title": "Dokumentacja techniczna"
+  },
+  {
+   "code": "V",
+   "title": "Mechatronika"
+  },
+  {
+   "code": "VI",
+   "title": "Technologia wytwarzania"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "przestrzega regulaminu pracowni technicznej;"
+  },
+  {
+   "code": "I.2",
+   "text": "przestrzega zasad bezpieczeństwa i higieny pracy na stanowisku;"
+  },
+  {
+   "code": "I.3",
+   "text": "wyjaśnia znaczenie znaków bezpieczeństwa (piktogramów);"
+  },
+  {
+   "code": "I.4",
+   "text": "dba o powierzone narzędzia i przybory;"
+  },
+  {
+   "code": "I.5",
+   "text": "współpracuje i podejmuje różne role, działając w zespole;"
+  },
+  {
+   "code": "I.6",
+   "text": "posługuje się nazewnictwem technicznym;"
+  },
+  {
+   "code": "I.7",
+   "text": "wykonuje prace z należytą starannością i dbałością;"
+  },
+  {
+   "code": "I.8",
+   "text": "jest świadomym i odpowiedzialnym użytkownikiem wytworów techniki;"
+  },
+  {
+   "code": "I.9",
+   "text": "śledzi postęp techniczny oraz dostrzega i poznaje zmiany zachodzące w technice wokół niego;"
+  },
+  {
+   "code": "I.10",
+   "text": "ocenia swoje predyspozycje techniczne w kontekście wyboru przyszłego kierunku kształcenia."
+  },
+  {
+   "code": "II.1",
+   "text": "przestrzega przepisów i zasad obowiązujących w ruchu drogowym oraz interpretuje znaki i sygnały drogowe dotyczące pasażera, pieszego oraz kierującego rowerem i innymi urządzeniami wykorzystywanymi przez uczniów w ruchu drogowym: a) klasyfikuje uczestników ruchu drogowego oraz przedstawia prawa i obowiązki ich dotyczące, b) definiuje najważniejsze pojęcia związane z ruchem drogowym (w szczególności pojęcie drogi, elementy i rodzaje drogi, pojazdy i ich rodzaje), c) charakteryzuje podstawowe manewry w ruchu drogowym, d) interpretuje zasady ruchu drogowego obowiązujące na skrzyżowaniach i przejazdach kolejowo-drogowych, e) uzasadnia konieczność oraz wskazuje okoliczności stosowania zasady szczególnej ostrożności i ograniczonego zaufania, f) wyjaśnia sposób zachowania się w miejscu wypadku drogowego i potrafi przekazać odpowiednim służbom informację o wypadku, g) opisuje następstwa wypadków drogowych, h) rozróżnia znaki drogowe pionowe, poziome i sygnały drogowe oraz objaśnia ich znaczenie, i) interpretuje sygnały nadawane przez osoby uprawnione do kierowania ruchem oraz określa hierarchię ważności znaków i sygnałów;"
+  },
+  {
+   "code": "II.2",
+   "text": "bezpiecznie uczestniczy w ruchu drogowym jako pasażer, pieszy i rowerzysta: a) wyjaśnia potrzebę stosowania i konsekwencje niestosowania środków bezpieczeństwa przez pieszego (elementy odblaskowe), kierowcę i pasażerów w pojazdach samochodowych (w szczególności: pasy bezpieczeństwa, foteliki, zagłówki) oraz kierującego np. rowerem (kask, elementy odblaskowe i inne), b) omawia zasady zachowania się na przystankach i w środkach publicznego transportu zbiorowego, c) interpretuje warunki dopuszczenia do uczestnictwa w ruchu drogowym kierującego rowerem, hulajnogą elektryczną lub urządzeniem transportu osobistego, d) dysponuje wiedzą teoretyczną dotyczącą bezpiecznego poruszania się rowerem, potrzebną do przystąpienia do egzaminu w zakresie karty rowerowej, e) posiada umiejętność jazdy rowerem – w przypadku ubiegania się o kartę rowerową, f) korzysta w sposób świadomy z elementów podnoszących bezpieczeństwo w ruchu drogowym, g) respektuje nakazy i zakazy obowiązujące pasażera, pieszego, kierującego rowerem oraz innymi urządzeniami wykorzystywanymi przez uczniów w ruchu drogowym, h) przedstawia konsekwencje korzystania z telefonu lub innego urządzenia elektronicznego podczas wchodzenia lub przechodzenia przez jezdnię, podczas kierowania rowerem i innymi urządzeniami wykorzystywanymi przez uczniów w ruchu drogowym, i) przyjmuje postawę szacunku wobec innych uczestników ruchu drogowego, ze szczególnym uwzględnieniem osób z niepełnosprawnościami i starszych;"
+  },
+  {
+   "code": "II.3",
+   "text": "konserwuje i reguluje rower oraz przygotowuje go do jazdy z zachowaniem zasad bezpieczeństwa: a) rozpoznaje i klasyfikuje układy techniczne roweru ze względu na ich budowę i funkcję, jaką pełnią, b) kontroluje i reguluje elementy roweru wpływające na bezpieczeństwo jazdy, c) wymienia obowiązkowe i zalecane wyposażenie roweru oraz wyjaśnia konieczność utrzymywania go w sprawności technicznej."
+  },
+  {
+   "code": "III.1",
+   "text": "rozpoznaje, charakteryzuje i określa właściwości: a) materiałów konstrukcyjnych (papier, drewno i materiały drewnopochodne, metale, tworzywa sztuczne, materiały włókiennicze, materiały kompozytowe, materiały elektrotechniczne), b) elementów elektrotechnicznych i elektronicznych (np. źródła prądu elektrycznego, żarówki, wyłączniki, przełączniki, bezpieczniki, rezystory, diody, tranzystory, kondensatory, cewki indukcyjne);"
+  },
+  {
+   "code": "III.2",
+   "text": "stosuje odpowiednie metody konserwacji materiałów konstrukcyjnych;"
+  },
+  {
+   "code": "III.3",
+   "text": "dobiera materiał w zależności od charakteru pracy;"
+  },
+  {
+   "code": "III.4",
+   "text": "dobiera zamienniki materiałowe, uwzględniając ich właściwości;"
+  },
+  {
+   "code": "III.5",
+   "text": "racjonalnie gospodaruje różnorodnymi materiałami;"
+  },
+  {
+   "code": "III.6",
+   "text": "rozróżnia i stosuje zasady segregowania i przetwarzania odpadów z różnych materiałów oraz elementów elektrotechnicznych i elektronicznych."
+  },
+  {
+   "code": "IV.1",
+   "text": "rozróżnia rysunki techniczne (maszynowe, budowlane, elektryczne, krawieckie, schematy elektroniczne);"
+  },
+  {
+   "code": "IV.2",
+   "text": "wykonuje proste rysunki techniczne w postaci szkiców;"
+  },
+  {
+   "code": "IV.3",
+   "text": "przygotowuje dokumentację rysunkową (stosuje rzuty prostokątne i aksonometryczne);"
+  },
+  {
+   "code": "IV.4",
+   "text": "czyta rysunki wykonawcze i złożeniowe;"
+  },
+  {
+   "code": "IV.5",
+   "text": "analizuje rysunki zawarte w instrukcjach obsługi i katalogach;"
+  },
+  {
+   "code": "IV.6",
+   "text": "odczytuje i interpretuje informacje zamieszczone w instrukcjach obsługi urządzeń, na tabliczce znamionowej, opakowaniach żywności, metkach odzieżowych i elementach elektronicznych."
+  },
+  {
+   "code": "V.1",
+   "text": "wyjaśnia na przykładach prostych urządzeń zasady współdziałania elementów mechanicznych, elektrycznych i elektronicznych;"
+  },
+  {
+   "code": "V.2",
+   "text": "odpowiedzialnie i bezpiecznie posługuje się sprzętem mechanicznym, elektrycznym i elektronicznym znajdującym się w domu;"
+  },
+  {
+   "code": "V.3",
+   "text": "projektuje i konstruuje, m.in. z gotowych elementów, proste urządzenia i mechanizmy, zabawki, roboty, modele mechaniczno-elektroniczne, w tym programowalne."
+  },
+  {
+   "code": "VI.1",
+   "text": "rozróżnia rodzaje obróbki różnych materiałów i dostosowuje rodzaj obróbki do przewidzianego efektu końcowego;"
+  },
+  {
+   "code": "VI.2",
+   "text": "dobiera i dostosowuje narzędzia wykorzystywane do określonej obróbki;"
+  },
+  {
+   "code": "VI.3",
+   "text": "bezpiecznie posługuje się narzędziami, przyborami i urządzeniami;"
+  },
+  {
+   "code": "VI.4",
+   "text": "opracowuje harmonogram działań przy różnych formach organizacji pracy;"
+  },
+  {
+   "code": "VI.5",
+   "text": "reguluje urządzenia techniczne;"
+  },
+  {
+   "code": "VI.6",
+   "text": "dokonuje pomiarów za pomocą odpowiedniego sprzętu pomiarowego;"
+  },
+  {
+   "code": "VI.7",
+   "text": "dokonuje montażu poszczególnych części w całość, stosując różne rodzaje połączeń (rozłączne i nierozłączne, pośrednie i bezpośrednie, spoczynkowe i ruchowe)."
+  }
+ ]
+}

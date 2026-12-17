@@ -1,0 +1,317 @@
+{
+ "subject": "przysposobienie_pdp",
+ "school_type": "spec_pdp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły specjalnej przysposabiającej do pracy - załącznik nr 2 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Taki sam, ale inny:"
+  },
+  {
+   "code": "II",
+   "title": "Aktywny społecznie:"
+  },
+  {
+   "code": "III",
+   "title": "Aktywny zawodowo:"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "odkrywanie siebie jako osoby dorosłej;"
+  },
+  {
+   "code": "I.2",
+   "text": "kształtowanie świadomości własnej tożsamości;"
+  },
+  {
+   "code": "I.3",
+   "text": "doskonalenie umiejętności rozpoznawania i wyrażania uczuć;"
+  },
+  {
+   "code": "I.4",
+   "text": "uczenie się elementów kultury osobistej – wygląd zewnętrzny, higiena osobista, odpowiednie zachowanie się w różnych sytuacjach;"
+  },
+  {
+   "code": "I.5",
+   "text": "rozumienie własnej niepełnosprawności i ograniczeń z niej wynikających;"
+  },
+  {
+   "code": "I.6",
+   "text": "rozumienie roli ucznia jako osoby dorosłej w szkole przysposabiającej do pracy;"
+  },
+  {
+   "code": "I.7",
+   "text": "posługiwanie się dowodem osobistym i innymi dokumentami;"
+  },
+  {
+   "code": "I.8",
+   "text": "doskonalenie umiejętności radzenia sobie w sytuacjach trudnych i niebezpiecznych;"
+  },
+  {
+   "code": "I.9",
+   "text": "doskonalenie umiejętności wyboru odzieży i ubierania się adekwatnego do sytuacji, pogody;"
+  },
+  {
+   "code": "I.10",
+   "text": "akceptowanie zmian i szacunek dla własnego ciała;"
+  },
+  {
+   "code": "I.11",
+   "text": "poszanowanie prawa do intymności;"
+  },
+  {
+   "code": "I.12",
+   "text": "doskonalenie umiejętności nawiązywania relacji z innymi ludźmi;"
+  },
+  {
+   "code": "I.13",
+   "text": "uczenie się nawiązywania właściwych relacji z płcią przeciwną: koleżeństwo, przyjaźń, zakochanie, związek;"
+  },
+  {
+   "code": "I.14",
+   "text": "rozumienie sytuacji małżeństwa, w którym występuje niepełnosprawność;"
+  },
+  {
+   "code": "I.15",
+   "text": "poznawanie zasad sprawowania opieki nad dzieckiem; rozumienie, co oznacza odpowiedzialne rodzicielstwo;"
+  },
+  {
+   "code": "I.16",
+   "text": "doskonalenie umiejętności aktywnego udziału w życiu rodziny;"
+  },
+  {
+   "code": "I.17",
+   "text": "doskonalenie umiejętności oceny własnych kompetencji;"
+  },
+  {
+   "code": "I.18",
+   "text": "rozwijanie swoich zainteresowań;"
+  },
+  {
+   "code": "I.19",
+   "text": "uczenie się odróżniania marzeń realnych od nierealnych;"
+  },
+  {
+   "code": "I.20",
+   "text": "uczenie się odróżniania fikcji od rzeczywistości – świat kina, teatru, literatury, gier komputerowych;"
+  },
+  {
+   "code": "I.21",
+   "text": "dalsze poznawanie własnego regionu, kultury, tradycji regionalnych, organizacji i instytucji działających na danym terenie;"
+  },
+  {
+   "code": "I.22",
+   "text": "rozumienie ważnych wydarzeń w rodzinie, miejscu zamieszkania, kraju, uczestniczenie w tych wydarzeniach;"
+  },
+  {
+   "code": "I.23",
+   "text": "uczenie się utożsamiania z własnym krajem;"
+  },
+  {
+   "code": "I.24",
+   "text": "uczenie się samodzielnego planowania wydatków i gospodarowania pieniędzmi;"
+  },
+  {
+   "code": "I.25",
+   "text": "doskonalenie umiejętności samodzielnego robienia zakupów i korzystania z punktów usługowych;"
+  },
+  {
+   "code": "I.26",
+   "text": "doskonalenie umiejętności dbania o zdrowy styl życia;"
+  },
+  {
+   "code": "I.27",
+   "text": "rozumienie konieczności wykonywania badań profilaktycznych (badania okresowe, wizyty u stomatologa, urologa, ginekologa);"
+  },
+  {
+   "code": "I.28",
+   "text": "doskonalenie umiejętności korzystania z instrukcji (opracowanych przy pomocy zdjęć, obrazków, symboli, z tekstem łatwym do czytania itp.);"
+  },
+  {
+   "code": "I.29",
+   "text": "doskonalenie umiejętności przygotowania posiłków dla siebie i bliskich;"
+  },
+  {
+   "code": "I.30",
+   "text": "uczenie się radzenia sobie z problemem chorób i śmierci bliskich osób, przeżywanie żałoby;"
+  },
+  {
+   "code": "I.31",
+   "text": "uczenie się określania planów na przyszłość;"
+  },
+  {
+   "code": "I.32",
+   "text": "uczenie się pisania podań;"
+  },
+  {
+   "code": "I.33",
+   "text": "uczenie się wypełniania ankiety osobowej;"
+  },
+  {
+   "code": "I.34",
+   "text": "poznawanie prawa, w tym uprawnień osób z niepełnosprawnościami do korzystania z systemu wsparcia społecznego;"
+  },
+  {
+   "code": "I.35",
+   "text": "poznawanie obowiązków wobec prawa;"
+  },
+  {
+   "code": "I.36",
+   "text": "rozumienie roli absolwenta szkoły;"
+  },
+  {
+   "code": "I.37",
+   "text": "poznawanie ważności dokumentów, które uczeń otrzymuje na zakończenie szkoły;"
+  },
+  {
+   "code": "I.38",
+   "text": "doskonalenie umiejętności organizowania sobie czasu wolnego;"
+  },
+  {
+   "code": "I.39",
+   "text": "rozumienie konieczności budowania wokół siebie kręgu wsparcia – grupy przyjaznych osób (sąsiedzi, dalsza rodzina, rówieśnicy, znajomi, rodzina itd.)."
+  },
+  {
+   "code": "II.1",
+   "text": "poznawanie znaczenia słów: odpowiedzialność, obowiązkowość;"
+  },
+  {
+   "code": "II.2",
+   "text": "doskonalenie umiejętności poprawnego zachowania się w miejscach publicznych;"
+  },
+  {
+   "code": "II.3",
+   "text": "doskonalenie umiejętności dokonywania wyborów w różnych sytuacjach życiowych;"
+  },
+  {
+   "code": "II.4",
+   "text": "doskonalenie umiejętności współpracy z innymi osobami;"
+  },
+  {
+   "code": "II.5",
+   "text": "rozumienie sytuacji utrzymania bliskości lub dystansu w relacjach z innymi;"
+  },
+  {
+   "code": "II.6",
+   "text": "doskonalenie umiejętności pomagania sobie i innym;"
+  },
+  {
+   "code": "II.7",
+   "text": "uczenie się wykonywania pracy charytatywnej/wolontariackiej;"
+  },
+  {
+   "code": "II.8",
+   "text": "uczenie się prowadzenia życia towarzyskiego;"
+  },
+  {
+   "code": "II.9",
+   "text": "doskonalenie umiejętności radzenia sobie w sytuacjach groźnych i trudnych;"
+  },
+  {
+   "code": "II.10",
+   "text": "uczenie się radzenia sobie ze stresem;"
+  },
+  {
+   "code": "II.11",
+   "text": "uczenie się bycia asertywnym;"
+  },
+  {
+   "code": "II.12",
+   "text": "stosowanie się do zasad savoir-vivre (odpowiednie zachowanie w różnych sytuacjach, postawy wobec innych osób);"
+  },
+  {
+   "code": "II.13",
+   "text": "poznawanie zasad bezpieczeństwa w kontaktach z innymi ludźmi, nawiązywanych za pomocą Internetu i innych nowych technologii;"
+  },
+  {
+   "code": "II.14",
+   "text": "uczenie się orientacji w przestrzeni bliższego i dalszego środowiska;"
+  },
+  {
+   "code": "II.15",
+   "text": "rozwijanie i doskonalenie umiejętności korzystania z transportu publicznego;"
+  },
+  {
+   "code": "II.16",
+   "text": "poznawanie dziennych placówek aktywności dla osób dorosłych;"
+  },
+  {
+   "code": "II.17",
+   "text": "uczenie się zachowań właściwych dla pracownika/uczestnika placówki aktywności dla osób dorosłych;"
+  },
+  {
+   "code": "II.18",
+   "text": "uczenie się samodzielności w mieszkaniu treningowym."
+  },
+  {
+   "code": "III.1",
+   "text": "rozpoznawanie i nazywanie własnych potrzeb i oczekiwań w odniesieniu do pracy; uczenie się wskazywania swoich mocnych i słabych stron w sytuacji pracy;"
+  },
+  {
+   "code": "III.2",
+   "text": "uczenie się określania swoich preferencji (zainteresowań) i predyspozycji zawodowych, doskonalenie umiejętności planowania swojej przyszłości zawodowej;"
+  },
+  {
+   "code": "III.3",
+   "text": "poznawanie znaczenia pracy w życiu człowieka;"
+  },
+  {
+   "code": "III.4",
+   "text": "poznawanie zawodów i czynności zawodowych, dokonywanie wyborów zgodnie z preferencjami i możliwościami;"
+  },
+  {
+   "code": "III.5",
+   "text": "poznawanie szans i zagrożeń wynikających z podjęcia decyzji o zatrudnieniu;"
+  },
+  {
+   "code": "III.6",
+   "text": "uczenie się aktywnego poszukiwania pracy;"
+  },
+  {
+   "code": "III.7",
+   "text": "doskonalenie umiejętności posługiwania się komputerem i wykorzystywania go jako źródła informacji i narzędzia wypowiedzi;"
+  },
+  {
+   "code": "III.8",
+   "text": "uczenie się technik autoprezentacji i prowadzenia rozmowy kwalifikacyjnej z pracodawcą;"
+  },
+  {
+   "code": "III.9",
+   "text": "uczestniczenie w praktykach wspomaganych; uczenie się czynności pracy na konkretnych stanowiskach pracy;"
+  },
+  {
+   "code": "III.10",
+   "text": "zapoznanie się z dokumentacją formalną związaną z podjęciem zatrudnienia;"
+  },
+  {
+   "code": "III.11",
+   "text": "poznanie praw i obowiązków pracownika;"
+  },
+  {
+   "code": "III.12",
+   "text": "poznanie praw i obowiązków pracodawcy;"
+  },
+  {
+   "code": "III.13",
+   "text": "poznanie zasad bezpieczeństwa i higieny pracy oraz przepisów przeciwpożarowych;"
+  },
+  {
+   "code": "III.14",
+   "text": "uczenie się radzenia sobie z sytuacjami trudnymi w pracy;"
+  },
+  {
+   "code": "III.15",
+   "text": "kształtowanie umiejętności społecznych niezbędnych w pracy;"
+  },
+  {
+   "code": "III.16",
+   "text": "poznanie stanowiska pracy i kultury zakładu pracy."
+  }
+ ]
+}

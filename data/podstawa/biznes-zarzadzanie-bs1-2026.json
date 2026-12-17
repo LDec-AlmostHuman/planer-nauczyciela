@@ -1,0 +1,293 @@
+{
+ "subject": "biznes_zarzadzanie",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - biznes i zarządzanie - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Osoba przedsiębiorcza we współczesnym świecie: przedsiębiorczość w gospodarce rynkowej, kompetencje przedsiębiorcze i metody ich doskonalenia, umiejętności interpersonalne, praca zespołowa, kreatywne myślenie, rola innowacji w przedsiębiorczości"
+  },
+  {
+   "code": "II",
+   "title": "Zarządzanie projektami: specyfika projektu, zakres, etapy i cele projektu, planowanie zadań projektowych, budżet i harmonogram działań, role w projekcie i podział zadań, podsumowywanie zadań projektowych"
+  },
+  {
+   "code": "III",
+   "title": "Gospodarka rynkowa: przedsiębiorczość w gospodarce rynkowej, cechy gospodarki rynkowej, rodzaje rynków, mechanizm rynkowy, podmioty gospodarki rynkowej, podmioty ekonomii społecznej, parametry charakteryzujące gospodarkę, budżet państwa i budżety jednostek samorządu terytorialnego, rola państwa w gospodarce, konsument na rynku, patriotyzm gospodarczy"
+  },
+  {
+   "code": "IV",
+   "title": "Finanse osobiste: pieniądz, obieg pieniądza, postawy wobec pieniędzy, dojrzałość finansowa, instytucje rynku finansowego, budżet gospodarstwa domowego, spirala zadłużenia, podatki, formy oszczędzania i inwestowania, ryzyko inwestycyjne, usługi bankowe, bezpieczeństwo elektronicznych usług finansowych, finansowe zabezpieczenie przyszłości, ubezpieczenia społeczne, ubezpieczenia majątkowe i na życie, inwestowanie na Giełdzie Papierów Wartościowych, etyka w finansach"
+  },
+  {
+   "code": "V",
+   "title": "Osoba przedsiębiorcza na rynku pracy: kariera zawodowa, poszukiwanie pracy, rozmowa kwalifikacyjna, autoprezentacja, formułowanie opinii zwrotnej, etyka w pracy"
+  },
+  {
+   "code": "VI",
+   "title": "Przedsiębiorstwo: zarządzanie przedsiębiorstwem, własny biznes i jego otoczenie, finanse przedsiębiorstwa, etyka w biznesie, społeczna odpowiedzialność przedsiębiorstw"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "na wybranych przykładach identyfikuje cechy człowieka przedsiębiorczego, rozpoznaje je u siebie i określa związek zachowania się osoby przedsiębiorczej z szansami, jakie stwarza gospodarka rynkowa;"
+  },
+  {
+   "code": "I.2",
+   "text": "dostrzega znaczenie przedsiębiorczości, w tym innowacyjności i kreatywności, w życiu osobistym, społecznym i gospodarczym;"
+  },
+  {
+   "code": "I.3",
+   "text": "identyfikuje składowe kompetencji osoby przedsiębiorczej (w zakresie wiedzy, umiejętności, postaw) i zależności zachodzące między nimi, a także dokonuje analizy własnych kompetencji i przygotowuje plan rozwoju kompetencji przedsiębiorczych;"
+  },
+  {
+   "code": "I.4",
+   "text": "wyjaśnia rolę umiejętności w zakresie komunikacji interpersonalnej jako składową kompetencji przedsiębiorczych oraz stosuje różne formy komunikacji werbalnej i niewerbalnej we współdziałaniu z innymi;"
+  },
+  {
+   "code": "I.5",
+   "text": "rozpoznaje techniki wywierania wpływu na ludzi i stosuje sposoby obrony przed manipulacją;"
+  },
+  {
+   "code": "I.6",
+   "text": "stosuje techniki zarządzania czasem w pracy indywidualnej i zespołowej;"
+  },
+  {
+   "code": "I.7",
+   "text": "charakteryzuje etapy podejmowania decyzji i stosuje metody wspomagające ten proces;"
+  },
+  {
+   "code": "I.8",
+   "text": "wyjaśnia znaczenie pracy zespołowej, charakteryzuje główne bariery w budowaniu zespołu i organizuje jego pracę w celu realizacji określonego zadania;"
+  },
+  {
+   "code": "I.9",
+   "text": "wyjaśnia, na czym polega kreatywne myślenie i jego znaczenie w procesie identyfikacji szans rynkowych na nowe przedsięwzięcie biznesowe lub społeczne;"
+  },
+  {
+   "code": "I.10",
+   "text": "charakteryzuje najważniejsze bariery oraz stosuje techniki pobudzające kreatywne myślenie w pracy indywidualnej i zespołowej;"
+  },
+  {
+   "code": "I.11",
+   "text": "rozróżnia rodzaje i źródła innowacji, a także wyjaśnia na wybranych przykładach ich wpływ na zdolności konkurencyjne przedsiębiorstw na rynku."
+  },
+  {
+   "code": "II.1",
+   "text": "rozumie istotę projektu, identyfikuje i omawia poszczególne etapy projektu oraz charakteryzuje je na wybranym przykładzie;"
+  },
+  {
+   "code": "II.2",
+   "text": "definiuje cele projektu, wykorzystując technikę SMART;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyróżnia zadania w projekcie i określa role w projekcie poszczególnych członków zespołu (na wybranym przykładzie);"
+  },
+  {
+   "code": "II.4",
+   "text": "przygotowuje harmonogram i prosty budżet projektowy na podstawie zebranych danych;"
+  },
+  {
+   "code": "II.5",
+   "text": "w czasie realizacji przykładowych zadań projektowych wprowadza zmiany do wcześniej zaplanowanych prac;"
+  },
+  {
+   "code": "II.6",
+   "text": "sporządza zwięzłe sprawozdania z przeprowadzonych zadań projektowych, analizując powstałe problemy i zidentyfikowane ryzyka."
+  },
+  {
+   "code": "III.1",
+   "text": "dostrzega znaczenie przedsiębiorczości w rozwoju społeczno-gospodarczym – w skali lokalnej, regionalnej, krajowej i globalnej;"
+  },
+  {
+   "code": "III.2",
+   "text": "wykazuje zalety gospodarki opartej na mechanizmie rynkowym, doceniając fundamentalne wartości, na jakich się ona opiera (wolność gospodarcza, prywatna własność);"
+  },
+  {
+   "code": "III.3",
+   "text": "analizuje funkcje rynku i rozróżnia rodzaje rynków;"
+  },
+  {
+   "code": "III.4",
+   "text": "wyjaśnia prawo popytu i podaży oraz charakteryzuje czynniki wpływające na wielkość popytu i podaży;"
+  },
+  {
+   "code": "III.5",
+   "text": "określa zależności między podmiotami gospodarki rynkowej, w tym państwem, gospodarstwem domowym i przedsiębiorstwem;"
+  },
+  {
+   "code": "III.6",
+   "text": "identyfikuje podstawowe parametry charakteryzujące gospodarkę (w tym produkt krajowy brutto (PKB), inflacja, zatrudnienie, bezrobocie);"
+  },
+  {
+   "code": "III.7",
+   "text": "analizuje źródła wpływów i kierunki wydatków budżetu państwa oraz przykładowej jednostki samorządu terytorialnego, wyjaśnia wpływ deficytu budżetowego i długu publicznego na funkcjonowanie państwa i gospodarki;"
+  },
+  {
+   "code": "III.8",
+   "text": "charakteryzuje organizacje i instytucje prokonsumenckie oraz potrafi korzystać z praw przysługujących konsumentom, w tym składać reklamację;"
+  },
+  {
+   "code": "III.9",
+   "text": "rozumie, na czym polega współczesny patriotyzm gospodarczy, i dostrzega jego przejawy m.in. w uczciwym prowadzeniu i rozwijaniu działalności gospodarczej w Polsce, płaceniu podatków w Polsce, wykorzystywaniu rodzimych technologii, kupowaniu polskich produktów."
+  },
+  {
+   "code": "IV.1",
+   "text": "omawia funkcje i formy pieniądza oraz jego obieg w gospodarce;"
+  },
+  {
+   "code": "IV.2",
+   "text": "identyfikuje swoją postawę wobec pieniędzy oraz rozróżnia podstawowe postawy ludzi wobec pieniędzy, wymienia wady i zalety każdej z nich oraz omawia poziomy dojrzałości finansowej;"
+  },
+  {
+   "code": "IV.3",
+   "text": "charakteryzuje najważniejsze instytucje rynku finansowego w Polsce oraz objaśnia ich znaczenie w funkcjonowaniu gospodarki, przedsiębiorstw i konsumentów;"
+  },
+  {
+   "code": "IV.4",
+   "text": "wyjaśnia podstawowe zasady tworzenia budżetu gospodarstwa domowego, formułuje praktyczne rady pozwalające poprawić jakość zarządzania budżetem oraz uniknąć spirali zadłużenia i wyjść z niej;"
+  },
+  {
+   "code": "IV.5",
+   "text": "wymienia podstawowe rodzaje podatków w Polsce, ze szczególnym uwzględnieniem podatków, których podatnikami są członkowie gospodarstwa domowego;"
+  },
+  {
+   "code": "IV.6",
+   "text": "wyjaśnia, z czego wynikają różnice między wynagrodzeniem brutto i netto;"
+  },
+  {
+   "code": "IV.7",
+   "text": "dobiera odpowiednie sposoby rozliczeń i możliwe do zastosowania ulgi w podatku dochodowym od osób fizycznych (PIT);"
+  },
+  {
+   "code": "IV.8",
+   "text": "rozróżnia formy oszczędzania i podstawowe formy inwestowania, ocenia je pod względem ryzyka, przewidywanych zysków i płynności;"
+  },
+  {
+   "code": "IV.9",
+   "text": "ma świadomość pułapek związanych z wyborem podstawowych form oszczędzania i inwestowania, w tym inwestowania spekulacyjnego (z uwzględnieniem inwestycji alternatywnych), wykazuje różnice między inwestowaniem i hazardem oraz przeprowadza symulowaną alokację środków finansowych w wybrane formy oszczędzania i inwestowania;"
+  },
+  {
+   "code": "IV.10",
+   "text": "analizuje oferty usług banków oraz spółdzielczych kas oszczędnościowo-kredytowych w zakresie kont osobistych, kart płatniczych, lokat terminowych, kredytów i pożyczek oraz oferty pozabankowych instytucji pożyczkowych, uwzględniając realną stopę procentową, a także gwarancje depozytów;"
+  },
+  {
+   "code": "IV.11",
+   "text": "rozumie zasady bezpieczeństwa i dostrzega zagrożenia przy korzystaniu z systemów elektronicznych związanych z finansami osobistymi, w tym bankowości elektronicznej;"
+  },
+  {
+   "code": "IV.12",
+   "text": "dostrzega konieczność wczesnego rozpoczęcia systematycznego oszczędzania i inwestowania środków finansowych na emeryturę i jest świadomy efektów finansowych związanych z procentem składanym w przypadku długiego okresu lokowania środków;"
+  },
+  {
+   "code": "IV.13",
+   "text": "charakteryzuje system zabezpieczenia społecznego (ubezpieczenia społeczne i zdrowotne) oraz rodzaje ubezpieczeń (osobowych i majątkowych) według różnych kryteriów i porównuje oferty zakładów ubezpieczeń na przykładzie ubezpieczenia nieruchomości lub pojazdów mechanicznych, ze szczególnym uwzględnieniem relacji zakresów ochrony i sum ubezpieczeń do wysokości składki;"
+  },
+  {
+   "code": "IV.14",
+   "text": "charakteryzuje rodzaje papierów wartościowych i objaśnia mechanizm inwestowania w akcje na giełdzie papierów wartościowych na przykładzie Giełdy Papierów Wartościowych w Warszawie;"
+  },
+  {
+   "code": "IV.15",
+   "text": "krytycznie analizuje przykładowe umowy produktów finansowych (np. umowy kredytu lub pożyczki, ogólne warunki ubezpieczenia);"
+  },
+  {
+   "code": "IV.16",
+   "text": "jest świadomy, że należy korzystać z różnorodnych i wiarygodnych źródeł informacji przed podjęciem decyzji finansowych;"
+  },
+  {
+   "code": "IV.17",
+   "text": "ocenia przykłady praktyk i zachowań etycznych oraz nieetycznych na rynku finansowym i formułuje rekomendacje, co zrobić, żeby nie paść ofiarą nieuczciwych praktyk."
+  },
+  {
+   "code": "V.1",
+   "text": "na podstawie analizy ścieżek kariery znanych ludzi oraz własnych oczekiwań planuje swoją karierę zawodową i wymienia jej etapy w czasie;"
+  },
+  {
+   "code": "V.2",
+   "text": "formułuje własne cele zawodowe zgodnie z zasadą SMART, z zachowaniem równowagi z planami w życiu prywatnym, i opisuje możliwości ich realizacji;"
+  },
+  {
+   "code": "V.3",
+   "text": "opracowuje plan swojej ścieżki edukacyjnej;"
+  },
+  {
+   "code": "V.4",
+   "text": "analizuje swoje kompetencje i zestawia je z zapotrzebowaniem na rynku pracy;"
+  },
+  {
+   "code": "V.5",
+   "text": "analizuje oferty pracy, wskazuje najbardziej i najmniej poszukiwane zawody oraz identyfikuje potencjalne trudności w znalezieniu pracy przez osoby bezrobotne;"
+  },
+  {
+   "code": "V.6",
+   "text": "przygotowuje dokumenty aplikacyjne związane z ubieganiem się o pracę;"
+  },
+  {
+   "code": "V.7",
+   "text": "dokonuje autoprezentacji jako kandydat do pracy i na podstawie konstruktywnej informacji zwrotnej koryguje swoje wystąpienie;"
+  },
+  {
+   "code": "V.8",
+   "text": "rozumie zasady prowadzenia rozmowy kwalifikacyjnej;"
+  },
+  {
+   "code": "V.9",
+   "text": "wymienia podstawowe prawa i obowiązki pracownika (w tym młodocianego) i pracodawcy;"
+  },
+  {
+   "code": "V.10",
+   "text": "na wybranych przykładach wymienia różnice między zatrudnieniem a samozatrudnieniem oraz analizuje ich zalety i wady;"
+  },
+  {
+   "code": "V.11",
+   "text": "identyfikuje konsekwencje nieetycznych zachowań w relacjach pracownik – pracodawca."
+  },
+  {
+   "code": "VI.1",
+   "text": "rozumie istotę procesu zarządzania przedsiębiorstwem i dostrzega znaczenie zarządzania w osiąganiu celów przedsiębiorstwa;"
+  },
+  {
+   "code": "VI.2",
+   "text": "dyskutuje na tematy związane z prowadzeniem biznesu podczas spotkania z przedsiębiorcą;"
+  },
+  {
+   "code": "VI.3",
+   "text": "inspirując się doświadczeniami własnymi i znanych przedsiębiorców oraz bazując na zebranych informacjach z rynku (zachowaniach klientów i konkurentów), znajduje pomysły na własną działalność gospodarczą i ocenia je pod względem innowacyjności;"
+  },
+  {
+   "code": "VI.4",
+   "text": "w ramach pracy projektowej przygotowuje w zespole wstępną koncepcję własnego biznesu;"
+  },
+  {
+   "code": "VI.5",
+   "text": "ma świadomość znaczenia ochrony własności intelektualnej w prowadzonej działalności;"
+  },
+  {
+   "code": "VI.6",
+   "text": "analizuje mikro- i makrootoczenie przedsiębiorstwa, identyfikuje mocne i słabe strony oraz szanse i zagrożenia projektowanego przedsiębiorstwa;"
+  },
+  {
+   "code": "VI.7",
+   "text": "identyfikuje możliwe źródła finansowania działalności przedsiębiorstw;"
+  },
+  {
+   "code": "VI.8",
+   "text": "prognozuje efekty finansowe projektowanego przedsiębiorstwa na podstawie zestawienia planowanych przychodów i kosztów;"
+  },
+  {
+   "code": "VI.9",
+   "text": "rozróżnia zachowania etyczne i nieetyczne w biznesie, w tym przejawy korupcji w życiu gospodarczym, oraz rozumie istotę i cele społecznej odpowiedzialności przedsiębiorstw;"
+  },
+  {
+   "code": "VI.10",
+   "text": "dokonuje prezentacji koncepcji własnego biznesu i na podstawie komunikatów zwrotnych modyfikuje jej elementy."
+  }
+ ]
+}

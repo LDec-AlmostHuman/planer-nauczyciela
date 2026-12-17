@@ -1,0 +1,349 @@
+{
+ "subject": "polski",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - język polski - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "I.1",
+   "title": "Czytanie utworów literackich"
+  },
+  {
+   "code": "I.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka języka polskiego"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Ortografia i interpunkcja"
+  },
+  {
+   "code": "III",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "III.1",
+   "title": "Elementy retoryki"
+  },
+  {
+   "code": "III.2",
+   "title": "Mówienie i pisanie"
+  },
+  {
+   "code": "IV",
+   "title": "Samokształcenie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "rozumie podstawy periodyzacji literatury, poznaje okresy literackie (starożytność, średniowiecze, renesans, barok, oświecenie, romantyzm, pozytywizm, Młoda Polska, dwudziestolecie międzywojenne, literatura wojny i okupacji, literatura lat 1945–1989 krajowa i emigracyjna, literatura po 1989 r.);"
+  },
+  {
+   "code": "I.1.2",
+   "text": "rozróżnia gatunki epickie, liryczne, dramatyczne, w tym: gatunki poznane w szkole podstawowej oraz epos, tragedię antyczną, a także odmiany powieści i dramatu, rozpoznaje podstawowe cechy gatunkowe czytanych utworów literackich;"
+  },
+  {
+   "code": "I.1.3",
+   "text": "rozpoznaje problematykę poznanych tekstów oraz jej związek ze zjawiskami społecznymi i historycznymi;"
+  },
+  {
+   "code": "I.1.4",
+   "text": "rozpoznaje w utworze elementy świata przedstawionego (fabuła, bohaterowie, akcja, wątek, motyw), narrację, sytuację liryczną;"
+  },
+  {
+   "code": "I.1.5",
+   "text": "przedstawia odczytanie utworu w kontekście własnych doświadczeń;"
+  },
+  {
+   "code": "I.1.6",
+   "text": "określa w poznawanych utworach problematykę egzystencjalną i poddaje ją refleksji;"
+  },
+  {
+   "code": "I.1.7",
+   "text": "rozpoznaje obecne w utworach literackich wartości uniwersalne i narodowe, określa ich rolę i związek z problematyką utworu oraz znaczenie dla budowania własnego systemu wartości."
+  },
+  {
+   "code": "I.2.1",
+   "text": "wyszukuje i przetwarza informacje z tekstów, np. publicystycznych, popularnonaukowych;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "odczytuje pozaliterackie teksty kultury, rozumie ich odmienny język;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "odróżnia dzieła kultury wysokiej od tekstów kultury popularnej;"
+  },
+  {
+   "code": "I.2.4",
+   "text": "rozpoznaje specyfikę tekstów informacyjnych, publicystycznych, reklamowych; wśród tekstów prasowych rozróżnia wiadomość i komentarz;"
+  },
+  {
+   "code": "I.2.5",
+   "text": "wyszukuje w tekście informacje wyrażone wprost i pośrednio, porządkuje je, określa ich funkcję w przekazie;"
+  },
+  {
+   "code": "I.2.6",
+   "text": "odróżnia informacje od opinii;"
+  },
+  {
+   "code": "I.2.7",
+   "text": "określa temat i główną myśl tekstu."
+  },
+  {
+   "code": "II.1.1",
+   "text": "określa formy fleksyjne odmiennych części mowy i ich funkcje w tekście;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "rozpoznaje w tekstach nieodmienne części mowy i określa ich funkcje znaczeniowe i składniowe;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "rozumie rolę budowy słowotwórczej wyrazów i określa znaczenie różnych konstrukcji słowotwórczych w tekście;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "określa funkcje zdań pojedynczych i różnego typu zdań złożonych w tekstach;"
+  },
+  {
+   "code": "II.1.5",
+   "text": "wykorzystuje wiedzę z dziedziny fleksji, słowotwórstwa, frazeologii i składni w tworzeniu własnych wypowiedzi."
+  },
+  {
+   "code": "II.2.1",
+   "text": "rozróżnia style funkcjonalne polszczyzny oraz rozumie potrzebę funkcjonalnego ich stosowania;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "rozpoznaje rodzaje stylizacji (archaizacja, dialektyzacja, kolokwializacja, stylizacja środowiskowa) oraz określa ich funkcje w tekście;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "odróżnia słownictwo neutralne od słownictwa o zabarwieniu emocjonalnym, oficjalne od potocznego."
+  },
+  {
+   "code": "II.3.1",
+   "text": "rozumie pojęcie znaku językowego oraz język jako system znaków;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "zna pojęcie aktu komunikacji językowej oraz jego składowe (komunikat, nadawca, odbiorca, kod, kontekst, kontakt);"
+  },
+  {
+   "code": "II.3.3",
+   "text": "posługuje się różnymi odmianami polszczyzny w zależności od sytuacji komunikacyjnej;"
+  },
+  {
+   "code": "II.3.4",
+   "text": "stosuje zasady etyki wypowiedzi; wartościuje wypowiedzi językowe, wykorzystując kryteria, np. prawda – fałsz, poprawność – niepoprawność;"
+  },
+  {
+   "code": "II.3.5",
+   "text": "stosuje zasady etykiety językowej w wypowiedziach ustnych i pisemnych odpowiednie do sytuacji."
+  },
+  {
+   "code": "II.4",
+   "text": "wykorzystuje wiedzę o zasadach pisowni oraz interpunkcji w tworzonych przez siebie tekstach."
+  },
+  {
+   "code": "III.1.1",
+   "text": "formułuje tezy i argumenty w wypowiedzi ustnej i pisemnej;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "rozróżnia typy argumentów;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "rozumie, na czym polega logika i konsekwencja toku rozumowania w wypowiedziach argumentacyjnych;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "odróżnia dyskusję od sporu i kłótni."
+  },
+  {
+   "code": "III.2.1",
+   "text": "buduje wypowiedzi w sposób świadomy, ze znajomością ich funkcji językowej, z uwzględnieniem celu i adresata, z zachowaniem zasad retoryki;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "reaguje na przejawy agresji językowej, np. prosząc o rozwinięcie lub uzasadnienie stanowiska;"
+  },
+  {
+   "code": "III.2.3",
+   "text": "zgodnie z normami formułuje pytania, odpowiedzi, oceny, redaguje informacje, uzasadnienia, komentarze, głos w dyskusji;"
+  },
+  {
+   "code": "III.2.4",
+   "text": "tworzy formy użytkowe, np. CV, podanie, wniosek, protokół, zażalenie;"
+  },
+  {
+   "code": "III.2.5",
+   "text": "tworzy spójne wypowiedzi w następujących formach: opis, charakterystyka, rozprawka, definicja, referat;"
+  },
+  {
+   "code": "III.2.6",
+   "text": "tworzy plan własnej wypowiedzi;"
+  },
+  {
+   "code": "III.2.7",
+   "text": "tworzy wypowiedź, stosując odpowiednią dla danej formy gatunkowej kompozycję i układ graficzny oraz zasady spójności tekstu;"
+  },
+  {
+   "code": "III.2.8",
+   "text": "stosuje zasady poprawności językowej i stylistycznej w tworzeniu własnego tekstu;"
+  },
+  {
+   "code": "III.2.9",
+   "text": "wygłasza mowę, z uwzględnieniem środków pozajęzykowych."
+  },
+  {
+   "code": "IV.1",
+   "text": "dokonuje krytycznej selekcji informacji;"
+  },
+  {
+   "code": "IV.2",
+   "text": "wykorzystuje multimedialne źródła informacji; rozwija umiejętność oceny przekazywanych przez nie informacji;"
+  },
+  {
+   "code": "IV.3",
+   "text": "posługuje się słownikami różnego typu;"
+  },
+  {
+   "code": "IV.4",
+   "text": "gromadzi i przetwarza informacje;"
+  },
+  {
+   "code": "IV.5",
+   "text": "korzysta z zasobów multimedialnych, np. z: bibliotek, słowników on-line, wydawnictw e-book, autorskich stron internetowych twórców; dokonuje wyboru źródeł internetowych, uwzględniając kryterium poprawności rzeczowej oraz krytycznie ocenia ich zawartość."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Lektura obowiązkowa",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Biblia, fragmenty: Księgi Rodzaju, Księgi Hioba;"
+    },
+    {
+     "code": "L1.2",
+     "text": "Jan Parandowski, Mitologia, cz. I Grecja;"
+    },
+    {
+     "code": "L1.3",
+     "text": "Homer, Iliada (fragmenty);"
+    },
+    {
+     "code": "L1.4",
+     "text": "Sofokles, Antygona;"
+    },
+    {
+     "code": "L1.5",
+     "text": "Bogurodzica;"
+    },
+    {
+     "code": "L1.6",
+     "text": "Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty);"
+    },
+    {
+     "code": "L1.7",
+     "text": "Pieśń o Rolandzie (fragmenty);"
+    },
+    {
+     "code": "L1.8",
+     "text": "Jan Kochanowski, wybrane pieśni, w tym: Pieśń IX ks. I, Pieśń V ks. II;"
+    },
+    {
+     "code": "L1.9",
+     "text": "wybrane wiersze poetów epoki baroku;"
+    },
+    {
+     "code": "L1.10",
+     "text": "Molier, Skąpiec;"
+    },
+    {
+     "code": "L1.11",
+     "text": "Ignacy Krasicki, Hymn do miłości ojczyzny, wybrana satyra;"
+    },
+    {
+     "code": "L1.12",
+     "text": "Adam Mickiewicz, Oda do młodości, wybrane ballady, wybrane wiersze;"
+    },
+    {
+     "code": "L1.13",
+     "text": "Juliusz Słowacki, wybrane wiersze;"
+    },
+    {
+     "code": "L1.14",
+     "text": "Cyprian Kamil Norwid, wybrane wiersze;"
+    },
+    {
+     "code": "L1.15",
+     "text": "Henryk Sienkiewicz, Potop (fragmenty);"
+    },
+    {
+     "code": "L1.16",
+     "text": "Władysław Stanisław Reymont, Chłopi (fragmenty);"
+    },
+    {
+     "code": "L1.17",
+     "text": "Tadeusz Borowski, Proszę państwa do gazu;"
+    },
+    {
+     "code": "L1.18",
+     "text": "Hanna Krall, Zdążyć przed Panem Bogiem;"
+    },
+    {
+     "code": "L1.19",
+     "text": "wybrane wiersze: Krzysztofa Kamila Baczyńskiego, Zbigniewa Herberta, Czesława Miłosza, Marii Pawlikowskiej-Jasnorzewskiej, Kazimierza Przerwy-Tetmajera, Leopolda Staffa, Wisławy Szymborskiej, Juliana Tuwima;"
+    },
+    {
+     "code": "L1.20",
+     "text": "Sławomir Mrożek, Tango;"
+    },
+    {
+     "code": "L1.21",
+     "text": "Marek Nowakowski, Górą „Edek” (z tomu Prawo prerii);"
+    },
+    {
+     "code": "L1.22",
+     "text": "Olga Tokarczuk, Profesor Andrews w Warszawie (z tomu Gra na wielu bębenkach)."
+    }
+   ]
+  },
+  {
+   "code": "L2",
+   "list": null,
+   "obligatory": false,
+   "note": "Lektura uzupełniająca do wyboru przez nauczyciela lub zaproponowana przez uczniów.",
+   "items": []
+  }
+ ]
+}

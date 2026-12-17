@@ -1,0 +1,264 @@
+{
+ "subject": "historia_muzyki",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - historia muzyki (zakres rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Muzyka w ujęciu historycznym – periodyzacja, język, właściwości i charakterystyka"
+  },
+  {
+   "code": "I.1",
+   "title": "Starożytność (Egipt, Grecja, Rzym, Izrael)"
+  },
+  {
+   "code": "I.2",
+   "title": "Średniowiecze"
+  },
+  {
+   "code": "I.3",
+   "title": "Renesans"
+  },
+  {
+   "code": "I.4",
+   "title": "Barok"
+  },
+  {
+   "code": "I.5",
+   "title": "Klasycyzm"
+  },
+  {
+   "code": "I.6",
+   "title": "Romantyzm"
+  },
+  {
+   "code": "I.7",
+   "title": "Muzyka XX i XXI w."
+  },
+  {
+   "code": "II",
+   "title": "Analiza i interpretacja dzieł muzycznych"
+  },
+  {
+   "code": "III",
+   "title": "Tworzenie wypowiedzi związanych z historią i kulturą muzyczną"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "wymienia i omawia funkcje muzyki (obrzędowa, rozrywkowa, wojskowa);"
+  },
+  {
+   "code": "I.1.2",
+   "text": "omawia miejsce muzyki w mitologii, nauce i filozofii starożytnej Grecji;"
+  },
+  {
+   "code": "I.1.3",
+   "text": "rozróżnia i charakteryzuje gatunki muzyczne (np. psalm, hymn, oda, dramat i in.);"
+  },
+  {
+   "code": "I.1.4",
+   "text": "wymienia i klasyfikuje starożytne instrumenty muzyczne."
+  },
+  {
+   "code": "I.2.1",
+   "text": "charakteryzuje religijną i świecką kulturę muzyczną średniowiecza;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "omawia chorał gregoriański (geneza, związek z liturgią) oraz formy i gatunki z nim związane (hymn, psalm, antyfona, msza, dramat liturgiczny i in.);"
+  },
+  {
+   "code": "I.2.3",
+   "text": "omawia początki i rozwój wielogłosowości (organum, discantus, szkoła Notre Dame, ars antiqua, ars nova);"
+  },
+  {
+   "code": "I.2.4",
+   "text": "omawia rozwój monodii świeckiej (działalność trubadurów i truwerów);"
+  },
+  {
+   "code": "I.2.5",
+   "text": "omawia cechy wybranych form i gatunków muzycznych (msza i jej stałe części, organum, motet, pieśń);"
+  },
+  {
+   "code": "I.2.6",
+   "text": "wymienia i klasyfikuje średniowieczne instrumenty muzyczne;"
+  },
+  {
+   "code": "I.2.7",
+   "text": "zna kompozytorów i teoretyków średniowiecznych (Guido d’Arezzo, Leoninus, Perotinus, Philippe de Vitry, Guillaume de Machaut);"
+  },
+  {
+   "code": "I.2.8",
+   "text": "omawia polską muzykę średniowiecza (repertuar anonimowy, Wincenty z Kielczy, Mikołaj z Radomia, Piotr z Grudziądza);"
+  },
+  {
+   "code": "I.2.9",
+   "text": "zna pojęcia: śpiew sylabiczny i melizmatyczny, skale modalne, polifonia, kontrapunkt, cantus firmus, notacja neumatyczna i menzuralna."
+  },
+  {
+   "code": "I.3.1",
+   "text": "charakteryzuje muzykę renesansową w kontekście kulturowym epoki;"
+  },
+  {
+   "code": "I.3.2",
+   "text": "charakteryzuje formy i gatunki muzyczne (msza, motet, madrygał, chanson, canzona, ricercar i in.);"
+  },
+  {
+   "code": "I.3.3",
+   "text": "wymienia i klasyfikuje renesansowe instrumenty muzyczne;"
+  },
+  {
+   "code": "I.3.4",
+   "text": "zna kompozytorów renesansowych (Guillaume Dufay, Josquin des Prés, Orlando di Lasso, Giovanni Pierluigi da Palestrina, Giovanni Gabrieli i in.);"
+  },
+  {
+   "code": "I.3.5",
+   "text": "charakteryzuje polską muzykę renesansową (Wacław z Szamotuł, Mikołaj Gomółka, Marcin Leopolita, Mikołaj Zieleński);"
+  },
+  {
+   "code": "I.3.6",
+   "text": "zna pojęcia: tabulatura, a cappella, polichóralność, imitacja."
+  },
+  {
+   "code": "I.4.1",
+   "text": "charakteryzuje muzykę barokową w kontekście estetyki epoki;"
+  },
+  {
+   "code": "I.4.2",
+   "text": "omawia cechy wybranych form i gatunków muzycznych (fuga, preludium, toccata, suita, formy wariacyjne, concerto grosso, koncert solowy, sonata barokowa, uwertura, opera, oratorium, pasja, kantata);"
+  },
+  {
+   "code": "I.4.3",
+   "text": "wymienia i klasyfikuje barokowe instrumenty muzyczne;"
+  },
+  {
+   "code": "I.4.4",
+   "text": "wymienia i charakteryzuje twórczość kompozytorów (Claudio Monteverdi, Jean-Baptiste Lully, Arcangelo Corelli, Antonio Vivaldi, Johann Sebastian Bach, Georg Friedrich Haendel i in.);"
+  },
+  {
+   "code": "I.4.5",
+   "text": "omawia polską muzykę barokową i jej twórców (Adam Jarzębski, Bartłomiej Pękiel, Marcin Mielczewski, Stanisław Sylwester Szarzyński, Grzegorz Gerwazy Gorczycki);"
+  },
+  {
+   "code": "I.4.6",
+   "text": "zna pojęcia: Camerata florencka, monodia akompaniowana, system dur-moll, bas cyfrowany (basso continuo), ostinato, system równomiernie temperowany, bel canto."
+  },
+  {
+   "code": "I.5.1",
+   "text": "charakteryzuje muzykę klasycyzmu w kontekście estetyki epoki;"
+  },
+  {
+   "code": "I.5.2",
+   "text": "omawia ewolucję stylu od okresu przedklasycznego (z uwzględnieniem stylu galant i szkoły mannheimskiej) do twórczości Ludwiga van Beethovena;"
+  },
+  {
+   "code": "I.5.3",
+   "text": "omawia cechy wybranych form i gatunków muzycznych (forma sonatowa, wariacje, rondo, cykl sonatowy i gatunki na nim oparte: sonata klasyczna, kwartet smyczkowy, koncert solowy, symfonia, divertimento i in.);"
+  },
+  {
+   "code": "I.5.4",
+   "text": "wymienia i klasyfikuje instrumenty orkiestry symfonicznej, skład kwartetu smyczkowego i różnych zespołów kameralnych typowych dla klasycyzmu;"
+  },
+  {
+   "code": "I.5.5",
+   "text": "wymienia i charakteryzuje twórczość kompozytorów (Jean-Philippe Rameau, François Couperin, Christoph Willibald Gluck, Joseph Haydn, Wolfgang Amadeus Mozart, Ludwig van Beethoven);"
+  },
+  {
+   "code": "I.5.6",
+   "text": "omawia polską muzykę przełomu XVIII i XIX w. i jej twórców (Maria Szymanowska, Józef Elsner, Karol Kurpiński);"
+  },
+  {
+   "code": "I.5.7",
+   "text": "zna pojęcia: styl galant, homofonia, klasycy wiedeńscy, współczynniki formy sonatowej (ekspozycja, przetworzenie, repryza), elementy ronda (refren, kuplety), kadencja wirtuozowska."
+  },
+  {
+   "code": "I.6.1",
+   "text": "charakteryzuje muzykę romantyczną w kontekście estetyki epoki, z uwzględnieniem stylu brillant oraz elementów narodowych i ludowych;"
+  },
+  {
+   "code": "I.6.2",
+   "text": "omawia cechy wybranych form i gatunków muzycznych (sonata, symfonia, koncert, uwertura koncertowa, poemat symfoniczny, opera, dramat muzyczny, balet, pieśń i liryka instrumentalna);"
+  },
+  {
+   "code": "I.6.3",
+   "text": "wymienia i klasyfikuje instrumenty muzyczne charakterystyczne dla epoki romantyzmu oraz opisuje rozwój orkiestry symfonicznej;"
+  },
+  {
+   "code": "I.6.4",
+   "text": "wymienia kompozytorów romantyzmu i charakteryzuje ich twórczość (Niccolò Paganini, Franz Schubert, Hector Berlioz, Felix Mendelssohn-Bartholdy, Robert Schumann, Ferenc Liszt, Gioacchino Rossini, Giuseppe Verdi, Giacomo Puccini, Carl Maria von Weber, Richard Wagner, Johannes Brahms, Gustav Mahler, Modest Musorgski, Aleksander Borodin, Nikołaj Rimski-Korsakow, Piotr Czajkowski, Bedřich Smetana, Antonín Dvořák, Edvard Grieg, Jean Sibelius);"
+  },
+  {
+   "code": "I.6.5",
+   "text": "charakteryzuje polską muzykę romantyczną i jej twórców (Fryderyk Chopin, Henryk Wieniawski, Stanisław Moniuszko, Ignacy Jan Paderewski, Zygmunt Noskowski);"
+  },
+  {
+   "code": "I.6.6",
+   "text": "zna pojęcia: tempo rubato, transkrypcja, wirtuoz, muzyka programowa, motyw przewodni, szkoła narodowa, instrumentacja, orkiestracja."
+  },
+  {
+   "code": "I.7.1",
+   "text": "charakteryzuje muzykę w kontekście estetyki epoki – wymienia i opisuje wybrane style i techniki muzyki XX i XXI w.: impresjonizm, ekspresjonizm, dodekafonia, serializm, punktualizm, neoklasycyzm, folkloryzm, aleatoryzm, sonoryzm, muzyka elektroakustyczna, minimalizm;"
+  },
+  {
+   "code": "I.7.2",
+   "text": "wymienia i charakteryzuje nowy aparat wykonawczy muzyki XX i XXI w. (fortepian preparowany, taśma magnetofonowa, instrumenty elektroakustyczne i elektroniczne);"
+  },
+  {
+   "code": "I.7.3",
+   "text": "wymienia i charakteryzuje twórczość kompozytorów (Claude Debussy, Maurice Ravel, Aleksander Skriabin, Arnold Schönberg, Alban Berg, Anton Webern, Siergiej Prokofiew, Igor Strawiński, Béla Bartók, Dymitr Szostakowicz, Manuel de Falla, George Gershwin, John Cage, Olivier Messiaen, Pierre Boulez, Karlheinz Stockhausen, Steve Reich oraz inni – według wyboru nauczyciela);"
+  },
+  {
+   "code": "I.7.4",
+   "text": "omawia polską muzykę XX w. i jej twórców (Mieczysław Karłowicz, Karol Szymanowski, Grażyna Bacewicz, Witold Lutosławski, Andrzej Panufnik, Tadeusz Baird, Kazimierz Serocki, Wojciech Kilar, Henryk Mikołaj Górecki, Krzysztof Penderecki oraz inni – według wyboru nauczyciela);"
+  },
+  {
+   "code": "I.7.5",
+   "text": "zna pojęcia: skala całotonowa, politonalność, atonalność, klaster, seria, polimetria."
+  },
+  {
+   "code": "II.1",
+   "text": "zna podstawowe terminy i pojęcia właściwe dla opisu i zrozumienia wybranych dzieł muzycznych;"
+  },
+  {
+   "code": "II.2",
+   "text": "nazywa i porządkuje główne nurty, gatunki i style muzyczne, wskazuje formy wypowiedzi artystycznej spoza tradycyjnej klasyfikacji, uzasadniając swoją wypowiedź;"
+  },
+  {
+   "code": "II.3",
+   "text": "zna konteksty kulturowe i naukowe powstawania muzyki;"
+  },
+  {
+   "code": "II.4",
+   "text": "dokonuje analizy percepcyjnej, uwzględniając: a) elementy muzyki, b) podstawowe techniki kompozytorskie, c) cechy stylów muzycznych, d) strukturę gatunków i form muzycznych, ich zmiany i rozwój, e) funkcje: np. religijną, społeczną, użytkową, artystyczną i in.;"
+  },
+  {
+   "code": "II.5",
+   "text": "rozpoznaje cechy stylistyczne utworu reprezentującego określoną epokę muzyczną."
+  },
+  {
+   "code": "III.1",
+   "text": "wypowiada się w formie ustnej lub pisemnej o dziełach muzycznych opierając się na podstawowej terminologii;"
+  },
+  {
+   "code": "III.2",
+   "text": "przybliża twórczość i działalność przedstawicieli różnych obszarów kultury muzycznej;"
+  },
+  {
+   "code": "III.3",
+   "text": "interpretuje i odczytuje w kontekście dokonań epoki wybrane dzieła muzyczne;"
+  },
+  {
+   "code": "III.4",
+   "text": "formułuje logiczną wypowiedź na temat dzieł, form, gatunków, stylów, technik i twórców muzycznych, uwzględniając zależności między nimi w kontekście: genezy, przeobrażeń, porównań."
+  }
+ ]
+}

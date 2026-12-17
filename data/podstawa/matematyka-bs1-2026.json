@@ -1,0 +1,241 @@
+{
+ "subject": "matematyka",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - matematyka - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Liczby rzeczywiste"
+  },
+  {
+   "code": "II",
+   "title": "Wyrażenia algebraiczne"
+  },
+  {
+   "code": "III",
+   "title": "Równania i nierówności"
+  },
+  {
+   "code": "IV",
+   "title": "Układy równań"
+  },
+  {
+   "code": "V",
+   "title": "Funkcje"
+  },
+  {
+   "code": "VI",
+   "title": "Trygonometria"
+  },
+  {
+   "code": "VII",
+   "title": "Planimetria"
+  },
+  {
+   "code": "VIII",
+   "title": "Geometria analityczna"
+  },
+  {
+   "code": "IX",
+   "title": "Stereometria"
+  },
+  {
+   "code": "X",
+   "title": "Kombinatoryka"
+  },
+  {
+   "code": "XI",
+   "title": "Rachunek prawdopodobieństwa i statystyka"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "wykonuje działania (dodawanie, odejmowanie, mnożenie, dzielenie) w zbiorze liczb rzeczywistych;"
+  },
+  {
+   "code": "I.2",
+   "text": "posługuje się pojęciem przedziału liczbowego, zaznacza przedziały na osi liczbowej;"
+  },
+  {
+   "code": "I.3",
+   "text": "stosuje własności pierwiastków dowolnego stopnia, w tym pierwiastków stopnia nieparzystego z liczb ujemnych;"
+  },
+  {
+   "code": "I.4",
+   "text": "stosuje prawa działań na potęgach i pierwiastkach;"
+  },
+  {
+   "code": "I.5",
+   "text": "wykorzystuje własności potęgowania i pierwiastkowania w sytuacjach praktycznych, w tym do obliczania procentów składanych, zysków z lokat i kosztów kredytów."
+  },
+  {
+   "code": "II.1",
+   "text": "stosuje wzory skróconego mnożenia na: (a + b)², (a − b)², a² − b²;"
+  },
+  {
+   "code": "II.2",
+   "text": "dodaje, odejmuje i mnoży wyrażenia algebraiczne;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyłącza poza nawias jednomian z sumy algebraicznej."
+  },
+  {
+   "code": "III.1",
+   "text": "przekształca równania i nierówności w sposób równoważny, w tym np. przekształca równoważnie równanie 5/(x + 1) = (x + 3)/(2x − 1);"
+  },
+  {
+   "code": "III.2",
+   "text": "interpretuje równania i nierówności liniowe sprzeczne i tożsamościowe;"
+  },
+  {
+   "code": "III.3",
+   "text": "rozwiązuje nierówności liniowe z jedną niewiadomą;"
+  },
+  {
+   "code": "III.4",
+   "text": "rozwiązuje równania i nierówności kwadratowe."
+  },
+  {
+   "code": "IV.1",
+   "text": "rozwiązuje układy równań liniowych z dwiema niewiadomymi, podaje interpretację geometryczną układów oznaczonych, nieoznaczonych i sprzecznych;"
+  },
+  {
+   "code": "IV.2",
+   "text": "stosuje układy równań liniowych do rozwiązywania zadań tekstowych."
+  },
+  {
+   "code": "V.1",
+   "text": "określa funkcje jako jednoznaczne przyporządkowanie za pomocą opisu słownego, tabeli, wykresu i wzoru (również różnymi wzorami na różnych przedziałach);"
+  },
+  {
+   "code": "V.2",
+   "text": "oblicza wartość funkcji zadanej wzorem algebraicznym;"
+  },
+  {
+   "code": "V.3",
+   "text": "odczytuje z wykresu funkcji: dziedzinę, zbiór wartości, miejsca zerowe, przedziały monotoniczności, przedziały, w których funkcja przyjmuje wartości większe (nie mniejsze) lub mniejsze (nie większe) od danej liczby, największe i najmniejsze wartości funkcji (o ile istnieją) w danym przedziale domkniętym oraz argumenty, dla których wartości największe i najmniejsze są przez funkcję przyjmowane;"
+  },
+  {
+   "code": "V.4",
+   "text": "interpretuje współczynniki występujące we wzorze funkcji liniowej;"
+  },
+  {
+   "code": "V.5",
+   "text": "wyznacza wzór funkcji liniowej na podstawie informacji o jej wykresie lub o jej własnościach;"
+  },
+  {
+   "code": "V.6",
+   "text": "szkicuje wykres funkcji kwadratowej zadanej wzorem;"
+  },
+  {
+   "code": "V.7",
+   "text": "interpretuje współczynniki występujące we wzorze funkcji kwadratowej w postaci ogólnej, kanonicznej i iloczynowej (jeżeli istnieje);"
+  },
+  {
+   "code": "V.8",
+   "text": "wyznacza wzór funkcji kwadratowej na podstawie informacji o tej funkcji lub o jej wykresie;"
+  },
+  {
+   "code": "V.9",
+   "text": "wyznacza największą i najmniejszą wartość funkcji kwadratowej w przedziale domkniętym;"
+  },
+  {
+   "code": "V.10",
+   "text": "wykorzystuje własności funkcji liniowej i kwadratowej do interpretacji zagadnień geometrycznych, fizycznych itp., także osadzonych w kontekście praktycznym;"
+  },
+  {
+   "code": "V.11",
+   "text": "posługuje się funkcją f(x) = a/x, w tym jej wykresem, do opisu i interpretacji zagadnień związanych z wielkościami odwrotnie proporcjonalnymi, również w zastosowaniach praktycznych;"
+  },
+  {
+   "code": "V.12",
+   "text": "na podstawie wykresu funkcji y = f(x) szkicuje wykresy funkcji y = f(x − a), y = f(x) + b."
+  },
+  {
+   "code": "VI.1",
+   "text": "wykorzystuje definicje funkcji: sinus, cosinus i tangens dla kątów od 0° do 90°, w szczególności wyznacza wartości funkcji trygonometrycznych dla kątów 30°, 45°, 60°;"
+  },
+  {
+   "code": "VI.2",
+   "text": "korzysta ze wzorów sin²α + cos²α = 1, tg α = sin α / cos α;"
+  },
+  {
+   "code": "VI.3",
+   "text": "oblicza kąty trójkąta prostokątnego i długości jego boków przy odpowiednich danych (rozwiązuje trójkąty prostokątne, w tym z wykorzystaniem funkcji trygonometrycznych)."
+  },
+  {
+   "code": "VII.1",
+   "text": "rozpoznaje trójkąty ostrokątne, prostokątne i rozwartokątne przy danych długościach boków (m.in. stosuje twierdzenie odwrotne do twierdzenia Pitagorasa);"
+  },
+  {
+   "code": "VII.2",
+   "text": "rozpoznaje wielokąty foremne i korzysta z ich podstawowych własności;"
+  },
+  {
+   "code": "VII.3",
+   "text": "korzysta z własności kątów i przekątnych w prostokątach, równoległobokach, rombach i trapezach;"
+  },
+  {
+   "code": "VII.4",
+   "text": "stosuje własności kątów wpisanych i środkowych;"
+  },
+  {
+   "code": "VII.5",
+   "text": "oblicza pole wycinka koła i długość łuku okręgu;"
+  },
+  {
+   "code": "VII.6",
+   "text": "korzysta z cech podobieństwa trójkątów;"
+  },
+  {
+   "code": "VII.7",
+   "text": "wykorzystuje zależności między obwodami oraz między polami figur podobnych;"
+  },
+  {
+   "code": "VII.8",
+   "text": "wskazuje podstawowe punkty szczególne w trójkącie: środek okręgu wpisanego w trójkąt, środek okręgu opisanego na trójkącie, ortocentrum, środek ciężkości oraz korzysta z ich własności."
+  },
+  {
+   "code": "VIII.1",
+   "text": "rozpoznaje wzajemne położenie prostych na płaszczyźnie na podstawie ich równań, w tym znajduje wspólny punkt dwóch prostych, jeżeli taki istnieje;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "posługuje się równaniami prostych na płaszczyźnie w postaci kierunkowej, w tym wyznacza równanie prostej o zadanych własnościach (takich jak np. przechodzenie przez dwa dane punkty, znany współczynnik kierunkowy, równoległość do innej prostej);"
+  },
+  {
+   "code": "VIII.3",
+   "text": "oblicza odległość dwóch punktów w układzie współrzędnych."
+  },
+  {
+   "code": "IX.1",
+   "text": "posługuje się pojęciem kąta między prostą a płaszczyzną;"
+  },
+  {
+   "code": "IX.2",
+   "text": "oblicza objętości i pola powierzchni graniastosłupów, ostrosłupów, walca, stożka i kuli, w tym z wykorzystaniem trygonometrii."
+  },
+  {
+   "code": "X.1",
+   "text": "zlicza obiekty w prostych sytuacjach kombinatorycznych;"
+  },
+  {
+   "code": "X.2",
+   "text": "zlicza obiekty, stosując reguły mnożenia i dodawania (także łącznie) dla dowolnej liczby czynności."
+  },
+  {
+   "code": "XI.1",
+   "text": "oblicza prawdopodobieństwo w modelu klasycznym w prostych sytuacjach;"
+  },
+  {
+   "code": "XI.2",
+   "text": "oblicza średnią arytmetyczną i średnią ważoną oraz znajduje medianę i dominantę."
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "subject": "polski.vii-viii",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - język polski, klasy VII i VIII - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "0",
+   "title": "Klasy vii i viii"
+  },
+  {
+   "code": "I",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "I.1",
+   "title": "Czytanie utworów literackich"
+  },
+  {
+   "code": "I.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka języka polskiego"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Ortografia i interpunkcja"
+  },
+  {
+   "code": "III",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "III.1",
+   "title": "Elementy retoryki"
+  },
+  {
+   "code": "III.2",
+   "title": "Mówienie i pisanie"
+  },
+  {
+   "code": "IV",
+   "title": "Samokształcenie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "0",
+   "text": "Uczeń spełnia wymagania określone dla klas IV–VI."
+  },
+  {
+   "code": "I.1.1",
+   "text": "rozpoznaje rodzaje literackie: epika, liryka i dramat; określa cechy charakterystyczne dla poszczególnych rodzajów i przypisuje czytany utwór do odpowiedniego rodzaju;"
+  },
+  {
+   "code": "I.1.2",
+   "text": "rozróżnia gatunki epiki, liryki, dramatu, w tym: komedia, fraszka, pieśń, tren, ballada, epopeja, tragedia – i wymienia ich podstawowe cechy oraz wskazuje cechy gatunkowe czytanych utworów literackich;"
+  },
+  {
+   "code": "I.1.3",
+   "text": "wskazuje elementy dramatu (rodzaj): akt, scena, tekst główny, didaskalia, monolog, dialog;"
+  },
+  {
+   "code": "I.1.4",
+   "text": "rozpoznaje w tekście literackim: neologizm, inwokację, symbol, alegorię i określa ich funkcje;"
+  },
+  {
+   "code": "I.1.5",
+   "text": "zna pojęcie komizmu oraz określa jego funkcje;"
+  },
+  {
+   "code": "I.1.6",
+   "text": "zna pojęcie ironii, rozpoznaje ją w tekstach;"
+  },
+  {
+   "code": "I.1.7",
+   "text": "określa w poznawanych tekstach problematykę egzystencjalną i poddaje ją refleksji;"
+  },
+  {
+   "code": "I.1.8",
+   "text": "określa wartości estetyczne poznawanych tekstów literackich;"
+  },
+  {
+   "code": "I.1.9",
+   "text": "wykorzystuje w interpretacji utworów literackich odwołania do wartości uniwersalnych związane z postawami społecznymi, narodowymi, religijnymi, etycznymi;"
+  },
+  {
+   "code": "I.1.10",
+   "text": "wykorzystuje w interpretacji utworów literackich potrzebne konteksty, np. biograficzny, historyczny, kulturowy, społeczny."
+  },
+  {
+   "code": "I.2.1",
+   "text": "wyszukuje w tekście potrzebne informacje oraz cytuje odpowiednie fragmenty tekstu publicystycznego, popularnonaukowego lub naukowego;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "porządkuje informacje w zależności od ich funkcji w przekazie;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "interpretuje dzieła sztuki (obraz, grafika, rzeźba, fotografia);"
+  },
+  {
+   "code": "I.2.4",
+   "text": "dostrzega różnice między literaturą piękną a literaturą naukową, popularnonaukową, publicystyką i określa funkcje tych rodzajów piśmiennictwa;"
+  },
+  {
+   "code": "I.2.5",
+   "text": "rozpoznaje gatunki dziennikarskie: reportaż, wywiad, artykuł i określa ich podstawowe cechy;"
+  },
+  {
+   "code": "I.2.6",
+   "text": "określa wartości estetyczne poznawanych tekstów kultury;"
+  },
+  {
+   "code": "I.2.7",
+   "text": "znajduje w tekstach współczesnej kultury popularnej (np. w filmach, komiksach, piosenkach) nawiązania do tradycyjnych wątków literackich i kulturowych."
+  },
+  {
+   "code": "II.1.1",
+   "text": "rozumie mechanizm upodobnień fonetycznych; rozumie rozbieżności między mową a pismem;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "rozpoznaje wyraz podstawowy i wyraz pochodny; w wyrazie pochodnym wskazuje temat słowotwórczy i formant; określa rodzaj formantu, wskazuje funkcje formantów w nadawaniu znaczenia wyrazom pochodnym rozpoznaje rodzinę wyrazów, łączy wyrazy pokrewne, wskazuje rdzeń;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "zna zasady tworzenia wyrazów złożonych;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "rozpoznaje imiesłowy, rozumie zasady ich tworzenia i odmiany, poprawnie stosuje imiesłowowy równoważnik zdania i rozumie jego funkcje; przekształca go na zdanie złożone i odwrotnie;"
+  },
+  {
+   "code": "II.1.5",
+   "text": "rozróżnia wypowiedzenia wielokrotnie złożone;"
+  },
+  {
+   "code": "II.1.6",
+   "text": "odróżnia mowę zależną i niezależną, przekształca mowę zależną na niezależną i odwrotnie;"
+  },
+  {
+   "code": "II.1.7",
+   "text": "rozumie i stosuje zasady dotyczące wyjątków od reguły polskiego akcentu."
+  },
+  {
+   "code": "II.2.1",
+   "text": "dostrzega zróżnicowanie słownictwa, w tym rozpoznaje słownictwo ogólnonarodowe i słownictwo o ograniczonym zasięgu (np. terminy naukowe, archaizmy, kolokwializmy); rozpoznaje wyrazy rodzime i zapożyczone, określa ich funkcje w tekście;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "rozpoznaje nazwy osobowe i miejscowe, używa poprawnych form gramatycznych imion, nazwisk, nazw miejscowych i nazw mieszkańców;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "zna sposoby wzbogacania słownictwa;"
+  },
+  {
+   "code": "II.2.4",
+   "text": "rozumie znaczenie homonimów;"
+  },
+  {
+   "code": "II.2.5",
+   "text": "rozróżnia treść i zakres znaczeniowy wyrazu;"
+  },
+  {
+   "code": "II.2.6",
+   "text": "rozumie pojęcie stylu, rozpoznaje styl potoczny, urzędowy, artystyczny, naukowy, publicystyczny."
+  },
+  {
+   "code": "II.3.1",
+   "text": "rozumie, na czym polega grzeczność językowa i stosuje ją w wypowiedziach;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "rozróżnia normę językową wzorcową oraz użytkową i stosuje się do nich;"
+  },
+  {
+   "code": "II.3.3",
+   "text": "rozumie, na czym polega błąd językowy."
+  },
+  {
+   "code": "II.4.1",
+   "text": "wykorzystuje wiedzę o wymianie głosek w wyrazach pokrewnych oraz w tematach fleksyjnych wyrazów odmiennych;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "poprawnie przytacza cudze wypowiedzi, stosując odpowiednie znaki interpunkcyjne;"
+  },
+  {
+   "code": "II.4.3",
+   "text": "poprawnie zapisuje samogłoski ustne i nosowe, spółgłoski twarde i miękkie, dźwięczne i bezdźwięczne;"
+  },
+  {
+   "code": "II.4.4",
+   "text": "zna zasady pisowni wyrazów nieodmiennych i pisowni partykuły „nie” z różnymi częściami mowy."
+  },
+  {
+   "code": "III.1.1",
+   "text": "funkcjonalnie wykorzystuje środki retoryczne oraz rozumie ich oddziaływanie na odbiorcę;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "gromadzi i porządkuje materiał rzeczowy potrzebny do tworzenia wypowiedzi; redaguje plan kompozycyjny własnej wypowiedzi;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "tworzy wypowiedź, stosując odpowiednią dla danej formy gatunkowej kompozycję oraz zasady spójności językowej między akapitami; rozumie rolę akapitów jako spójnych całości myślowych w tworzeniu wypowiedzi pisemnych;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "wykorzystuje znajomość zasad tworzenia tezy i hipotezy oraz argumentów przy tworzeniu rozprawki oraz innych tekstów argumentacyjnych;"
+  },
+  {
+   "code": "III.1.5",
+   "text": "odróżnia przykład od argumentu;"
+  },
+  {
+   "code": "III.1.6",
+   "text": "przeprowadza wnioskowanie jako element wywodu argumentacyjnego;"
+  },
+  {
+   "code": "III.1.7",
+   "text": "zgadza się z cudzymi poglądami lub polemizuje z nimi, rzeczowo uzasadniając własne zdanie;"
+  },
+  {
+   "code": "III.1.8",
+   "text": "rozpoznaje manipulację językową i przeciwstawia jej zasady etyki wypowiedzi."
+  },
+  {
+   "code": "III.2.1",
+   "text": "tworzy spójne wypowiedzi w formach gatunkowych: recenzja, rozprawka, podanie, CV, list motywacyjny, przemówienie, wywiad;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "wykonuje przekształcenia na tekście cudzym, w tym streszcza i parafrazuje;"
+  },
+  {
+   "code": "III.2.3",
+   "text": "formułuje pytania do tekstu;"
+  },
+  {
+   "code": "III.2.4",
+   "text": "dokonuje interpretacji głosowej czytanych i wygłaszanych tekstów."
+  },
+  {
+   "code": "IV.1",
+   "text": "rzetelnie, z poszanowaniem praw autorskich, korzysta z informacji;"
+  },
+  {
+   "code": "IV.2",
+   "text": "rozwija swoje uzdolnienia i zainteresowania;"
+  },
+  {
+   "code": "IV.3",
+   "text": "uczestniczy w życiu kulturalnym w swoim regionie;"
+  },
+  {
+   "code": "IV.4",
+   "text": "uczestniczy w projektach edukacyjnych oraz konkursach;"
+  },
+  {
+   "code": "IV.5",
+   "text": "rozwija umiejętności samodzielnej prezentacji wyników swojej pracy;"
+  },
+  {
+   "code": "IV.6",
+   "text": "rozwija nawyki systematycznego uczenia się;"
+  },
+  {
+   "code": "IV.7",
+   "text": "rozwija umiejętność krytycznego myślenia i formułowania opinii."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Lektury obowiązkowe (pozycje książkowe poznawane w całości)",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Charles Dickens, Opowieść wigilijna;"
+    },
+    {
+     "code": "L1.2",
+     "text": "Aleksander Fredro, Zemsta;"
+    },
+    {
+     "code": "L1.3",
+     "text": "Aleksander Kamiński, Kamienie na szaniec;"
+    },
+    {
+     "code": "L1.4",
+     "text": "Adam Mickiewicz, Dziady część II;"
+    },
+    {
+     "code": "L1.5",
+     "text": "Antoine de Saint-Exupéry, Mały Książę;"
+    },
+    {
+     "code": "L1.6",
+     "text": "Juliusz Słowacki, Balladyna.",
+     "catalog": "balladyna"
+    }
+   ]
+  },
+  {
+   "code": "L2",
+   "list": "Krótkie utwory literackie poznawane w całości, utwory literackie poznawane we fragmentach i utwory poetyckie",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L2.1",
+     "text": "Jan Kochanowski, wybór fraszek, wybrana pieśń, treny VII i VIII;"
+    },
+    {
+     "code": "L2.2",
+     "text": "Adam Mickiewicz, Reduta Ordona, Świtezianka, Pan Tadeusz (księgi: I, II, IV, X, XI, XII);"
+    },
+    {
+     "code": "L2.3",
+     "text": "Sławomir Mrożek, Artysta;"
+    },
+    {
+     "code": "L2.4",
+     "text": "Henryk Sienkiewicz, Latarnik, Quo vadis (fragmenty);"
+    },
+    {
+     "code": "L2.5",
+     "text": "Stefan Żeromski, Syzyfowe prace (fragmenty);"
+    },
+    {
+     "code": "L2.6",
+     "text": "wybrane wiersze poetów wskazanych w klasach IV–VI, a ponadto wybrane wiersze: Krzysztofa Kamila Baczyńskiego, Zbigniewa Herberta, Bolesława Leśmiana, Czesława Miłosza, Tadeusza Różewicza, Wisławy Szymborskiej, oraz aforyzmy Stanisława Jerzego Leca."
+    }
+   ]
+  },
+  {
+   "code": "L3",
+   "list": "Przykładowe lektury uzupełniające dla klas IV–VIII",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L3.1",
+     "text": "Adam Bahdaj, Kapelusz za 100 tysięcy;"
+    },
+    {
+     "code": "L3.2",
+     "text": "Miron Białoszewski, Pamiętnik z powstania warszawskiego (fragmenty);"
+    },
+    {
+     "code": "L3.3",
+     "text": "Justyna Bednarek, Dom nr 5;"
+    },
+    {
+     "code": "L3.4",
+     "text": "Paweł Beręsewicz, Wszystkie lajki Marczuka;"
+    },
+    {
+     "code": "L3.5",
+     "text": "Frances Hodgson Burnett, Tajemniczy ogród lub inna powieść;"
+    },
+    {
+     "code": "L3.6",
+     "text": "Lewis Carroll, Alicja w Krainie Czarów;"
+    },
+    {
+     "code": "L3.7",
+     "text": "Agatha Christie, wybrana powieść kryminalna;"
+    },
+    {
+     "code": "L3.8",
+     "text": "Carlo Collodi, Pinokio;"
+    },
+    {
+     "code": "L3.9",
+     "text": "Lloyd Cassel Douglas, Wielki Rybak;"
+    },
+    {
+     "code": "L3.10",
+     "text": "Aleksander Dumas, Trzej muszkieterowie;"
+    },
+    {
+     "code": "L3.11",
+     "text": "Arkady Fiedler, Dywizjon 303;"
+    },
+    {
+     "code": "L3.12",
+     "text": "John Flanagan, Zwiadowcy. Księga 1. Ruiny Gorlanu;"
+    },
+    {
+     "code": "L3.13",
+     "text": "Olaf Fritsche, Skarb Troi;"
+    },
+    {
+     "code": "L3.14",
+     "text": "Ernest Hemingway, Stary człowiek i morze;"
+    },
+    {
+     "code": "L3.15",
+     "text": "Emilia Kiereś, Rzeka;"
+    },
+    {
+     "code": "L3.16",
+     "text": "Joseph Rudyard Kipling, Księga dżungli;"
+    },
+    {
+     "code": "L3.17",
+     "text": "Janusz Korczak, Król Maciuś Pierwszy, Bankructwo małego Dżeka;"
+    },
+    {
+     "code": "L3.18",
+     "text": "Rafał Kosik, Felix, Net i Nika oraz Gang Niewidzialnych Ludzi;"
+    },
+    {
+     "code": "L3.19",
+     "text": "Barbara Kosmowska, Pozłacana rybka;"
+    },
+    {
+     "code": "L3.20",
+     "text": "Barbara Kosmowska, Paweł Beręsewicz i inni, Gorzka czekolada i inne opowiadania o ważnych sprawach;"
+    },
+    {
+     "code": "L3.21",
+     "text": "Zofia Kossak-Szczucka, Bursztyny (wybrane opowiadanie), Topsy i Lupus;"
+    },
+    {
+     "code": "L3.22",
+     "text": "Marcin Kozioł, Skrzynia Władcy Piorunów;"
+    },
+    {
+     "code": "L3.23",
+     "text": "Selma Lagerlöf, Cudowna podróż;"
+    },
+    {
+     "code": "L3.24",
+     "text": "Karolina Lanckorońska, Wspomnienia wojenne 22 IX 1939–5 IV 1945 (fragmenty);"
+    },
+    {
+     "code": "L3.25",
+     "text": "Stanisław Lem, Cyberiada (fragmenty);"
+    },
+    {
+     "code": "L3.26",
+     "text": "Bolesław Leśmian, Klechdy sezamowe;"
+    },
+    {
+     "code": "L3.27",
+     "text": "Kornel Makuszyński, wybrana powieść;"
+    },
+    {
+     "code": "L3.28",
+     "text": "Andrzej Maleszka, Magiczne drzewo;"
+    },
+    {
+     "code": "L3.29",
+     "text": "Alan Aleksander Milne, Kubuś Puchatek;"
+    },
+    {
+     "code": "L3.30",
+     "text": "Lucy Maud Montgomery, Ania z Zielonego Wzgórza;"
+    },
+    {
+     "code": "L3.31",
+     "text": "Małgorzata Musierowicz, wybrana powieść;"
+    },
+    {
+     "code": "L3.32",
+     "text": "Ewa Nowak, Pajączek na rowerze;"
+    },
+    {
+     "code": "L3.33",
+     "text": "Edmund Niziurski, Sposób na Alcybiadesa;"
+    },
+    {
+     "code": "L3.34",
+     "text": "Sat-Okh, Biały Mustang;"
+    },
+    {
+     "code": "L3.35",
+     "text": "Longin Jan Okoń, Tecumseh;"
+    },
+    {
+     "code": "L3.36",
+     "text": "Raquel Jaramillo Palacio, Cudowny chłopak;"
+    },
+    {
+     "code": "L3.37",
+     "text": "Katherine Paterson, Most do Terabithii;"
+    },
+    {
+     "code": "L3.38",
+     "text": "Sara Pennypacker, Pax;"
+    },
+    {
+     "code": "L3.39",
+     "text": "Jacek Podsiadło, Czerwona kartka dla Sprężyny;"
+    },
+    {
+     "code": "L3.40",
+     "text": "Bolesław Prus, Katarynka, Placówka, Zemsta;"
+    },
+    {
+     "code": "L3.41",
+     "text": "Rick Riordan, Percy Jackson i bogowie olimpijscy;"
+    },
+    {
+     "code": "L3.42",
+     "text": "Henryk Sienkiewicz, Janko Muzykant, Krzyżacy, Sąd Ozyrysa, W pustyni i w puszczy;"
+    },
+    {
+     "code": "L3.43",
+     "text": "Eric-Emmanuel Schmitt, Oskar i pani Róża;"
+    },
+    {
+     "code": "L3.44",
+     "text": "Nicolas Sparks, Jesienna miłość;"
+    },
+    {
+     "code": "L3.45",
+     "text": "Marcin Szczygielski, Teatr Niewidzialnych Dzieci, Arka czasu;"
+    },
+    {
+     "code": "L3.46",
+     "text": "Alfred Szklarski, wybrana powieść;"
+    },
+    {
+     "code": "L3.47",
+     "text": "Mark Twain, Przygody Tomka Sawyera;"
+    },
+    {
+     "code": "L3.48",
+     "text": "Melchior Wańkowicz, Bitwa o Monte Cassino (fragmenty), Ziele na kraterze;"
+    },
+    {
+     "code": "L3.49",
+     "text": "Danuta Wawiłow, Natalia Usenko, Wierzbowa 13. Opowieści z Wierzbowej 13;"
+    },
+    {
+     "code": "L3.50",
+     "text": "Louis de Wohl, Posłaniec króla;"
+    },
+    {
+     "code": "L3.51",
+     "text": "Roksana Jędrzejewska-Wróbel, Stan splątania;"
+    },
+    {
+     "code": "L3.52",
+     "text": "Marcus Zusak, Złodziejka książek;"
+    },
+    {
+     "code": "L3.53",
+     "text": "wybrane pozycje z serii Nazywam się… (np. Mikołaj Kopernik, Fryderyk Chopin, Maria Skłodowska-Curie, Jan Paweł II i inni);"
+    },
+    {
+     "code": "L3.54",
+     "text": "inne utwory literackie i teksty kultury, w tym wiersze poetów współczesnych i reportaże."
+    }
+   ]
+  },
+  {
+   "code": "L4",
+   "list": null,
+   "obligatory": false,
+   "note": "W każdym roku szkolnym są obowiązkowo poznawane: 1) w przypadku klas IV–VI – co najmniej dwie pozycje książkowe, 2) w przypadku klas VII i VIII – co najmniej jedna pozycja książkowa – z listy przykładowych lektur uzupełniających lub spoza tej listy, wybrane przez nauczyciela lub zaproponowane przez uczniów.",
+   "items": []
+  }
+ ]
+}

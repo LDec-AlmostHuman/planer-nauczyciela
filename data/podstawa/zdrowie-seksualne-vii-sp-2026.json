@@ -1,0 +1,29 @@
+{
+ "subject": "zdrowie_seksualne.vii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja zdrowotna – zdrowie seksualne, klasa VII - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378) w części dodanej rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 958), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/958",
+ "published": "2026-07-17",
+ "sections": [
+  {
+   "code": "VII",
+   "title": "Klasa VII"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "VII.1",
+   "text": "omawia pojęcie seksualności oraz znaczenie wiedzy na jej temat na różnych etapach życia, ze szczególnym uwzględnieniem okresu dorastania;"
+  },
+  {
+   "code": "VII.2",
+   "text": "rozumie rolę szacunku, odpowiedzialności, miłości i komunikacji dla budowania i utrzymania zdrowych oraz bezpiecznych relacji oraz zna możliwe konsekwencje i zagrożenia związane z tą sferą życia;"
+  },
+  {
+   "code": "VII.3",
+   "text": "rozróżnia formy przemocy seksualnej, w tym molestowania seksualnego i cyberprzemocy, a także omawia sposoby reagowania, gdy sam jej doświadcza lub gdy doświadczają jej inni; identyfikuje miejsca, w których można uzyskać pomoc, i osoby, do których można się zwrócić o pomoc, w szczególności: rodzice, bliscy i specjaliści."
+  }
+ ]
+}

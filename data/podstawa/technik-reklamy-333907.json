@@ -1,0 +1,406 @@
+{
+ "subject": "marketing_reklama",
+ "school_type": "technikum",
+ "version": "2019-09",
+ "title": "Podstawa programowa kształcenia w zawodzie technik reklamy 333907 (kwalifikacje PGF.07. Wykonywanie przekazu reklamowego i PGF.08. Zarządzanie kampanią reklamową) - załącznik nr 21 do rozporządzenia MEN z 16 maja 2019 r. (Dz.U. 2019 poz. 991 ze zm.), efekty kształcenia",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2019/pozycja/991",
+ "published": "2019-05-28",
+ "requirements": [
+  {
+   "code": "PGF.07.1.1",
+   "text": "posługuje się pojęciami z zakresu bezpieczeństwa i higieny pracy, ochrony przeciwpożarowej i ochrony środowiska"
+  },
+  {
+   "code": "PGF.07.1.2",
+   "text": "charakteryzuje zadania i uprawnienia instytucji oraz służb działających w zakresie ochrony pracy i ochrony środowiska"
+  },
+  {
+   "code": "PGF.07.1.3",
+   "text": "określa prawa i obowiązki pracownika oraz pracodawcy w zakresie bezpieczeństwa i higieny pracy"
+  },
+  {
+   "code": "PGF.07.1.4",
+   "text": "określa skutki oddziaływania czynników szkodliwych na organizm człowieka"
+  },
+  {
+   "code": "PGF.07.1.5",
+   "text": "stosuje środki techniczne i ochrony zbiorowej podczas wykonywania zadań zawodowych"
+  },
+  {
+   "code": "PGF.07.1.6",
+   "text": "organizuje stanowisko pracy zgodnie z wymaganiami ergonomii, przepisami i zasadami bezpieczeństwa i higieny pracy, ochrony przeciwpożarowej i ochrony środowiska"
+  },
+  {
+   "code": "PGF.07.1.7",
+   "text": "udziela pierwszej pomocy w stanach nagłego zagrożenia zdrowotnego"
+  },
+  {
+   "code": "PGF.07.2.1",
+   "text": "posługuje się podstawowymi pojęciami z zakresu reklamy"
+  },
+  {
+   "code": "PGF.07.2.2",
+   "text": "charakteryzuje usługi reklamowe"
+  },
+  {
+   "code": "PGF.07.2.3",
+   "text": "charakteryzuje media i formy reklamy"
+  },
+  {
+   "code": "PGF.07.2.4",
+   "text": "charakteryzuje rodzaje podmiotów gospodarczych zajmujących się reklamą"
+  },
+  {
+   "code": "PGF.07.2.5",
+   "text": "charakteryzuje struktury organizacyjne specyficzne dla agencji reklamowej"
+  },
+  {
+   "code": "PGF.07.2.6",
+   "text": "określa rolę reklamy w działaniach biznesowych i marketingowych"
+  },
+  {
+   "code": "PGF.07.2.7",
+   "text": "określa funkcję reklamy w kontekście polityczno-społecznym"
+  },
+  {
+   "code": "PGF.07.2.8",
+   "text": "określa znaczenie branży reklamowej w gospodarce"
+  },
+  {
+   "code": "PGF.07.2.9",
+   "text": "charakteryzuje instytucje branży reklamowej"
+  },
+  {
+   "code": "PGF.07.2.10",
+   "text": "charakteryzuje narzędzia promocji"
+  },
+  {
+   "code": "PGF.07.2.11",
+   "text": "rozpoznaje właściwe normy i procedury oceny zgodności podczas realizacji zadań zawodowych"
+  },
+  {
+   "code": "PGF.07.3.1",
+   "text": "charakteryzuje przekaz reklamowy"
+  },
+  {
+   "code": "PGF.07.3.2",
+   "text": "charakteryzuje zasady tworzenia przekazu reklamowego"
+  },
+  {
+   "code": "PGF.07.3.3",
+   "text": "tworzy strategię przekazu reklamowego"
+  },
+  {
+   "code": "PGF.07.3.4",
+   "text": "definiuje odbiorców przekazu reklamowego (grupę docelową)"
+  },
+  {
+   "code": "PGF.07.3.5",
+   "text": "tworzy listę wytycznych dla opracowywania przekazu reklamowego (brief kreatywny)"
+  },
+  {
+   "code": "PGF.07.4.1",
+   "text": "stosuje zasady tworzenia tekstów reklamowych"
+  },
+  {
+   "code": "PGF.07.4.2",
+   "text": "stosuje zasady projektowania graficznego"
+  },
+  {
+   "code": "PGF.07.4.3",
+   "text": "stosuje techniki wykonywania elementów identyfikacji wizualnej"
+  },
+  {
+   "code": "PGF.07.4.4",
+   "text": "stosuje reklamy drukowane"
+  },
+  {
+   "code": "PGF.07.4.5",
+   "text": "stosuje zasady typografii"
+  },
+  {
+   "code": "PGF.07.4.6",
+   "text": "stosuje techniki grafiki komputerowej w wytwarzaniu elementów przekazu reklamowego"
+  },
+  {
+   "code": "PGF.07.4.7",
+   "text": "stosuje techniki fotograficzne w wytwarzaniu elementów przekazu reklamowego"
+  },
+  {
+   "code": "PGF.07.4.8",
+   "text": "stosuje techniki multimedialne w wytwarzaniu elementów przekazu reklamowego"
+  },
+  {
+   "code": "PGF.07.4.9",
+   "text": "wykorzystuje media cyfrowe w wytwarzaniu elementów przekazu reklamowego"
+  },
+  {
+   "code": "PGF.07.5.1",
+   "text": "wykonuje projekty reklamy zewnętrznej"
+  },
+  {
+   "code": "PGF.07.5.2",
+   "text": "posługuje się dokumentacją dotyczącą przygotowania reklamy"
+  },
+  {
+   "code": "PGF.07.5.3",
+   "text": "wykonuje projekty reklamy do umieszczenia w mediach cyfrowych"
+  },
+  {
+   "code": "PGF.07.6.1",
+   "text": "posługuje się podstawowym zasobem środków językowych w języku obcym nowożytnym (ze szczególnym uwzględnieniem środków leksykalnych), umożliwiającym realizację czynności zawodowych w zakresie tematów związanych: a) ze stanowiskiem pracy i jego wyposażeniem b) z głównymi technologiami stosowanymi w danym zawodzie c) z dokumentacją związaną z danym zawodem d) z usługami świadczonymi w danym zawodzie"
+  },
+  {
+   "code": "PGF.07.6.2",
+   "text": "rozumie proste wypowiedzi ustne artykułowane wyraźnie, w standardowej odmianie języka obcego nowożytnego, a także proste wypowiedzi pisemne w języku obcym nowożytnym, w zakresie umożliwiającym realizację zadań zawodowych: a) rozumie proste wypowiedzi ustne dotyczące czynności zawodowych (np. rozmowy, wiadomości, komunikaty, instrukcje lub filmy instruktażowe, prezentacje), artykułowane wyraźnie, w standardowej odmianie języka b) rozumie proste wypowiedzi pisemne dotyczące czynności zawodowych (np. napisy, broszury, instrukcje obsługi, przewodniki, dokumentację zawodową)"
+  },
+  {
+   "code": "PGF.07.6.3",
+   "text": "samodzielnie tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne i pisemne w języku obcym nowożytnym, w zakresie umożliwiającym realizację zadań zawodowych: a) tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne dotyczące czynności zawodowych (np. polecenie, komunikat, instrukcję) b) tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne dotyczące czynności zawodowych (np. komunikat, e-mail, instrukcję, wiadomość, CV, list motywacyjny, dokument związany z wykonywanym zawodem – według wzoru)"
+  },
+  {
+   "code": "PGF.07.6.4",
+   "text": "uczestniczy w rozmowie w typowych sytuacjach związanych z realizacją zadań zawodowych – reaguje w języku obcym nowożytnym w sposób zrozumiały, adekwatnie do sytuacji komunikacyjnej, ustnie lub w formie prostego tekstu: a) reaguje ustnie (np. podczas rozmowy z innym pracownikiem, klientem, kontrahentem, w tym rozmowy telefonicznej) w typowych sytuacjach związanych z wykonywaniem czynności zawodowych b) reaguje w formie prostego tekstu pisanego (np. wiadomość, formularz, e-mail, dokument związany z wykonywanym zawodem) w typowych sytuacjach związanych z wykonywaniem czynności zawodowych"
+  },
+  {
+   "code": "PGF.07.6.5",
+   "text": "zmienia formę przekazu ustnego lub pisemnego w języku obcym nowożytnym w typowych sytuacjach związanych z wykonywaniem czynności zawodowych"
+  },
+  {
+   "code": "PGF.07.6.6",
+   "text": "wykorzystuje strategie służące doskonaleniu własnych umiejętności językowych oraz podnoszące świadomość językową: a) wykorzystuje techniki samodzielnej pracy nad językiem b) współdziała w grupie c) korzysta ze źródeł informacji w języku obcym nowożytnym d) stosuje strategie komunikacyjne i kompensacyjne"
+  },
+  {
+   "code": "PGF.07.7.1",
+   "text": "przestrzega zasad kultury i etyki w komunikacji z innymi osobami w środowisku pracy"
+  },
+  {
+   "code": "PGF.07.7.2",
+   "text": "wykazuje się kreatywnością i otwartością na zmiany"
+  },
+  {
+   "code": "PGF.07.7.3",
+   "text": "planuje wykonanie zadania"
+  },
+  {
+   "code": "PGF.07.7.4",
+   "text": "ponosi odpowiedzialność za podejmowane działania"
+  },
+  {
+   "code": "PGF.07.7.5",
+   "text": "współpracuje w zespole"
+  },
+  {
+   "code": "PGF.07.7.6",
+   "text": "stosuje techniki radzenia sobie ze stresem"
+  },
+  {
+   "code": "PGF.07.7.7",
+   "text": "aktualizuje wiedzę i doskonali umiejętności zawodowe"
+  },
+  {
+   "code": "PGF.07.8.1",
+   "text": "planuje pracę zespołu w celu wykonania przydzielonych zadań"
+  },
+  {
+   "code": "PGF.07.8.2",
+   "text": "dobiera osoby do wykonania przydzielonych zadań"
+  },
+  {
+   "code": "PGF.07.8.3",
+   "text": "kieruje wykonaniem przydzielonych zadań"
+  },
+  {
+   "code": "PGF.07.8.4",
+   "text": "monitoruje i ocenia jakość wykonania przydzielonych zadań"
+  },
+  {
+   "code": "PGF.07.8.5",
+   "text": "wprowadza rozwiązania techniczne i organizacyjne wpływające na poprawę warunków i jakość pracy"
+  },
+  {
+   "code": "PGF.08.1.1",
+   "text": "określa skutki oddziaływania czynników szkodliwych na organizm człowieka"
+  },
+  {
+   "code": "PGF.08.1.2",
+   "text": "stosuje środki ochrony indywidualnej i zbiorowej podczas wykonywania zadań zawodowych"
+  },
+  {
+   "code": "PGF.08.1.3",
+   "text": "organizuje stanowisko pracy zgodnie z wymaganiami ergonomii, przepisami i zasadami bezpieczeństwa i higieny pracy, ochrony przeciwpożarowej i ochrony środowiska"
+  },
+  {
+   "code": "PGF.08.1.4",
+   "text": "udziela pierwszej pomocy w stanach nagłego zagrożenia zdrowotnego"
+  },
+  {
+   "code": "PGF.08.2.1",
+   "text": "posługuje się podstawowymi pojęciami z zakresu reklamy"
+  },
+  {
+   "code": "PGF.08.2.2",
+   "text": "charakteryzuje usługi reklamowe"
+  },
+  {
+   "code": "PGF.08.2.3",
+   "text": "charakteryzuje media i formy reklamy"
+  },
+  {
+   "code": "PGF.08.2.4",
+   "text": "charakteryzuje rodzaje podmiotów gospodarczych zajmujących się reklamą"
+  },
+  {
+   "code": "PGF.08.2.5",
+   "text": "charakteryzuje struktury organizacyjne specyficzne dla agencji reklamowej"
+  },
+  {
+   "code": "PGF.08.2.6",
+   "text": "określa rolę reklamy w działaniach biznesowych i marketingowych"
+  },
+  {
+   "code": "PGF.08.2.7",
+   "text": "określa funkcję reklamy w kontekście polityczno-społecznym"
+  },
+  {
+   "code": "PGF.08.2.8",
+   "text": "określa znaczenie branży reklamowej w gospodarce"
+  },
+  {
+   "code": "PGF.08.2.9",
+   "text": "charakteryzuje instytucje otoczenia branży reklamowej"
+  },
+  {
+   "code": "PGF.08.2.10",
+   "text": "charakteryzuje narzędzia promocji"
+  },
+  {
+   "code": "PGF.08.2.11",
+   "text": "rozpoznaje właściwe normy i procedury oceny zgodności stosowane podczas realizacji zadań zawodowych"
+  },
+  {
+   "code": "PGF.08.3.1",
+   "text": "stosuje techniki kreatywne w procesie powstawania reklamy"
+  },
+  {
+   "code": "PGF.08.3.2",
+   "text": "wykorzystuje wiedzę z zakresu psychologii reklamy"
+  },
+  {
+   "code": "PGF.08.3.3",
+   "text": "przestrzega norm etycznych w działalności reklamowej"
+  },
+  {
+   "code": "PGF.08.3.4",
+   "text": "stosuje przepisy prawa w zakresie reklamy"
+  },
+  {
+   "code": "PGF.08.3.5",
+   "text": "opracowuje strategię komunikacji marki"
+  },
+  {
+   "code": "PGF.08.3.6",
+   "text": "opracowuje plan kampanii reklamowej"
+  },
+  {
+   "code": "PGF.08.3.7",
+   "text": "sprzedaje zleceniodawcy kampanię reklamową"
+  },
+  {
+   "code": "PGF.08.4.1",
+   "text": "zarządza informacjami w procesie realizacji kampanii reklamowej"
+  },
+  {
+   "code": "PGF.08.4.2",
+   "text": "zarządza procesem realizacji kampanii reklamowej"
+  },
+  {
+   "code": "PGF.08.5.1",
+   "text": "planuje badania skuteczności i efektywności kampanii reklamowej"
+  },
+  {
+   "code": "PGF.08.5.2",
+   "text": "opracowuje oraz interpretuje wyniki badań skuteczności i efektywności kampanii reklamowej"
+  },
+  {
+   "code": "PGF.08.5.3",
+   "text": "prezentuje wnioski z badań dotyczących oceny skuteczności i efektywności prowadzonej kampanii reklamowej"
+  },
+  {
+   "code": "PGF.08.5.4",
+   "text": "opisuje skuteczność i efektywność kampanii reklamowej posługując się kryteriami konkursu efektywności EFFIE"
+  },
+  {
+   "code": "PGF.08.6.1",
+   "text": "posługuje się podstawowym zasobem środków językowych w języku obcym nowożytnym (ze szczególnym uwzględnieniem środków leksykalnych) umożliwiającym realizację czynności zawodowych w zakresie tematów związanych: a) ze stanowiskiem pracy i jego wyposażeniem b) z głównymi technologiami stosowanymi w danym zawodzie c) z dokumentacją związaną z danym zawodem e) z usługami świadczonymi w danym zawodzie"
+  },
+  {
+   "code": "PGF.08.6.2",
+   "text": "rozumie proste wypowiedzi ustne artykułowane wyraźnie, w standardowej odmianie języka obcego nowożytnego, a także proste wypowiedzi pisemne w języku obcym nowożytnym, w zakresie umożliwiającym realizację zadań zawodowych: a) rozumie proste wypowiedzi ustne dotyczące czynności zawodowych (np. rozmowy, wiadomości, komunikaty, instrukcje lub filmy instruktażowe, prezentacje), artykułowane wyraźnie, w standardowej odmianie języka b) rozumie proste wypowiedzi pisemne dotyczące czynności zawodowych (np. napisy, broszury, instrukcje obsługi, przewodniki, dokumentację zawodową)"
+  },
+  {
+   "code": "PGF.08.6.3",
+   "text": "samodzielnie tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne i pisemne w języku obcym nowożytnym, w zakresie umożliwiającym realizację zadań zawodowych: a) tworzy krótkie, proste, spójne i logiczne wypowiedzi ustne dotyczące czynności zawodowych (np. polecenie, komunikat, instrukcję) b) tworzy krótkie, proste, spójne i logiczne wypowiedzi pisemne dotyczące czynności zawodowych (np. komunikat, e-mail, instrukcję, wiadomość, CV, list motywacyjny, dokument związany z wykonywanym zawodem – według wzoru)"
+  },
+  {
+   "code": "PGF.08.6.4",
+   "text": "uczestniczy w rozmowie w typowych sytuacjach związanych z realizacją zadań zawodowych – reaguje w języku obcym nowożytnym w sposób zrozumiały, adekwatnie do sytuacji komunikacyjnej, ustnie lub w formie prostego tekstu: a) reaguje ustnie (np. podczas rozmowy z innym pracownikiem, klientem, kontrahentem, w tym rozmowy telefonicznej) w typowych sytuacjach związanych z wykonywaniem czynności zawodowych: b) reaguje w formie prostego tekstu pisanego (np. wiadomość, formularz, e-mail, dokument związany z wykonywanym zawodem) w typowych sytuacjach związanych z wykonywaniem czynności zawodowych"
+  },
+  {
+   "code": "PGF.08.6.5",
+   "text": "zmienia formę przekazu ustnego lub pisemnego w języku obcym nowożytnym typowych sytuacjach związanych z wykonywaniem czynności zawodowych"
+  },
+  {
+   "code": "PGF.08.6.6",
+   "text": "wykorzystuje strategie służące doskonaleniu własnych umiejętności językowych oraz podnoszące świadomość językową: a) wykorzystuje techniki samodzielnej pracy nad językiem b) współdziała w grupie c) korzysta ze źródeł informacji w języku obcym nowożytnym d) stosuje strategie komunikacyjne i kompensacyjne"
+  },
+  {
+   "code": "PGF.08.7.1",
+   "text": "przestrzega zasad kultury osobistej i etyki w środowisku pracy"
+  },
+  {
+   "code": "PGF.08.7.2",
+   "text": "wykazuje się kreatywnością i otwartością na zmiany"
+  },
+  {
+   "code": "PGF.08.7.3",
+   "text": "planuje wykonanie zadania"
+  },
+  {
+   "code": "PGF.08.7.4",
+   "text": "ponosi odpowiedzialność za podejmowane działania"
+  },
+  {
+   "code": "PGF.08.7.5",
+   "text": "współpracuje w zespole"
+  },
+  {
+   "code": "PGF.08.7.6",
+   "text": "stosuje techniki radzenia sobie ze stresem"
+  },
+  {
+   "code": "PGF.08.7.7",
+   "text": "aktualizuje wiedzę i doskonali umiejętności zawodowe"
+  },
+  {
+   "code": "PGF.08.8.1",
+   "text": "planuje pracę zespołu w celu wykonania przydzielonych zadań"
+  },
+  {
+   "code": "PGF.08.8.2",
+   "text": "dobiera osoby do wykonania przydzielonych zadań"
+  },
+  {
+   "code": "PGF.08.8.3",
+   "text": "kieruje wykonaniem przydzielonych zadań"
+  },
+  {
+   "code": "PGF.08.8.4",
+   "text": "monitoruje i ocenia jakość wykonania przydzielonych zadań"
+  },
+  {
+   "code": "PGF.08.8.5",
+   "text": "wprowadza rozwiązania techniczne i organizacyjne wpływające na poprawę warunków i jakość pracy"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "subject": "historia_sztuki",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - historia sztuki (zakres rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozwijanie zdolności rozumienia przemian w dziejach sztuki w kontekście ich uwarunkowań kulturowych, środowiskowych, epok, kierunków, stylów i tendencji w sztuce"
+  },
+  {
+   "code": "II",
+   "title": "Zapoznawanie z najwybitniejszymi dziełami w zakresie architektury i sztuk plastycznych"
+  },
+  {
+   "code": "III",
+   "title": "Zapoznawanie z dorobkiem najwybitniejszych twórców dzieł architektury i sztuk plastycznych"
+  },
+  {
+   "code": "IV",
+   "title": "Kształcenie w zakresie rozumienia i stosowania terminów i pojęć związanych z dziełami sztuki, ich strukturą i formą, tematyką oraz techniką wykonania"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "wykazuje się znajomością chronologii dziejów sztuki, z uwzględnieniem: a) prehistorii, b) starożytności (kultur: Mezopotamii, Egiptu, Grecji, Rzymu), c) średniowiecza (sztuki bizantyńskiej, karolińskiej, ottońskiej, romańskiej, gotyckiej, protorenesansowej), d) sztuki nowożytnej (renesans, manieryzm, barok, rokoko, klasycyzm), e) sztuki XIX w. (romantyzm, realizm, akademizm, impresjonizm, postimpresjonizm, historyzm, eklektyzm i nurt inżynieryjny w architekturze), f) sztuki przełomu XIX i XX w. (secesja, symbolizm, protoekspresjonizm), g) sztuki XX w. (fowizm, ekspresjonizm, kubizm, futuryzm, formizm, koloryzm, abstrakcjonizm geometryczny i niegeometryczny, dadaizm, surrealizm, konstruktywizm, École de Paris, styl art déco, socrealizm, informel, pop-art, minimal art, hiperrealizm, land art, konceptualizm, neofiguracja, Nowy Realizm (Nouveau Realisme), op-art, tendencja zerowa, modernizm i postmodernizm w architekturze, nurt organiczny i kinetyczny w rzeźbie oraz sztuka krytyczna i zaangażowana);"
+  },
+  {
+   "code": "I.2",
+   "text": "rozumie konteksty kulturowe i uwarunkowania przemian w dziejach sztuki (w tym historyczne, religijne, filozoficzne);"
+  },
+  {
+   "code": "I.3",
+   "text": "prawidłowo sytuuje w czasie i w przestrzeni geograficznej poszczególne epoki, style, kierunki i tendencje w sztuce;"
+  },
+  {
+   "code": "I.4",
+   "text": "charakteryzuje i opisuje sztukę powstałą w obrębie poszczególnych epok, kierunków i tendencji;"
+  },
+  {
+   "code": "I.5",
+   "text": "samodzielnie wyszukuje informacje na temat sztuki i zjawisk artystycznych, określa źródła informacji zgodnie z zasadami prawa autorskiego i praw pokrewnych;"
+  },
+  {
+   "code": "I.6",
+   "text": "łączy najistotniejsze dzieła ze środowiskiem artystycznym, a także z mecenasami, dla których powstały;"
+  },
+  {
+   "code": "I.7",
+   "text": "porównuje style i kierunki oraz ich wzajemne oddziaływania; uwzględnia źródła inspiracji, wpływ wydarzeń historycznych i kulturalnych oraz estetyki na cechy tych stylów;"
+  },
+  {
+   "code": "I.8",
+   "text": "analizuje teksty pisarzy, filozofów, krytyków sztuki i artystów, interpretuje je i wskazuje wpływ tych wypowiedzi na charakter stylów, epok i tendencji w sztuce oraz na kształt dzieła;"
+  },
+  {
+   "code": "I.9",
+   "text": "formułuje samodzielne, logiczne wypowiedzi argumentacyjne na temat epok, kierunków, stylów i tendencji w sztuce oraz środowisk artystycznych i mecenatu artystycznego."
+  },
+  {
+   "code": "II.1",
+   "text": "rozpoznaje najbardziej znane dzieła sztuki; łączy je z właściwą epoką, stylem lub kierunkiem w sztuce;"
+  },
+  {
+   "code": "II.2",
+   "text": "wskazuje twórców najsłynniejszych i najbardziej reprezentatywnych dzieł;"
+  },
+  {
+   "code": "II.3",
+   "text": "umiejscawia dzieła w czasie (wskazuje stulecie powstania dzieł sztuki dawnej, a w przypadku dzieł sztuki nowoczesnej i współczesnej datuje je z dokładnością do połowy wieku) i w przestrzeni geograficznej;"
+  },
+  {
+   "code": "II.4",
+   "text": "zna plany i układy przestrzenne najbardziej znanych dzieł architektury oraz dzieł charakterystycznych dla danego stylu i kręgu kulturowego;"
+  },
+  {
+   "code": "II.5",
+   "text": "wymienia podstawowe gatunki w dziełach sztuk plastycznych, m.in. portret (w tym autoportret, portret psychologiczny i oficjalny), pejzaż (w tym: weduta, marina, pejzaż ze sztafażem), sceny: rodzajowa, religijna, mitologiczna, historyczna (w tym batalistyczna), martwa natura, akt;"
+  },
+  {
+   "code": "II.6",
+   "text": "definiuje pojęcie „abstrakcja” i przytacza przykłady dzieł abstrakcyjnych;"
+  },
+  {
+   "code": "II.7",
+   "text": "rozróżnia podstawowe motywy ikonograficzne;"
+  },
+  {
+   "code": "II.8",
+   "text": "wskazuje różne funkcje dzieł sztuki, takie jak: sakralna, sepulkralna, estetyczna i dekoracyjna, dydaktyczna, ekspresywna, użytkowa, reprezentacyjna, kommemoratywna, propagandowa, kompensacyjna, mieszkalna i rezydencjonalna, obronna, magiczna;"
+  },
+  {
+   "code": "II.9",
+   "text": "rozpoznaje gatunek artystyczny, który dzieło reprezentuje;"
+  },
+  {
+   "code": "II.10",
+   "text": "wskazuje w dziele sztuki symbol i alegorię, potrafi wytłumaczyć ich znaczenie;"
+  },
+  {
+   "code": "II.11",
+   "text": "dokonuje opisu i analizy, w tym porównawczej, dzieł z uwzględnieniem ich cech formalnych w: a) architekturze: planu, układu przestrzennego, opisu fasady i elewacji, wnętrza, b) rzeźbie: bryły, kompozycji, faktury, relacji z otoczeniem, c) malarstwie i grafice: kompozycji, koloru, sposobów ukazania iluzji przestrzeni, kształtowania formy przez światło, w dziełach figuratywnych stopnia oddania rzeczywistości lub jej deformacji;"
+  },
+  {
+   "code": "II.12",
+   "text": "wskazuje środki stylistyczne i środki ekspresji, które identyfikują analizowane dzieło z odpowiednim stylem, środowiskiem artystycznym lub autorem;"
+  },
+  {
+   "code": "II.13",
+   "text": "rozpoznaje w dziele sztuki temat i wskazuje jego źródło ikonograficzne;"
+  },
+  {
+   "code": "II.14",
+   "text": "rozpoznaje podstawowe motywy ikonograficzne, świętych chrześcijańskich, bogów greckich na podstawie atrybutów;"
+  },
+  {
+   "code": "II.15",
+   "text": "analizuje dzieła pod względem ikonograficznym, z wykorzystaniem słowników symboli i źródeł cyfrowych;"
+  },
+  {
+   "code": "II.16",
+   "text": "formułuje samodzielne, logiczne wypowiedzi argumentacyjne na temat dzieł sztuki."
+  },
+  {
+   "code": "III.1",
+   "text": "wymienia najistotniejszych twórców dla danego stylu lub kierunku w sztuce;"
+  },
+  {
+   "code": "III.2",
+   "text": "zna najwybitniejsze dzieła z dorobku artystycznego wybitnych przedstawicieli poszczególnych epok, kierunków i tendencji w sztuce od starożytności po czasy współczesne, z uwzględnieniem artystów schyłku XX i początku XXI w.;"
+  },
+  {
+   "code": "III.3",
+   "text": "sytuuje twórczość artystów powszechnie uznawanych za najwybitniejszych w czasie, w którym tworzyli (z dokładnością do jednego wieku, a w przypadku twórców sztuki nowoczesnej i współczesnej – z dokładnością do połowy wieku), oraz we właściwym środowisku artystycznym;"
+  },
+  {
+   "code": "III.4",
+   "text": "łączy najwybitniejsze i najbardziej reprezentatywne dzieła z ich autorami na podstawie charakterystycznych środków formalnych;"
+  },
+  {
+   "code": "III.5",
+   "text": "formułuje ogólne cechy twórczości takich artystów jak: Fidiasz, Poliklet, Praksyteles, Giotto, Jan van Eyck, Hieronim Bosch, Masaccio, Sandro Botticelli, Leonardo da Vinci, Michał Anioł, Andrea Mantegna, Piero della Francesca, Rafael Santi, Giorgione, Tycjan, Jacopo Tintoretto, Pieter Bruegel Starszy, Albrecht Dürer, Hans Holbein Młodszy, Donatello, Filippo Brunelleschi, Andrea Palladio, El Greco, Caravaggio, Gianlorenzo Bernini, Francesco Borromini, Diego Velázquez, Bartolomé Esteban Murillo, Georges de la Tour, Nicolas Poussin, Claude Lorrain, Peter Rubens, Anton van Dyck, Frans Hals, Rembrandt van Rijn, Jan Vermeer van Delft, Antoine Watteau, Jacques Louis David, Jean Auguste Dominique Ingres, Antonio Canova, Berthel Thorvaldsen, Francisco Goya, Eugène Delacroix, Caspar David Friedrich, William Turner, John Constable, Gustave Courbet, Jean François Millet, Eduard Manet, Claude Monet, Edgar Degas, August Renoir, Georges Seurat, Vincent van Gogh, Paul Gauguin, Paul Cézanne, Henri de Toulouse-Lautrec, August Rodin, Gustaw Klimt, Alfons Mucha, Antonio Gaudí, Edward Munch, Henri Matisse, Pablo Picasso, Umberto Boccioni, Wasyl Kandinsky, Piet Mondrian, Kazimierz Malewicz, Marcel Duchamp, Giorgio de Chirico, Salvador Dalí, René Magritte, Marc Chagall, Amedeo Modigliani, Jackson Pollock, Andy Warhol, Roy Lichtenstein, Claes Oldenburg, Francis Bacon, Yves Klein, Niki de Saint Phalle, Christo, Duane Hanson, Victor Vasarelly, Alberto Giacometti, Constantin Brançusi, Henry Moore, Le Corbusier, Frank Lloyd Wright oraz artystów polskich i działających w Polsce (m.in. takich jak: Wit Stwosz, Bartłomiej Berrecci, Tylman z Gameren, Dominik Merlini, Bernardo Belotto, Marceli Bacciarelli, Piotr Aigner, Piotr Michałowski, Artur Grottger, Henryk Rodakowski, Jan Matejko, Józef Chełmoński, Maksymilian i Aleksander Gierymscy, Józef Brandt, Olga Boznańska, Józef Pankiewicz, Władysław Podkowiński, Jan Stanisławski, Leon Wyczółkowski, Henryk Siemiradzki, Xawery Dunikowski, Stanisław Wyspiański, Józef Mehoffer, Jacek Malczewski, Witold Wojtkiewicz, Witkacy, Leon Chwistek i inni przedstawiciele grupy formistów, przedstawiciele grupy Rytm, kapistów i grupy a.r., Tadeusz Makowski, Andrzej Wróblewski, Tadeusz Kantor, Jerzy Nowosielski, Alina Szapocznikow, Władysław Hasior, Roman Opałka, Magdalena Abakanowicz);"
+  },
+  {
+   "code": "III.6",
+   "text": "porównuje dzieła różnych artystów tworzących w podobnym czasie;"
+  },
+  {
+   "code": "III.7",
+   "text": "w przypadku słynnych artystów, takich jak np. Michał Anioł, Tycjan, Rembrandt, August Renoir, Vincent van Gogh, Pablo Picasso – porównuje dzieła powstałe w różnych fazach ich twórczości;"
+  },
+  {
+   "code": "III.8",
+   "text": "formułuje samodzielne, logiczne wypowiedzi argumentacyjne na temat twórczości wybitnych artystów."
+  },
+  {
+   "code": "IV.1",
+   "text": "poprawnie stosuje terminy związane z opisem formy i struktury dzieła architektonicznego, w tym określenia dotyczące typów i elementów planów budowli, elementów konstrukcyjnych i dekoracyjnych (dekoracji fasady i wnętrza) oraz układu przestrzennego;"
+  },
+  {
+   "code": "IV.2",
+   "text": "poprawnie stosuje terminy związane z opisem formy i treści dzieła malarskiego, rzeźbiarskiego i graficznego, w tym m.in. nazwy formuł ikonograficznych, słownictwo niezbędne do opisu kompozycji, kolorystyki, relacji przestrzennych i faktury dzieła;"
+  },
+  {
+   "code": "IV.3",
+   "text": "rozpoznaje i nazywa takie formy wypowiedzi artystycznej jak: kolaż, instalacja, asamblaż, ambalaż, ready made, dekalkomania, fotomontaż, frotaż, happenning i performance;"
+  },
+  {
+   "code": "IV.4",
+   "text": "wymienia cechy i rozróżnia techniki sztuk plastycznych, takie jak: a) w malarstwie: enkaustyka, mozaika, witraż, fresk, tempera, malarstwo olejne, pastel, malarstwo akwarelowe, akrylowe, b) w grafice: techniki druku wypukłego (drzeworyt, linoryt), techniki druku wklęsłego (miedzioryt, akwaforta, akwatinta), techniki druku płaskiego (litografia, sitodruk-serigrafia), c) w rzeźbie: chryzelefantyna, rzeźba w drewnie, kamieniu, złocie, odlew w gipsie, odlew w brązie, d) techniki zdobnicze: emalia, intarsja i inkrustacja;"
+  },
+  {
+   "code": "IV.5",
+   "text": "nazywa oznaczone na ilustracji elementy architektoniczne, właściwe dla poszczególnych stylów i tendencji, w tym: a) dzieł antycznych egipskich, b) dzieł antycznych greckich i rzymskich (a także powstałych w okresie renesansu, baroku i klasycyzmu, dla których antyk był inspiracją), c) wczesnochrześcijańskich, d) bizantyńskich, e) romańskich, f) gotyckich."
+  }
+ ]
+}

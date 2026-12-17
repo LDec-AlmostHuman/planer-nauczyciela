@@ -1,0 +1,101 @@
+{
+ "subject": "wf.i-iii",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja wczesnoszkolna, klasy I–III: wychowanie fizyczne - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 21 lipca 2025 r. (Dz.U. 2025 poz. 1052), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "IX",
+   "title": "Wychowanie fizyczne"
+  },
+  {
+   "code": "IX.1",
+   "title": "Osiągnięcia w zakresie profilaktyki zdrowia i bezpieczeństwa"
+  },
+  {
+   "code": "IX.2",
+   "title": "Osiągnięcia w zakresie sprawności fizycznej"
+  },
+  {
+   "code": "IX.3",
+   "title": "Osiągnięcia w zakresie zabaw i gier ruchowych, gier zespołowych oraz rekreacyjnych"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "IX.1.1",
+   "text": "współpracuje z rodzicami w codziennych działaniach na rzecz utrzymania zdrowia (np. zachowanie higieny ciała, wybór stroju sportowego zgodnego z miejscem prowadzenia zajęć oraz pogodą);"
+  },
+  {
+   "code": "IX.1.2",
+   "text": "wymienia przykłady aktywności fizycznej, które może wykonywać w domu, szkole i na świeżym powietrzu (np. wie, jak aktywnie spędzać przerwy, weekendy czy wakacje);"
+  },
+  {
+   "code": "IX.1.3",
+   "text": "rozpoznaje i nazywa różnorodne formy aktywności fizycznej;"
+  },
+  {
+   "code": "IX.1.4",
+   "text": "podejmuje aktywność fizyczną, mającą na celu utrzymanie zdrowia i zapobieganie wadom postawy;"
+  },
+  {
+   "code": "IX.1.5",
+   "text": "wykonuje rozgrzewkę i rozumie jej cel;"
+  },
+  {
+   "code": "IX.1.6",
+   "text": "systematycznie, wytrwale i świadomie wykonuje ćwiczenia fizyczne oraz podejmuje nowe wyzwa-nia ruchowe;"
+  },
+  {
+   "code": "IX.1.7",
+   "text": "respektuje zasady zabaw i gier ruchowych oraz gier zespołowych;"
+  },
+  {
+   "code": "IX.1.8",
+   "text": "omawia zasady bezpiecznego poruszania się pieszo, na rowerze, hulajnodze i rolkach;"
+  },
+  {
+   "code": "IX.1.9",
+   "text": "omawia zasady bezpiecznego przebywania nad wodą i w górach – uwzględniając zasady zachowa-nia w środowisku naturalnym oraz ochrony przyrody."
+  },
+  {
+   "code": "IX.2.1",
+   "text": "posiada umiejętności związane z przemieszczaniem, tj. umiejętność dotyczącą: a) chodzenia i maszerowania ze zmianą kierunku i tempa, z zachowaniem rytmu i koordynacji, b) biegania krótkich dystansów ze zmianą kierunku i tempa, c) skakania, podskakiwania i przeskakiwania (np. skoki obunóż i jednonóż w miejscu i ruchu, po-konywanie przeszkód o różnej wysokości i szerokości, skok w dal dowolnym sposobem z miej-sca i z rozbiegu, skoki przez skakankę lub gumę), d) wspinania się na niskich wysokościach, e) czołgania w różnych kierunkach i pod przeszkodami;"
+  },
+  {
+   "code": "IX.2.2",
+   "text": "posiada umiejętności związane z posługiwaniem się przyborami i manipulowaniem nimi, tj. umie-jętność dotyczącą: a) rzucania jednorącz małymi przyborami do celu nieruchomego i ruchomego, b) podawania przyborów oburącz sprzed klatki piersiowej i znad głowy, w miejscu i ruchu oraz chwytania przyborów w miejscu i ruchu, c) uderzania piłki (kopnięcia) w miejscu i ruchu, do partnera lub celu, z różną siłą i w różnych kie-runkach, d) odbijania piłki – oburącz lub jednorącz w górę i w kierunku partnera, e) uderzania przyborem (np. kijem, rakietą), f) toczenia, podnoszenia i przenoszenia przyborów, g) celowania i trafiania do wyznaczonego celu – rzucając, kopiąc, odbijając i uderzając przybór;"
+  },
+  {
+   "code": "IX.2.3",
+   "text": "posiada umiejętności związane z utrzymywaniem równowagi, kontroli ciała i orientacji w prze-strzeni, tj. umiejętności dotyczące: a) utrzymania równowagi w pozycjach statycznych i dynamicznych z przyborem i bez, b) wykonywania rotacji ciała wokół osi pionowej i poziomej (np. obrót w miejscu i ruchu, przewrót w przód z przysiadu podpartego), c) wykonywania skrętów i zwrotów w sposób kontrolowany, d) przenoszenia ciężaru ciała z jednej strony na drugą, e) utrzymywania prawidłowej postawy w różnych pozycjach."
+  },
+  {
+   "code": "IX.3.1",
+   "text": "wykonuje ćwiczenia rytmiczne przy muzyce;"
+  },
+  {
+   "code": "IX.3.2",
+   "text": "uczestniczy w zabawach i grach ruchowych, grach zespołowych, z wykorzystaniem dostępnego sprzętu sportowego;"
+  },
+  {
+   "code": "IX.3.3",
+   "text": "wykonuje podstawowe elementy techniczne z piłką lub innym przyborem charakterystycznym dla gier zespołowych: kozłowanie w miejscu i ruchu, podawanie i chwytanie, odbijanie, uderzanie i pro-wadzenie, rzucanie, uderzanie do celu;"
+  },
+  {
+   "code": "IX.3.4",
+   "text": "współpracuje z innymi przy tworzeniu i realizacji zabaw ruchowych;"
+  },
+  {
+   "code": "IX.3.5",
+   "text": "korzysta z dostępnego sprzętu sportowego, takiego jak: rolki, łyżwy, sanki, hulajnoga i rower, do-stosowując sposób jazdy do warunków i zasad bezpieczeństwa;"
+  },
+  {
+   "code": "IX.3.6",
+   "text": "przestrzega zasad fair play w zabawach i grach ruchowych oraz grach zespołowych."
+  }
+ ]
+}

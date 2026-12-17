@@ -1,0 +1,107 @@
+PLANER NAUCZYCIELA - WERSJA DEMONSTRACYJNA NA MACU (Apple M1-M4)
+================================================================
+
+Wszystko działa na tym komputerze: Planer, baza danych i asystent AI Bielik.
+Bielik pracuje na karcie graficznej Maca. Dane demonstracyjne są fikcyjne.
+Zamiast Bielika możesz wybrać Claude lub ChatGPT (przez internet, z własnym
+kluczem API) - zobacz "Asystent AI" niżej.
+
+Pełna instrukcja krok po kroku (od instalacji Docker Desktop, z rozwiązaniami
+typowych problemów): plik PDF "Planer nauczyciela - instrukcja instalacji",
+który dostajesz razem z tym folderem. Poniżej - wersja skrócona.
+
+Potrzebne: Mac z procesorem Apple (M1-M4), co najmniej 16 GB pamięci,
+ok. 15 GB wolnego miejsca na dysku.
+
+Jednorazowo, przed pierwszym uruchomieniem
+------------------------------------------
+1. Zainstaluj Docker Desktop dla Maca z procesorem Apple (bezpłatny):
+   https://www.docker.com/products/docker-desktop/
+   Uruchom go raz i zaakceptuj warunki.
+2. Rozpakuj ten folder, np. na Biurko.
+3. Odblokuj Planer. macOS blokuje pliki pobrane z internetu ("Rzecz ...
+   nie została otwarta"), a nowsze wersje macOS nie pozwalają już otworzyć
+   ich prawym przyciskiem myszy. Wybierz jeden sposób:
+
+   Sposób A - bez instalowania czegokolwiek:
+   - kliknij dwukrotnie "Start Planer.command",
+   - w oknie ostrzeżenia kliknij "Gotowe" (nie "Przenieś do Kosza"),
+   - otwórz Ustawienia systemowe -> Prywatność i ochrona,
+   - przewiń na sam dół i przy "Start Planer.command" kliknij
+     "Otwórz mimo to", podaj hasło Maca,
+   - kliknij dwukrotnie "Start Planer.command" jeszcze raz i potwierdź
+     "Otwórz mimo to".
+   Za pierwszym razem to samo dla "Stop Planer.command",
+   "Zmień asystenta AI.command" i "Start Planer - lekcja z uczniami.command".
+
+   Sposób B - Terminal (odblokowuje cały folder naraz):
+   - otwórz aplikację Terminal (Cmd+Spacja, wpisz "Terminal", Enter),
+   - wpisz:  xattr -cr   (spacja po "xattr" i spacja po "-cr")
+   - przeciągnij myszką folder Planer-demo do okna Terminala,
+   - naciśnij Enter (nic się nie wyświetli - tak ma być).
+   Jeśli macOS zapyta o "narzędzia wiersza polecenia dla deweloperów"
+   (dla polecenia "python3"): to bezpieczny dodatek od Apple - kliknij
+   "Instaluj", poczekaj (ok. 5-15 minut, zależnie od internetu), a potem
+   wpisz polecenie jeszcze raz. Albo kliknij "Anuluj" i użyj sposobu A.
+
+Zasilanie i usypianie (ustaw raz)
+---------------------------------
+Pierwsze pobieranie trwa kilkadziesiąt minut - komputer nie może wtedy
+zasnąć. Podłącz zasilacz i nie zamykaj pokrywy, gdy pracuje Planer.
+MacBook: Ustawienia systemowe -> Bateria -> Opcje... -> włącz opcję, która
+zapobiega automatycznemu usypianiu przy zasilaniu z zasilacza, gdy ekran
+jest wyłączony. Mac mini / iMac: Ustawienia systemowe -> Energia.
+Zamknięcie pokrywy nadal usypia komputer - tak ma zostać.
+Od "Start Planer" do "Stop Planer" Planer sam nie pozwala Macowi zasnąć
+(ekran może gasnąć); zamknięcie pokrywy nadal go usypia.
+
+Uruchamianie
+------------
+Kliknij dwukrotnie "Start Planer.command".
+
+Za pierwszym razem Planer pyta o asystenta AI (zobacz niżej). Gdy wybierzesz
+Bielika, potrzebny jest internet: Planer pobiera model AI (ok. 7 GB) - w oknie
+Terminala widać postęp. Potem otwiera się przeglądarka.
+Światełka w prawym górnym rogu: zielone - gotowe, żółte - przygotowanie,
+czerwone - nie działa. Gdy wszystkie są zielone, Planer działa bez internetu.
+
+Asystent AI - wybór przy pierwszym uruchomieniu
+-----------------------------------------------
+Za pierwszym razem Planer pyta w oknie Terminala, kto ma pisać lekcje:
+1 = Bielik na tym komputerze - bez internetu i bez opłat; pobiera ok. 7 GB.
+2 = Claude lub ChatGPT przez internet - nic nie pobiera, pisze szybciej.
+    Potrzebny klucz API z konta Anthropic (platform.claude.com) lub OpenAI
+    (platform.openai.com). Klucz API to NIE subskrypcja Claude Pro ani
+    ChatGPT Plus - zakłada się go osobno i płaci za niego osobno, u dostawcy.
+    Klucz wpisujesz w Planerze: Asystent AI (u góry strony).
+3 = ChatGPT lub Claude w przeglądarce, na Twoim koncie - nic nie pobiera
+    i nie potrzebuje klucza API; wystarczy zwykłe konto (także Plus lub Pro).
+    Planer daje polecenie do skopiowania, Ty wklejasz je w czacie,
+    a odpowiedź czatu - z powrotem w Planerze.
+Wybór zmienisz plikiem "Zmień asystenta AI.command" - Twoja praca zostaje.
+
+Lekcja z uczniami (moduł ucznia)
+--------------------------------
+Gotową lekcję udostępnisz uczniom w studiu: "Udostępnij uczniom". Uczniowie
+wchodzą bez kont i logowania - kodem klasy (strona klasy: "Uczniowie: kod
+klasy"). Planer nie zapisuje nic o uczniach - widzisz tylko, ile razy
+otwarto lekcję.
+Na lekcji w klasie kliknij dwukrotnie "Start Planer - lekcja z uczniami.command"
+zamiast zwykłego "Start Planer". Uczniowie w tej samej sieci Wi-Fi co Mac
+otwierają adres z okna Terminala albo skanują kod QR ze strony klasy.
+Widzą tylko strony dla ucznia - Twój Planer zostaje na tym komputerze.
+Mac może zapytać, czy pozwolić Dockerowi na połączenia przychodzące -
+kliknij "Pozwól". Po lekcji kliknij "Stop Planer" albo zwykły
+"Start Planer" - uczniowie nie będą już mieli dostępu.
+
+Zatrzymywanie
+-------------
+Kliknij dwukrotnie "Stop Planer.command". Możesz też po prostu uśpić
+lub wyłączyć Maca. Po ponownym włączeniu kliknij znowu "Start Planer".
+Twoja praca w Planerze zostaje zapisana.
+
+Logowanie
+---------
+Na stronie logowania są gotowe konta demonstracyjne - kliknij "Użyj".
+
+Kontakt: Human@AlmostCyb.org

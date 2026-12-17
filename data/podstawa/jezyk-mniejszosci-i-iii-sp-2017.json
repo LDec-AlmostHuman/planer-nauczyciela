@@ -1,0 +1,113 @@
+{
+ "subject": "jezyk_mniejszosci.i-iii",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja wczesnoszkolna, klasy I–III: edukacja językowa – język mniejszości narodowej lub etnicznej - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "XI",
+   "title": "Edukacja językowa. Język mniejszości narodowej lub etnicznej"
+  },
+  {
+   "code": "XI.1",
+   "title": "Świadomość własnego dziedzictwa narodowego lub etnicznego"
+  },
+  {
+   "code": "XI.2",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "XI.3",
+   "title": "Kształcenie literackie i kulturowe"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "XI.1.1",
+   "text": "dostrzega i rozumie wartość swego języka ojczystego, ma świadomość swojej tożsamości narodowej lub etnicznej;"
+  },
+  {
+   "code": "XI.1.2",
+   "text": "poznaje elementy przyrody, kultury materialnej i duchowej mniejszości narodowej lub etnicznej, do której należy;"
+  },
+  {
+   "code": "XI.1.3",
+   "text": "poznaje elementy historii mniejszości narodowej lub etnicznej, do której należy."
+  },
+  {
+   "code": "XI.2.1",
+   "text": "uważnie słucha wypowiedzi i korzysta z przekazywanych informacji;"
+  },
+  {
+   "code": "XI.2.2",
+   "text": "czyta ze zrozumieniem teksty literackie oraz informacyjne;"
+  },
+  {
+   "code": "XI.2.3",
+   "text": "wyciąga wnioski z przesłanek zawartych w tekście;"
+  },
+  {
+   "code": "XI.2.4",
+   "text": "wyszukuje w tekście potrzebne informacje i w miarę możliwości korzysta ze słowników i encyklopedii przeznaczonych dla dzieci na I etapie edukacyjnym;"
+  },
+  {
+   "code": "XI.2.5",
+   "text": "zna formy użytkowe: życzenia, zaproszenie, zawiadomienie, list, notatka do kroniki;"
+  },
+  {
+   "code": "XI.2.6",
+   "text": "zna i stosuje formy grzecznościowe w kontaktach międzyludzkich;"
+  },
+  {
+   "code": "XI.2.7",
+   "text": "tworzy w formie ustnej i pisemnej kilkuzdaniową wypowiedź, krótkie opowiadanie i opis, list prywatny, życzenia, zaproszenie;"
+  },
+  {
+   "code": "XI.2.8",
+   "text": "dobiera właściwe formy komunikowania się w różnych sytuacjach społecznych;"
+  },
+  {
+   "code": "XI.2.9",
+   "text": "przejawia wrażliwość estetyczną w wypowiedziach inspirowanych twórczością dla dzieci, tworzy, przekształca i rozwija swoje wypowiedzi;"
+  },
+  {
+   "code": "XI.2.10",
+   "text": "uczestniczy w rozmowach: zadaje pytania, udziela odpowiedzi i prezentuje własne zdanie;"
+  },
+  {
+   "code": "XI.2.11",
+   "text": "poszerza zasób słownictwa, czytając teksty literackie oraz inne teksty kultury;"
+  },
+  {
+   "code": "XI.2.12",
+   "text": "zna alfabet: rozróżnia litery, głoski, znaki fonetyczne; dzieli wyrazy na sylaby; oddziela wyrazy w zdaniu, oddziela zdania w tekście i poprawnie je zapisuje (zgodnie z elementarnymi zasadami ortografii i interpunkcji;"
+  },
+  {
+   "code": "XI.2.13",
+   "text": "pisze czytelnie i estetycznie;"
+  },
+  {
+   "code": "XI.2.14",
+   "text": "przepisuje teksty, pisze z pamięci i ze słuchu; w miarę swoich możliwości samodzielnie realizuje pisemne zadania domowe."
+  },
+  {
+   "code": "XI.3.1",
+   "text": "w tekście literackim wybiera określone fragmenty, określa czas i miejsce akcji, wskazuje głównych bohaterów;"
+  },
+  {
+   "code": "XI.3.2",
+   "text": "czyta i recytuje, z uwzględnieniem interpunkcji, intonacji, akcentów, poprawnej wymowy;"
+  },
+  {
+   "code": "XI.3.3",
+   "text": "wykorzystuje teksty literackie do tworzenia własnych wypowiedzi;"
+  },
+  {
+   "code": "XI.3.4",
+   "text": "czyta wskazane teksty literackie i wypowiada się na ich temat."
+  }
+ ]
+}

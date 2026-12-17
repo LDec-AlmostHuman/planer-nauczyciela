@@ -1,0 +1,609 @@
+{
+ "subject": "biologia",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - biologia - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Organizacja i chemizm życia"
+  },
+  {
+   "code": "II",
+   "title": "Różnorodność życia"
+  },
+  {
+   "code": "II.1",
+   "title": "Klasyfikacja organizmów"
+  },
+  {
+   "code": "II.2",
+   "title": "Wirusy – bezkomórkowe formy materii"
+  },
+  {
+   "code": "II.3",
+   "title": "Bakterie – organizmy jednokomórkowe"
+  },
+  {
+   "code": "II.4",
+   "title": "Różnorodność i jedność roślin:"
+  },
+  {
+   "code": "II.5",
+   "title": "Grzyby – organizmy cudzożywne"
+  },
+  {
+   "code": "II.6",
+   "title": "Różnorodność i jedność świata zwierząt:"
+  },
+  {
+   "code": "III",
+   "title": "Organizm człowieka"
+  },
+  {
+   "code": "III.1",
+   "title": "Skóra"
+  },
+  {
+   "code": "III.2",
+   "title": "Układ ruchu"
+  },
+  {
+   "code": "III.3",
+   "title": "Układ pokarmowy i odżywianie się"
+  },
+  {
+   "code": "III.4",
+   "title": "Układ krążenia"
+  },
+  {
+   "code": "III.5",
+   "title": "Układ odpornościowy"
+  },
+  {
+   "code": "III.6",
+   "title": "Układ oddechowy"
+  },
+  {
+   "code": "III.7",
+   "title": "Układ moczowy i wydalanie"
+  },
+  {
+   "code": "III.8",
+   "title": "Układ nerwowy"
+  },
+  {
+   "code": "III.9",
+   "title": "Narządy zmysłów"
+  },
+  {
+   "code": "III.10",
+   "title": "Układ dokrewny"
+  },
+  {
+   "code": "III.11",
+   "title": "Rozmnażanie i rozwój"
+  },
+  {
+   "code": "IV",
+   "title": "Homeostaza"
+  },
+  {
+   "code": "V",
+   "title": "Genetyka"
+  },
+  {
+   "code": "VI",
+   "title": "Ewolucja życia"
+  },
+  {
+   "code": "VII",
+   "title": "Ekologia i ochrona środowiska"
+  },
+  {
+   "code": "VIII",
+   "title": "Zagrożenia różnorodności biologicznej"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "przedstawia hierarchiczną organizację budowy organizmów;"
+  },
+  {
+   "code": "I.2",
+   "text": "dokonuje obserwacji mikroskopowych komórki (podstawowej jednostki życia), rozpoznaje (pod mikroskopem, na schemacie, na zdjęciu lub na podstawie opisu) podstawowe elementy budowy komórki (błona komórkowa, cytoplazma, jądro komórkowe, chloroplast, mitochondrium, wakuola, ściana komórkowa) i przedstawia ich funkcje;"
+  },
+  {
+   "code": "I.3",
+   "text": "porównuje budowę komórki bakterii, roślin i zwierząt, wskazując cechy umożliwiające ich rozróżnienie;"
+  },
+  {
+   "code": "I.4",
+   "text": "przedstawia istotę fotosyntezy jako jednego ze sposobów odżywiania się organizmów (substraty, produkty i warunki przebiegu procesu) oraz planuje i przeprowadza doświadczenie wykazujące wpływ wybranych czynników na intensywność procesu fotosyntezy;"
+  },
+  {
+   "code": "I.5",
+   "text": "przedstawia oddychanie tlenowe i fermentację jako sposoby uwalniania energii potrzebnej do życia (substraty, produkty i warunki przebiegu procesów) oraz planuje i przeprowadza doświadczenie wykazujące, że podczas fermentacji drożdże wydzielają dwutlenek węgla;"
+  },
+  {
+   "code": "I.6",
+   "text": "przedstawia czynności życiowe organizmów."
+  },
+  {
+   "code": "II.1.1",
+   "text": "przedstawia zasady systemu klasyfikacji biologicznej;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "przedstawia charakterystyczne cechy organizmów pozwalające przyporządkować je do odpowiedniego królestwa."
+  },
+  {
+   "code": "II.2.1",
+   "text": "uzasadnia, dlaczego wirusy nie są organizmami;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "przedstawia drogi rozprzestrzeniania się i zasady profilaktyki chorób wywoływanych przez wirusy (grypa, ospa, różyczka, świnka, odra, AIDS)."
+  },
+  {
+   "code": "II.3.1",
+   "text": "podaje miejsca występowania bakterii;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "przedstawia czynności życiowe bakterii;"
+  },
+  {
+   "code": "II.3.3",
+   "text": "przedstawia drogi rozprzestrzeniania się i zasady profilaktyki chorób wywoływanych przez bakterie (gruźlica, borelioza, tężec, salmonelloza);"
+  },
+  {
+   "code": "II.3.4",
+   "text": "wyjaśnia znaczenie bakterii w przyrodzie i dla człowieka."
+  },
+  {
+   "code": "II.4.1",
+   "text": "mchy – uczeń: a) dokonuje obserwacji przedstawicieli mchów (zdjęcia, ryciny, okazy żywe) i przedstawia cechy ich budowy zewnętrznej, b) na podstawie obecności charakterystycznych cech identyfikuje nieznany organizm jako przedstawiciela mchów;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "paprociowe – uczeń: a) dokonuje obserwacji przedstawicieli paprociowych (zdjęcia, ryciny, okazy żywe) oraz przedstawia cechy ich budowy zewnętrznej, b) na podstawie obecności charakterystycznych cech identyfikuje nieznany organizm jako przedstawiciela paprociowych, c) wyjaśnia znaczenie paprociowych w przyrodzie;"
+  },
+  {
+   "code": "II.4.3",
+   "text": "rośliny nagonasienne – uczeń: a) przedstawia cechy budowy zewnętrznej rośliny nagonasiennej na przykładzie sosny, b) rozpoznaje przedstawicieli rodzimych drzew nagonasiennych, c) przedstawia znaczenie roślin nagonasiennych w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.4.4",
+   "text": "rośliny okrytonasienne – uczeń: a) rozróżnia formy morfologiczne roślin okrytonasiennych (rośliny zielne, krzewinki, krzewy, drzewa), b) dokonuje obserwacji rośliny okrytonasiennej (zdjęcia, ryciny, okazy żywe); rozpoznaje jej organy i określa ich funkcje (korzeń, łodyga, liść, kwiat, owoc), c) rozróżnia elementy budowy kwiatu i określa ich funkcje w rozmnażaniu płciowym, d) planuje i przeprowadza doświadczenie wykazujące wpływ wybranego czynnika środowiska (temperatura, dostęp światła lub wody) na proces kiełkowania nasion, e) przedstawia sposoby rozprzestrzeniania się nasion, f) rozpoznaje przedstawicieli rodzimych drzew liściastych, g) przedstawia znaczenie roślin okrytonasiennych w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.4.5",
+   "text": "uczeń identyfikuje nieznany organizm jako przedstawiciela jednej z grup wymienionych w pkt 1–4 na podstawie jego cech morfologicznych."
+  },
+  {
+   "code": "II.5.1",
+   "text": "przedstawia środowiska życia grzybów (w tym grzybów porostowych);"
+  },
+  {
+   "code": "II.5.2",
+   "text": "wymienia cechy umożliwiające zaklasyfikowanie organizmu do grzybów;"
+  },
+  {
+   "code": "II.5.3",
+   "text": "wykazuje różnorodność budowy grzybów (jednokomórkowe, wielokomórkowe);"
+  },
+  {
+   "code": "II.5.4",
+   "text": "przedstawia wybrane czynności życiowe grzybów (odżywianie, oddychanie);"
+  },
+  {
+   "code": "II.5.5",
+   "text": "przedstawia znaczenie grzybów w przyrodzie i dla człowieka."
+  },
+  {
+   "code": "II.6.1",
+   "text": "tkanki – uczeń dokonuje obserwacji i rozpoznaje (pod mikroskopem, na schemacie, na zdjęciu lub na podstawie opisu) tkanki zwierzęce na przykładzie organizmu człowieka (tkanka nabłonkowa, mięśniowa, łączna, nerwowa) i wskazuje ich cechy adaptacyjne do pełnienia określonych funkcji;"
+  },
+  {
+   "code": "II.6.2",
+   "text": "płazińce – uczeń: a) przedstawia środowiska i tryb życia płazińców, b) obserwuje przedstawicieli płazińców (zdjęcia, filmy, schematy itd.) i przedstawia cechy wspólne tej grupy zwierząt, c) wykazuje związek budowy morfologicznej tasiemców z pasożytniczym trybem życia, d) przedstawia drogi inwazji płazińców pasożytniczych i omawia sposoby profilaktyki chorób wywoływanych przez wybrane pasożyty (tasiemiec uzbrojony i tasiemiec nieuzbrojony);"
+  },
+  {
+   "code": "II.6.3",
+   "text": "nicienie – uczeń: a) przedstawia środowisko i tryb życia nicieni, b) dokonuje obserwacji przedstawicieli nicieni (zdjęcia, filmy, schematy itd.) i przedstawia cechy wspólne tej grupy zwierząt, c) przedstawia drogi inwazji nicieni pasożytniczych (owsik) i omawia sposoby profilaktyki owsicy;"
+  },
+  {
+   "code": "II.6.4",
+   "text": "pierścienice (skąposzczety i pijawki) – uczeń: a) przedstawia środowisko życia, cechy morfologiczne oraz przystosowania pierścienic do trybu życia, b) dokonuje obserwacji poznanych przedstawicieli pierścienic (zdjęcia, filmy, schematy itd.) i przedstawia cechy wspólne tej grupy zwierząt, c) przedstawia znaczenie pierścienic w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.5",
+   "text": "stawonogi (skorupiaki, owady i pajęczaki) – uczeń: a) przedstawia środowisko życia, cechy morfologiczne oraz tryb życia skorupiaków, owadów i pajęczaków oraz wskazuje cechy adaptacyjne umożliwiające im opanowanie różnych środowisk, b) dokonuje obserwacji przedstawicieli stawonogów (zdjęcia, filmy, schematy itd.) i przedstawia cechy wspólne tej grupy zwierząt, c) przedstawia znaczenie stawonogów w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.6",
+   "text": "mięczaki – uczeń: a) przedstawia środowisko życia, cechy morfologiczne oraz tryb życia ślimaków, małży i głowonogów, b) dokonuje obserwacji przedstawicieli mięczaków (zdjęcia, filmy, schematy itd.) i przedstawia cechy wspólne tej grupy zwierząt, c) przedstawia znaczenie mięczaków w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.7",
+   "text": "różnorodność zwierząt bezkręgowych – uczeń identyfikuje nieznany organizm jako przedstawiciela jednej z grup wymienionych w pkt 2–6 na podstawie jego cech morfologicznych;"
+  },
+  {
+   "code": "II.6.8",
+   "text": "ryby kostnoszkieletowe – uczeń: a) dokonuje obserwacji przedstawicieli ryb (zdjęcia, filmy, schematy, hodowle akwariowe itd.) i przedstawia ich cechy wspólne oraz opisuje przystosowania ryb do życia w wodzie, b) określa ryby jako zwierzęta zmiennocieplne, c) przedstawia sposób rozmnażania i rozwój ryb, d) przedstawia znaczenie ryb w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.9",
+   "text": "płazy bezogonowe i ogoniaste – uczeń: a) dokonuje obserwacji przedstawicieli płazów (zdjęcia, filmy, schematy, okazy naturalne w terenie itd.) i przedstawia ich cechy wspólne oraz opisuje przystosowania płazów do życia w wodzie i na lądzie, b) określa płazy jako zwierzęta zmiennocieplne, c) przedstawia sposób rozmnażania i rozwój płazów, d) przedstawia znaczenie płazów w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.10",
+   "text": "gady – uczeń: a) dokonuje obserwacji przedstawicieli gadów (zdjęcia, filmy, schematy, okazy naturalne w terenie itd.) i przedstawia ich cechy wspólne oraz opisuje przystosowania gadów do życia na lądzie, b) określa gady jako zwierzęta zmiennocieplne, c) przedstawia sposób rozmnażania i rozwój gadów, d) przedstawia znaczenie gadów w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.11",
+   "text": "ptaki – uczeń: a) przedstawia różnorodność środowisk życia i cech morfologicznych ptaków, b) dokonuje obserwacji przedstawicieli ptaków (zdjęcia, filmy, schematy, okazy naturalne w terenie itd.) i przedstawia ich cechy wspólne oraz opisuje przystosowania ptaków do lotu, c) określa ptaki jako zwierzęta stałocieplne, d) przedstawia sposób rozmnażania i rozwój ptaków, e) przedstawia znaczenie ptaków w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.12",
+   "text": "ssaki łożyskowe – uczeń: a) przedstawia różnorodność środowisk życia i cech morfologicznych ssaków, b) dokonuje obserwacji przedstawicieli ssaków (zdjęcia, filmy, schematy, okazy naturalne w terenie, itd.) i przedstawia ich cechy wspólne, c) określa ssaki jako zwierzęta stałocieplne, d) przedstawia sposób rozmnażania i rozwój ssaków, e) przedstawia znaczenie ssaków w przyrodzie i dla człowieka;"
+  },
+  {
+   "code": "II.6.13",
+   "text": "różnorodność zwierząt kręgowych – uczeń: a) identyfikuje nieznany organizm jako przedstawiciela jednej z gromad kręgowców wymienionych w pkt 8–12 na podstawie jego cech morfologicznych; b) porównuje grupy kręgowców pod względem cech morfologicznych, rozmnażania i rozwoju oraz wykazuje związek tych cech z opanowaniem środowisk ich życia; c) przedstawia przykłady działań człowieka wpływających na różnorodność ryb, płazów, gadów, ptaków i ssaków."
+  },
+  {
+   "code": "III.1.1",
+   "text": "przedstawia funkcje skóry;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "rozpoznaje elementy budowy skóry (na modelu, rysunku, według opisu itd.) oraz określa związek budowy tych elementów z funkcjami pełnionymi przez skórę;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "uzasadnia konieczność konsultacji lekarskiej w przypadku rozpoznania niepokojących zmian na skórze;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "podaje przykłady chorób skóry (grzybice skóry, czerniak) oraz zasady ich profilaktyki;"
+  },
+  {
+   "code": "III.1.5",
+   "text": "określa związek nadmiernej ekspozycji na promieniowanie UV ze zwiększonym ryzykiem występowania i rozwoju chorób nowotworowych skóry."
+  },
+  {
+   "code": "III.2.1",
+   "text": "rozpoznaje (na schemacie, rysunku, modelu, według opisu itd.) elementy szkieletu osiowego, obręczy i kończyn;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "przedstawia funkcje kości; określa cechy budowy fizycznej kości;"
+  },
+  {
+   "code": "III.2.3",
+   "text": "przedstawia rolę i współdziałanie mięśni, ścięgien, kości i stawów w wykonywaniu ruchów;"
+  },
+  {
+   "code": "III.2.4",
+   "text": "analizuje wpływ aktywności fizycznej na prawidłową budowę i funkcjonowanie układu ruchu;"
+  },
+  {
+   "code": "III.2.5",
+   "text": "podaje zasady profilaktyki skrzywień kręgosłupa."
+  },
+  {
+   "code": "III.3.1",
+   "text": "rozpoznaje (na schemacie, rysunku, modelu, według opisu itd.) elementy układu pokarmowego; przedstawia ich funkcje oraz określa związek budowy tych elementów z pełnioną funkcją;"
+  },
+  {
+   "code": "III.3.2",
+   "text": "rozpoznaje (na schemacie, rysunku, modelu, według opisu itd.) rodzaje zębów oraz określa ich znaczenie w mechanicznej obróbce pokarmu; przedstawia przyczyny próchnicy i zasady jej profilaktyki;"
+  },
+  {
+   "code": "III.3.3",
+   "text": "przedstawia źródła i określa znaczenie składników pokarmowych (białka, cukry, tłuszcze, witaminy, sole mineralne i woda) dla prawidłowego funkcjonowania organizmu;"
+  },
+  {
+   "code": "III.3.4",
+   "text": "wyjaśnia rolę błonnika w funkcjonowaniu układu pokarmowego oraz uzasadnia konieczność systematycznego spożywania owoców i warzyw;"
+  },
+  {
+   "code": "III.3.5",
+   "text": "uzasadnia konieczność stosowania diety zróżnicowanej i dostosowanej do potrzeb organizmu (wiek, płeć, stan zdrowia, aktywność fizyczna itp.), przedstawia i analizuje konsekwencje zdrowotne niewłaściwego odżywiania (otyłość, anoreksja, bulimia, cukrzyca);"
+  },
+  {
+   "code": "III.3.6",
+   "text": "podaje przykłady chorób układu pokarmowego (WZW A, WZW B, WZW C, rak jelita grubego) oraz zasady ich profilaktyki."
+  },
+  {
+   "code": "III.4.1",
+   "text": "rozpoznaje elementy budowy układu krążenia (na schemacie, rysunku, według opisu itd.) i przedstawia ich funkcje;"
+  },
+  {
+   "code": "III.4.2",
+   "text": "analizuje krążenie krwi w obiegu małym i dużym;"
+  },
+  {
+   "code": "III.4.3",
+   "text": "przedstawia rolę głównych składników krwi (krwinki czerwone i białe, płytki krwi, osocze);"
+  },
+  {
+   "code": "III.4.4",
+   "text": "wymienia grupy krwi układu ABO i Rh oraz przedstawia społeczne znaczenie krwiodawstwa;"
+  },
+  {
+   "code": "III.4.5",
+   "text": "przedstawia zasady prawidłowego pomiaru ciśnienia tętniczego krwi i stosuje się do tych zasad podczas wykonywania pomiaru;"
+  },
+  {
+   "code": "III.4.6",
+   "text": "analizuje wpływ aktywności fizycznej i prawidłowej diety na funkcjonowanie układu krążenia;"
+  },
+  {
+   "code": "III.4.7",
+   "text": "podaje zasady profilaktyki chorób układu krążenia (miażdżyca, nadciśnienie tętnicze, zawał serca);"
+  },
+  {
+   "code": "III.4.8",
+   "text": "uzasadnia konieczność okresowego wykonywania badań kontrolnych krwi, pomiaru tętna i ciśnienia tętniczego."
+  },
+  {
+   "code": "III.5.1",
+   "text": "wskazuje lokalizację (na schemacie, rysunku, według opisu itd.) węzłów chłonnych oraz określa ich funkcje;"
+  },
+  {
+   "code": "III.5.2",
+   "text": "rozróżnia odporność wrodzoną i nabytą;"
+  },
+  {
+   "code": "III.5.3",
+   "text": "przedstawia istotę działania szczepionek; podaje wskazania zastosowania szczepionek i uzasadnia konieczność stosowania obowiązkowych szczepień;"
+  },
+  {
+   "code": "III.5.4",
+   "text": "przedstawia znaczenie przeszczepów oraz zgody na transplantację narządów;"
+  },
+  {
+   "code": "III.5.5",
+   "text": "określa alergię jako nadwrażliwość układu odpornościowego na określony czynnik;"
+  },
+  {
+   "code": "III.5.6",
+   "text": "określa AIDS jako zaburzenie mechanizmów odporności."
+  },
+  {
+   "code": "III.6.1",
+   "text": "rozpoznaje elementy budowy układu oddechowego (na schemacie, modelu, rysunku, według opisu itd.) i przedstawia ich funkcje oraz określa związek budowy tych elementów z pełnioną funkcją;"
+  },
+  {
+   "code": "III.6.2",
+   "text": "przedstawia mechanizm wentylacji płuc (wdech i wydech);"
+  },
+  {
+   "code": "III.6.3",
+   "text": "analizuje przebieg wymiany gazowej w tkankach i w płucach; planuje i przeprowadza doświadczenie wykrywające obecność dwutlenku węgla oraz pary wodnej w powietrzu wydychanym;"
+  },
+  {
+   "code": "III.6.4",
+   "text": "analizuje wpływ palenia tytoniu (bierne i czynne), zanieczyszczeń pyłowych powietrza na stan i funkcjonowanie układu oddechowego;"
+  },
+  {
+   "code": "III.6.5",
+   "text": "podaje przykłady chorób układu oddechowego (angina, gruźlica, rak płuca) oraz zasady ich profilaktyki."
+  },
+  {
+   "code": "III.7.1",
+   "text": "przedstawia istotę procesu wydalania i podaje przykłady substancji, które są wydalane z organizmu człowieka (mocznik, dwutlenek węgla) oraz wymienia narządy biorące udział w ich wydalaniu;"
+  },
+  {
+   "code": "III.7.2",
+   "text": "rozpoznaje elementy układu moczowego (na modelu, rysunku, według opisu itd.) oraz przedstawia ich funkcje;"
+  },
+  {
+   "code": "III.7.3",
+   "text": "podaje przykłady chorób układu moczowego (zakażenia dróg moczowych, kamica nerkowa) oraz zasady ich profilaktyki;"
+  },
+  {
+   "code": "III.7.4",
+   "text": "przedstawia znaczenie badania moczu w diagnostyce zakażeń układu moczowego, kamicy nerkowej i cukrzycy."
+  },
+  {
+   "code": "III.8.1",
+   "text": "rozpoznaje elementy ośrodkowego i obwodowego układu nerwowego (na modelu, rysunku, według opisu itd.) oraz określa ich funkcje;"
+  },
+  {
+   "code": "III.8.2",
+   "text": "opisuje łuk odruchowy i wymienia rodzaje odruchów; dokonuje obserwacji odruchu kolanowego;"
+  },
+  {
+   "code": "III.8.3",
+   "text": "przedstawia sposoby radzenia sobie ze stresem;"
+  },
+  {
+   "code": "III.8.4",
+   "text": "przedstawia znaczenie snu w prawidłowym funkcjonowaniu układu nerwowego;"
+  },
+  {
+   "code": "III.8.5",
+   "text": "przedstawia negatywny wpływ na funkcjonowanie układu nerwowego niektórych substancji psychoaktywnych: alkoholu, nikotyny (w tym w e-papierosach) oraz nadużywania kofeiny; przedstawia zagrożenia związane z zażywaniem narkotyków, środków dopingujących i dopalaczy."
+  },
+  {
+   "code": "III.9.1",
+   "text": "rozpoznaje elementy budowy oka (na modelu, rysunku, według opisu itd.) oraz przedstawia ich funkcje w powstawaniu obrazu;"
+  },
+  {
+   "code": "III.9.2",
+   "text": "przedstawia przyczyny powstawania oraz sposoby korygowania wad wzroku (krótkowzroczność, dalekowzroczność);"
+  },
+  {
+   "code": "III.9.3",
+   "text": "rozpoznaje elementy budowy ucha (na modelu, rysunku, według opisu itd.) oraz przedstawia ich funkcje;"
+  },
+  {
+   "code": "III.9.4",
+   "text": "opisuje wpływ hałasu na zdrowie człowieka;"
+  },
+  {
+   "code": "III.9.6",
+   "text": "przedstawia rolę zmysłu równowagi, smaku, węchu i dotyku; wskazuje umiejscowienie receptorów właściwych tym zmysłom oraz planuje i przeprowadza doświadczenie sprawdzające gęstość rozmieszczenia receptorów w skórze różnych części ciała."
+  },
+  {
+   "code": "III.10.1",
+   "text": "wymienia gruczoły dokrewne (przysadka, tarczyca, trzustka, nadnercza, jądra i jajniki); wskazuje ich lokalizację i podaje nazwy hormonów wydzielanych przez nie (hormon wzrostu, tyroksyna, insulina, glukagon, adrenalina, testosteron, estrogeny i progesteron) oraz przedstawia rolę tych hormonów;"
+  },
+  {
+   "code": "III.10.2",
+   "text": "przedstawia antagonistyczne działanie insuliny i glukagonu."
+  },
+  {
+   "code": "III.11.1",
+   "text": "rozpoznaje elementy budowy układu rozrodczego męskiego i żeńskiego (na schemacie, według opisu itd.) oraz podaje ich funkcje;"
+  },
+  {
+   "code": "III.11.2",
+   "text": "opisuje fazy cyklu miesiączkowego kobiety;"
+  },
+  {
+   "code": "III.11.3",
+   "text": "określa rolę gamet w procesie zapłodnienia;"
+  },
+  {
+   "code": "III.11.4",
+   "text": "wymienia etapy rozwoju przedurodzeniowego człowieka (zygota, zarodek, płód) i wyjaśnia wpływ alkoholu i nikotyny na rozwój zarodka i płodu;"
+  },
+  {
+   "code": "III.11.5",
+   "text": "przedstawia cechy fizycznego, psychicznego i społecznego dojrzewania człowieka;"
+  },
+  {
+   "code": "III.11.6",
+   "text": "przedstawia zasady profilaktyki chorób przenoszonych drogą płciową;"
+  },
+  {
+   "code": "III.11.7",
+   "text": "uzasadnia konieczność wykonywania badań kontrolnych jako sposobu wczesnego wykrywania raka piersi, raka szyjki macicy i raka prostaty."
+  },
+  {
+   "code": "IV.1",
+   "text": "analizuje współdziałanie poszczególnych układów narządów w utrzymaniu niektórych parametrów środowiska wewnętrznego na określonym poziomie (temperatura, ilość wody w organizmie);"
+  },
+  {
+   "code": "IV.2",
+   "text": "analizuje informacje dołączane do leków oraz wyjaśnia, dlaczego nie należy bez wyraźnej potrzeby przyjmować leków ogólnodostępnych i suplementów;"
+  },
+  {
+   "code": "IV.3",
+   "text": "uzasadnia, że antybiotyki i inne leki należy stosować zgodnie z zaleceniem lekarza (dawka, godziny przyjmowania leku i długość kuracji)."
+  },
+  {
+   "code": "V.1",
+   "text": "przedstawia strukturę i rolę DNA;"
+  },
+  {
+   "code": "V.2",
+   "text": "wskazuje znaczenie struktury podwójnej helisy w procesie replikacji DNA; podaje znaczenie procesu replikacji DNA;"
+  },
+  {
+   "code": "V.3",
+   "text": "opisuje budowę chromosomu (chromatydy, centromer) i podaje liczbę chromosomów komórek człowieka oraz rozróżnia autosomy i chromosomy płci;"
+  },
+  {
+   "code": "V.4",
+   "text": "przedstawia znaczenie biologiczne mitozy i mejozy, rozróżnia komórki haploidalne i diploidalne;"
+  },
+  {
+   "code": "V.5",
+   "text": "przedstawia nowotwory jako skutek niekontrolowanych podziałów komórkowych oraz przedstawia czynniki sprzyjające ich rozwojowi (np. niewłaściwa dieta, składniki dymu tytoniowego, niewłaściwy tryb życia, promieniowanie UV, promieniowanie X, zanieczyszczenia środowiska, wirus HPV);"
+  },
+  {
+   "code": "V.6",
+   "text": "przedstawia dziedziczenie jednogenowe, posługując się podstawowymi pojęciami genetyki (fenotyp, genotyp, gen, allel, homozygota, heterozygota, dominacja, recesywność);"
+  },
+  {
+   "code": "V.7",
+   "text": "przedstawia dziedziczenie płci u człowieka;"
+  },
+  {
+   "code": "V.8",
+   "text": "wyjaśnia dziedziczenie grup krwi człowieka (układ ABO, czynnik Rh);"
+  },
+  {
+   "code": "V.9",
+   "text": "określa, czym jest mutacja oraz wymienia możliwe przyczyny ich występowania (mutacje spontaniczne i wywołane przez czynniki mutagenne);"
+  },
+  {
+   "code": "V.10",
+   "text": "podaje przykłady chorób genetycznych człowieka warunkowanych mutacjami (mukowiscydoza, zespół Downa)."
+  },
+  {
+   "code": "VI.1",
+   "text": "wyjaśnia istotę procesu ewolucji organizmów i przedstawia źródła wiedzy o jej przebiegu;"
+  },
+  {
+   "code": "VI.2",
+   "text": "wyjaśnia na przykładach, na czym polega dobór naturalny i sztuczny oraz przedstawia różnice między nimi;"
+  },
+  {
+   "code": "VI.3",
+   "text": "przedstawia podobieństwa i różnice między człowiekiem a małpami człekokształtnymi jako wynik procesów ewolucyjnych."
+  },
+  {
+   "code": "VII.1",
+   "text": "wskazuje żywe i nieożywione elementy ekosystemu oraz wykazuje, że są one powiązane różnorodnymi zależnościami;"
+  },
+  {
+   "code": "VII.2",
+   "text": "opisuje cechy populacji (liczebność, zagęszczenie, rozrodczość, śmiertelność, struktura przestrzenna, wiekowa i płciowa);"
+  },
+  {
+   "code": "VII.3",
+   "text": "analizuje oddziaływania antagonistyczne: konkurencję wewnątrzgatunkową i międzygatunkową, pasożytnictwo, drapieżnictwo i roślinożerność;"
+  },
+  {
+   "code": "VII.4",
+   "text": "analizuje oddziaływania nieantagonistyczne: mutualizm i komensalizm;"
+  },
+  {
+   "code": "VII.5",
+   "text": "przedstawia strukturę troficzną ekosystemu, rozróżnia producentów, konsumentów (I-go i dalszych rzędów) i destruentów oraz przedstawia ich rolę w obiegu materii i przepływie energii przez ekosystem;"
+  },
+  {
+   "code": "VII.6",
+   "text": "analizuje zależności pokarmowe (łańcuchy pokarmowe i sieci troficzne), konstruuje proste łańcuchy pokarmowe (łańcuchy spasania) oraz analizuje przedstawione (w postaci schematu) sieci i łańcuchy pokarmowe;"
+  },
+  {
+   "code": "VII.7",
+   "text": "analizuje zakresy tolerancji organizmu na wybrane czynniki środowiska (temperatura, wilgotność);"
+  },
+  {
+   "code": "VII.8",
+   "text": "przedstawia odnawialne i nieodnawialne zasoby przyrody oraz propozycje racjonalnego gospodarowania tymi zasobami zgodnie z zasadą zrównoważonego rozwoju;"
+  },
+  {
+   "code": "VII.9",
+   "text": "przedstawia zagrożenia dla środowiska przyrodniczego wynikające z działań człowieka, w tym z antropogenicznej zmiany klimatu, a take sposoby zwalczania tych zagrożeń."
+  },
+  {
+   "code": "VIII.1",
+   "text": "przedstawia poziomy różnorodności biologicznej;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "analizuje wpływ człowieka na różnorodność biologiczną;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "uzasadnia konieczność ochrony różnorodności biologicznej;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "przedstawia wybrane formy ochrony przyrody w Polsce (parki narodowe, rezerwaty przyrody, ochrona gatunkowa, pomniki przyrody) oraz uzasadnia konieczność ich stosowania dla zachowania gatunków i ekosystemów."
+  }
+ ]
+}

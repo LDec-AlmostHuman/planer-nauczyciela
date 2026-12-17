@@ -1,0 +1,145 @@
+{
+ "subject": "jezyk_mniejszosci.i-iii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja wczesnoszkolna, klasy I–III: edukacja językowa – język mniejszości narodowej lub etnicznej - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "3",
+   "title": "Edukacja językowa – język mniejszości narodowej lub etnicznej"
+  },
+  {
+   "code": "3.1",
+   "title": "komunikacja"
+  },
+  {
+   "code": "3.2",
+   "title": "odkrywanie i używanie języka"
+  },
+  {
+   "code": "3.3",
+   "title": "świadomość językowa, w tym wiedza o języka"
+  },
+  {
+   "code": "3.4",
+   "title": "kultura i tożsamość"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "3.1.a",
+   "text": "rozumie bardzo proste wypowiedzi ustne, kierowane bezpośrednio do niego, wypowiadane wyraźnie i powoli,"
+  },
+  {
+   "code": "3.1.b",
+   "text": "reaguje werbalnie lub niewerbalnie na proste polecenia i komunikaty stosowane w codziennych sytuacjach,"
+  },
+  {
+   "code": "3.1.c",
+   "text": "udziela krótkich odpowiedzi na proste pytania dotyczące własnej osoby, rodziny, miejsca zamieszkania i codziennych czynności,"
+  },
+  {
+   "code": "3.1.d",
+   "text": "formułuje proste pytania związane z bliskimi mu tematami (np. życie domowe, szkoła, zabawa),"
+  },
+  {
+   "code": "3.1.e",
+   "text": "przedstawia siebie i innych, opisuje osoby, miejsca, przedmioty, czynności oraz nazywa emocje i potrzeby w codziennych sytuacjach komunikacyjnych,"
+  },
+  {
+   "code": "3.1.f",
+   "text": "zwraca się do innych z prostymi prośbami i reaguje na podobne prośby od innych,"
+  },
+  {
+   "code": "3.1.g",
+   "text": "posługuje się podstawowymi formułami grzecznościowymi w sytuacjach codziennych,"
+  },
+  {
+   "code": "3.1.h",
+   "text": "uczestniczy aktywnie w rozmowie grupowej, stosując zasady komunikacji i szanując wypowiedzi innych,"
+  },
+  {
+   "code": "3.1.i",
+   "text": "korzysta z prostych tekstów kultury (np. bajek, piosenek, wierszy) jako inspiracji do rozmowy, wspólnej zabawy i działania,"
+  },
+  {
+   "code": "3.1.j",
+   "text": "tworzy krótkie wypowiedzi pisemne, posługując się znanym słownictwem i schematami – zarówno tradycyjnie, jak i cyfrowo,"
+  },
+  {
+   "code": "3.1.k",
+   "text": "tworzy bardzo proste teksty użytkowe służące podtrzymywaniu relacji i współpracy (np. życzenia, zaproszenia, pozdrowienia);"
+  },
+  {
+   "code": "3.2.a",
+   "text": "formułuje bardzo proste wypowiedzi ustne, aby przekazać informacje, wyrazić uczucia i okazać emocje,"
+  },
+  {
+   "code": "3.2.b",
+   "text": "recytuje lub śpiewa znane krótkie teksty – wiersze, piosenki, rymowanki,"
+  },
+  {
+   "code": "3.2.c",
+   "text": "wykonuje polecenia zgodnie z bardzo prostą instrukcją w danym języku mniejszości narodowej lub etnicznej,"
+  },
+  {
+   "code": "3.2.d",
+   "text": "rozumie proste komunikaty i wypowiedzi, wspierając się ilustracjami, gestami, mimiką,"
+  },
+  {
+   "code": "3.2.e",
+   "text": "pisze proste wyrazy, zwroty i zdania usłyszane lub zapamiętane,"
+  },
+  {
+   "code": "3.2.f",
+   "text": "tworzy bardzo proste teksty użytkowe – życzenia, kartki okolicznościowe, zaproszenia, oraz wypełnia formularze z podstawowymi danymi,"
+  },
+  {
+   "code": "3.2.g",
+   "text": "korzysta z materiałów edukacyjnych i zasobów cyfrowych do poznawania języka i jego kontekstu kulturowego – moduł kultura;"
+  },
+  {
+   "code": "3.3.a",
+   "text": "rozpoznaje i nazywa litery alfabetu,"
+  },
+  {
+   "code": "3.3.b",
+   "text": "rozwija zasób słownictwa dotyczącego codziennego życia i kultury, w obszarach, takich jak: – rodzina, przyjaciele, sąsiedzi, – miejsce zamieszkania, dom, wieś lub miasto, środowisko lokalne, – jedzenie, potrawy tradycyjne, – zakupy, sklep, centrum handlowe, – szkoła, klasa, przedmioty szkolne, – przyroda, zwierzęta, – czas wolny, zabawy, święta, – zawody, życie codzienne społeczności lokalnej, – tradycje, zwyczaje, folklor, elementy dziedzictwa kultury, – bohaterowie lokalnych legend, opowiadań i tekstów kultury,"
+  },
+  {
+   "code": "3.3.c",
+   "text": "poprawnie zapisuje najczęściej używane wyrażenia i wyrazy,"
+  },
+  {
+   "code": "3.3.d",
+   "text": "stosuje podstawowe zasady ortografii i interpunkcji charakterystyczne dla danego języka mniejszości narodowej lub etnicznej,"
+  },
+  {
+   "code": "3.3.e",
+   "text": "dostrzega podobieństwa i różnice między danym językiem mniejszości narodowej lub etnicznej a językiem polskim;"
+  },
+  {
+   "code": "3.4.a",
+   "text": "rozpoznaje symbole, stroje, potrawy i tradycje charakterystyczne dla swojej mniejszości narodowej lub etnicznej – moduł kultura,"
+  },
+  {
+   "code": "3.4.b",
+   "text": "opowiada o sobie i swojej rodzinie w kontekście przynależności kulturowej i językowej – moduł kultura,"
+  },
+  {
+   "code": "3.4.c",
+   "text": "uczestniczy w wydarzeniach szkolnych i lokalnych związanych z kulturą mniejszości – moduł kultura,"
+  },
+  {
+   "code": "3.4.d",
+   "text": "tworzy prace plastyczne, teksty i wypowiedzi inspirowane historią i tradycją swojej społeczności – moduł kultura,"
+  },
+  {
+   "code": "3.4.e",
+   "text": "wyraża szacunek dla języka i dziedzictwa kulturowego swojej mniejszości – moduł kultura."
+  }
+ ]
+}

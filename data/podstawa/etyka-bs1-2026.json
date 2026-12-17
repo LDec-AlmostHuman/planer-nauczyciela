@@ -1,0 +1,285 @@
+{
+ "subject": "etyka",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - etyka - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Elementy etyki ogólnej"
+  },
+  {
+   "code": "I.1",
+   "title": "Podstawy etyki"
+  },
+  {
+   "code": "I.2",
+   "title": "Analiza ludzkiego działania w aspekcie moralnym"
+  },
+  {
+   "code": "II",
+   "title": "Wybrane zagadnienia etyki szczegółowej (praktycznej, stosowanej, zawodowej)"
+  },
+  {
+   "code": "II.1",
+   "title": "Etyka życia osobistego (indywidualnego)"
+  },
+  {
+   "code": "II.2",
+   "title": "Bioetyka"
+  },
+  {
+   "code": "II.3",
+   "title": "Etyka społeczna i polityczna"
+  },
+  {
+   "code": "II.4",
+   "title": "Etyka a nauka i technika"
+  },
+  {
+   "code": "II.5",
+   "title": "Etyka środowiskowa"
+  },
+  {
+   "code": "II.6",
+   "title": "Etyki zawodowe"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "wie i wyjaśnia, czym jest etyka;"
+  },
+  {
+   "code": "I.1.2",
+   "text": "analizuje i wyjaśnia relacje między etyką, moralnością, obyczajami, prawem i religią;"
+  },
+  {
+   "code": "I.1.3",
+   "text": "wyjaśnia, na czym polega uniwersalny charakter norm moralnych;"
+  },
+  {
+   "code": "I.1.4",
+   "text": "wyjaśnia różnicę między dobrem i złem moralnym a dobrem i złem pozamoralnym;"
+  },
+  {
+   "code": "I.1.5",
+   "text": "objaśnia pojęcia: dobro i zło, wartość, godność, prawda, wolność, odpowiedzialność oraz rozważa rolę tych pojęć w etyce;"
+  },
+  {
+   "code": "I.1.6",
+   "text": "objaśnia klasyczne rozumienie osoby oraz wymienia i wyjaśnia specyficzne zdolności osoby ludzkiej: intelektualne poznanie, wolność, miłość."
+  },
+  {
+   "code": "I.2.1",
+   "text": "identyfikuje główne elementy struktury ludzkiego działania: podmiot (sprawca), adresat, przedmiot (wewnętrzna treść), motyw, intencja, skutki, okoliczności;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "rozpoznaje i nazywa podstawowe emocje oraz uczucia; posługuje się nazwami emocji i uczuć do charakteryzowania przeżyć własnych oraz przeżyć innych osób – rzeczywistych i fikcyjnych;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "zna różne kryteria moralnego wartościowania i posługuje się nimi przy wyznaczaniu moralnej wartości czynów;"
+  },
+  {
+   "code": "I.2.4",
+   "text": "zna, objaśnia i stosuje główne kategorie deontyczne: działania nakazane, zakazane, dozwolone, chwalebne (supererogacyjne);"
+  },
+  {
+   "code": "I.2.5",
+   "text": "zna, objaśnia i stosuje główne kategorie aretyczne: cnota, wada, charakter, wzór osobowy;"
+  },
+  {
+   "code": "I.2.6",
+   "text": "charakteryzuje roztropność jako zdolność usprawniającą podmiot do podejmowania trafnych decyzji; rozwija cnotę roztropności;"
+  },
+  {
+   "code": "I.2.7",
+   "text": "zna i wyjaśnia klasyczną koncepcję sumienia, kształtuje sumienie;"
+  },
+  {
+   "code": "I.2.8",
+   "text": "wykorzystuje pojęcia dyskursu etycznego do analizowania przeżyć, działań i postaw bohaterów powieści, opowiadań, filmów, spektakli teatralnych, gier komputerowych."
+  },
+  {
+   "code": "II.1.1",
+   "text": "identyfikuje i analizuje problem sensu życia w kontekście klasycznego pytania etycznego „jak należy żyć?”;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "identyfikuje i analizuje problem szczęścia, rozważa relację szczęścia do moralności;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "identyfikuje i analizuje moralne aspekty przyjaźni, charakteryzuje przyjaźń jako relację międzyosobową, ocenia wartość przyjaźni;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "identyfikuje i analizuje moralne aspekty miłości, charakteryzuje miłość jako relację międzyosobową, rozważa relację miłości do moralności;"
+  },
+  {
+   "code": "II.1.5",
+   "text": "wyjaśnia ideę rozwoju moralnego i podaje przykłady działań egoistycznych, konformistycznych, altruistycznych;"
+  },
+  {
+   "code": "II.1.6",
+   "text": "wyjaśnia, na czym polega autonomia człowieka, podaje przykłady działań i postaw autonomicznych i nieautonomicznych;"
+  },
+  {
+   "code": "II.1.7",
+   "text": "podaje przykłady działań, które są wyrazem troski o własne zdrowie i życie; wyjaśnia, dlaczego należy odnosić się z szacunkiem do własnego ciała;"
+  },
+  {
+   "code": "II.1.8",
+   "text": "analizuje problem stosowania środków psychoaktywnych i formułuje ocenę moralną dotyczącą tego typu działań (m.in. na przykładzie skutków ich stosowania przez uczestników ruchu drogowego);"
+  },
+  {
+   "code": "II.1.9",
+   "text": "identyfikuje i analizuje moralne aspekty ludzkiej seksualności, rozpoznaje biologiczne, psychiczne, społeczne i kulturowe uwarunkowania ludzkiej seksualności, formułuje ocenę moralną różnych zachowań seksualnych;"
+  },
+  {
+   "code": "II.1.10",
+   "text": "identyfikuje i analizuje moralne aspekty życia rodzinnego, zna i porównuje różne historyczne i kulturowe modele rodziny, wyjaśnia znaczenie relacji rodzinnych w kontekście rozwoju moralnego człowieka, ocenia wartość rodziny;"
+  },
+  {
+   "code": "II.1.11",
+   "text": "wyjaśnia, dlaczego człowiekowi należy okazywać szacunek; kształtuje postawę szacunku wobec każdego człowieka;"
+  },
+  {
+   "code": "II.1.12",
+   "text": "analizuje fenomen śmierci, rozpoznaje biologiczne, psychiczne, społeczno-kulturowe aspekty śmierci i umierania."
+  },
+  {
+   "code": "II.2.1",
+   "text": "identyfikuje i rozważa problemy moralne związane z: początkiem ludzkiego życia (np. sztuczne zapłodnienie, aborcja);"
+  },
+  {
+   "code": "II.2.2",
+   "text": "identyfikuje i rozważa problemy moralne związane z: trwaniem i rozwojem ludzkiego życia (np. transplantacje, inżynieria genetyczna – klonowanie);"
+  },
+  {
+   "code": "II.2.3",
+   "text": "identyfikuje i rozważa problemy moralne związane z: końcem ludzkiego życia (np. uporczywa terapia, opieka paliatywna, eutanazja, samobójstwo)."
+  },
+  {
+   "code": "II.3.1",
+   "text": "charakteryzuje relację polityka – moralność;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "rozważa zagadnienie relacji jednostka – społeczeństwo w kontekście sporu między indywidualizmem a kolektywizmem;"
+  },
+  {
+   "code": "II.3.3",
+   "text": "rozważa zagadnienie naczelnych wartości w życiu społecznym w kontekście sporu między liberalizmem kulturowym a konserwatyzmem;"
+  },
+  {
+   "code": "II.3.4",
+   "text": "wyjaśnia pojęcie dobra wspólnego oraz podaje przykłady realizacji tego rodzaju dobra; angażuje się w realizację dobra wspólnego;"
+  },
+  {
+   "code": "II.3.5",
+   "text": "wyjaśnia znaczenie zasady solidaryzmu i kształtuje postawę solidarności (m.in. na przykładzie relacji do osób niepełnosprawnych);"
+  },
+  {
+   "code": "II.3.6",
+   "text": "wyjaśnia pojęcie sprawiedliwości; kształtuje cnotę sprawiedliwości;"
+  },
+  {
+   "code": "II.3.7",
+   "text": "rozważa zagadnienie granic tolerancji, kształtuje postawę otwartości i tolerancji;"
+  },
+  {
+   "code": "II.3.8",
+   "text": "wyjaśnia pojęcie praw człowieka, analizuje wybrane artykuły Powszechnej Deklaracji Praw Człowieka, wskazuje przykłady łamania praw człowieka oraz rozważa różne sposoby ich ochrony;"
+  },
+  {
+   "code": "II.3.9",
+   "text": "rozważa wady i zalety demokracji;"
+  },
+  {
+   "code": "II.3.10",
+   "text": "rozważa znaczenie prawdy w życiu indywidualnym, społecznym i politycznym, kształtuje postawę uczciwości;"
+  },
+  {
+   "code": "II.3.11",
+   "text": "rozpoznaje różne przejawy kłamstwa, zna społeczne skutki kłamstwa, dokonuje moralnej oceny kłamstwa;"
+  },
+  {
+   "code": "II.3.12",
+   "text": "identyfikuje i analizuje problemy moralne dotyczące kwestii wolności słowa i jej granic;"
+  },
+  {
+   "code": "II.3.13",
+   "text": "analizuje problem relacji między sztuką a moralnością, rozważa zagadnienie wolności artystycznej i jej granic;"
+  },
+  {
+   "code": "II.3.14",
+   "text": "wyjaśnia pojęcie feminizmu, zna i rozważa wybrane postulaty feminizmu;"
+  },
+  {
+   "code": "II.3.15",
+   "text": "rozważa kwestię różnorodności kulturowej Europy i świata, wartościowania kultur i dialogu międzykulturowego, identyfikuje i analizuje problemy moralne dotyczące kwestii imigrantów i uchodźców;"
+  },
+  {
+   "code": "II.3.16",
+   "text": "rozważa moralne aspekty wojny i pokoju, rozważa zjawisko terroryzmu i formułuje jego ocenę moralną;"
+  },
+  {
+   "code": "II.3.17",
+   "text": "wyjaśnia pojęcie kary kryminalnej, zna główne koncepcje kary kryminalnej, rozważa kwestię uzasadnienia stosowania kary kryminalnej; rozważa argumenty za karą śmierci i przeciw niej, formułuje ocenę moralną kary śmierci."
+  },
+  {
+   "code": "II.4.1",
+   "text": "podaje przykłady właściwego i niewłaściwego wykorzystywania nowych technologii – w szczególności technologii informatycznych;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "jest świadomy, że postęp cywilizacyjny dokonuje się dzięki wiedzy; wyjaśnia, dlaczego wiedza jest dobrem (wartością);"
+  },
+  {
+   "code": "II.4.3",
+   "text": "identyfikuje i analizuje wybrane problemy moralne związane z postępem naukowo-technicznym (np. problem ochrony prywatności, ochrony praw autorskich i cyberprzemocy, rozwój sztucznej inteligencji, transhumanizm)."
+  },
+  {
+   "code": "II.5.1",
+   "text": "określa, czym jest bioróżnorodność, uzasadnia potrzebę ochrony bioróżnorodności;"
+  },
+  {
+   "code": "II.5.2",
+   "text": "rozważa zagadnienie moralnego statusu zwierząt;"
+  },
+  {
+   "code": "II.5.3",
+   "text": "formułuje argumenty na rzecz ochrony przyrody, angażuje się w działania na rzecz ochrony środowiska."
+  },
+  {
+   "code": "II.6.1",
+   "text": "wyjaśnia związek między uczeniem się a wykonywaną pracą, wyjaśnia znaczenie pracy zarobkowej;"
+  },
+  {
+   "code": "II.6.2",
+   "text": "objaśnia, czym jest społeczna odpowiedzialność biznesu;"
+  },
+  {
+   "code": "II.6.3",
+   "text": "wyjaśnia pojęcie etyki zawodowej oraz kodeksu etyki zawodowej;"
+  },
+  {
+   "code": "II.6.4",
+   "text": "w analizie wybranych zagadnień z zakresu etyk zawodowych wykorzystuje zapisy stosownych kodeksów etycznych;"
+  },
+  {
+   "code": "II.6.5",
+   "text": "rozważa zalety i wady kodeksów etycznych;"
+  },
+  {
+   "code": "II.6.6",
+   "text": "tworzy kodeks etyczny klasy (szkoły)."
+  }
+ ]
+}

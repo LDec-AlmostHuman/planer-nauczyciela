@@ -1,0 +1,41 @@
+import type { Messages } from '../types';
+
+export const calendar: Messages['calendar'] = {
+	title: 'Lesson calendar',
+	start: 'First day of lessons',
+	end: 'Last day of lessons',
+	weeklyTitle: 'Number of lessons on each weekday',
+	zjazdTitle: 'Weekend sessions',
+	zjazdLead: 'Enter every session day and its number of hours. Consecutive days form one session.',
+	date: 'Date',
+	hours: 'Hours',
+	addDay: 'Add day',
+	remove: 'Remove',
+	breaksTitle: 'Breaks and days off',
+	breaksEmpty: 'No breaks.',
+	loadDefaults: 'Load default breaks',
+	defaultsHint: 'Choose the school year (above) to load dates and breaks. The voivodeship adds the winter holidays.',
+	addBreak: 'Add break',
+	from: 'From',
+	to: 'To',
+	label: 'Description',
+	range: '{from} - {to}',
+	previewTitle: 'Plan preview',
+	previewEmpty: 'Enter dates and lesson counts to see a preview.',
+	totalSlots: 'Lessons: {n}',
+	teachingWeeks: 'Teaching weeks: {n}',
+	teachingZjazdy: 'Sessions: {n}',
+	calendarWeeks: 'Calendar weeks: {n}',
+	colPeriod: 'Period',
+	colDates: 'Dates',
+	colLessons: 'Lessons',
+	weekShort: 'W{n}',
+	zjazdShort: 'S{n}',
+	lessonShort: 'L{n}',
+	scheduleTitle: 'Lesson plan',
+	errInvalidRange: 'Check the dates - the last day must be after the first.',
+	// Phase 22 (C2): a rozkład in hours needs the hours when the class has no timetable.
+	errNoLessons:
+		'This class has no lessons in its timetable yet. Give the number of hours (1 to 400) - the rozkład is then in hours, without dates - or fill in the timetable: Edit class → More about the class.',
+	errUnknownYear: 'Unknown school year.'
+};

@@ -1,0 +1,25 @@
+{
+ "subject": "zdrowie_seksualne.vi",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja zdrowotna – zdrowie seksualne, klasa VI - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378) w części dodanej rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 958), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/958",
+ "published": "2026-07-17",
+ "sections": [
+  {
+   "code": "VI",
+   "title": "Klasa VI"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "VI.1",
+   "text": "wyjaśnia proces zapłodnienia; wymienia najważniejsze fakty dotyczące przebiegu ciąży, porodu, opieki nad niemowlęciem;"
+  },
+  {
+   "code": "VI.2",
+   "text": "omawia wartość rodziny i rodzicielstwa w życiu człowieka i społeczeństwa."
+  }
+ ]
+}

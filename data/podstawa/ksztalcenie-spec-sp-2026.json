@@ -1,0 +1,553 @@
+{
+ "subject": "ksztalcenie_spec_sp",
+ "school_type": "spec_sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla uczniów z niepełnosprawnością intelektualną w stopniu umiarkowanym lub znacznym w szkole podstawowej - załącznik nr 3 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Porozumiewanie się"
+  },
+  {
+   "code": "2",
+   "title": "Edukacja środowiskowa"
+  },
+  {
+   "code": "2.1",
+   "title": "obszar przyrodniczo-matematyczny"
+  },
+  {
+   "code": "2.2",
+   "title": "obszar techniki i technologii informacyjno-komunikacyjnej"
+  },
+  {
+   "code": "3",
+   "title": "Edukacja społeczna"
+  },
+  {
+   "code": "3.1",
+   "title": "relacje międzyludzkie, w tym rodzinne"
+  },
+  {
+   "code": "3.2",
+   "title": "życie domowe i szkolne"
+  },
+  {
+   "code": "3.3",
+   "title": "życie w dorosłości"
+  },
+  {
+   "code": "4",
+   "title": "Edukacja osobista i zdrowotna"
+  },
+  {
+   "code": "4.1",
+   "title": "edukacja osobista"
+  },
+  {
+   "code": "4.2",
+   "title": "edukacja zdrowotna"
+  },
+  {
+   "code": "4.3",
+   "title": "pierwsza pomoc"
+  },
+  {
+   "code": "5",
+   "title": "Edukacja artystyczna"
+  },
+  {
+   "code": "6",
+   "title": "Wychowanie fizyczne"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "reaguje na obecność drugiej osoby, na dotyk, mimikę, dźwięk, używa do komunikacji dźwięków, mowy ciała, mimiki, gestów;"
+  },
+  {
+   "code": "1.2",
+   "text": "zwraca na siebie uwagę, kieruje uwagą drugiej osoby, sygnalizuje, że czegoś potrzebuje lub chce więcej, protestuje, odmawia;"
+  },
+  {
+   "code": "1.3",
+   "text": "reaguje na komunikaty werbalne i niewerbalne kierowane do niego lub do grupy, w tym patrzy na mówiącego, odpowiada słowem lub gestem, wykonuje polecenia, stosuje wokalizacje, pojedyncze słowa, frazy, zdania;"
+  },
+  {
+   "code": "1.4",
+   "text": "rozmawia zgodnie z zasadami interakcji społecznej z drugą osobą lub w grupie, w tym zwraca się w kierunku rozmówcy, nawiązuje kontakt wzrokowy, inicjuje kontakt, zachowuje akceptowalny dystans, rozpoczyna rozmowę, dostosowuje się do rozmówcy i tematu rozmowy, podtrzymuje rozmowę, dopytuje, czeka na swoją kolej, kończy rozmowę;"
+  },
+  {
+   "code": "1.5",
+   "text": "rozmawia z różnymi osobami w różnych sytuacjach, w różnych miejscach w dostępny dla siebie sposób, w tym z pomocą komunikacji wspomagającej i alternatywnej (AAC) i polskiego języka migowego (PJM);"
+  },
+  {
+   "code": "1.6",
+   "text": "przedstawia się, mówi o sobie i swoich planach, wyraża potrzeby, emocje i opinie, uzasadnia swoje zdanie, wyjaśnia zachowania oraz motywacje, opowiada o wydarzeniach z przeszłości, teraźniejszości i przyszłości, stosując odpowiednie określenia czasu;"
+  },
+  {
+   "code": "1.7",
+   "text": "przekazuje informacje, formułuje instrukcje, komentuje, żartuje, mówi komplementy, prosi o pomoc, stosuje formy grzecznościowe, informuje o sytuacjach niebezpiecznych i przekraczających jego granice;"
+  },
+  {
+   "code": "1.8",
+   "text": "używa technologii asystującej w celu wsparcia komunikacji, programów notujących oraz narzędzi komunikacji wspomagającej i alternatywnej (AAC);"
+  },
+  {
+   "code": "1.9",
+   "text": "przepisuje i zapisuje litery, słowa, zdania oraz krótkie teksty – po śladzie, ze słuchu i z pamięci;"
+  },
+  {
+   "code": "1.10",
+   "text": "używa umiejętności pisania w codziennych sytuacjach, w tym podpisuje się, sporządza notatkę, opracowuje proste teksty użytkowe, posługuje się pismem jako narzędziem komunikacji;"
+  },
+  {
+   "code": "1.11",
+   "text": "odczytuje litery, pojedyncze wyrazy, zdania, odczytuje w różnych sytuacjach życiowych dane oraz proste teksty użytkowe, w tym teksty w języku prostym i teksty łatwe do czytania i rozumienia (ETR);"
+  },
+  {
+   "code": "1.12",
+   "text": "wypowiada się na temat wysłuchanego tekstu, w tym krótkich tekstów literackich, tekstów piosenek i tekstów użytkowych, rozpoznaje głównych bohaterów bajek, baśni i legend, wskazuje charakterystyczne elementy utworu oraz porządkuje wydarzenia według kolejności, odróżnia postacie pozytywne i negatywne."
+  },
+  {
+   "code": "2.1.a",
+   "text": "uczestniczy w procesie uczenia się, w tym celowo posługuje się zmysłami, aby świadomie poznawać otaczającą rzeczywistość, obserwuje, naśladuje, wyciąga wnioski,"
+  },
+  {
+   "code": "2.1.b",
+   "text": "rozpoznaje i porządkuje obiekty według różnych cech i określa ich położenie w przestrzeni,"
+  },
+  {
+   "code": "2.1.c",
+   "text": "stosuje podstawowe pojęcia matematyczne, rozpoznaje podstawowe figury geometryczne, liczy elementy zbiorów, posługuje się liczbami, wykonuje działania na obiektach i z pomocą kalkulatora,"
+  },
+  {
+   "code": "2.1.d",
+   "text": "rozpoznaje monety i banknoty, wyjaśnia ich przeznaczenie, wykonuje proste operacje pieniężne, korzystając także z nowoczesnych form płatności,"
+  },
+  {
+   "code": "2.1.e",
+   "text": "korzysta z narzędzi pomiarowych, w tym miarki, termometru, zegara, stosuje określenia związane z czasem, w tym: wczoraj, dzisiaj, jutro, nazwy dni tygodnia, korzysta z kalendarza,"
+  },
+  {
+   "code": "2.1.f",
+   "text": "obserwuje i opisuje zjawiska przyrodnicze, w tym pogodowe, oraz cykliczne zmiany zachodzące w przyrodzie, w tym związane z porami roku,"
+  },
+  {
+   "code": "2.1.g",
+   "text": "rozpoznaje wybrane rośliny i je pielęgnuje przez sianie, sadzenie, podlewanie, wskazuje rośliny jadalne i niejadalne, rozpoznaje części jadalne roślin,"
+  },
+  {
+   "code": "2.1.h",
+   "text": "opisuje zwierzęta domowe, hodowlane, leśne, omawia sposoby opieki nad nimi i reagowania na sytuacje ich krzywdzenia,"
+  },
+  {
+   "code": "2.1.i",
+   "text": "wskazuje na mapie Polski ważne miejsca i krainy geograficzne, stosuje nazwy wybranych obszarów przyrodniczych, takich jak las, góry, morze, oraz wskazuje charakterystyczne dla nich rośliny i zwierzęta,"
+  },
+  {
+   "code": "2.1.j",
+   "text": "nazywa swoją ojczyznę, jej stolicę, państwa sąsiadujące, nazywa i opisuje swoją miejscowość i region, wskazuje ich charakterystyczne cechy,"
+  },
+  {
+   "code": "2.1.k",
+   "text": "opisuje Ziemię jako planetę będącą częścią Układu Słonecznego,"
+  },
+  {
+   "code": "2.1.l",
+   "text": "wymienia i stosuje zachowania proekologiczne, w tym zbieranie i segregowanie odpadów, oszczędzanie energii i wody,"
+  },
+  {
+   "code": "2.1.m",
+   "text": "okazuje wrażliwość na piękno i różnorodność przyrody;"
+  },
+  {
+   "code": "2.2.a",
+   "text": "rozpoznaje proste urządzenia techniczne, określa ich zastosowanie i zasady bezpiecznego użytkowania,"
+  },
+  {
+   "code": "2.2.b",
+   "text": "planuje i wykonuje proste prace techniczne, rozpoznaje materiały i narzędzia, realizuje konstrukcje według instrukcji lub własnych pomysłów,"
+  },
+  {
+   "code": "2.2.c",
+   "text": "przestrzega zasad bezpieczeństwa podczas pracy technicznej, rozróżnia narzędzia wymagające ostrożności i unika sytuacji zagrożenia,"
+  },
+  {
+   "code": "2.2.d",
+   "text": "wymienia i opisuje środki transportu lądowego, wodnego i powietrznego oraz ich infrastrukturę, korzysta ze środków transportu publicznego,"
+  },
+  {
+   "code": "2.2.e",
+   "text": "rozpoznaje zawody rzemieślnicze, w tym zawody związane z naprawą zepsutego sprzętu;"
+  },
+  {
+   "code": "2.2.f",
+   "text": "korzysta z urządzeń cyfrowych w codziennym życiu, obsługuje podstawowe funkcje w telefonie i komputerze, w tym używa aplikacji oraz przeglądarek internetowych,"
+  },
+  {
+   "code": "2.2.g",
+   "text": "przestrzega zasad higieny cyfrowej i cyberbezpieczeństwa, w tym wskazuje osobę dorosłą, do której może zgłosić niepokojącą sytuację w sieci,"
+  },
+  {
+   "code": "2.2.h",
+   "text": "odróżnia świat realny od wirtualnego, w tym w grach, reklamach, mediach społecznościowych."
+  },
+  {
+   "code": "3.1.a",
+   "text": "rozpoznaje członków rodziny, określa ich role i relacje między nimi, wskazuje zasady panujące w rodzinie, uczestniczy w ich ustalaniu i stosuje się do nich,"
+  },
+  {
+   "code": "3.1.b",
+   "text": "wyjaśnia, że w rodzinie ponosi się wspólne wydatki, że pieniądze nie są nieograniczone i należy je dzielić między różne potrzeby,"
+  },
+  {
+   "code": "3.1.c",
+   "text": "dostrzega, że członkowie rodziny mogą mieć różne obowiązki domowe, i ma świadomość, że ich wykonywanie ma wartość, nawet jeśli nie wiąże się z otrzymywaniem pieniędzy,"
+  },
+  {
+   "code": "3.1.d",
+   "text": "uczestniczy w tradycjach i rytuałach, rozumie znaczenie świąt rodzinnych,"
+  },
+  {
+   "code": "3.1.e",
+   "text": "rozpoznaje wartości ważne w relacjach, takie jak: zaufanie, szacunek, pomoc i uczciwość, stara się nimi kierować w codziennym życiu, respektuje sygnały granic innych osób,"
+  },
+  {
+   "code": "3.1.f",
+   "text": "nazywa swoje emocje w trudnych sytuacjach, takich jak choroba lub śmierć bliskiej osoby, wskazuje osoby, które mogą udzielić wsparcia,"
+  },
+  {
+   "code": "3.1.g",
+   "text": "zauważa, że ludzie różnią się wyglądem, zachowaniem, potrzebami i sposobem myślenia, akceptuje te różnice oraz szanuje odmienność innych,"
+  },
+  {
+   "code": "3.1.h",
+   "text": "podejmuje próby nawiązywania i utrzymywania relacji z rówieśnikami, rozpoznaje kolegów z klasy, podejmuje próby zaprzyjaźniania się, odróżnia przyjaźń od innych relacji,"
+  },
+  {
+   "code": "3.1.i",
+   "text": "dostrzega, kiedy ktoś czuje się samotny lub pomijany, i okazuje wsparcie słowem, gestem lub inną formą pomocy,"
+  },
+  {
+   "code": "3.1.j",
+   "text": "identyfikuje sytuacje społeczne, w których może czuć się niekomfortowo, rozpoznaje sytuacje konfliktowe i zachowania przemocowe, podejmuje próby rozwiązania konfliktów, zgłasza potrzebę pomocy,"
+  },
+  {
+   "code": "3.1.k",
+   "text": "współpracuje z grupą, uczestniczy w podejmowaniu decyzji, rozumie wpływ innych na swoje emocje i zachowanie, próbuje akceptować wspólnie podjęte decyzje, nawet jeśli nie są zgodne z jego oczekiwaniami,"
+  },
+  {
+   "code": "3.1.l",
+   "text": "zna swoje prawa i respektuje prawa innych, w tym prawa dziecka, ucznia i osób z niepełnosprawnościami, komunikuje swoje granice w sposób jasny i adekwatny;"
+  },
+  {
+   "code": "3.2.a",
+   "text": "zna swoje miejsce zamieszkania – podaje adres i numer telefonu, opisuje dom, jego otoczenie, pomieszczenia oraz ich funkcje, a także wyjaśnia, kiedy i dlaczego potrzebna jest znajomość tych informacji,"
+  },
+  {
+   "code": "3.2.b",
+   "text": "dba o porządek i estetykę przestrzeni domowej – przestrzega zasad utrzymywania czystości i wykonuje obowiązki domowe,"
+  },
+  {
+   "code": "3.2.c",
+   "text": "podaje przykłady prac wykonywanych w domu i szkole oraz wyjaśnia, dlaczego są potrzebne,"
+  },
+  {
+   "code": "3.2.d",
+   "text": "wyjaśnia, że praca wiąże się z wykonywaniem obowiązków i że dzięki niej ludzie otrzymują pieniądze potrzebne do życia,"
+  },
+  {
+   "code": "3.2.e",
+   "text": "rozróżnia przestrzeń prywatną i wspólną – stosuje zasady dotyczące intymności i prywatności w domu,"
+  },
+  {
+   "code": "3.2.f",
+   "text": "orientuje się w środowisku szkolnym, zna nazwę i adres szkoły, rozpoznaje pomieszczenia, identyfikuje pracowników i ich role, korzysta z planu zajęć, przestrzega zasad obowiązujących w szkole i klasie,"
+  },
+  {
+   "code": "3.2.g",
+   "text": "angażuje się w życie szkoły, zna rolę samorządu uczniowskiego i uczestniczy w jego działaniach;"
+  },
+  {
+   "code": "3.3.a",
+   "text": "wyjaśnia, na czym polegają relacje romantyczne, opisuje różne formy związków, w tym między osobami przeciwnej i tej samej płci, zna zasady zawierania małżeństwa oraz podstawowe informacje o poczęciu, ciąży, porodzie i adopcji,"
+  },
+  {
+   "code": "3.3.b",
+   "text": "omawia, na czym polega odpowiedzialne rodzicielstwo, podaje przykłady różnych modeli rodzin oraz różnorodności płciowej, podkreślając szacunek dla każdej osoby i formy życia rodzinnego,"
+  },
+  {
+   "code": "3.3.c",
+   "text": "określa, co to znaczy być obywatelem, oraz nazywa prawa i obowiązki, jakie się z tym wiążą, rozpoznaje symbole narodowe, wyjaśnia ich znaczenie i zachowuje się adekwatnie w sytuacjach oficjalnych,"
+  },
+  {
+   "code": "3.3.d",
+   "text": "rozpoznaje i opisuje swoją miejscowość, region oraz ojczyznę – nazywa charakterystyczne cechy swojego otoczenia, przywołuje ważne wydarzenia i obiekty historyczne oraz wskazuje stolicę Polski i państwa graniczące,"
+  },
+  {
+   "code": "3.3.e",
+   "text": "rozpoznaje podstawowe organy władzy państwowej, wskazuje związane z nimi osoby i ich zadania, a także opowiada o ważnych wydarzeniach w kraju i za granicą, przywołując wybrane fakty, postacie i wyrażając własne wrażenia,"
+  },
+  {
+   "code": "3.3.f",
+   "text": "rozpoznaje lokalne instytucje publiczne i punkty usługowe, w tym wspierające osoby z niepełnosprawnościami, zna ich funkcje i zasady korzystania z nich,"
+  },
+  {
+   "code": "3.3.g",
+   "text": "jest gotów do włączania się w działania wspierające społeczność lokalną, także te o charakterze charytatywnym,"
+  },
+  {
+   "code": "3.3.h",
+   "text": "nazywa i charakteryzuje wybrane zawody, dopasowuje je do swoich możliwości oraz zainteresowań, planuje swoją przyszłość zawodową, zna osoby wspierające go w tym procesie,"
+  },
+  {
+   "code": "3.3.i",
+   "text": "dokonuje prostych wyborów zakupowych, porównuje ceny i rozumie, że nie zawsze można kupić wszystko, co się chce,"
+  },
+  {
+   "code": "3.3.j",
+   "text": "rozumie, że ludzie pracują w różnych zawodach, a ich praca jest potrzebna, aby inni mogli korzystać z produktów i usług przez nich wytwarzanych bądź świadczonych,"
+  },
+  {
+   "code": "3.3.k",
+   "text": "wskazuje podstawowe zasady obowiązujące w miejscu pracy, w tym punktualność, odpowiedni ubiór, współpracę,"
+  },
+  {
+   "code": "3.3.l",
+   "text": "podpisuje dokument, wyjaśnia znaczenie swojego podpisu oraz wskazuje sytuacje, w których należy zachować ostrożność przy podpisywaniu."
+  },
+  {
+   "code": "4.1.a",
+   "text": "identyfikuje swoją płeć, nazywa cechy swojego wyglądu i charakteru oraz wskazuje swoje mocne strony i umiejętności,"
+  },
+  {
+   "code": "4.1.b",
+   "text": "rozpoznaje i nazywa swoje emocje oraz potrzeby, w tym sensoryczne, społeczne i emocjonalne,"
+  },
+  {
+   "code": "4.1.c",
+   "text": "rozpoznaje własne preferencje i potrzeby dotyczące odpoczynku oraz aktywności, w tym sposobów spędzania czasu wolnego, zainteresowań, oraz potrzeby osób, z którymi spędza czas,"
+  },
+  {
+   "code": "4.1.d",
+   "text": "dostrzega i akceptuje swoje potrzeby oraz ograniczenia, w tym wynikające z niepełnosprawności,"
+  },
+  {
+   "code": "4.1.e",
+   "text": "kończy zadania, akceptuje, że popełnianie błędów jest naturalne w procesie uczenia się,"
+  },
+  {
+   "code": "4.1.f",
+   "text": "wybiera sposób działania, potrafi wyjaśnić swój wybór i ulepszać wykonanie zadania na podstawie wcześniejszych doświadczeń,"
+  },
+  {
+   "code": "4.1.g",
+   "text": "reaguje na informacje zwrotne i współpracuje z innymi, wyraża swoje zdanie z szacunkiem dla innych,"
+  },
+  {
+   "code": "4.1.h",
+   "text": "rozumie znaczenie odpoczynku i relaksu dla zdrowia, planuje przerwy i dba o swoje samopoczucie,"
+  },
+  {
+   "code": "4.1.i",
+   "text": "wskazuje części intymne, uznaje, że każda część ciała zasługuje na ochronę, chroni własne granice cielesne i respektuje granice innych,"
+  },
+  {
+   "code": "4.1.j",
+   "text": "rozróżnia zmiany zachodzące w ciele w okresie dzieciństwa, dojrzewania i dorastania u kobiet i mężczyzn,"
+  },
+  {
+   "code": "4.1.k",
+   "text": "szanuje relacje międzyludzkie i wybory innych – wie, że bliskość wymaga zgody obu stron;"
+  },
+  {
+   "code": "4.2.a",
+   "text": "dba o higienę osobistą, w tym rozpoznaje potrzebę mycia, dobiera środki higieniczne, korzysta z toalety i wykonuje czynności pielęgnacyjne w odpowiedniej kolejności,"
+  },
+  {
+   "code": "4.2.b",
+   "text": "rozpoznaje sygnały z ciała, takie jak odczuwanie bólu, dyskomfortu fizycznego i psychicznego, oraz reaguje na nie, sygnalizuje potrzebę kontaktu z personelem medycznym,"
+  },
+  {
+   "code": "4.2.c",
+   "text": "rozpoznaje wybrane substancje szkodliwe dla zdrowia, wyjaśnia, dlaczego są niebezpieczne, wskazuje sposoby unikania kontaktu z nimi i odmawia ich przyjęcia w sytuacji symulowanej,"
+  },
+  {
+   "code": "4.2.d",
+   "text": "dba o zdrowie i bezpieczeństwo, przestrzega zasad zdrowego trybu życia, rozpoznaje objawy chorób, przestrzega zasad sanitarno-epidemiologicznych, przygotowuje się do wizyt u lekarzy i stosuje się do zaleceń medycznych,"
+  },
+  {
+   "code": "4.2.e",
+   "text": "dostrzega wpływ otoczenia na zdrowie, w tym hałasu, zanieczyszczeń, temperatury, dba o higienę swojego otoczenia,"
+  },
+  {
+   "code": "4.2.f",
+   "text": "rozpoznaje głód i pragnienie, komunikuje potrzeby oraz preferencje żywieniowe,"
+  },
+  {
+   "code": "4.2.g",
+   "text": "przygotowuje proste posiłki, rozpoznaje potrawy i składniki, utrzymuje porządek podczas gotowania i spożywania, przestrzega zasad kultury,"
+  },
+  {
+   "code": "4.2.h",
+   "text": "dobiera ubranie, w tym do sytuacji, preferencji, pogody, rozpoznaje swoje ubrania i buty, zauważa, kiedy odzież jest brudna lub nieodpowiednia pod względem rozmiaru,"
+  },
+  {
+   "code": "4.2.i",
+   "text": "dba o odzież, dobiera sposób prania i pielęgnacji ubrań odpowiednio do ich rodzaju oraz potrafi korzystać z informacji zawartych na metkach;"
+  },
+  {
+   "code": "4.3.a",
+   "text": "rozpoznaje sytuacje zagrożenia i podejmuje podstawowe działania, w tym powiadamia dorosłego, dzwoni pod numer alarmowy, ewakuuje się w bezpieczne miejsce,"
+  },
+  {
+   "code": "4.3.b",
+   "text": "wymienia składniki wyposażenia apteczki i korzysta z jej podstawowych elementów, w tym do opatrywania drobnych skaleczeń,"
+  },
+  {
+   "code": "4.3.c",
+   "text": "omawia podstawowe zasady udzielania pierwszej pomocy, jest gotów do sprawdzenia stanu poszkodowanego, ułożenia go w pozycji bezpiecznej,"
+  },
+  {
+   "code": "4.3.d",
+   "text": "rozpoznaje zagrożenia środowiskowe i wie, jak należy się w takiej sytuacji zachować."
+  },
+  {
+   "code": "5.1",
+   "text": "wyraża emocje i rozumienie świata przez ruch, gest, głos, mimikę oraz dzieli się swoimi odczuciami jako odbiorca oraz twórca sztuki;"
+  },
+  {
+   "code": "5.2",
+   "text": "nazywa instytucje kultury oraz uczestniczy w wydarzeniach kulturalnych;"
+  },
+  {
+   "code": "5.3",
+   "text": "tworzy prace artystyczne, dobiera techniki i narzędzia do materiałów, wykonuje prace według instrukcji lub własnego pomysłu, prezentuje je oraz opowiada o ich przeznaczeniu;"
+  },
+  {
+   "code": "5.4",
+   "text": "posługuje się narzędziami pisarsko-plastycznymi, stosuje prawidłowy chwyt i kontroluje nacisk narzędzia na podłoże, wykonuje ćwiczenia grafomotoryczne;"
+  },
+  {
+   "code": "5.5",
+   "text": "reaguje na elementy muzyki, takie jak tempo, rytm, dynamika, barwa i natężenie dźwięku oraz określa ich wpływ na nastrój i emocje;"
+  },
+  {
+   "code": "5.6",
+   "text": "rozpoznaje wybrane instrumenty muzyczne, rozróżnia ich brzmienia, podejmuje próby gry na prostych instrumentach lub przedmiotach codziennego użytku;"
+  },
+  {
+   "code": "5.7",
+   "text": "angażuje się w małe zespoły wokalne, instrumentalne i taneczne;"
+  },
+  {
+   "code": "5.8",
+   "text": "wykonuje ćwiczenia oddechowe, artykulacyjne i ćwiczenia emisji głosu;"
+  },
+  {
+   "code": "5.9",
+   "text": "stosuje muzykę do relaksacji – wykorzystuje ćwiczenia oddechowe i koncentracyjne z podkładem muzycznym do wyciszenia i redukcji napięcia;"
+  },
+  {
+   "code": "5.10",
+   "text": "rozpoznaje lub wykonuje hymn państwowy oraz wybrane pieśni patriotyczne z zachowaniem odpowiedniej postawy;"
+  },
+  {
+   "code": "5.11",
+   "text": "rozpoznaje wybrane dzieła polskich kompozytorów i malarzy, dostrzega ich znaczenie dla kultury oraz dzieli się własną opinią na ich temat."
+  },
+  {
+   "code": "6.1",
+   "text": "rozpoznaje części ciała wykorzystywane w ruchu i nazywa podstawowe czynności ruchowe;"
+  },
+  {
+   "code": "6.2",
+   "text": "wykonuje i dostosowuje sekwencje ruchowe, w tym realizuje proste układy ruchowe zgodnie z instrukcją, łączy znane ruchy w nowe kombinacje, rozróżnia tempo i siłę;"
+  },
+  {
+   "code": "6.3",
+   "text": "wykonuje ćwiczenia ruchowe, które wymagają równowagi i koordynacji ciała, stosuje różne sposoby poruszania się, takie jak skakanie, czołganie się czy omijanie obiektów;"
+  },
+  {
+   "code": "6.4",
+   "text": "rozumie pojęcia przestrzenne w odniesieniu do własnego ciała i otoczenia, w tym: nad, pod, obok, w, między, przed, za;"
+  },
+  {
+   "code": "6.5",
+   "text": "ćwiczy sprawność fizyczną, w tym rozwija siłę i wytrzymałość, uczestniczy w grach oraz zabawach ruchowych, współdziała z innymi, stosuje się do ustalonych reguł;"
+  },
+  {
+   "code": "6.6",
+   "text": "stosuje się do zasad bezpieczeństwa podczas ćwiczeń i zabaw ruchowych, sygnalizuje potrzebę przerwania wysiłku z powodu zmęczenia lub bólu;"
+  },
+  {
+   "code": "6.7",
+   "text": "dba o prawidłową postawę ciała i prawidłowe wzorce ruchowe, dopasowuje siłę mięśni do wykonywanej aktywności;"
+  },
+  {
+   "code": "6.8",
+   "text": "szanuje sprzęt sportowy i dba o porządek po zakończeniu zajęć ruchowych;"
+  },
+  {
+   "code": "6.9",
+   "text": "rozpoznaje dyscypliny i wydarzenia sportowe, określa role uczestników, odróżnia zachowania sportowe od niesportowych, kulturalnie kibicuje;"
+  },
+  {
+   "code": "6.10",
+   "text": "manipuluje przedmiotami, przekłada je z ręki do ręki, chwyta i rotuje drobne obiekty;"
+  },
+  {
+   "code": "6.11",
+   "text": "wykonuje ćwiczenia fizyczne wspierające wyciszenie i radzenie sobie z napięciem."
+  },
+  {
+   "code": "D",
+   "text": "W szkole uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę. W każdym roku nauczyciele wybierają co najmniej dwa doświadczenia edukacyjne do realizacji z uczniami, które są dostosowane do indywidualnych zainteresowań, potrzeb, możliwości i tempa pracy uczniów, a ich realizacja przebiega przy odpowiednim poziomie wsparcia nauczycieli."
+  },
+  {
+   "code": "D.1",
+   "text": "uczestniczą w wydarzeniu artystycznym lub odwiedzają instytucję kultury, a następnie dzielą się swoimi wrażeniami i refleksjami przez wybraną formę ekspresji;"
+  },
+  {
+   "code": "D.2",
+   "text": "indywidualnie lub w grupie prowadzą obserwację zjawisk przyrodniczych dotyczących pogody, roślin, zwierząt, dzielą się swoimi spostrzeżeniami podczas zajęć;"
+  },
+  {
+   "code": "D.3",
+   "text": "planują i przeprowadzają prosty eksperyment, którego wyniki analizują i omawiają, wyciągając wspólnie wnioski;"
+  },
+  {
+   "code": "D.4",
+   "text": "w grupach tworzą model lub makietę prostej konstrukcji (np. wiatraczka), wykorzystując dostępne materiały, w tym z odzysku, wspólnie modyfikują konstrukcję i rozwiązują problemy techniczne;"
+  },
+  {
+   "code": "D.5",
+   "text": "odwiedzają lokalną instytucję publiczną (np. urząd, pocztę, bibliotekę, przychodnię lekarską), w tym poznają i omawiają jej funkcjonowanie oraz znaczenie w życiu społeczności;"
+  },
+  {
+   "code": "D.6",
+   "text": "uczestniczą w rozmowie ze świadkiem historii, przedstawicielem społeczności lokalnej, inspirującą osobą reprezentującą interesujący zawód, dziedzinę sztuki bądź pasję, następnie w wybranej formie prezentują to, czego się dowiedzieli;"
+  },
+  {
+   "code": "D.7",
+   "text": "wspólnie tworzą pracę plastyczną, muzyczną lub teatralną, która stanowi ich autorską wypowiedź artystyczną i wyraża wspólne przeżycia, emocje lub pomysły;"
+  },
+  {
+   "code": "D.8",
+   "text": "działając w grupie, angażują się w przygotowanie obchodów upamiętniających ważną rocznicę lub święto narodowe, w tym decydują, w jaki sposób zorganizują obchody;"
+  },
+  {
+   "code": "D.9",
+   "text": "działając w grupie, realizują inicjatywę na rzecz innej osoby lub grupy, decydują, w jakiej formie chcą wyrazić troskę."
+  }
+ ]
+}

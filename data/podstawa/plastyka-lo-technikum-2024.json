@@ -1,0 +1,132 @@
+{
+ "subject": "plastyka",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - plastyka (zakres podstawowy) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Uczestniczenie w kulturze poprzez kontakt, analizę i interpretację dzieł sztuki; dostrzeganie kontekstów powstawania dzieła"
+  },
+  {
+   "code": "II",
+   "title": "Zapoznanie z wybranymi zagadnieniami dotyczącymi współczesnych awangard artystycznych i sztuki lokalnego środowiska; ekspresja twórcza podejmowana w oparciu o środki wyrazu, charakterystyczne dla sztuki II poł. XX w."
+  },
+  {
+   "code": "III",
+   "title": "Wprowadzenie w obszar działań instytucji profesjonalnie zajmujących się upowszechnianiem kultury w zakresie sztuk plastycznych, ekspresja twórcza podejmowana w związku z organizacją wystaw"
+  },
+  {
+   "code": "IV",
+   "title": "Wprowadzenie w zakres sztuk o charakterze multimedialnym, ekspresja twórcza w oparciu o współczesne narzędzia komunikacji wizualnej"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "zna terminy i pojęcia właściwe dla analizy formy dzieła sztuk plastycznych;"
+  },
+  {
+   "code": "I.2",
+   "text": "rozróżnia poszczególne dyscypliny sztuki, wskazuje formy wypowiedzi artystycznej, które wymykają się tradycyjnej klasyfikacji (w tym: akcjonizm, instalacja, sztuka mediów);"
+  },
+  {
+   "code": "I.3",
+   "text": "rozumie, że sztuka powstaje w kontekście innych dziedzin kultury, a także historii, filozofii, religii;"
+  },
+  {
+   "code": "I.4",
+   "text": "z wykorzystaniem właściwej terminologii dokonuje opisu i analizy wybranych dzieł sztuki różnych dyscyplin;"
+  },
+  {
+   "code": "I.5",
+   "text": "przybliża twórczość artystów różnych dziedzin sztuki, w szczególności plastycznych;"
+  },
+  {
+   "code": "I.6",
+   "text": "interpretuje i odczytuje wybrane dzieła sztuki w kontekście epoki."
+  },
+  {
+   "code": "II.1",
+   "text": "wymienia zabytki i dzieła architektury najbliższej okolicy;"
+  },
+  {
+   "code": "II.2",
+   "text": "zna najwybitniejszych lokalnych twórców, ich obszar działań artystycznych (dyscypliny, gatunki, techniki artystyczne, które wykorzystują w swojej twórczości);"
+  },
+  {
+   "code": "II.3",
+   "text": "wymienia najistotniejsze kierunki współczesnych awangard artystycznych (abstrakcjonizm, pop-art, konceptualizm, neofiguracja, hiperrealizm, op-art, street-art, akcjonizm i sztuka mediów), łączy je z postaciami wybitnych twórców;"
+  },
+  {
+   "code": "II.4",
+   "text": "opisuje dzieła sztuki regionu, stosując terminy i pojęcia właściwe dla danego obiektu i stylu;"
+  },
+  {
+   "code": "II.5",
+   "text": "dokumentuje (fotografuje, filmuje lub tworzy prezentacje z wykorzystaniem nowoczesnych technologii) dzieła lub wydarzenia istotne dla kultury lokalnej;"
+  },
+  {
+   "code": "II.6",
+   "text": "charakteryzuje kierunki działań wybranych współczesnych awangard i ich twórców;"
+  },
+  {
+   "code": "II.7",
+   "text": "podejmuje działania twórcze w oparciu o środki wyrazu charakterystyczne dla wybranych form wypowiedzi sztuki II poł. XX w."
+  },
+  {
+   "code": "III.1",
+   "text": "wymienia i rozróżnia instytucje kultury zajmujące się profesjonalnym jej upowszechnianiem, w tym: muzea, galerie, teatry, ośrodki kultury i biblioteki;"
+  },
+  {
+   "code": "III.2",
+   "text": "rozróżnia zakres działania wymienionych instytucji oraz funkcje, jakie pełnią;"
+  },
+  {
+   "code": "III.3",
+   "text": "rozróżnia i definiuje terminy i pojęcia związane z obszarem działań instytucji upowszechniającej kulturę i sztukę, jak: wystawa (ekspozycja), wernisaż, finisaż, premiera, spektakl, scenografia;"
+  },
+  {
+   "code": "III.4",
+   "text": "formułuje samodzielne sądy (pisemne lub ustne) na temat zwiedzanych galerii, wystaw i wydarzeń artystycznych;"
+  },
+  {
+   "code": "III.5",
+   "text": "organizuje samodzielnie lub zespołowo wystawę rzeczywistą lub wirtualną prac plastycznych (np. fotografii), poprzedzoną promocją i reklamą (np. zaproszenie, ulotka, plakat) i np. organizacją wernisażu;"
+  },
+  {
+   "code": "III.6",
+   "text": "aktywnie uczestniczy w wystawach i akcjach organizowanych przez twórców."
+  },
+  {
+   "code": "IV.1",
+   "text": "definiuje pojęcie multimedia jako media stanowiące połączenie różnych form przekazu informacji (tekstu, dźwięku, grafiki, animacji, video);"
+  },
+  {
+   "code": "IV.2",
+   "text": "wymienia obszary, w których multimedia mają zastosowanie (sztuka, reklama, edukacja, rozrywka);"
+  },
+  {
+   "code": "IV.3",
+   "text": "rozumie, że współczesna działalność twórcza pozwala na wykorzystanie różnorodnych technik i narzędzi medialnych;"
+  },
+  {
+   "code": "IV.4",
+   "text": "z wykorzystaniem prostych narzędzi rejestrujących samodzielnie wykonuje kilkunastosekundowy film, prezentację lub cykl fotografii na zadany lub wybrany temat;"
+  },
+  {
+   "code": "IV.5",
+   "text": "opisuje założenia, koncepcję realizacyjną oraz sposób wykonania swojej pracy;"
+  },
+  {
+   "code": "IV.6",
+   "text": "krytycznie ocenia wykonane przez siebie i innych autorów filmy, prezentacje i fotografie."
+  }
+ ]
+}

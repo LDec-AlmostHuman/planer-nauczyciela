@@ -1,0 +1,237 @@
+{
+ "subject": "jezyk_mniejszosci.vii-viii",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - język mniejszości narodowej lub etnicznej, klasy VII i VIII - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Świadomość własnego dziedzictwa narodowego lub etnicznego"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Odbiór przekazu językowego"
+  },
+  {
+   "code": "II.5",
+   "title": "Ortografia i interpunkcja"
+  },
+  {
+   "code": "III",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "III.1",
+   "title": "Analiza i interpretacja utworów literackich"
+  },
+  {
+   "code": "III.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "IV",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "IV.1",
+   "title": "Mówienie"
+  },
+  {
+   "code": "IV.2",
+   "title": "Pisanie"
+  },
+  {
+   "code": "IV.3",
+   "title": "Retoryka i stylistyka"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "dostrzega różne wzorce postaw społecznych, narodowych, obywatelskich, obyczajowych, kulturowych, moralnych, religijnych i w ich kontekście kształtuje swoją tożsamość;"
+  },
+  {
+   "code": "I.2",
+   "text": "rozpoznaje tematy, motywy, toposy charakterystyczne dla literatury narodowej."
+  },
+  {
+   "code": "II.1.1",
+   "text": "poprawnie odmienia części mowy (liczebnik, zaimek);"
+  },
+  {
+   "code": "II.1.2",
+   "text": "rozpoznaje przysłówek, przyimek i wskazuje różnice między nimi;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "rozpoznaje funkcje składniowe wyrazów użytych w zdaniu;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "rozpoznaje w tekście zdania złożone współrzędnie i podrzędnie, równoważniki zdań."
+  },
+  {
+   "code": "II.2.1",
+   "text": "rozumie znaczenie homonimów;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "rozumie pojęcie stylu, rozpoznaje styl potoczny, urzędowy, artystyczny;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "rozpoznaje wyrazy rodzime i zapożyczone, rozumie ich funkcję w tekście."
+  },
+  {
+   "code": "II.3.1",
+   "text": "posługuje się oficjalną i nieoficjalną odmianą języka narodowego lub etnicznego;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "czyta teksty ze zrozumieniem, rozpoznaje intencję nadawcy;"
+  },
+  {
+   "code": "II.3.3",
+   "text": "świadomie, odpowiedzialnie, selektywnie korzysta (jako odbiorca i nadawca) z elektronicznych środków przekazywania informacji;"
+  },
+  {
+   "code": "II.3.4",
+   "text": "identyfikuje wypowiedź jako tekst reklamowy, informacyjny;"
+  },
+  {
+   "code": "II.3.5",
+   "text": "zna konsekwencje stosowania form charakterystycznych dla środków elektronicznych (takich, jak SMS, e-mail, czat);"
+  },
+  {
+   "code": "II.3.6",
+   "text": "stosuje zasady etyki i etykiety językowej, wie, w jaki sposób zwracać się do rozmówcy w zależności od sytuacji i relacji z rozmówcą (dorosły, obcy, bliski, rówieśnik, lekarz, profesor, nauczyciel);"
+  },
+  {
+   "code": "II.3.7",
+   "text": "charakteryzuje nadawcę wypowiedzi."
+  },
+  {
+   "code": "II.4.1",
+   "text": "nazywa swoje reakcje czytelnicze (np. wrażenia);"
+  },
+  {
+   "code": "II.4.2",
+   "text": "formułuje wnioski wynikające z przesłanek zawartych w tekście;"
+  },
+  {
+   "code": "II.4.3",
+   "text": "rozpoznaje wypowiedź argumentacyjną, wskazuje tezę, argumenty i wnioski;"
+  },
+  {
+   "code": "II.4.4",
+   "text": "odróżnia opinię od faktu;"
+  },
+  {
+   "code": "II.4.5",
+   "text": "wyszukuje w tekście informacje wyrażone wprost i pośrednio;"
+  },
+  {
+   "code": "II.5.1",
+   "text": "pisze poprawnie pod względem ortograficznym i interpunkcyjnym;"
+  },
+  {
+   "code": "II.5.2",
+   "text": "wykorzystuje wiedzę o składni w stosowaniu reguł interpunkcyjnych."
+  },
+  {
+   "code": "III.1.1",
+   "text": "rozpoznaje gatunki literackie, potrafi wymienić ich cechy, np. przypowieść, pamiętnik, dziennik, komedia, dramat jako gatunek, tragedia, ballada, nowela, hymn oraz inne gatunki charakterystyczne dla kultury danej mniejszości narodowej lub etnicznej;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "wskazuje elementy dramatu: akt, scena, tekst główny, tekst poboczny (didaskalia), monolog, dialog;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "rozpoznaje w tekście literackim: symbol, alegorię, neologizm, puentę i określa ich funkcje;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "rozumie dosłowne i przenośne znaczenie wyrazów;"
+  },
+  {
+   "code": "III.1.5",
+   "text": "korzysta z informacji zawartych w encyklopediach i słownikach;"
+  },
+  {
+   "code": "III.2",
+   "text": "interpretuje dzieła sztuki (obraz, grafika, rzeźba, fotografia)."
+  },
+  {
+   "code": "IV.1.1",
+   "text": "przedstawia propozycję odczytania konkretnego tekstu kultury i przekonująco ją uzasadnia;"
+  },
+  {
+   "code": "IV.1.2",
+   "text": "tworzy rozbudowany plan wypowiedzi własnej;"
+  },
+  {
+   "code": "IV.1.3",
+   "text": "hierarchizuje informacje w zależności od ich funkcji w przekazie;"
+  },
+  {
+   "code": "IV.1.4",
+   "text": "operuje słownictwem z kręgów tematycznych: społeczeństwo, kultura, rozwój psychiczny i moralny człowieka."
+  },
+  {
+   "code": "IV.2.1",
+   "text": "stosuje poprawnie różne rodzaje wypowiedzeń we własnych tekstach, dostosowuje szyk wyrazów i wypowiedzeń składowych do wagi, jaką nadaje przekazywanym informacjom;"
+  },
+  {
+   "code": "IV.2.2",
+   "text": "stosuje zasady organizacji tekstu zgodne z wymogami gatunków, tworzy spójną pod względem logicznym i składniowym wypowiedź na zadany temat;"
+  },
+  {
+   "code": "IV.2.3",
+   "text": "uwzględnia w interpretacji potrzebne konteksty, np. biograficzny, historyczny;"
+  },
+  {
+   "code": "IV.2.4",
+   "text": "tworzy wypowiedzi pisemne w formach gatunkowych: urozmaicone kompozycyjnie i fabularnie opowiadanie, opis sytuacji i przeżyć, zróżnicowany stylistycznie i funkcjonalnie opis przedmiotów lub dzieł sztuki, charakterystyka postaci literackiej, filmowej lub rzeczywistej, sprawozdanie z lektury, filmu, spektaklu i ze zdarzenia z życia, dostosowuje odmianę i styl wypowiedzi do gatunku, w którym się wypowiada;"
+  },
+  {
+   "code": "IV.2.5",
+   "text": "rozumie rolę akapitów w tworzeniu wypowiedzi pisemnych."
+  },
+  {
+   "code": "IV.3.1",
+   "text": "przeprowadza wnioskowanie jako element wywodu argumentacyjnego;"
+  },
+  {
+   "code": "IV.3.2",
+   "text": "wykorzystuje retoryczne środki językowe oraz rozumie ich oddziaływanie na odbiorcę;"
+  },
+  {
+   "code": "IV.3.3",
+   "text": "w wypowiedzi (pisemnej lub ustnej) określa tezę / hipotezę, formułuje argumenty;"
+  },
+  {
+   "code": "IV.3.4",
+   "text": "rozróżnia i wskazuje środki perswazji w tekstach reklamowych, określa ich funkcje."
+  }
+ ]
+}

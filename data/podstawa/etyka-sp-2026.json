@@ -1,0 +1,539 @@
+{
+ "subject": "etyka",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - etyka - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Człowiek w świecie dobra i zła – przybornik etyki. Pytanie wiodące: Jak myśleć i rozmawiać o dobru i złu?"
+  },
+  {
+   "code": "1.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "2",
+   "title": "Człowiek w relacji do siebie. Pytanie wiodące: Jak kształtować własną tożsamość i dbać o swój dobrostan?"
+  },
+  {
+   "code": "2.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "3",
+   "title": "Człowiek w relacji z innymi. Pytanie wiodące: Jak budować i pielęgnować relację z drugim człowiekiem?"
+  },
+  {
+   "code": "4",
+   "title": "Człowiek w relacji do wspólnoty. Pytanie wiodące: Jak budować wspólnotę i w niej funkcjonować?"
+  },
+  {
+   "code": "4.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "5",
+   "title": "Człowiek w relacji do wiedzy. Pytanie wiodące: Jakie znaczenie ma wiedza w dobrym życiu?"
+  },
+  {
+   "code": "6",
+   "title": "Człowiek w relacji do świata cyfrowego. Pytanie wiodące: Jak odpowiedzialnie funkcjonować w świecie cyfrowym?"
+  },
+  {
+   "code": "7",
+   "title": "Człowiek w relacji do przyrody. Pytanie wiodące: Jaka powinna być relacja człowieka z przyrodą?"
+  },
+  {
+   "code": "7.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "8",
+   "title": "Człowiek wobec sacrum. Pytanie wiodące: Jaką rolę w życiu człowieka odgrywa sfera sacrum?"
+  },
+  {
+   "code": "8.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  },
+  {
+   "code": "D.1",
+   "title": "W trakcie cyklu kształcenia uczeń"
+  },
+  {
+   "code": "D.2",
+   "title": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj."
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "charakteryzuje etykę jako naukę o moralności i jako sztukę dobrego życia, a także wyjaśnia różnice między moralnością, prawem stanowionym, obyczajowością i religią;"
+  },
+  {
+   "code": "1.2",
+   "text": "rozważa różne odpowiedzi na podstawowe pytanie etyczne: „Jak należy żyć?”;"
+  },
+  {
+   "code": "1.3",
+   "text": "dyskutuje o roli etyki w życiu człowieka oraz relacjach między moralnością, szczęściem i sensem życia;"
+  },
+  {
+   "code": "1.4",
+   "text": "stosuje do opisu i analizy zagadnień moralnych następujące terminy: doświadczenie moralne, sprawczość moralna, dylemat moralny, konflikt moralny, wina moralna, działanie, podmiot działania, adresat działania, decyzja, intencja, skutek, motywacja;"
+  },
+  {
+   "code": "1.5",
+   "text": "charakteryzuje i stosuje w dyskusji następujące pojęcia dotyczące wartości i postaw: dobro moralne, roztropność, sprawiedliwość, umiarkowanie, odwaga, miłość, szczęście, szacunek, troska, solidarność, odpowiedzialność, wolność, godność, prawda, piękno, życie, zdrowie, wiedza;"
+  },
+  {
+   "code": "1.6",
+   "text": "analizuje i ocenia działania lub postawy, stosując różne kryteria moralnego wartościowania, m.in. złotą regułę, zasadę niekrzywdzenia i zasadę użyteczności, oraz następujące terminy: działanie nakazane, działanie zakazane, działanie dozwolone, zasada moralna, obowiązek moralny, cnota moralna, wada moralna, charakter moralny;"
+  },
+  {
+   "code": "1.7",
+   "text": "w ramach prowadzonej przez siebie refleksji moralnej korzysta z podstawowych modeli etycznych: deontologicznego, konsekwencjalistycznego, aretologicznego bez konieczności posługiwania się tymi terminami;"
+  },
+  {
+   "code": "1.8",
+   "text": "przy opisie doświadczeń moralnych posługuje się nazwami uczuć i emocji;"
+  },
+  {
+   "code": "1.9",
+   "text": "rozpoznaje i analizuje problemy moralne, w tym konflikty i dylematy moralne, oraz proponuje sposoby ich rozwiązania;"
+  },
+  {
+   "code": "1.10",
+   "text": "dyskutuje na temat związku między rozwojem moralnym człowieka a dojrzałością intelektualną i emocjonalną;"
+  },
+  {
+   "code": "1.11",
+   "text": "charakteryzuje postawę dialogiczności i podaje przykłady zachowań będących i niebędących jej wyrazem;"
+  },
+  {
+   "code": "1.12",
+   "text": "stosuje reguły efektywnej komunikacji: regułę akceptacji rozmówcy, regułę aktywnego i życzliwego słuchania, regułę odpowiedzialności za wypowiadane słowa, wyrażającą się w wypowiadaniu twierdzeń istotnych, wiarygodnych i sformułowanych w zrozumiały sposób;"
+  },
+  {
+   "code": "1.13",
+   "text": "stosuje w codziennym życiu zasady porozumienia bez przemocy;"
+  },
+  {
+   "code": "1.14",
+   "text": "podczas tworzenia wypowiedzi stosuje umiejętności logiczno-językowe, takie jak: wyjaśnianie terminów, formułowanie pytań, uzasadnianie przekonań, w tym argumentowanie;"
+  },
+  {
+   "code": "1.15",
+   "text": "planuje, tworzy i prezentuje efekty pracy zespołowej, biorąc odpowiedzialność za przypadające mu zadania."
+  },
+  {
+   "code": "1.F.1",
+   "text": "rozpoznaje i rozważa problematykę moralną w wybranych tekstach kultury, a także ocenia decyzje, działania i postawy postaci w nich występujących;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.2",
+   "text": "wykorzystuje podstawowe metody tworzenia argumentów i ocenia argumenty pod kątem poprawności i mocy perswazyjnej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.3",
+   "text": "rozpoznaje i charakteryzuje wybrane błędy logiczno-językowe w wypowiedziach dotyczących zagadnień moralnych;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.4",
+   "text": "charakteryzuje dwa modele rozwoju moralnego: Lawrence’a Kohlberga i Carol Gilligan oraz wykorzystuje je w analizie przekonań i działań, w tym swoich własnych;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.5",
+   "text": "rozważa spór między relatywizmem a obiektywizmem etycznym i zajmuje w tym sporze stanowisko;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.6",
+   "text": "charakteryzuje zjawisko amoralizmu, podaje przykłady zachowań amoralnych i wskazuje sposoby zapobiegania im;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.7",
+   "text": "wykorzystuje pojęcia i twierdzenia charakterystyczne dla wybranych stanowisk etycznych, w szczególności Sokratesa, Arystotelesa, Tomasza z Akwinu, Immanuela Kanta, Johna Stuarta Milla i Tadeusza Kotarbińskiego, do analizowania i oceniania przykładowych problemów moralnych;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.8",
+   "text": "tworzy pisemną wypowiedź argumentacyjną dotyczącą zagadnień etycznych.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.1",
+   "text": "charakteryzuje różne wymiary tożsamości człowieka;"
+  },
+  {
+   "code": "2.2",
+   "text": "rozważa zagadnienie godności osoby ludzkiej jako źródła należnego człowiekowi szacunku i przysługujących mu praw;"
+  },
+  {
+   "code": "2.3",
+   "text": "odróżnia zachowania będące i niebędące wyrazem szacunku i troski wobec siebie;"
+  },
+  {
+   "code": "2.4",
+   "text": "dyskutuje o roli odpowiedzialności za siebie i podaje przykłady zachowań będących i niebędących jej wyrazem;"
+  },
+  {
+   "code": "2.5",
+   "text": "odróżnia zachowania asertywne od agresywnych i uległych oraz wyjaśnia ich związek z dbaniem o siebie;"
+  },
+  {
+   "code": "2.6",
+   "text": "wskazuje czynniki wpływające pozytywnie i negatywnie na własną autonomię oraz sprawczość;"
+  },
+  {
+   "code": "2.7",
+   "text": "wyjaśnia, czym jest sumienie i jaką pełni funkcję w życiu moralnym człowieka, oraz jak się je kształtuje przez analizę i ocenę własnych działań lub zamierzeń;"
+  },
+  {
+   "code": "2.8",
+   "text": "rozważa swoje mocne i słabe strony oraz podaje przykłady działań na rzecz własnego rozwoju;"
+  },
+  {
+   "code": "2.9",
+   "text": "na podstawie własnego doświadczenia podaje przykłady moralnie akceptowalnych celów i środków do ich osiągnięcia."
+  },
+  {
+   "code": "2.F.1",
+   "text": "dyskutuje na temat sokratejskiego hasła „Poznaj samego siebie” i rozważa związek między samopoznaniem a troską o siebie;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.2",
+   "text": "dyskutuje na temat wybranych starożytnych koncepcji szczęścia (np. sokratejskiej, platońskiej, arystotelesowskiej, cyrenejskiej, cynickiej, epikurejskiej i stoickiej);",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.3",
+   "text": "rozważa, czy należy zaspokajać wszystkie swoje pragnienia;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.4",
+   "text": "dyskutuje o cnotach i wadach moralnych (np. odwadze, brawurze, tchórzostwie) oraz podaje przykłady odnośnych zachowań;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.5",
+   "text": "dyskutuje na wybrane tematy związane z dobrostanem (np. samotności, nudy, samorealizacji, dbania o zdrowie i życie, samoakceptacji, wybaczania sobie);",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.6",
+   "text": "rozważa pytania: „Kim jestem?”, „Czego potrzebuję?”, „Czego pragnę?”, „Co jest dla mnie ważne?”, „Czym się kieruję w moim postępowaniu?”.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.1",
+   "text": "wyjaśnia, dlaczego szacunek jest podstawą relacji dialogicznej, oraz rozważa rolę dialogu i kompromisu w tworzeniu relacji z drugim człowiekiem;"
+  },
+  {
+   "code": "3.2",
+   "text": "rozważa pojęcie wolności i tolerancji, ich znaczenie i granice w relacjach z innymi;"
+  },
+  {
+   "code": "3.3",
+   "text": "dyskutuje o roli i wpływie emocji oraz uczuć na kształtowanie relacji z drugim człowiekiem;"
+  },
+  {
+   "code": "3.4",
+   "text": "analizuje czynniki, które odgrywają istotną rolę w tworzeniu udanych relacji międzyludzkich;"
+  },
+  {
+   "code": "3.5",
+   "text": "dyskutuje o znaczeniu bliskich relacji, w tym koleżeństwa, przyjaźni i miłości;"
+  },
+  {
+   "code": "3.6",
+   "text": "dyskutuje o formach przemocy i sposobach przeciwdziałania jej oraz reaguje na dostrzeżone przejawy przemocy;"
+  },
+  {
+   "code": "3.7",
+   "text": "dyskutuje o różnych rodzajach kłamstwa i ich wpływie na relacje;"
+  },
+  {
+   "code": "3.8",
+   "text": "dyskutuje o roli autorytetu w życiu człowieka;"
+  },
+  {
+   "code": "3.9",
+   "text": "na podstawie codziennych doświadczeń dyskutuje o roli błędów i wybaczeniu w relacjach z innymi."
+  },
+  {
+   "code": "4.1",
+   "text": "wyjaśnia, co to znaczy, że człowiek jest istotą społeczną, oraz charakteryzuje podstawowe wspólnoty: rodzinę, klasę, szkołę, państwo;"
+  },
+  {
+   "code": "4.2",
+   "text": "odróżnia działania sprawiedliwe od niesprawiedliwych, uzasadnia swoją ocenę i podaje przykłady takich działań na podstawie codziennego doświadczenia;"
+  },
+  {
+   "code": "4.3",
+   "text": "odróżnia postawy prowspólnotowe, takie jak solidarność i sprzeciw wobec zła, od antywspólnotowych (np. oportunizmu);"
+  },
+  {
+   "code": "4.4",
+   "text": "dyskutuje o roli zaufania w relacjach społecznych;"
+  },
+  {
+   "code": "4.5",
+   "text": "podaje przykłady zachowań będących i niebędących wyrazem odpowiedzialności i troski o dobro wspólne, a także podejmuje działania prowspólnotowe;"
+  },
+  {
+   "code": "4.6",
+   "text": "rozważa problematykę stereotypów, uprzedzeń i dyskryminacji, rozpoznaje typy oraz przejawy dyskryminacji i sposoby przeciwdziałania im, odnosząc je do zagadnienia tolerancji i równego traktowania;"
+  },
+  {
+   "code": "4.7",
+   "text": "wyjaśnia, czym jest wielokulturowość, i dyskutuje na temat jej roli w życiu społecznym;"
+  },
+  {
+   "code": "4.8",
+   "text": "rozważa, czym jest patriotyzm, podaje współczesne przykłady zachowań patriotycznych i dyskutuje, co to znaczy być dobrym obywatelem;"
+  },
+  {
+   "code": "4.9",
+   "text": "rozważa ideę praw człowieka, a także na podstawie własnego doświadczenia wskazuje aspekty życia społecznego, dla których te prawa są istotne;"
+  },
+  {
+   "code": "4.10",
+   "text": "dyskutuje o znaczeniu bezinteresownego działania na rzecz innych, podaje przykłady działań wolontariackich i ich roli w aktywnym budowaniu wspólnoty."
+  },
+  {
+   "code": "4.F.1",
+   "text": "wyjaśnia koncepcję sprawiedliwości jako bezstronności autorstwa Johna Rawlsa i stosuje ją do oceny relacji między jednostkami a wspólnotą;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.2",
+   "text": "rozważa zagadnienie kar i nagród oraz psychologiczne, społeczne i moralne skutki ich stosowania w kontekście wychowania;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.3",
+   "text": "rozważa skutki postaw egoizmu, egotyzmu, egocentryzmu dla jakości wspólnoty;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.4",
+   "text": "wyjaśnia spór między zwolennikami indywidualizmu i kolektywizmu oraz rozważa argumenty zwolenników tych stanowisk w kontekście pytania o dobre życie;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.5",
+   "text": "wskazuje przejawy nierówności społecznych w otaczającym świecie i podejmuje refleksję nad ich moralnym znaczeniem.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.1",
+   "text": "wyjaśnia różnice między wiedzą a informacją;"
+  },
+  {
+   "code": "5.2",
+   "text": "wyjaśnia, na czym polega wartość wiedzy rozpatrywanej jako środek do celu i jako cel sam w sobie;"
+  },
+  {
+   "code": "5.3",
+   "text": "formułuje wypowiedzi na temat swoich zainteresowań, ulubionych przedmiotów szkolnych, a także talentów i predyspozycji;"
+  },
+  {
+   "code": "5.4",
+   "text": "na przykładach z doświadczeń codziennych wskazuje warunki, w jakich błąd odgrywa pozytywną rolę w procesie zdobywania wiedzy;"
+  },
+  {
+   "code": "5.5",
+   "text": "formułuje ocenę moralną rozpowszechnionych zjawisk związanych z kształceniem w szkole, w szczególności ściągania i plagiatu;"
+  },
+  {
+   "code": "5.6",
+   "text": "odróżnia informacje wiarygodne od niewiarygodnych i wskazuje racje dokonanego odróżnienia;"
+  },
+  {
+   "code": "5.7",
+   "text": "odróżnia poznanie naukowe od pozanaukowego (np. poznania zdroworozsądkowego);"
+  },
+  {
+   "code": "5.8",
+   "text": "odróżnia wypowiedzi o charakterze manipulacyjnym od perswazyjnych wypowiedzi argumentacyjnych;"
+  },
+  {
+   "code": "5.9",
+   "text": "rozpoznaje przykładowe działania o charakterze dezinformacji, w tym dezinformacji cyfrowej, oraz formułuje i uzasadnia jej ocenę moralną."
+  },
+  {
+   "code": "6.1",
+   "text": "wyjaśnia, dlaczego zachowania w świecie cyfrowym są przedmiotem ocen moralnych;"
+  },
+  {
+   "code": "6.2",
+   "text": "rozważa sposoby ochrony osób niepełnoletnich w świecie cyfrowym i podaje przykłady treści cyfrowych problematycznych moralnie;"
+  },
+  {
+   "code": "6.3",
+   "text": "rozpoznaje i ocenia zachowania przemocowe w przestrzeni cyfrowej, takie jak obrażanie, powielanie fałszywych informacji na czyjś temat, wykluczanie ze społeczności cyfrowej, a także proponuje sposoby radzenia sobie z nimi;"
+  },
+  {
+   "code": "6.4",
+   "text": "podaje przykłady negatywnego wpływu korzystania z technologii cyfrowych na własny dobrostan psychiczny;"
+  },
+  {
+   "code": "6.5",
+   "text": "wymienia przykłady właściwego i niewłaściwego wykorzystania w procesie kształcenia technologii cyfrowych, w tym generatywnej sztucznej inteligencji;"
+  },
+  {
+   "code": "6.6",
+   "text": "stosuje zasadę ograniczonego zaufania wobec treści dostępnych w Internecie;"
+  },
+  {
+   "code": "6.7",
+   "text": "dyskutuje na temat standardów moralnych w społecznościach internetowych (np. w mediach społecznościowych);"
+  },
+  {
+   "code": "6.8",
+   "text": "dyskutuje na temat korzyści i zagrożeń związanych z rozwojem sztucznej inteligencji."
+  },
+  {
+   "code": "7.1",
+   "text": "na podstawie codziennego doświadczenia wyjaśnia, dlaczego należy dbać o przyrodę i brać odpowiedzialność za ingerencję w jej funkcjonowanie oraz troszczyć się o nią;"
+  },
+  {
+   "code": "7.2",
+   "text": "rozpoznaje i wyjaśnia, na czym polegają najważniejsze zagrożenia dla przyrody stwarzane przez człowieka, w szczególności kryzys klimatyczny i kryzys różnorodności biologicznej;"
+  },
+  {
+   "code": "7.3",
+   "text": "podaje przykłady działań indywidualnych i systemowych zmierzających do ograniczenia marnowania zasobów naturalnych i żywności;"
+  },
+  {
+   "code": "7.4",
+   "text": "dyskutuje o moralnie dopuszczalnych, nakazanych i zakazanych działaniach wobec przyrody;"
+  },
+  {
+   "code": "7.5",
+   "text": "na podstawie codziennego doświadczenia rozważa, w czym wyraża się troska o dobrostan zwierząt, a także dyskutuje na temat praw zwierząt;"
+  },
+  {
+   "code": "7.6",
+   "text": "rozważa koncepcję zrównoważonego rozwoju i dyskutuje o idei odpowiedzialności za przyszłe pokolenia;"
+  },
+  {
+   "code": "7.7",
+   "text": "dyskutuje na temat wybranych form aktywizmu ekologicznego i proponuje działania, w które sam byłby skłonny się zaangażować."
+  },
+  {
+   "code": "7.F.1",
+   "text": "rozważa problem szowinizmu gatunkowego;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.2",
+   "text": "ocenia moralnie skutki chowu przemysłowego zwierząt, rolnictwa ekstensywnego i intensywnego dla przyrody, dobrostanu zwierząt i ludzi;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.3",
+   "text": "rozważa moralne i pozamoralne argumenty na rzecz wegetarianizmu i weganizmu.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.1",
+   "text": "wyjaśnia, czym jest sfera sacrum, i dyskutuje na temat związku sacrum z moralnością indywidualną lub społeczną;"
+  },
+  {
+   "code": "8.2",
+   "text": "odróżnia moralność religijną od laickiej i etykę od teologii moralnej;"
+  },
+  {
+   "code": "8.3",
+   "text": "wyjaśnia, dlaczego nie należy dyskryminować innych ludzi ze względu na ich przekonania dotyczące sfery sacrum, oraz okazuje szacunek zarówno osobom wierzącym, jak i niewierzącym;"
+  },
+  {
+   "code": "8.4",
+   "text": "dyskutuje na temat moralnych i pozamoralnych aspektów świętowania."
+  },
+  {
+   "code": "8.F.1",
+   "text": "omawia symbole religijne wielkich religii: buddyzmu, chrześcijaństwa, hinduizmu, islamu, judaizmu oraz charakteryzuje komponenty moralne tych religii;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.2",
+   "text": "wyjaśnia spór między zwolennikami etyki świętości życia i etyki jakości życia oraz zajmuje własne stanowisko;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.3",
+   "text": "omawia wartości obecne w różnych kulturach i tradycjach religijnych, a także rozważa znaczenie tych wartości dla kształtowania postaw i relacji w grupie;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.4",
+   "text": "charakteryzuje różne stanowiska filozoficzne dotyczące sacrum: teizm, ateizm, panteizm, deizm, sceptycyzm i agnostycyzm.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z etyki uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój fizyczny, psychiczny, społeczny i osobisty oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje przekrojowe oraz rozwijają umiejętności organizacyjne, komunikacyjne i współpracę. Uczeń realizuje przynajmniej jedno doświadczenie edukacyjne w każdym roku nauki."
+  },
+  {
+   "code": "D.1.1",
+   "text": "W trakcie cyklu kształcenia co najmniej dwa razy w każdym roku nauki bierze udział w dociekaniach filozoficznych – dialogu prowadzonym w grupie złożonej z uczniów i nauczyciela; punktem wyjścia dialogu są pytania samodzielnie formułowane przez uczestników na podstawie literatury pięknej, tekstów filozoficznych i mądrościowych z różnych kultur, filmy, prace plastyczne i różnego typu ćwiczenia inspirujące do myślenia;"
+  },
+  {
+   "code": "D.1.2",
+   "text": "W trakcie cyklu kształcenia indywidualnie przygotowuje i wygłasza mowę argumentacyjną; mowa jest wypowiedzią autorską: uczeń dzieli się w niej tym, co sam sądzi na dany temat, prezentuje swoje własne stanowisko i formułuje argumenty na rzecz bronionej tezy;"
+  },
+  {
+   "code": "D.1.3",
+   "text": "W trakcie cyklu kształcenia indywidualnie lub w grupie angażuje się w wybraną formę ekspresji artystycznej, będącej wizualizacją refleksji etycznej (np. przedstawienie teatralne, opowiadanie twórcze, scenariusz filmowy, reportaż fotograficzny, film, pracę plastyczną) wykonaną w dowolnej technice;"
+  },
+  {
+   "code": "D.1.4",
+   "text": "W trakcie cyklu kształcenia uczestniczy w zorganizowanej debacie (np. oksfordzkiej, „za i przeciw”, sokratejskiej, panelowej) na wybrany wspólnie temat związany z etyką."
+  },
+  {
+   "code": "D.2.1",
+   "text": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj.: pracując w grupie, angażuje się w działanie wolontariackie, a po zakończeniu wolontariatu dyskutuje o swoich doświadczeniach i wnioskach;"
+  },
+  {
+   "code": "D.2.2",
+   "text": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj.: pracując w grupie, przygotowuje scenkę dramową, prezentującą rozwiązanie problemu etycznego znanego z codziennego doświadczenia;"
+  },
+  {
+   "code": "D.2.3",
+   "text": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj.: pracując w grupie, opracowuje regulamin lub zbiór dobrych praktyk obowiązujących w internetowej grupie klasowej;"
+  },
+  {
+   "code": "D.2.4",
+   "text": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj.: pracując w grupie, wybiera święto związane z zagadnieniem moralnym i przygotowuje sposób jego upamiętnienia lub celebracji;"
+  },
+  {
+   "code": "D.2.5",
+   "text": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj.: pracując w grupie, przygotowuje i wygłasza prezentację lub prowadzi dla klas młodszych zajęcia dotyczące problemu związanego z etyką w codziennych sytuacjach;"
+  },
+  {
+   "code": "D.2.6",
+   "text": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj.: przez ustalony z nauczycielem czas prowadzi notatki na temat osobistych refleksji moralnych;"
+  },
+  {
+   "code": "D.2.7",
+   "text": "W trakcie cyklu kształcenia uczeń realizuje co najmniej jedno wybrane doświadczenie edukacyjne, tj.: indywidualnie lub w grupie przygotowuje i przedstawia prezentację o problematyce moralnej z wybranego dzieła kultury."
+  }
+ ]
+}

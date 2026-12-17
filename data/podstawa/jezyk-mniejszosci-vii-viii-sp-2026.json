@@ -1,0 +1,413 @@
+{
+ "subject": "jezyk_mniejszosci.vii-viii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - język mniejszości narodowej lub etnicznej, klasy VII i VIII - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Ja i moja rodzina"
+  },
+  {
+   "code": "2",
+   "title": "W moim domu"
+  },
+  {
+   "code": "3",
+   "title": "Mój dzień"
+  },
+  {
+   "code": "4",
+   "title": "Czas wolny i hobby"
+  },
+  {
+   "code": "5",
+   "title": "W szkole"
+  },
+  {
+   "code": "6",
+   "title": "Człowiek – istota biologiczna i społeczna"
+  },
+  {
+   "code": "7",
+   "title": "Moja miejscowość"
+  },
+  {
+   "code": "8",
+   "title": "Zwiedzam, więc jestem"
+  },
+  {
+   "code": "9",
+   "title": "Środowisko"
+  },
+  {
+   "code": "10",
+   "title": "Pory roku i pogoda"
+  },
+  {
+   "code": "11",
+   "title": "Święta i zwyczaje"
+  },
+  {
+   "code": "12",
+   "title": "W świecie bajek i opowieści"
+  },
+  {
+   "code": "13",
+   "title": "Z książką, pędzlem i mikrofonem"
+  },
+  {
+   "code": "14",
+   "title": "Różnorodność kulturowa i mniejszości narodowe"
+  },
+  {
+   "code": "15",
+   "title": "Zakupy i jedzenie"
+  },
+  {
+   "code": "16",
+   "title": "Zdrowie"
+  },
+  {
+   "code": "17",
+   "title": "Sport i aktywność fizyczna"
+  },
+  {
+   "code": "18",
+   "title": "Kim chcę być? Zawody i przyszłość"
+  },
+  {
+   "code": "19",
+   "title": "Klikam, piszę, rozmawiam"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "tworzy dłuższe wypowiedzi o swojej rodzinie, opisując relacje między jej członkami;"
+  },
+  {
+   "code": "1.2",
+   "text": "wyjaśnia znaczenie rodziny w życiu człowieka;"
+  },
+  {
+   "code": "1.3",
+   "text": "konstruuje rozbudowane dialogi dotyczące rodziny;"
+  },
+  {
+   "code": "1.4",
+   "text": "opowiada samodzielnie o tradycjach rodzinnych w kontekście kultury mniejszości."
+  },
+  {
+   "code": "2.1",
+   "text": "interpretuje złożone wypowiedzi oraz szczegółowo opisuje funkcje pomieszczeń i codzienne czynności w kontekście kultury danej mniejszości;"
+  },
+  {
+   "code": "2.2",
+   "text": "analizuje samodzielnie teksty tematyczne, odszukując w nich istotne informacje;"
+  },
+  {
+   "code": "2.3",
+   "text": "porównuje zwyczaje rodzinne, odwołując się do tekstów literackich, kultury i własnych doświadczeń."
+  },
+  {
+   "code": "3.1",
+   "text": "opisuje swój plan dnia i obowiązki, stosując rozbudowane słownictwo oraz konstrukcje językowe;"
+  },
+  {
+   "code": "3.2",
+   "text": "interpretuje samodzielnie wypowiedzi na temat codziennych czynności i rytmu dnia, rozumiejąc szczegóły oraz zależności czasowe;"
+  },
+  {
+   "code": "3.3",
+   "text": "porównuje w sposób szczegółowy swój dzień z planem dnia innej osoby lub bohatera tekstu, samodzielnie wskazując podobieństwa i różnice, z odniesieniem do kontekstu kulturowego."
+  },
+  {
+   "code": "4.1",
+   "text": "formułuje rozbudowane wypowiedzi (np. opowiadania, opisy, notatki) z uwzględnieniem kontekstu kulturowego i językowego;"
+  },
+  {
+   "code": "4.2",
+   "text": "interpretuje złożone wypowiedzi o hobby, preferencjach i czasie wolnym;"
+  },
+  {
+   "code": "4.3",
+   "text": "porównuje szczegółowo własne zainteresowania z aktywnościami innych osób lub bohaterów tekstów, wskazując różnice i podobieństwa."
+  },
+  {
+   "code": "5.1",
+   "text": "charakteryzuje szkołę pod względem struktury, funkcjonowania i wyposażenia;"
+  },
+  {
+   "code": "5.2",
+   "text": "tworzy rozbudowane wypowiedzi na temat ulubionych przedmiotów szkolnych;"
+  },
+  {
+   "code": "5.3",
+   "text": "uzasadnia znaczenie szkoły i społeczności szkolnej w życiu jednostki;"
+  },
+  {
+   "code": "5.4",
+   "text": "porównuje tradycje szkolne danej mniejszości i innych szkół."
+  },
+  {
+   "code": "6.1",
+   "text": "charakteryzuje szczegółowo różnorodność społeczną i kulturową;"
+  },
+  {
+   "code": "6.2",
+   "text": "analizuje wpływ otoczenia na kształtowanie osobowości i tożsamości człowieka;"
+  },
+  {
+   "code": "6.3",
+   "text": "uzasadnia wpływ człowieka na środowisko;"
+  },
+  {
+   "code": "6.4",
+   "text": "porównuje wygląd zewnętrzny, cechy charakteru i osobowości rówieśników, wykorzystując rozbudowane słownictwo."
+  },
+  {
+   "code": "7.1",
+   "text": "określa położenie i warunki geograficzne swojej miejscowości i okolicy;"
+  },
+  {
+   "code": "7.2",
+   "text": "pozyskuje z różnych źródeł szczegółowe informacje na temat swojej miejscowości;"
+  },
+  {
+   "code": "7.3",
+   "text": "opisuje szczegółowo swoją drogę do szkoły;"
+  },
+  {
+   "code": "7.4",
+   "text": "konstruuje samodzielnie wypowiedzi na temat swojej miejscowości lub okolicy."
+  },
+  {
+   "code": "8.1",
+   "text": "konstruuje rozbudowane dialogi na temat zabytków i atrakcji turystycznych;"
+  },
+  {
+   "code": "8.2",
+   "text": "wykorzystuje informacje z różnych źródeł na temat środków transportu podczas planowania podróży;"
+  },
+  {
+   "code": "8.3",
+   "text": "uzasadnia znaczenie zabytków i miejsc pamięci w budowaniu tożsamości narodowej lub etnicznej;"
+  },
+  {
+   "code": "8.4",
+   "text": "porównuje różne regiony Polski i świata pod względem atrakcyjności turystycznej."
+  },
+  {
+   "code": "9.1",
+   "text": "interpretuje znaczenie przyrody w literaturze i kulturze danej mniejszości;"
+  },
+  {
+   "code": "9.2",
+   "text": "tworzy rozbudowane wypowiedzi na temat zmiany klimatu;"
+  },
+  {
+   "code": "9.3",
+   "text": "analizuje zależności między człowiekiem a przyrodą;"
+  },
+  {
+   "code": "9.4",
+   "text": "argumentuje swoje stanowisko w dyskusji dotyczącej środowiska i ekologii."
+  },
+  {
+   "code": "10.1",
+   "text": "tworzy rozbudowane wypowiedzi na temat pór roku;"
+  },
+  {
+   "code": "10.2",
+   "text": "konstruuje dłuższe dialogi na temat pór roku i pogody;"
+  },
+  {
+   "code": "10.3",
+   "text": "opisuje szczegółowo klimat swojego regionu;"
+  },
+  {
+   "code": "10.4",
+   "text": "uzasadnia wpływ zjawisk pogodowych na życie codzienne."
+  },
+  {
+   "code": "11.1",
+   "text": "tworzy złożone wypowiedzi na temat świąt i przygotowań do nich;"
+  },
+  {
+   "code": "11.2",
+   "text": "opisuje samodzielnie kontekst historyczny wybranych świąt;"
+  },
+  {
+   "code": "11.3",
+   "text": "wyjaśnia rolę świąt w kształtowaniu tożsamości narodowej lub etnicznej;"
+  },
+  {
+   "code": "11.4",
+   "text": "porównuje zwyczaje świąteczne różnych społeczności."
+  },
+  {
+   "code": "12.1",
+   "text": "pisze szczegółowy plan wydarzeń lub rozbudowane streszczenie tekstu;"
+  },
+  {
+   "code": "12.2",
+   "text": "tworzy własne opowieści, wykorzystując rozbudowane słownictwo i konstrukcje językowe;"
+  },
+  {
+   "code": "12.3",
+   "text": "identyfikuje samodzielnie w tekście elementy kultury narodowej lub etnicznej;"
+  },
+  {
+   "code": "12.4",
+   "text": "analizuje i interpretuje teksty literackie i kulturowe."
+  },
+  {
+   "code": "13.1",
+   "text": "charakteryzuje najważniejszych przedstawicieli artystów danej mniejszości;"
+  },
+  {
+   "code": "13.2",
+   "text": "uzasadnia potrzebę uczestnictwa w wydarzeniach kulturalnych mniejszości;"
+  },
+  {
+   "code": "13.3",
+   "text": "tworzy rozbudowaną wypowiedź na temat wybranego tekstu kultury;"
+  },
+  {
+   "code": "13.4",
+   "text": "interpretuje wybrane teksty kultury (np. obraz, sztukę teatralną, teksty literackie)."
+  },
+  {
+   "code": "14.1",
+   "text": "charakteryzuje szczegółowo daną mniejszość;"
+  },
+  {
+   "code": "14.2",
+   "text": "identyfikuje i interpretuje elementy kultury danej mniejszości;"
+  },
+  {
+   "code": "14.3",
+   "text": "uzasadnia w sposób rozbudowany znaczenie dialogu międzykulturowego dla życia społecznego;"
+  },
+  {
+   "code": "14.4",
+   "text": "analizuje szczegółowo podobieństwa i różnice kultury polskiej i danej mniejszości;"
+  },
+  {
+   "code": "14.5",
+   "text": "ocenia rolę integracji społecznej w budowaniu porozumienia międzykulturowego."
+  },
+  {
+   "code": "15.1",
+   "text": "tworzy szczegółową listę zakupów, uwzględniając miary i wagi produktów;"
+  },
+  {
+   "code": "15.2",
+   "text": "konstruuje rozbudowane dialogi na temat składania zamówienia w restauracji lub kawiarni;"
+  },
+  {
+   "code": "15.3",
+   "text": "opisuje szczegółowo zasady zachowania przy stole;"
+  },
+  {
+   "code": "15.4",
+   "text": "argumentuje swoje zdanie na temat zasad zdrowego odżywiania;"
+  },
+  {
+   "code": "15.5",
+   "text": "uzasadnia swoje stanowisko dotyczące konsumpcyjnego stylu życia."
+  },
+  {
+   "code": "16.1",
+   "text": "omawia szczegółowo zasady pierwszej pomocy przedmedycznej;"
+  },
+  {
+   "code": "16.2",
+   "text": "konstruuje rozbudowane dialogi związane z opieką zdrowotną;"
+  },
+  {
+   "code": "16.3",
+   "text": "opisuje zasady zdrowego stylu życia, promując je w społeczności szkolnej;"
+  },
+  {
+   "code": "16.4",
+   "text": "konstruuje samodzielnie wypowiedzi na temat higieny, zdrowia i samopoczucia."
+  },
+  {
+   "code": "17.1",
+   "text": "formułuje samodzielnie wypowiedzi związane z aktywnością fizyczną;"
+  },
+  {
+   "code": "17.2",
+   "text": "charakteryzuje samodzielnie sylwetki znanych sportowców;"
+  },
+  {
+   "code": "17.3",
+   "text": "argumentuje pozytywny wpływ sportu na życie człowieka;"
+  },
+  {
+   "code": "17.4",
+   "text": "uzasadnia wpływ mediów na popularność sportu, wykorzystując rozbudowane słownictwo i konstrukcje językowe;"
+  },
+  {
+   "code": "17.5",
+   "text": "porównuje szczegółowo tradycje sportowe i formy aktywności fizycznej popularne w różnych krajach."
+  },
+  {
+   "code": "18.1",
+   "text": "opisuje krok po kroku swoją przyszłość zawodową;"
+  },
+  {
+   "code": "18.2",
+   "text": "tworzy list motywacyjny lub CV;"
+  },
+  {
+   "code": "18.3",
+   "text": "omawia szczegółowo teksty literackie i kulturowe o zawodach;"
+  },
+  {
+   "code": "18.4",
+   "text": "porównuje zawody pod względem wymagań i umiejętności;"
+  },
+  {
+   "code": "18.5",
+   "text": "uzasadnia swój wybór zawodu w przyszłości pod kątem posiadanych umiejętności."
+  },
+  {
+   "code": "19.1",
+   "text": "wymienia szczegółowe pojęcia związane z technologiami informacyjnymi i mediami;"
+  },
+  {
+   "code": "19.2",
+   "text": "konstruuje rozbudowane dialogi na temat najnowszych technologii;"
+  },
+  {
+   "code": "19.3",
+   "text": "omawia szczegółowo korzyści i zagrożenia związane z wykorzystaniem technologii informacyjnych;"
+  },
+  {
+   "code": "19.4",
+   "text": "uzasadnia wybór dostępnych form komunikacji w sieci."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z języka mniejszości narodowej lub etnicznej uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój językowy, osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas VII i VIII przynajmniej raz w roku szkolnym przygotowuje twórczą interpretację lektury w języku mniejszości narodowej lub etnicznej w wybranej formie;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas VII i VIII przynajmniej raz w trakcie nauki w klasach VII i VIII, pracując w grupie, przygotowuje i realizuje wydarzenie kulturalne lub artystyczne w języku mniejszości narodowej lub etnicznej."
+  }
+ ]
+}

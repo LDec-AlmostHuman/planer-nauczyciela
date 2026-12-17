@@ -1,0 +1,33 @@
+import type { Messages } from '../types';
+
+export const exports: Messages['exports'] = {
+	title: 'Downloads',
+	lead: 'Ready-made documents for this class for the whole school year.',
+	rozkladDocx: 'Teaching schedule (DOCX)',
+	rozkladDocxDesc: 'Lesson number and topic - in the layout you hand in at school. To edit in Word.',
+	rozkladDetailDocx: 'Detailed schedule (DOCX)',
+	rozkladDetailDocxDesc: 'With goals, curriculum requirements and culture references.',
+	konspektyDocx: 'Lesson plans (DOCX)',
+	konspektyDocxDesc: 'Plans of all lessons.',
+	rozkladPdf: 'Teaching schedule (PDF)',
+	rozkladPdfDesc: 'Teaching schedule as a PDF for printing.',
+	rozkladDetailPdf: 'Detailed schedule (PDF)',
+	rozkladDetailPdfDesc: 'The detailed schedule as a PDF for printing.',
+	ics: 'Lesson calendar (ICS)',
+	icsDesc: 'Lesson calendar to import into Google or Outlook.',
+	pakietUcznia: 'Student pack (DOCX)',
+	pakietUczniaDesc: 'Schedule, homework, summaries, key terms, exercises without answers and the plan wynikowy - to hand out to students.',
+	korepetycje: 'Support pack - tutoring (DOCX)',
+	korepetycjeDesc: 'Diagnostic questions, simple explanations, worked examples and exercises with hints for students who need help.',
+	kluczOdpowiedzi: 'Answer key (DOCX)',
+	kluczOdpowiedziDesc: 'For the teacher only - answers to the exercises and diagnostic questions. Do not hand it out to students.',
+	planWynikowy: 'Plan wynikowy (DOCX)',
+	planWynikowyDesc: 'Requirements for every grade, from the lowest pass to excellent, for all units.',
+	download: 'Download',
+	aiNote: 'Every document is marked as prepared with the help of artificial intelligence (AI Act) and carries a footer with the school name and licence number.',
+	errLessonsMissing: 'Generate the lessons first.',
+	shareTitle: 'Sharing',
+	shareWhatsapp: 'Share via WhatsApp',
+	soon: 'coming soon',
+	shareNote: 'Sharing with students and parents is adapted to the tools the school uses (e.g. WhatsApp, Teams, Google Meet or Classroom).'
+};

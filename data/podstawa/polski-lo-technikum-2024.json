@@ -1,0 +1,1330 @@
+{
+ "subject": "polski",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - język polski (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "I.1",
+   "title": "Czytanie utworów literackich"
+  },
+  {
+   "code": "I.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka języka polskiego"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Ortografia i interpunkcja"
+  },
+  {
+   "code": "III",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "III.1",
+   "title": "Elementy retoryki"
+  },
+  {
+   "code": "III.2",
+   "title": "Mówienie i pisanie"
+  },
+  {
+   "code": "IV",
+   "title": "Samokształcenie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "rozumie podstawy periodyzacji literatury, sytuuje utwory literackie w poszczególnych okresach: starożytność, średniowiecze, renesans, barok, oświecenie, romantyzm, pozytywizm, Młoda Polska, dwudziestolecie międzywojenne, literatura wojny i okupacji, literatura lat 1945–1989 krajowa i emigracyjna, literatura po 1989 r.;"
+  },
+  {
+   "code": "ZR I.1.1",
+   "text": "odczytuje tekst w jego warstwie semantycznej i semiotycznej;"
+  },
+  {
+   "code": "ZR I.1.2",
+   "text": "rozumie pojęcie tradycji literackiej i kulturowej, rozpoznaje elementy tradycji w utworach, rozumie ich rolę w budowaniu wartości uniwersalnych;"
+  },
+  {
+   "code": "I.1.2",
+   "text": "rozpoznaje w utworze literackim elementy fantastyki, symbolizmu, realizmu;"
+  },
+  {
+   "code": "ZR I.1.3",
+   "text": "rozpoznaje w utworach cechy prądów literackich i artystycznych;"
+  },
+  {
+   "code": "I.1.3",
+   "text": "rozróżnia gatunki epickie, liryczne, dramatyczne i synkretyczne, w tym: gatunki poznane w szkole podstawowej oraz epos, odę, tragedię antyczną, psalm, sonet, satyrę, balladę, dramat romantyczny, a także odmiany powieści i dramatu; wymienia ich podstawowe cechy gatunkowe;"
+  },
+  {
+   "code": "ZR I.1.4",
+   "text": "rozróżnia grupę literacką i pokolenie literackie; rozpoznaje założenia programowe w utworach literackich różnych epok;"
+  },
+  {
+   "code": "ZR I.1.5",
+   "text": "rozpoznaje mitologizację i demitologizację w utworach literackich, rozumie ich uniwersalny charakter oraz rolę w interpretacji;"
+  },
+  {
+   "code": "I.1.4",
+   "text": "rozpoznaje w tekście literackim środki wyrazu artystycznego poznane w szkole podstawowej oraz środki znaczeniowe: oksymoron, peryfrazę, hiperbolę; leksykalne, w tym frazeologizmy; składniowe: antytezę, paralelizm, wyliczenie; wersyfikacyjne, w tym przerzutnię; określa ich funkcje;"
+  },
+  {
+   "code": "ZR I.1.6",
+   "text": "rozpoznaje w utworach literackich konwencje: fantastyczną, symboliczną, realistyczną, naturalistyczną, groteskową, baśniową, oniryczną, nadrealistyczną i określa ich cechy w utworach;"
+  },
+  {
+   "code": "I.1.5",
+   "text": "interpretuje treści alegoryczne i symboliczne utworu literackiego;"
+  },
+  {
+   "code": "I.1.6",
+   "text": "rozpoznaje w tekstach literackich: ironię i autoironię, komizm, tragizm, humor, patos, groteskę; określa ich funkcje w tekście oraz rozumie wartościujący charakter;"
+  },
+  {
+   "code": "ZR I.1.7",
+   "text": "określa przemiany konwencji i ich przenikanie się w utworach literackich; rozpoznaje odmiany synkretyzmu (rodzajowego, gatunkowego) oraz interpretuje jego znaczenie;"
+  },
+  {
+   "code": "I.1.7",
+   "text": "wykazuje się znajomością i zrozumieniem treści utworów wskazanych w podstawie programowej jako lektury obowiązkowe;"
+  },
+  {
+   "code": "ZR I.1.8",
+   "text": "rozpoznaje w tekście literackim środki wyrazu artystycznego: elipsę, aliterację, kontaminację, synestezję, inwersję, gradację; określa ich funkcje;"
+  },
+  {
+   "code": "I.1.8",
+   "text": "rozpoznaje tematykę i problematykę poznanych tekstów oraz ich związek z programami epoki literackiej, zjawiskami społecznymi, historycznymi, egzystencjalnymi i estetycznymi;"
+  },
+  {
+   "code": "ZR I.1.9",
+   "text": "rozumie pojęcie archetypu; rozpoznaje archetypy w utworach literackich i określa ich rolę w tworzeniu znaczeń uniwersalnych;"
+  },
+  {
+   "code": "I.1.9",
+   "text": "rozpoznaje w utworze i interpretuje sposoby kreowania: świata przedstawionego (fabuły, bohaterów, akcji, wątków, motywów), narracji, sytuacji lirycznej;"
+  },
+  {
+   "code": "ZR I.1.10",
+   "text": "rozumie pojęcia parafrazy, parodii i trawestacji, wskazuje ich wzorce tekstowe; wykorzystuje te pojęcia w interpretacji utworu literackiego;"
+  },
+  {
+   "code": "I.1.10",
+   "text": "rozumie pojęcia motywu literackiego i toposu; rozpoznaje podstawowe motywy i toposy oraz dostrzega żywotność motywów biblijnych i antycznych w utworach literackich; określa rolę motywów i toposów w tworzeniu znaczeń uniwersalnych;"
+  },
+  {
+   "code": "ZR I.1.11",
+   "text": "porównuje różnorodne propozycje odczytania tego samego utworu literackiego;"
+  },
+  {
+   "code": "I.1.11",
+   "text": "w interpretacji utworów literackich odwołuje się do tekstów poznanych w szkole podstawowej, w tym: trenów i pieśni Jana Kochanowskiego, bajek Ignacego Krasickiego, Dziadów cz. II oraz Pana Tadeusza (księgi: I, II, IV, X, XI, XII) Adama Mickiewicza, Zemsty Aleksandra Fredry, Balladyny Juliusza Słowackiego;"
+  },
+  {
+   "code": "ZR I.1.12",
+   "text": "rozumie pojęcie aluzji literackiej, rozpoznaje aluzje w utworach i określa ich znaczenie w interpretacji utworów;"
+  },
+  {
+   "code": "ZR I.1.13",
+   "text": "rozumie i określa związek wartości poznawczych, etycznych i estetycznych w utworach literackich."
+  },
+  {
+   "code": "I.1.12",
+   "text": "porównuje utwory literackie lub ich fragmenty, dostrzega kontynuacje i nawiązania w porównywanych utworach, określa cechy wspólne i różne;"
+  },
+  {
+   "code": "I.1.13",
+   "text": "przedstawia propozycję interpretacji utworu, wskazuje w tekście miejsca, które mogą stanowić argumenty na poparcie propozycji interpretacyjnej;"
+  },
+  {
+   "code": "I.1.14",
+   "text": "wykorzystuje w interpretacji utworów literackich potrzebne konteksty, szczególnie kontekst historycznoliteracki, historyczny, polityczny, kulturowy, filozoficzny, biograficzny, mitologiczny, biblijny, egzystencjalny;"
+  },
+  {
+   "code": "I.1.15",
+   "text": "rozpoznaje obecne w utworach literackich wartości uniwersalne i narodowe; określa ich rolę i związek z problematyką utworu oraz znaczenie dla budowania własnego systemu wartości."
+  },
+  {
+   "code": "I.2.1",
+   "text": "przetwarza i hierarchizuje informacje z tekstów, np. publicystycznych, popularnonaukowych, naukowych;"
+  },
+  {
+   "code": "ZR I.2.1",
+   "text": "analizuje strukturę eseju: odczytuje zawarte w nim sensy, sposób prowadzenia wywodu, charakterystyczne cechy stylu;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "analizuje strukturę tekstu: odczytuje jego sens, główną myśl, sposób prowadzenia wywodu oraz argumentację;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "rozpoznaje specyfikę tekstów publicystycznych (artykuł, felieton, reportaż), retorycznych (przemówienie), popularnonaukowych i naukowych (rozprawa); wśród tekstów prasowych rozróżnia wiadomość i komentarz; rozpoznaje środki językowe i ich funkcje zastosowane w tekstach; odczytuje informacje i przekazy jawne i ukryte; rozróżnia odpowiedzi właściwe i unikowe;"
+  },
+  {
+   "code": "ZR I.2.2",
+   "text": "wykorzystuje teksty naukowe w interpretacji tekstów kultury;"
+  },
+  {
+   "code": "ZR I.2.3",
+   "text": "rozpoznaje nawiązania do tradycji biblijnej i antycznej w kulturze współczesnej;"
+  },
+  {
+   "code": "ZR I.2.4",
+   "text": "porównuje teksty kultury, uwzględniając różnorodne konteksty;"
+  },
+  {
+   "code": "ZR I.2.5",
+   "text": "rozpoznaje i charakteryzuje główne style w sztuce;"
+  },
+  {
+   "code": "I.2.4",
+   "text": "charakteryzuje główne prądy filozoficzne oraz określa ich wpływ na kulturę epoki;"
+  },
+  {
+   "code": "ZR I.2.6",
+   "text": "odczytuje poglądy filozoficzne zawarte w różnorodnych dziełach;"
+  },
+  {
+   "code": "I.2.5",
+   "text": "odczytuje pozaliterackie teksty kultury, stosując kod właściwy w danej dziedzinie sztuki;"
+  },
+  {
+   "code": "ZR I.2.7",
+   "text": "zna pojęcie syntezy sztuk, rozpoznaje jej cechy i ewolucję od romantyzmu do współczesności."
+  },
+  {
+   "code": "I.2.6",
+   "text": "odróżnia dzieła kultury wysokiej od tekstów kultury popularnej."
+  },
+  {
+   "code": "II.1.1",
+   "text": "wykorzystuje wiedzę z dziedziny fleksji, słowotwórstwa, frazeologii i składni w analizie i interpretacji tekstów oraz tworzeniu własnych wypowiedzi;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "rozumie zróżnicowanie składniowe zdań wielokrotnie złożonych, rozpoznaje ich funkcje w tekście i wykorzystuje je w budowie wypowiedzi o różnym charakterze;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "rozpoznaje argumentacyjny charakter różnych konstrukcji składniowych i ich funkcje w tekście; wykorzystuje je w budowie własnych wypowiedzi;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "rozumie rolę szyku wyrazów w zdaniu oraz określa rolę jego przekształceń w budowaniu znaczenia wypowiedzi."
+  },
+  {
+   "code": "II.2.1",
+   "text": "rozróżnia pojęcia stylu i stylizacji, rozumie ich znaczenie w tekście;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "rozróżnia style funkcjonalne polszczyzny oraz rozumie zasady ich stosowania;"
+  },
+  {
+   "code": "ZR II.2.1",
+   "text": "rozumie, co to jest tabu językowe; rozpoznaje jego obecność w wypowiedziach;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "rozpoznaje rodzaje stylizacji (archaizacja, dialektyzacja, kolokwializacja, stylizacja środowiskowa, biblijna itp.) i określa ich funkcje w tekście;"
+  },
+  {
+   "code": "ZR II.2.2",
+   "text": "określa właściwości języka jako nośnika i przekaźnika treści kulturowych;"
+  },
+  {
+   "code": "II.2.4",
+   "text": "rozpoznaje i ocenia modę językową we współczesnym języku;"
+  },
+  {
+   "code": "ZR II.2.3",
+   "text": "rozpoznaje i charakteryzuje styl indywidualny (dzieła literackiego, autora) oraz styl typowy (gatunku literackiego, prądu literackiego, epoki) i wykorzystuje tę wiedzę w interpretacji utworu literackiego;"
+  },
+  {
+   "code": "II.2.5",
+   "text": "rozpoznaje zapożyczenia w polszczyźnie i rozumie ich funkcje;"
+  },
+  {
+   "code": "II.2.6",
+   "text": "zna, rozumie i funkcjonalnie wykorzystuje biblizmy, mitologizmy, sentencje, przysłowia i aforyzmy obecne w polskim dziedzictwie kulturowym;"
+  },
+  {
+   "code": "ZR II.2.4",
+   "text": "określa rolę języka jako narzędzia wartościowania w tekstach literackich."
+  },
+  {
+   "code": "II.2.7",
+   "text": "rozpoznaje słownictwo o charakterze wartościującym; odróżnia słownictwo neutralne od słownictwa o zabarwieniu emocjonalnym, oficjalne od potocznego."
+  },
+  {
+   "code": "II.3.1",
+   "text": "rozumie pojęcie znaku językowego oraz język jako system znaków;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "zna pojęcie aktu komunikacji językowej oraz jego składowe (komunikat, nadawca, odbiorca, kod, kontekst, kontakt);"
+  },
+  {
+   "code": "ZR II.3.1",
+   "text": "określa intencję wypowiedzi jako aktu o dwóch znaczeniach: dosłownym i implikowanym (presupozycja);"
+  },
+  {
+   "code": "II.3.3",
+   "text": "rozpoznaje i określa funkcje tekstu (informatywną, poetycką, ekspresywną, impresywną, w tym perswazyjną);"
+  },
+  {
+   "code": "ZR II.3.2",
+   "text": "rozpoznaje i określa funkcje tekstu (fatyczną, magiczną);"
+  },
+  {
+   "code": "II.3.4",
+   "text": "rozpoznaje zjawiska powodujące niejednoznaczność wypowiedzi (homonimie, anakoluty, paradoksy), dba o jasność i precyzję komunikatu;"
+  },
+  {
+   "code": "ZR II.3.3",
+   "text": "określa funkcje języka: poznawczą (kategoryzowanie świata), komunikacyjną (dostosowanie języka do sytuacji komunikacyjnej) oraz społeczną (budowanie wspólnoty regionalnej, środowiskowej, narodowej);"
+  },
+  {
+   "code": "II.3.5",
+   "text": "posługuje się różnymi odmianami polszczyzny w zależności od sytuacji komunikacyjnej;"
+  },
+  {
+   "code": "II.3.6",
+   "text": "odróżnia zamierzoną innowację językową od błędu językowego; określa funkcje innowacji językowej w tekście;"
+  },
+  {
+   "code": "ZR II.3.4",
+   "text": "określa rolę języka w budowaniu obrazu świata."
+  },
+  {
+   "code": "II.3.7",
+   "text": "stosuje zasady etyki wypowiedzi; wartościuje wypowiedzi językowe, stosując kryteria, np. prawda – fałsz, poprawność – niepoprawność;"
+  },
+  {
+   "code": "II.3.8",
+   "text": "rozpoznaje w tekstach manipulację, dezinformację, stereotyp językowy;"
+  },
+  {
+   "code": "II.3.9",
+   "text": "stosuje zasady etykiety językowej w wypowiedziach ustnych i pisemnych odpowiednie do sytuacji."
+  },
+  {
+   "code": "II.4.1",
+   "text": "stosuje zasady ortografii i interpunkcji, w tym szczególnie: pisowni wielką i małą literą, pisowni łącznej i rozłącznej partykuły nie oraz partykuły -bym, -byś, -by z różnymi częściami mowy; pisowni zakończeń -ji, -ii, -i; zapisu przedrostków roz-, bez-, wes-, wz-, ws-; pisowni przyimków złożonych; pisowni nosówek (ą, ę) oraz połączeń om, on, em, en; pisowni skrótów i skrótowców;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "wykorzystuje składniowo-znaczeniowy charakter interpunkcji do uwypuklenia sensów redagowanego przez siebie tekstu;"
+  },
+  {
+   "code": "II.4.3",
+   "text": "rozumie stylistyczną funkcję zamierzonego błędu ortograficznego w tekście artystycznym."
+  },
+  {
+   "code": "III.1.1",
+   "text": "formułuje tezy i argumenty w wypowiedzi ustnej i pisemnej przy użyciu odpowiednich konstrukcji składniowych;"
+  },
+  {
+   "code": "ZR III.1.1",
+   "text": "odróżnia elementy stałe i fakultatywne przemówień;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "wskazuje i rozróżnia cele perswazyjne w wypowiedzi literackiej i nieliterackiej;"
+  },
+  {
+   "code": "ZR III.1.2",
+   "text": "stosuje różne typy dowodzenia w wypowiedzi (indukcyjne, dedukcyjne);"
+  },
+  {
+   "code": "III.1.3",
+   "text": "rozumie i stosuje w tekstach retorycznych zasadę kompozycyjną (np. teza, argumenty, apel, pointa);"
+  },
+  {
+   "code": "ZR III.1.3",
+   "text": "rozpoznaje wywód o charakterze demagogicznym oraz metodę pytań podchwytliwych i sugerujących;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "wyjaśnia, w jaki sposób użyte środki retoryczne (np. pytania retoryczne, wyliczenia, wykrzyknienia, paralelizmy, powtórzenia, apostrofy, przerzutnie, inwersje) oddziałują na odbiorcę;"
+  },
+  {
+   "code": "ZR III.1.4",
+   "text": "rozróżnia ironię w zależności od celu: satyrycznego, parodystycznego, przejawu drwiny i sarkazmu."
+  },
+  {
+   "code": "III.1.5",
+   "text": "rozróżnia typy argumentów, w tym argumenty pozamerytoryczne (np. odwołujące się do litości, niewiedzy, groźby, autorytetu, argumenty ad personam);"
+  },
+  {
+   "code": "III.1.6",
+   "text": "rozumie, na czym polega logika i konsekwencja toku rozumowania w wypowiedziach argumentacyjnych i stosuje je we własnych tekstach;"
+  },
+  {
+   "code": "III.1.7",
+   "text": "odróżnia dyskusję od sporu i kłótni;"
+  },
+  {
+   "code": "III.1.8",
+   "text": "rozróżnia pragmatyczny i etyczny wymiar obietnic składanych w tekstach reklamy;"
+  },
+  {
+   "code": "III.1.9",
+   "text": "rozpoznaje elementy erystyki w dyskusji oraz ocenia je pod względem etycznym;"
+  },
+  {
+   "code": "III.1.10",
+   "text": "rozumie zjawisko nowomowy; określa jego cechy i funkcje w tekście."
+  },
+  {
+   "code": "III.2.1",
+   "text": "zgadza się z cudzymi poglądami lub polemizuje z nimi, rzeczowo uzasadniając własne zdanie;"
+  },
+  {
+   "code": "ZR III.2",
+   "text": "tworzy spójne wypowiedzi w następujących formach: esej, interpretacja porównawcza, reportaż, felieton."
+  },
+  {
+   "code": "III.2.2",
+   "text": "buduje wypowiedź w sposób świadomy, ze znajomością jej funkcji językowej, z uwzględnieniem celu i adresata, z zachowaniem zasad retoryki;"
+  },
+  {
+   "code": "III.2.3",
+   "text": "reaguje na przejawy agresji językowej, np. zadając pytania, prosząc o rozwinięcie lub uzasadnienie stanowiska, wykazując sprzeczność wypowiedzi;"
+  },
+  {
+   "code": "III.2.4",
+   "text": "zgodnie z normami formułuje pytania, odpowiedzi, oceny, redaguje informacje, uzasadnienia, komentarze, głos w dyskusji;"
+  },
+  {
+   "code": "III.2.5",
+   "text": "tworzy spójne wypowiedzi w następujących formach gatunkowych: wypowiedź o charakterze argumentacyjnym, referat, definicja, notatka syntetyzująca;"
+  },
+  {
+   "code": "III.2.6",
+   "text": "odróżnia streszczenie od parafrazy; funkcjonalnie stosuje je w zależności od celu wypowiedzi;"
+  },
+  {
+   "code": "III.2.7",
+   "text": "tworzy plan kompozycyjny i dekompozycyjny tekstów o charakterze argumentacyjnym;"
+  },
+  {
+   "code": "III.2.8",
+   "text": "stosuje retoryczne zasady kompozycyjne w tworzeniu własnego tekstu; wygłasza mowę z uwzględnieniem środków pozajęzykowych;"
+  },
+  {
+   "code": "III.2.9",
+   "text": "w interpretacji przedstawia propozycję odczytania tekstu, formułuje argumenty na podstawie tekstu oraz znanych kontekstów, w tym własnego doświadczenia, przeprowadza logiczny wywód służący uprawomocnieniu formułowanych sądów;"
+  },
+  {
+   "code": "III.2.10",
+   "text": "wykorzystuje wiedzę o języku w pracy redakcyjnej nad tekstem własnym, dokonuje korekty tekstu własnego, stosuje kryteria poprawności językowej."
+  },
+  {
+   "code": "IV.1",
+   "text": "rozwija umiejętność pracy samodzielnej m.in. przez przygotowanie różnorodnych form prezentacji własnego stanowiska;"
+  },
+  {
+   "code": "ZR IV.1",
+   "text": "sięga do literatury naukowej, aby pogłębiać swoją wiedzę przedmiotową;"
+  },
+  {
+   "code": "IV.2",
+   "text": "porządkuje informacje w problemowe całości poprzez ich wartościowanie; syntetyzuje poznawane treści wokół problemu, tematu, zagadnienia oraz wykorzystuje je w swoich wypowiedziach;"
+  },
+  {
+   "code": "ZR IV.2",
+   "text": "włącza się w życie kulturalne szkoły, regionu."
+  },
+  {
+   "code": "IV.3",
+   "text": "korzysta z literatury naukowej lub popularnonaukowej;"
+  },
+  {
+   "code": "IV.4",
+   "text": "sporządza bibliografię i przypis bibliograficzny, także źródeł elektronicznych;"
+  },
+  {
+   "code": "IV.5",
+   "text": "dokonuje krytycznej selekcji źródeł;"
+  },
+  {
+   "code": "IV.6",
+   "text": "wybiera z tekstu odpowiednie cytaty i stosuje je w wypowiedzi;"
+  },
+  {
+   "code": "IV.7",
+   "text": "posługuje się słownikami ogólnymi języka polskiego oraz słownikami specjalistycznymi (np. etymologicznymi, frazeologicznymi, skrótów, gwarowymi), także w wersji on-line;"
+  },
+  {
+   "code": "IV.8",
+   "text": "wykorzystuje multimedialne źródła informacji oraz dokonuje ich krytycznej oceny;"
+  },
+  {
+   "code": "IV.9",
+   "text": "gromadzi i przetwarza informacje;"
+  },
+  {
+   "code": "IV.10",
+   "text": "korzysta z zasobów multimedialnych, np. z: bibliotek, słowników on-line, wydawnictw e-book, autorskich stron internetowych; dokonuje wyboru źródeł internetowych z uwzględnieniem kryterium poprawności rzeczowej oraz krytycznie ocenia ich zawartość;"
+  },
+  {
+   "code": "IV.11",
+   "text": "wykorzystuje formę projektu w przygotowaniu i prezentowaniu oraz popularyzowaniu swoich zainteresowań i osiągnięć."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Lektura obowiązkowa",
+   "title": "1. Utwory literackie poznawane w całości",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Jan Parandowski, Mitologia, część I: Grecja;"
+    },
+    {
+     "code": "L1.2",
+     "text": "Sofokles, Antygona;"
+    },
+    {
+     "code": "L1.3",
+     "text": "William Szekspir, Makbet;"
+    },
+    {
+     "code": "L1.4",
+     "text": "Molier, Skąpiec;"
+    },
+    {
+     "code": "L1.5",
+     "text": "Adam Mickiewicz, Dziady cz. III;",
+     "catalog": "dziady_iii"
+    },
+    {
+     "code": "L1.6",
+     "text": "Bolesław Prus, Lalka;",
+     "catalog": "lalka"
+    },
+    {
+     "code": "L1.7",
+     "text": "Fiodor Dostojewski, Zbrodnia i kara;"
+    },
+    {
+     "code": "L1.8",
+     "text": "Stanisław Wyspiański, Wesele;",
+     "catalog": "wesele"
+    },
+    {
+     "code": "L1.9",
+     "text": "Stefan Żeromski, Przedwiośnie;"
+    },
+    {
+     "code": "L1.10",
+     "text": "Hanna Krall, Zdążyć przed Panem Bogiem;"
+    },
+    {
+     "code": "L1.11",
+     "text": "Albert Camus, Dżuma;"
+    },
+    {
+     "code": "L1.12",
+     "text": "George Orwell, Rok 1984;"
+    },
+    {
+     "code": "L1.13",
+     "text": "Sławomir Mrożek, Tango."
+    }
+   ]
+  },
+  {
+   "code": "L2",
+   "list": "Lektura obowiązkowa",
+   "title": "2. Krótkie utwory literackie poznawane w całości i utwory literackie poznawane we fragmentach",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L2.1",
+     "text": "Biblia, w tym fragmenty Księgi Rodzaju, Księgi Hioba, Księgi Koheleta, Księgi Psalmów, Apokalipsy św. Jana;"
+    },
+    {
+     "code": "L2.2",
+     "text": "Homer, Iliada (fragmenty);"
+    },
+    {
+     "code": "L2.3",
+     "text": "wybrane utwory polskiego średniowiecza, w tym: Lament świętokrzyski (fragmenty), Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty);"
+    },
+    {
+     "code": "L2.4",
+     "text": "Pieśń o Rolandzie (fragmenty);"
+    },
+    {
+     "code": "L2.5",
+     "text": "Ignacy Krasicki, wybrana satyra;"
+    },
+    {
+     "code": "L2.6",
+     "text": "Adam Mickiewicz, wybrane ballady, w tym Romantyczność;"
+    },
+    {
+     "code": "L2.7",
+     "text": "Henryk Sienkiewicz, Potop (fragmenty);"
+    },
+    {
+     "code": "L2.8",
+     "text": "Władysław Stanisław Reymont, Chłopi (fragmenty);"
+    },
+    {
+     "code": "L2.9",
+     "text": "Witold Gombrowicz, Ferdydurke (fragmenty);"
+    },
+    {
+     "code": "L2.10",
+     "text": "Tadeusz Borowski, Proszę państwa do gazu;"
+    },
+    {
+     "code": "L2.11",
+     "text": "Gustaw Herling-Grudziński, Inny świat (fragmenty);"
+    },
+    {
+     "code": "L2.12",
+     "text": "Marek Nowakowski, Górą „Edek” (z tomu Prawo prerii);"
+    },
+    {
+     "code": "L2.13",
+     "text": "Andrzej Stasiuk, Miejsce (z tomu Opowieści galicyjskie);"
+    },
+    {
+     "code": "L2.14",
+     "text": "Olga Tokarczuk, Profesor Andrews w Warszawie (z tomu Gra na wielu bębenkach);"
+    },
+    {
+     "code": "L2.15",
+     "text": "Ryszard Kapuściński, Podróże z Herodotem (fragmenty)."
+    }
+   ]
+  },
+  {
+   "code": "L3",
+   "list": "Lektura obowiązkowa",
+   "title": "3. Utwory poetyckie",
+   "obligatory": true,
+   "items": [
+    {
+     "code": "L3.1",
+     "text": "Horacy, wybrane utwory;"
+    },
+    {
+     "code": "L3.2",
+     "text": "Bogurodzica;"
+    },
+    {
+     "code": "L3.3",
+     "text": "Jan Kochanowski, wybrane pieśni, w tym: Pieśń IX ks. I, Pieśń V ks. II; tren IX, X, XI;"
+    },
+    {
+     "code": "L3.4",
+     "text": "wybrane wiersze poetów epoki baroku;"
+    },
+    {
+     "code": "L3.5",
+     "text": "Ignacy Krasicki, Hymn do miłości ojczyzny;"
+    },
+    {
+     "code": "L3.6",
+     "text": "Adam Mickiewicz, Oda do młodości; wybrane sonety z cyklu Sonety krymskie oraz inne wiersze;"
+    },
+    {
+     "code": "L3.7",
+     "text": "wybrane wiersze: Krzysztofa Kamila Baczyńskiego, Mirona Białoszewskiego, Józefa Czechowicza, Zbigniewa Herberta, Bolesława Leśmiana, Czesława Miłosza, Cypriana Kamila Norwida, Marii Pawlikowskiej-Jasnorzewskiej, Haliny Poświatowskiej, Kazimierza Przerwy-Tetmajera, Tadeusza Różewicza, Juliusza Słowackiego, w tym Testament mój, Leopolda Staffa, Wisławy Szymborskiej, Juliana Tuwima."
+    }
+   ]
+  },
+  {
+   "code": "ZR L1",
+   "list": "Lektura obowiązkowa",
+   "title": "1. Utwory literackie poznawane w całości",
+   "obligatory": true,
+   "note": "Utwory określone dla zakresu podstawowego, a ponadto:",
+   "items": [
+    {
+     "code": "ZR L1.1",
+     "text": "Jan Kochanowski, Treny (jako cykl poetycki);"
+    },
+    {
+     "code": "ZR L1.2",
+     "text": "William Szekspir, Hamlet;"
+    },
+    {
+     "code": "ZR L1.3",
+     "text": "Juliusz Słowacki, Kordian;",
+     "catalog": "kordian"
+    },
+    {
+     "code": "ZR L1.4",
+     "text": "realistyczna lub naturalistyczna powieść europejska (Honoré de Balzac, Ojciec Goriot lub Charles Dickens, Klub Pickwicka, lub Mikołaj Gogol, Martwe dusze, lub Gustaw Flaubert, Pani Bovary);"
+    },
+    {
+     "code": "ZR L1.5",
+     "text": "Michaił Bułhakow, Mistrz i Małgorzata;"
+    },
+    {
+     "code": "ZR L1.6",
+     "text": "Stanisław Ignacy Witkiewicz, Szewcy;"
+    },
+    {
+     "code": "ZR L1.7",
+     "text": "Tadeusz Konwicki, Mała Apokalipsa;"
+    },
+    {
+     "code": "ZR L1.8",
+     "text": "Janusz Głowacki, Antygona w Nowym Jorku."
+    }
+   ]
+  },
+  {
+   "code": "ZR L2",
+   "list": "Lektura obowiązkowa",
+   "title": "2. Krótkie utwory literackie poznawane w całości i utwory literackie poznawane we fragmentach",
+   "obligatory": true,
+   "note": "Utwory określone dla zakresu podstawowego, a ponadto:",
+   "items": [
+    {
+     "code": "ZR L2.1",
+     "text": "Homer, Odyseja (fragmenty);"
+    },
+    {
+     "code": "ZR L2.2",
+     "text": "Dante Alighieri, Boska Komedia (fragmenty);"
+    },
+    {
+     "code": "ZR L2.3",
+     "text": "Franz Kafka, Proces (fragmenty);"
+    },
+    {
+     "code": "ZR L2.4",
+     "text": "Bruno Schulz, wybrane opowiadania z tomu Sklepy cynamonowe;"
+    },
+    {
+     "code": "ZR L2.5",
+     "text": "Sławomir Mrożek, wybrane opowiadanie;"
+    },
+    {
+     "code": "ZR L2.6",
+     "text": "wybrany esej Gustawa Herlinga-Grudzińskiego, Zbigniewa Herberta."
+    }
+   ]
+  },
+  {
+   "code": "ZR L3",
+   "list": "Lektura obowiązkowa",
+   "title": "3. Utwory poetyckie",
+   "obligatory": true,
+   "note": "Utwory określone dla zakresu podstawowego, a ponadto:",
+   "items": [
+    {
+     "code": "ZR L3.1",
+     "text": "wybrane utwory poetyckie z romantycznej literatury europejskiej;"
+    },
+    {
+     "code": "ZR L3.2",
+     "text": "Cyprian Kamil Norwid, Fortepian Szopena;"
+    },
+    {
+     "code": "ZR L3.3",
+     "text": "wybrane wiersze: Stanisława Barańczaka, Czesława Miłosza, Traktat moralny (fragmenty), Juliana Przybosia."
+    }
+   ]
+  },
+  {
+   "code": "L4",
+   "list": "Lektury uzupełniające",
+   "obligatory": false,
+   "note": "W każdej klasie obowiązkowo jest poznawana co najmniej jedna pozycja książkowa z listy przykładowych lektur uzupełniających lub spoza tej listy, wybrana przez nauczyciela lub zaproponowana przez uczniów.",
+   "items": []
+  },
+  {
+   "code": "L5",
+   "list": "Przykładowe lektury uzupełniające",
+   "title": "Utwory do XIX w. (w układzie chronologicznym)",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L5.1",
+     "text": "Sofokles, Król Edyp;"
+    },
+    {
+     "code": "L5.2",
+     "text": "Arystoteles, Poetyka (fragmenty), Retoryka (fragmenty);"
+    },
+    {
+     "code": "L5.3",
+     "text": "Platon, Państwo (fragmenty);"
+    },
+    {
+     "code": "L5.4",
+     "text": "Dzieje Tristana i Izoldy (fragmenty);"
+    },
+    {
+     "code": "L5.5",
+     "text": "Giovanni Boccaccio, Sokół;"
+    },
+    {
+     "code": "L5.6",
+     "text": "Erazm z Rotterdamu, Pochwała głupoty (fragmenty);"
+    },
+    {
+     "code": "L5.7",
+     "text": "Tomasz Morus, Utopia (fragmenty);"
+    },
+    {
+     "code": "L5.8",
+     "text": "Mikołaj Rej, Żywot człowieka poczciwego (fragmenty);"
+    },
+    {
+     "code": "L5.9",
+     "text": "Jan Kochanowski, Odprawa posłów greckich;"
+    },
+    {
+     "code": "L5.10",
+     "text": "Andrzej Frycz Modrzewski, O poprawie Rzeczypospolitej (fragmenty);"
+    },
+    {
+     "code": "L5.11",
+     "text": "Miguel de Cervantes y Saavedra, Przemyślny szlachcic Don Kichote z Manczy (fragmenty);"
+    },
+    {
+     "code": "L5.12",
+     "text": "Pedro Calderon de la Barca, Życie snem;"
+    },
+    {
+     "code": "L5.13",
+     "text": "Piotr Skarga, wybrane kazanie;"
+    },
+    {
+     "code": "L5.14",
+     "text": "Wacław Potocki, Transakcja wojny chocimskiej (fragmenty z części I);"
+    },
+    {
+     "code": "L5.15",
+     "text": "William Szekspir, Romeo i Julia;"
+    },
+    {
+     "code": "L5.16",
+     "text": "Wolter, Kandyd, czyli optymizm (fragmenty);"
+    },
+    {
+     "code": "L5.17",
+     "text": "Ignacy Krasicki, Monachomachia (fragmenty);"
+    },
+    {
+     "code": "L5.18",
+     "text": "Jędrzej Kitowicz, Opis obyczajów za czasów panowania Augusta III (fragmenty);"
+    },
+    {
+     "code": "L5.19",
+     "text": "Julian Ursyn Niemcewicz, Powrót posła;"
+    },
+    {
+     "code": "L5.20",
+     "text": "Stanisław Staszic, Przestrogi dla Polski (fragmenty);"
+    },
+    {
+     "code": "L5.21",
+     "text": "Juliusz Słowacki, Beniowski (fragmenty); Listy do Matki (fragmenty);"
+    },
+    {
+     "code": "L5.22",
+     "text": "Zygmunt Krasiński, Nie-Boska komedia;"
+    },
+    {
+     "code": "L5.23",
+     "text": "Aleksander Fredro, Śluby panieńskie;"
+    },
+    {
+     "code": "L5.24",
+     "text": "Johann Wolfgang Goethe, Cierpienia młodego Wertera (fragmenty), Faust (fragmenty);"
+    },
+    {
+     "code": "L5.25",
+     "text": "George Byron, Giaur (fragmenty);"
+    },
+    {
+     "code": "L5.26",
+     "text": "Adam Mickiewicz, Dziady cz. IV;"
+    },
+    {
+     "code": "L5.27",
+     "text": "wybrane utwory epickie okresu romantyzmu: Józef Ignacy Kraszewski, Stara baśń, Victor Hugo, Nędznicy, Edgar Allan Poe, wybrane opowiadanie, Henryk Rzewuski, Pamiątki Soplicy (fragmenty);"
+    },
+    {
+     "code": "L5.28",
+     "text": "Eliza Orzeszkowa, Nad Niemnem;"
+    },
+    {
+     "code": "L5.29",
+     "text": "Henryk Sienkiewicz, Listy z podróży do Ameryki (fragmenty)."
+    }
+   ]
+  },
+  {
+   "code": "L6",
+   "list": "Przykładowe lektury uzupełniające",
+   "title": "Utwory z XX w. (w układzie chronologicznym)",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L6.1",
+     "text": "Stefan Żeromski, Echa leśne, Ludzie bezdomni;"
+    },
+    {
+     "code": "L6.2",
+     "text": "Eliza Orzeszkowa, Gloria victis;"
+    },
+    {
+     "code": "L6.3",
+     "text": "Gabriela Zapolska, Moralność pani Dulskiej;"
+    },
+    {
+     "code": "L6.4",
+     "text": "Aldous Huxley, Nowy wspaniały świat;"
+    },
+    {
+     "code": "L6.5",
+     "text": "Zofia Nałkowska, Granica;"
+    },
+    {
+     "code": "L6.6",
+     "text": "Joseph Conrad, Lord Jim;"
+    },
+    {
+     "code": "L6.7",
+     "text": "Zofia Kossak-Szczucka, Pożoga. Wspomnienia z Wołynia 1917–1919;"
+    },
+    {
+     "code": "L6.8",
+     "text": "Florian Czarnyszewicz, Nadberezyńcy;"
+    },
+    {
+     "code": "L6.9",
+     "text": "Witold Pilecki, Raport Witolda;"
+    },
+    {
+     "code": "L6.10",
+     "text": "Zofia Nałkowska, Przy torze kolejowym (z tomu Medaliony);"
+    },
+    {
+     "code": "L6.11",
+     "text": "Kazimierz Moczarski, Rozmowy z katem (fragmenty);"
+    },
+    {
+     "code": "L6.12",
+     "text": "Józef Mackiewicz, Droga donikąd (fragmenty);"
+    },
+    {
+     "code": "L6.13",
+     "text": "Tadeusz Różewicz, Kartoteka;"
+    },
+    {
+     "code": "L6.14",
+     "text": "Józef Czapski, Na nieludzkiej ziemi (fragmenty);"
+    },
+    {
+     "code": "L6.15",
+     "text": "Leopold Tyrmand, Dziennik 1954 (fragmenty);"
+    },
+    {
+     "code": "L6.16",
+     "text": "Jarosław Iwaszkiewicz, wybrane opowiadanie;"
+    },
+    {
+     "code": "L6.17",
+     "text": "Stanisław Lem, Wizja lokalna, Solaris;"
+    },
+    {
+     "code": "L6.18",
+     "text": "John Ronald Reuel Tolkien, Władca pierścieni. Drużyna pierścienia;"
+    },
+    {
+     "code": "L6.19",
+     "text": "William Golding, Władca much;"
+    },
+    {
+     "code": "L6.20",
+     "text": "Bohumil Hrabal, wybrane opowiadania;"
+    },
+    {
+     "code": "L6.21",
+     "text": "Eugène Ionesco, Lekcja;"
+    },
+    {
+     "code": "L6.22",
+     "text": "Samuel Beckett, Czekając na Godota;"
+    },
+    {
+     "code": "L6.23",
+     "text": "Friedrich Dürrenmatt, Wizyta starszej pani;"
+    },
+    {
+     "code": "L6.24",
+     "text": "Marek Nowakowski, Raport o stanie wojennym (wybrane opowiadanie);"
+    },
+    {
+     "code": "L6.25",
+     "text": "Gustaw Herling-Grudziński, Wieża;"
+    },
+    {
+     "code": "L6.26",
+     "text": "Wiesław Myśliwski, Widnokrąg;"
+    },
+    {
+     "code": "L6.27",
+     "text": "Umberto Eco, Imię róży;"
+    },
+    {
+     "code": "L6.28",
+     "text": "Olga Tokarczuk, Prawiek i inne czasy;"
+    },
+    {
+     "code": "L6.29",
+     "text": "Antoni Libera, Madame."
+    }
+   ]
+  },
+  {
+   "code": "L7",
+   "list": "Przykładowe lektury uzupełniające",
+   "title": "Utwory z XXI w. (w układzie alfabetycznym)",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L7.1",
+     "text": "Petra Dvořáková, Wrony;"
+    },
+    {
+     "code": "L7.2",
+     "text": "Sigríður Hagalín Björnsdóttír, Wyspa;"
+    },
+    {
+     "code": "L7.3",
+     "text": "Paweł Huelle, Castorp, Śpiewaj ogrody;"
+    },
+    {
+     "code": "L7.4",
+     "text": "Cixin Liu, Wspomnienie o przeszłości Ziemi (tom I – Problem trzech ciał);"
+    },
+    {
+     "code": "L7.5",
+     "text": "Wiesław Myśliwski, Traktat o łuskaniu fasoli;"
+    },
+    {
+     "code": "L7.6",
+     "text": "Tomasz Różycki, Dwanaście stacji;"
+    },
+    {
+     "code": "L7.7",
+     "text": "Andrzej Stasiuk, Jadąc do Babadag;"
+    },
+    {
+     "code": "L7.8",
+     "text": "Mariusz Szczygieł, Nie ma;"
+    },
+    {
+     "code": "L7.9",
+     "text": "Monika Sznajderman, Pusty las;"
+    },
+    {
+     "code": "L7.10",
+     "text": "Dorota Terakowska, Poczwarka;"
+    },
+    {
+     "code": "L7.11",
+     "text": "Olga Tokarczuk, Bieguni, Opowiadania bizarne;"
+    },
+    {
+     "code": "L7.12",
+     "text": "Marcin Wicha, Rzeczy, których nie wyrzuciłem."
+    }
+   ]
+  },
+  {
+   "code": "L8",
+   "list": "Proponowane dzieła teatralne i filmowe",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L8.1",
+     "text": "Amadeusz, reż. Miloš Forman;"
+    },
+    {
+     "code": "L8.2",
+     "text": "Dekalog, reż. Krzysztof Kieślowski, wybrane filmy z cyklu;"
+    },
+    {
+     "code": "L8.3",
+     "text": "Dziady, reż. Konrad Swinarski;"
+    },
+    {
+     "code": "L8.4",
+     "text": "Elektra, reż. Piotr Chołodziński;"
+    },
+    {
+     "code": "L8.5",
+     "text": "Emigranci, reż. Kazimierz Kutz;"
+    },
+    {
+     "code": "L8.6",
+     "text": "Kartoteka, reż. Krzysztof Kieślowski;"
+    },
+    {
+     "code": "L8.7",
+     "text": "Kordian, reż. Jerzy Englert;"
+    },
+    {
+     "code": "L8.8",
+     "text": "Lawa. Opowieść o „Dziadach” Adama Mickiewicza, reż. Tadeusz Konwicki;"
+    },
+    {
+     "code": "L8.9",
+     "text": "Moralność pani Dulskiej, reż. Tomasz Zygadło;"
+    },
+    {
+     "code": "L8.10",
+     "text": "Nad Niemnem, reż. Zbigniew Kuźmiński;"
+    },
+    {
+     "code": "L8.11",
+     "text": "Noc listopadowa, reż. Andrzej Wajda;"
+    },
+    {
+     "code": "L8.12",
+     "text": "Noce i dnie, reż. Jerzy Antczak;"
+    },
+    {
+     "code": "L8.13",
+     "text": "Rewizor, reż. Jerzy Gruza;"
+    },
+    {
+     "code": "L8.14",
+     "text": "Rękopis znaleziony w Saragossie, reż. Wojciech Jerzy Has;"
+    },
+    {
+     "code": "L8.15",
+     "text": "Iwona, księżniczka Burgunda, reż. Zygmunt Hübner;"
+    },
+    {
+     "code": "L8.16",
+     "text": "Sanatorium pod Klepsydrą, reż. Wojciech Jerzy Has;"
+    },
+    {
+     "code": "L8.17",
+     "text": "Śluby panieńskie, reż. Andrzej Łapicki;"
+    },
+    {
+     "code": "L8.18",
+     "text": "Wizyta starszej pani, reż. Jerzy Gruza;"
+    },
+    {
+     "code": "L8.19",
+     "text": "Ziemia obiecana, reż. Andrzej Wajda;"
+    },
+    {
+     "code": "L8.20",
+     "text": "Przerwanie działań wojennych, reż. Juliusz Machulski;"
+    },
+    {
+     "code": "L8.21",
+     "text": "W ciemności, reż. Agnieszka Holland;"
+    },
+    {
+     "code": "L8.22",
+     "text": "Pora umierać, reż. Dorota Kędzierzawska;"
+    },
+    {
+     "code": "L8.23",
+     "text": "Twarz, Body/Ciało, reż. Małgorzata Szumowska."
+    }
+   ]
+  },
+  {
+   "code": "L9",
+   "list": "Teksty proponowane do samokształcenia",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L9.1",
+     "text": "Słownik 100 tysięcy potrzebnych słów, red. Jerzy Bralczyk;"
+    },
+    {
+     "code": "L9.2",
+     "text": "Jan Białostocki, Sztuka cenniejsza niż złoto. Opowieść o sztuce europejskiej naszej ery;"
+    },
+    {
+     "code": "L9.3",
+     "text": "Jan Błoński, Język właściwie użyty. Szkice o poezji polskiej drugiej połowy XX wieku;"
+    },
+    {
+     "code": "L9.4",
+     "text": "Grażyna Borkowska, Pozytywiści i inni;"
+    },
+    {
+     "code": "L9.5",
+     "text": "Człowiek Grecji, red. Jean-Pierre Vernant;"
+    },
+    {
+     "code": "L9.6",
+     "text": "Człowiek renesansu, red. Eugenio Garin;"
+    },
+    {
+     "code": "L9.7",
+     "text": "Włodzimierz Dłubacz, O kulturę filozofii;"
+    },
+    {
+     "code": "L9.8",
+     "text": "Umberto Eco, Sztuka i piękno w średniowieczu;"
+    },
+    {
+     "code": "L9.9",
+     "text": "Karol Estreicher, Historia sztuki w zarysie;"
+    },
+    {
+     "code": "L9.10",
+     "text": "Formy i normy, czyli poprawna polszczyzna w praktyce, red. Katarzyna Kłosińska;"
+    },
+    {
+     "code": "L9.11",
+     "text": "Keith Houston, Książka. Najpotężniejszy przedmiot naszych czasów zbadany od deski do deski;"
+    },
+    {
+     "code": "L9.12",
+     "text": "Johan Huizinga, Jesień średniowiecza;"
+    },
+    {
+     "code": "L9.13",
+     "text": "Jacques Le Goff, Człowiek średniowiecza;"
+    },
+    {
+     "code": "L9.14",
+     "text": "Czesław Jaroszyński, Piotr Jaroszyński, Kultura słowa. Podstawy retoryki klasycznej;"
+    },
+    {
+     "code": "L9.15",
+     "text": "Piotr Jaroszyński, Człowiek i nauka. Studium z filozofii kultury;"
+    },
+    {
+     "code": "L9.16",
+     "text": "Karl Jaspers, Idea uniwersytetu;"
+    },
+    {
+     "code": "L9.17",
+     "text": "Władysław Kopaliński, Słownik mitów i tradycji kultury;"
+    },
+    {
+     "code": "L9.18",
+     "text": "Teresa Kowalik, Przemysław Słowiński, Królewski dar. Co Polska i Polacy dali światu;"
+    },
+    {
+     "code": "L9.19",
+     "text": "Jacek Kowalski, Niezbędnik Sarmaty;"
+    },
+    {
+     "code": "L9.20",
+     "text": "Jakub Zdzisław Lichański, Retoryka. Historia – Teoria – Praktyka, t. I i II;"
+    },
+    {
+     "code": "L9.21",
+     "text": "Tadeusz Lubelski, Historia kina polskiego. Twórcy, filmy, konteksty;"
+    },
+    {
+     "code": "L9.22",
+     "text": "Jan Miodek, Słownik ojczyzny polszczyzny;"
+    },
+    {
+     "code": "L9.23",
+     "text": "Anna Nasiłowska, Literatura okresu przejściowego 1975–1996;"
+    },
+    {
+     "code": "L9.24",
+     "text": "O polską kulturę humanistyczną. Z Mieczysławem Albertem Krąpcem OP rozmawia Piotr Stanisław Mazur;"
+    },
+    {
+     "code": "L9.25",
+     "text": "Maria Ossowska, Ethos rycerski i jego odmiany;"
+    },
+    {
+     "code": "L9.26",
+     "text": "Popularna encyklopedia mass mediów, red. Józef Skrzypczak;"
+    },
+    {
+     "code": "L9.27",
+     "text": "Praktyczna stylistyka nie tylko dla polonistów, red. Edyta Bańkowska, Agnieszka Mikołajczuk;"
+    },
+    {
+     "code": "L9.28",
+     "text": "Ryszard Przybylski, Klasycyzm, czyli prawdziwy koniec Królestwa Polskiego;"
+    },
+    {
+     "code": "L9.29",
+     "text": "Zbigniew Raszewski, Krótka historia teatru polskiego;"
+    },
+    {
+     "code": "L9.30",
+     "text": "Teresa Skubalanka, Historyczna stylistyka języka polskiego. Przekroje;"
+    },
+    {
+     "code": "L9.31",
+     "text": "Stanisław Stabryła, Starożytna Grecja;"
+    },
+    {
+     "code": "L9.32",
+     "text": "Anna Świderkówna, Hellenika. Wizerunek epoki od Aleksandra do Augusta, Rozmowy o Biblii;"
+    },
+    {
+     "code": "L9.33",
+     "text": "Wielka encyklopedia Polski, t. 1 i 2;"
+    },
+    {
+     "code": "L9.34",
+     "text": "Władysław Tatarkiewicz, Historia filozofii, Dzieje sześciu pojęć, Droga przez estetykę;"
+    },
+    {
+     "code": "L9.35",
+     "text": "Mieczysław Tomaszewski, Muzyka w dialogu ze słowem. Próby, szkice, interpretacje;"
+    },
+    {
+     "code": "L9.36",
+     "text": "Lidia Winniczuk, Ludzie, zwyczaje i obyczaje starożytnej Grecji i Rzymu."
+    }
+   ]
+  }
+ ]
+}

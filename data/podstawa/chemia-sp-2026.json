@@ -1,0 +1,296 @@
+{
+ "subject": "chemia",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - chemia - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Rozwój chemii i jej rola we współczesnym świecie"
+  },
+  {
+   "code": "2",
+   "title": "Laboratorium jako miejsce pracy"
+  },
+  {
+   "code": "3",
+   "title": "Budowa materii"
+  },
+  {
+   "code": "4",
+   "title": "Roztwory wodne"
+  },
+  {
+   "code": "5",
+   "title": "Reakcje chemiczne"
+  },
+  {
+   "code": "6",
+   "title": "Paliwa"
+  },
+  {
+   "code": "7",
+   "title": "Kwasy, wodorotlenki, sole"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "corrected": [
+  "3.4"
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "wyszukuje, przetwarza i prezentuje informacje na temat etapów historycznego rozwoju chemii oraz wskazuje, jak rozwój chemii wpływa na postęp cywilizacyjny;"
+  },
+  {
+   "code": "1.2",
+   "text": "wyszukuje, przetwarza i prezentuje informacje na temat kluczowych odkryć chemicznych, które miały fundamentalny wpływ na rozwój nauki (np. eksperymentalne obalenie teorii czterech żywiołów przez Roberta Boyle’a);"
+  },
+  {
+   "code": "1.3",
+   "text": "omawia, czym zajmuje się chemia jako nauka, omawia zastosowanie chemii w życiu codziennym (np. w medycynie, rolnictwie, energetyce, przemyśle, ochronie środowiska) oraz omawia pozytywny i negatywny wpływ chemii na życie człowieka – moduł klimatyczny;"
+  },
+  {
+   "code": "1.4",
+   "text": "analizuje krytycznie informacje o tematyce chemicznej, odróżniając fakty od opinii, ocenia wiarygodność źródła, zwraca uwagę na kwalifikacje autora, rodzaj przedstawionych dowodów oraz ton i styl przekazu."
+  },
+  {
+   "code": "2.1",
+   "text": "wymienia i stosuje zasady bezpieczeństwa obowiązujące w pracowni chemicznej, analizuje informacje zawarte w kartach charakterystyki i rozpoznaje piktogramy wskazujące rodzaj zagrożenia, umieszczone na opakowaniach odczynników chemicznych i produktów życia codziennego, jest gotowy właściwie zareagować na zagrożenie, które wystąpiłoby w trakcie pracy laboratoryjnej;"
+  },
+  {
+   "code": "2.2",
+   "text": "rozpoznaje szkło i sprzęt laboratoryjny oraz opisuje zastosowania: probówki, zlewki, kolby stożkowej, kolby kulistej, cylindra miarowego, pipety, lejka, bibuły filtracyjnej, szkiełka zegarkowego, bagietki, szalki Petriego, krystalizatora, rozdzielacza, parownicy, moździerza, statywu na probówki, statywu laboratoryjnego, palnika laboratoryjnego, trójnogu z siatką, łyżeczki do spalań, szczypiec, łapy do probówek, wagi laboratoryjnej, termometru, szpatułki, korka;"
+  },
+  {
+   "code": "2.3",
+   "text": "opisuje doświadczenie, wyodrębniając elementy takie, jak: tytuł, sprzęt i odczynniki, opis słowny lub schemat, obserwacje lub pomiary, wnioski z równaniami reakcji i uogólnienia, w przypadku eksperymentu dodatkowo wyróżnia: pytanie badawcze lub hipotezę, zmienną niezależną (przyczynę) i zmienną zależną (skutek);"
+  },
+  {
+   "code": "2.4",
+   "text": "analizuje instrukcję przeprowadzenia doświadczenia, dobiera sprzęt, szkło i odczynniki, tworzy instrukcję laboratoryjną uwzględniającą cel, potrzebny sprzęt, procedurę;"
+  },
+  {
+   "code": "2.5",
+   "text": "przeprowadza doświadczenia zgodnie z instrukcją, formułuje wnioski na podstawie obserwacji, tworzy raport zawierający opisy, tabele, wykresy i analizę wyników, z uwzględnieniem poprawnej terminologii chemicznej."
+  },
+  {
+   "code": "3.1",
+   "text": "opisuje atom jako układ elektrycznie obojętny składający się z jądra atomowego, w którego skład wchodzą protony i neutrony, oraz z chmury elektronowej;"
+  },
+  {
+   "code": "3.2",
+   "text": "przypisuje cząstkom subatomowym (protonowi, elektronowi, neutronowi) ich ładunek;"
+  },
+  {
+   "code": "3.3",
+   "text": "klasyfikuje drobinę na podstawie jej ładunku oraz budowy jako atom, cząsteczkę lub jon (kation, anion);"
+  },
+  {
+   "code": "3.4",
+   "text": "ustala liczbę protonów i neutronów na podstawie zapisu ^A_Z E – ustala relacje między dwoma jądrami atomowymi (izotopów, dwóch różnych pierwiastków chemicznych);"
+  },
+  {
+   "code": "3.5",
+   "text": "wskazuje różnice między reakcją jądrową a reakcją chemiczną, wyszukuje, przetwarza i prezentuje informacje na temat reakcji jądrowych oraz ich występowania w przyrodzie i wykorzystania przez człowieka;"
+  },
+  {
+   "code": "3.6",
+   "text": "posługuje się układem okresowym pierwiastków chemicznych jako podstawowym źródłem informacji o pierwiastkach chemicznych, wskazuje uporządkowanie atomów względem wzrastającej liczby atomowej w układzie okresowym pierwiastków chemicznych, wskazuje grupy i okresy w układzie okresowym pierwiastków chemicznych;"
+  },
+  {
+   "code": "3.7",
+   "text": "opisuje cząsteczkę jako elektrycznie obojętny zespół połączonych ze sobą w odpowiedniej kolejności atomów, wymienia nazwy pierwiastków chemicznych, których atomy budują cząsteczkę o podanym wzorze, i określa ich wzajemny stosunek liczbowy;"
+  },
+  {
+   "code": "3.8",
+   "text": "buduje i analizuje modele prostych cząsteczek, analizuje budowę kryształów molekularnych jako układów zawierających ułożone w sposób regularny cząsteczki;"
+  },
+  {
+   "code": "3.9",
+   "text": "analizuje budowę kryształu związku jonowego (np. NaCl) jako zespołu odpowiednio ułożonych kationów i anionów;"
+  },
+  {
+   "code": "3.10",
+   "text": "pisze wzór sumaryczny związku jonowego na podstawie wzorów jonów, które go tworzą, oraz wymienia jony tworzące dwupierwiastkowy związek jonowy na podstawie jego wzoru sumarycznego;"
+  },
+  {
+   "code": "3.11",
+   "text": "opisuje wartościowość pierwiastka chemicznego jako liczbę połączeń danego atomu z innymi atomami w cząsteczce lub wiąże pojęcie wartościowości z ładunkiem jonu prostego;"
+  },
+  {
+   "code": "3.12",
+   "text": "przypisuje wartościowość dla pierwiastków grup: 1 – I, 2 – II, 13 – III i 17 – I oraz dla węgla – II, IV, tlenu – II, azotu – III, V, fosforu – V i siarki – II, IV, VI, na podstawie podanych wartościowości pierwiastków ustala wzór sumaryczny dwupierwiastkowego związku, podaje nazwę dwupierwiastkowego związku, znając wartościowość wodoru oraz tlenu, ustala wartościowości innych pierwiastków w prostych związkach chemicznych na podstawie wzoru (np. Na₂O, Al₂O₃, CO₂) lub modelu cząsteczki albo wzoru strukturalnego (np. HNO₃, H₂SO₄, CH₃COOH);"
+  },
+  {
+   "code": "3.13",
+   "text": "rysuje wzory strukturalne na podstawie znajomości wartościowości pierwiastków w danej cząsteczce: H₂, N₂, O₂, Cl₂, NH₃, H₂O, HCl, CO, CO₂, SO₂, H₂SO₄, HNO₃, H₂CO₃, H₃PO₄, CH₄, C₂H₆, C₃H₈, C₄H₁₀, CH₃OH, C₂H₅OH, CH₃COOH."
+  },
+  {
+   "code": "4.1",
+   "text": "wykonuje obliczenia związane z przygotowaniem, rozcieńczaniem lub zatężaniem roztworu przez zmianę masy substancji rozpuszczonej lub rozpuszczalnika oraz sporządza wodny roztwór o określonym stężeniu procentowym z wykorzystaniem sprzętu i szkła laboratoryjnego;"
+  },
+  {
+   "code": "4.2",
+   "text": "tworzy i omawia model drobinowy: powstawania wodnego roztworu (cukru lub etanolu) i jego rozcieńczenia;"
+  },
+  {
+   "code": "4.3",
+   "text": "określa rozpuszczalność substancji stałej w wodzie za pomocą doświadczenia, w którym przeprowadza pomiary masy przed odparowaniem i po odparowaniu rozpuszczalnika z roztworu nasyconego lub przed dodaniem nadmiaru substancji stałej do roztworu i po odsączeniu nierozpuszczonej pozostałości, porównuje wyniki przeprowadzonego doświadczenia z danymi z literatury fachowej, identyfikuje możliwe źródła błędów i proponuje zmiany w postępowaniu, które mogą zwiększyć zgodność z oczekiwanym wynikiem;"
+  },
+  {
+   "code": "4.4",
+   "text": "sporządza wykres zależności rozpuszczalności substancji w wodzie od temperatury na podstawie danych liczbowych oraz odczytuje rozpuszczalność z wykresu lub tabeli i na tej podstawie określa typ roztworu (nasycony, nienasycony) o podanym składzie;"
+  },
+  {
+   "code": "4.5",
+   "text": "oblicza stężenie procentowe roztworu nasyconego na podstawie danych o rozpuszczalności oraz oblicza rozpuszczalność na podstawie stężenia procentowego roztworu nasyconego, oblicza masę substancji i masę rozpuszczalnika w danej porcji roztworu nasyconego na podstawie rozpuszczalności."
+  },
+  {
+   "code": "5.1",
+   "text": "pisze słownie schemat reakcji chemicznej, posługuje się nazwami substratów i produktów;"
+  },
+  {
+   "code": "5.2",
+   "text": "pisze równania reakcji chemicznych w formie cząsteczkowej, ustala współczynniki stechiometryczne;"
+  },
+  {
+   "code": "5.3",
+   "text": "odczytuje równanie opisujące przebieg reakcji chemicznej z udziałem pierwiastków oraz związków o budowie cząsteczkowej – wymienia nazwy drobin, z jakich są zbudowane substraty i produkty, oraz wskazuje ich wzajemne stosunki liczbowe, wskazuje substraty, produkty i katalizator;"
+  },
+  {
+   "code": "5.4",
+   "text": "buduje modele cząsteczek substratów oraz produktów i za ich pomocą ilustruje równanie reakcji chemicznej;"
+  },
+  {
+   "code": "5.5",
+   "text": "przeprowadza i omawia doświadczenie ilustrujące prawo zachowania masy oraz prawo stałości składu związku chemicznego;"
+  },
+  {
+   "code": "5.6",
+   "text": "wykonuje obliczenia związane z masami substratów i produktów: oblicza masę produktu na podstawie mas substratów, oblicza masę jednego z substratów na podstawie masy drugiego substratu i masy produktów, oblicza skład procentowy związku, na podstawie stosunku masowego lub na podstawie składu procentowego związku oblicza masę wybranego pierwiastka wchodzącego w jego skład;"
+  },
+  {
+   "code": "5.7",
+   "text": "bada i omawia szybkość reakcji chemicznej z wykorzystaniem pomiaru czasu, w jakim następuje zmiana barwy roztworu, zanik substancji stałej lub wydzielenie określonej objętości gazu;"
+  },
+  {
+   "code": "5.8",
+   "text": "analizuje wyniki pomiarów i porównuje szybkość reakcji w zależności od czynników takich, jak: temperatura, stężenie substratów, stopień rozdrobnienia substratów oraz obecność katalizatora, formułuje wnioski i przewiduje, jak zmiana jednego z wymienionych czynników wpływa na szybkość reakcji chemicznej."
+  },
+  {
+   "code": "6.1",
+   "text": "wymienia paliwa kopalne (węgle kopalne, ropa naftowa, gaz ziemny) i omawia ich pochodzenie oraz znaczenie jako źródeł energii, opisuje destylację jako metodę rozdziału mieszanin, bada i opisuje właściwości fizyczne ropy naftowej (stan skupienia, barwa, rozpuszczalność w wodzie, gęstość względem wody) oraz właściwości chemiczne (palność, zapach), wymienia produkty destylacji ropy naftowej: gaz rafineryjny, benzyny, nafty i oleje napędowe, opisuje ich właściwości fizyczne (stan skupienia, barwę, rozpuszczalność w wodzie, gęstość względem wody) i chemiczne (palność, zapach) oraz wskazuje ich zastosowania;"
+  },
+  {
+   "code": "6.2",
+   "text": "opisuje negatywne konsekwencje dla klimatu, środowiska i zdrowia człowieka wynikające ze spalania paliw kopalnych, argumentuje potrzebę poszukiwania alternatywnych źródeł energii, wyjaśnia różnicę między odnawialnymi i nieodnawialnymi źródłami energii – moduł klimatyczny;"
+  },
+  {
+   "code": "6.3",
+   "text": "przeprowadza i omawia doświadczenia spalania siarki i węgla oraz pisze równania reakcji powstawania SO₂ i powstawania CO i CO₂ z pierwiastków w zależności od różnego dostępu tlenu;"
+  },
+  {
+   "code": "6.4",
+   "text": "omawia sposób, w jaki spalanie paliw kopalnych prowadzi do emisji tlenków CO, CO₂ i SO₂ oraz zanieczyszczeń pyłowych, uzasadnia potrzebę stosowania katalizatorów w pojazdach z silnikami spalinowymi i w elektrowniach węglowych oraz opisuje ich rolę w ograniczaniu zanieczyszczeń powietrza – moduł klimatyczny;"
+  },
+  {
+   "code": "6.5",
+   "text": "rysuje wzory strukturalne oraz buduje modele cząsteczek alkanów o łańcuchach prostych do czterech atomów węgla w cząsteczce i podaje ich nazwy;"
+  },
+  {
+   "code": "6.6",
+   "text": "pisze równania reakcji spalania całkowitego i niecałkowitego metanu, etanu, propanu i butanu z użyciem wzorów sumarycznych, przeprowadza i omawia reakcje spalania wybranego węglowodoru przy różnym dostępie tlenu oraz identyfikuje produkty tych reakcji;"
+  },
+  {
+   "code": "6.7",
+   "text": "rysuje wzory strukturalne, buduje modele cząsteczek oraz podaje nazwy alkoholi: metanolu i etanolu;"
+  },
+  {
+   "code": "6.8",
+   "text": "bada i porównuje palność alkoholi, pisze równania reakcji spalania całkowitego i niecałkowitego metanolu i etanolu z użyciem wzorów sumarycznych CH₃OH i C₂H₅OH;"
+  },
+  {
+   "code": "6.9",
+   "text": "wyszukuje i prezentuje informacje o zastosowaniach metanolu i etanolu jako biopaliw i ich wpływie na środowisko i klimat – moduł klimatyczny;"
+  },
+  {
+   "code": "6.10",
+   "text": "bada i opisuje wpływ etanolu na materiał biologiczny (np. białko jaja kurzego, wątróbkę), charakteryzuje metanol jako substancję silnie toksyczną, wymienia negatywne konsekwencje spożywania etanolu;"
+  },
+  {
+   "code": "6.11",
+   "text": "wyjaśnia wzajemne zależności przemian różnych form energii (np. cieplnej, mechanicznej, elektrycznej, jądrowej, świetlnej i chemicznej) na przykładzie działania elektrowni węglowej, elektrowni atomowej, farm fotowoltaicznych lub wiatrowych oraz elektrolizy wody;"
+  },
+  {
+   "code": "6.12",
+   "text": "przeprowadza i omawia doświadczenie, którego celem jest otrzymanie wodoru i zbadanie jego właściwości fizycznych (stanu skupienia, barwy, rozpuszczalności w wodzie, gęstości względem powietrza) oraz właściwości chemicznych (zapachu, palności), pisze cząsteczkowe równania reakcji: rozkładu wody pod wpływem prądu elektrycznego i spalania wodoru;"
+  },
+  {
+   "code": "6.13",
+   "text": "wyszukuje, porządkuje i prezentuje informacje na temat otrzymywania i magazynowania wodoru oraz wymienia zalety i wady stosowania wodoru jako nośnika energii – moduł klimatyczny."
+  },
+  {
+   "code": "7.1",
+   "text": "pisze wzory sumaryczne kwasów: HNO₃, H₂SO₄, H₂CO₃, H₃PO₄, CH₃COOH i HCl_((aq)) na podstawie nazwy oraz podaje nazwę na podstawie wzoru sumarycznego, buduje modele cząsteczek kwasów tlenowych: HNO₃, H₂SO₄, H₂CO₃, H₃PO₄, CH₃COOH oraz chlorowodoru, z którego powstaje kwas chlorowodorowy (solny);"
+  },
+  {
+   "code": "7.2",
+   "text": "opisuje wodorotlenki jako związki o budowie jonowej składające się z kationów metalu i anionów wodorotlenkowych, pisze wzory sumaryczne wodorotlenków na podstawie nazwy oraz podaje nazwę na podstawie wzoru sumarycznego;"
+  },
+  {
+   "code": "7.3",
+   "text": "opisuje zasady jako wodne roztwory wodorotlenków metali 1 i 2 grupy układu okresowego pierwiastków chemicznych;"
+  },
+  {
+   "code": "7.4",
+   "text": "wyjaśnia, z czego wynika odczyn kwasowy i zasadowy roztworu wodnego, pisze równania dysocjacji elektrolitycznej dla kwasów (jednoetapowo) i zasad, posługując się wzorami jonów H⁺ i OH–;"
+  },
+  {
+   "code": "7.5",
+   "text": "przeprowadza i omawia doświadczenie, którego celem jest określenie lub potwierdzenie odczynu roztworu wodnego wybranych substancji i produktów dostępnych na co dzień, bada pH roztworu wodnego za pomocą uniwersalnego papierka wskaźnikowego oraz wskaźników kwasowo-zasadowych, porównuje ich barwę ze skalą barwną, interpretuje wyniki pomiarów i wyciąga wnioski;"
+  },
+  {
+   "code": "7.6",
+   "text": "wyszukuje, przetwarza i prezentuje informacje o zastosowaniach kwasów: HNO₃, H₂SO₄, H₂CO₃, H₃PO₄, CH₃COOH, HCl_((aq)) i wodorotlenków: NaOH, Ca(OH)₂ i Mg(OH)₂;"
+  },
+  {
+   "code": "7.7",
+   "text": "opisuje sole jako związki o budowie jonowej składające się z kationów metali oraz anionów reszt kwasowych, pisze wzory sumaryczne soli na podstawie nazwy oraz podaje nazwę na podstawie wzoru sumarycznego;"
+  },
+  {
+   "code": "7.8",
+   "text": "bada i omawia przebieg reakcji zobojętniania, pisze równania reakcji kwasów HNO₃, H₂SO₄, H₃PO₄, CH₃COOH oraz HCl_((aq)) z wodorotlenkami w formie cząsteczkowej;"
+  },
+  {
+   "code": "7.9",
+   "text": "wyszukuje, porządkuje i prezentuje informacje o zastosowaniach soli: NaCl, CaCl₂, KNO₃, CaSO₄, MgSO₄, Na₂CO₃, CaCO₃, Na₃PO₄, Ca₃(PO₄)₂."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z chemii uczniowie zdobywają doświadczenia edukacyjne, które rozwija ich myślenie krytyczne i analityczne, a także buduje poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "w cyklu kształcenia chemii: indywidulanie, w czasie ustalonym z nauczycielem, prowadzi dziennik laboratoryjny, w którym dokumentuje doświadczenia przeprowadzane w trakcie lekcji;"
+  },
+  {
+   "code": "D.2",
+   "text": "w cyklu kształcenia chemii: uczestniczy w wydarzeniu popularyzującym naukę, stacjonarnie lub on-line, podczas którego zdobywa wiedzę na temat praktycznych zastosowań chemii;"
+  },
+  {
+   "code": "D.3",
+   "text": "w cyklu kształcenia chemii: stacjonarnie lub zdalnie odbywa wizytę w laboratorium chemicznym (np. w lokalnej oczyszczalni ścieków, stacji uzdatniania wody, zakładzie przetwórstwa spożywczego), poznaje charakterystykę i codzienność pracy chemika;"
+  },
+  {
+   "code": "D.4",
+   "text": "w cyklu kształcenia chemii: pracując w grupie, przygotowuje i przeprowadza debatę na temat obecności chemii w życiu codziennym, wpływu odkryć i osiągnięć chemii na zdrowie, jakość życia, stan środowiska lub zmianę klimatu."
+  }
+ ]
+}

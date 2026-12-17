@@ -1,0 +1,325 @@
+{
+ "subject": "edukacja_zdrowotna.iv-vi",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja zdrowotna, klasy IV–VI - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 958), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/958",
+ "published": "2026-07-17",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Wartości i postawy. Pytanie wiodące: Dlaczego zdrowie jest wartością oraz jak należy rozwijać odpowiedzialność za zdrowie własne i innych osób?"
+  },
+  {
+   "code": "2",
+   "title": "Zdrowie fizyczne. Pytanie wiodące: Jak kształtować postawy i umiejętności w zakresie dbania o zdrowie oraz systematycznego monitorowania zdrowia fizycznego i stosowania podstawowej profilaktyki zdrowotnej?"
+  },
+  {
+   "code": "3",
+   "title": "Aktywność fizyczna. Pytanie wiodące: Jak systematycznie podejmować pozaszkolną aktywność fizyczną oraz świadomie ograniczać sedentarny styl życia (bezczynność ruchową) w kontekście dbałości o zdrowie, ze szczególnym uwzględnieniem profilaktyki otyłości?"
+  },
+  {
+   "code": "4",
+   "title": "Odżywianie. Pytanie wiodące: Jak zdrowo się odżywiać, aby wspierać swój rozwój fizyczny ze szczególnym uwzględnieniem profilaktyki nieprawidłowej masy ciała?"
+  },
+  {
+   "code": "5",
+   "title": "Zdrowie psychiczne. Pytanie wiodące: Jak dbać o dobrostan psychiczny i emocjonalny, w tym poczucie własnej wartości i skuteczności?"
+  },
+  {
+   "code": "6",
+   "title": "Zdrowie społeczne. Pytanie wiodące: Jak budować relacje interpersonalne oparte na otwartości, zaufaniu i podmiotowości w otoczeniu rodzinnym, szkolnym, rówieśniczym i lokalnym?"
+  },
+  {
+   "code": "7",
+   "title": "Dojrzewanie. Pytanie wiodące: Jak akceptować przemiany okresu dojrzewania oraz radzić sobie z jego wyzwaniami i kształtować pozytywny obraz własnego ciała?"
+  },
+  {
+   "code": "8",
+   "title": "Zdrowie środowiskowe. Pytanie wiodące: Jak środowisko i jego zanieczyszczenia wpływają na zdrowie publiczne i indywidualne?"
+  },
+  {
+   "code": "9",
+   "title": "Internet i profilaktyka uzależnień. Pytanie wiodące: Co należy wiedzieć na temat bezpiecznego korzystania z Internetu i zagrożeń związanych z zażywaniem substancji psychoaktywnych?"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "traktuje zdrowie jako wartość na różnych etapach życia człowieka i klasyfikuje je w osobistej hierarchii wartości;"
+  },
+  {
+   "code": "1.2",
+   "text": "traktuje zdrowie jako zasób człowieka, o który należy się troszczyć i który należy rozwijać – w wymiarze indywidualnym, społecznym i środowiskowym;"
+  },
+  {
+   "code": "1.3",
+   "text": "rozumie, na czym polega postawa troski i odpowiedzialności za własne zdrowie;"
+  },
+  {
+   "code": "1.4",
+   "text": "okazuje szacunek sobie i rozwija poczucie własnej wartości; okazuje szacunek i empatię w relacjach międzyludzkich i jest gotów przyjąć perspektywę drugiego człowieka oraz troszczyć się o świat przyrody, dostrzegając perspektywę przyszłych pokoleń – moduł klimatyczny;"
+  },
+  {
+   "code": "1.5",
+   "text": "prezentuje postawę optymizmu życiowego, który sprzyja zdrowiu i harmonii z otaczającym go środowiskiem – moduł klimatyczny."
+  },
+  {
+   "code": "2.1",
+   "text": "omawia pojęcie zdrowia i zdrowego stylu życia; wymienia wiarygodne i rzetelne źródła informacji o zdrowiu i zdrowym stylu życia;"
+  },
+  {
+   "code": "2.2",
+   "text": "wykonuje czynności higieniczne (takie jak: mycie zębów, mycie rąk, mycie twarzy, mycie ciała, mycie włosów), dba o czystość bielizny i odzieży; korzysta z podstawowych środków higienicznych i pielęgnacyjnych; omawia znaczenie higieny osobistej dla utrzymania zdrowia; wyjaśnia, czym jest zdrowie jamy ustnej i jego wpływ na zdrowie ogólne;"
+  },
+  {
+   "code": "2.3",
+   "text": "wyjaśnia, czym jest nadwaga i otyłość, oraz omawia, na czym polega ich profilaktyka;"
+  },
+  {
+   "code": "2.4",
+   "text": "wyjaśnia, czym są badania profilaktyczne i badania przesiewowe oraz w jakich grupach i kiedy powinny być wykonywane; omawia pojęcie grupy ryzyka;"
+  },
+  {
+   "code": "2.5",
+   "text": "wymienia objawy, które mogą świadczyć o chorobie, w tym: zmiany skórne, bóle brzucha, klatki piersiowej, głowy, wymioty, krew w stolcu;"
+  },
+  {
+   "code": "2.6",
+   "text": "mierzy temperaturę ciała przy użyciu różnych termometrów; wyjaśnia, czym jest gorączka, kiedy jest groźna, a kiedy nie trzeba jej obniżać;"
+  },
+  {
+   "code": "2.7",
+   "text": "wyjaśnia, czym są szczepienia; wyjaśnia, dlaczego warto się szczepić;"
+  },
+  {
+   "code": "2.8",
+   "text": "wymienia zasady przygotowania się do wizyty lekarskiej, w tym do wizyty stomatologicznej, oraz zasady higieny osobistej; przygotowuje odpowiedzi na pytania standardowo zadawane przez lekarza;"
+  },
+  {
+   "code": "2.9",
+   "text": "postępuje w stanach nagłego zagrożenia zdrowotnego zgodnie z zasadami udzielania pierwszej pomocy; wymienia sytuacje, w których należy wezwać zespół ratownictwa medycznego (karetkę pogotowia)."
+  },
+  {
+   "code": "3.1",
+   "text": "systematycznie uczestniczy w różnorodnych formach aktywności fizycznej, szczególnie na świeżym powietrzu; dobiera strój do panujących warunków atmosferycznych; stosuje zasady bezpieczeństwa podczas aktywności fizycznej; wymienia korzyści zdrowotne wynikające z aktywności fizycznej, w tym w profilaktyce nadwagi i otyłości;"
+  },
+  {
+   "code": "3.2",
+   "text": "promuje aktywność fizyczną w grupach rówieśniczych i rodzinie; dąży do zalecanego poziomu aktywności fizycznej (np. wspomagając się technologiami informacyjno-komunikacyjnymi);"
+  },
+  {
+   "code": "3.3",
+   "text": "znajduje miejsca, obiekty i wydarzenia w najbliższej okolicy, które można wykorzystać do podejmowania aktywności fizycznej w sposób bezpieczny i zgodny z jego zainteresowaniami;"
+  },
+  {
+   "code": "3.4",
+   "text": "ogranicza czas spędzany w pozycji siedzącej lub leżącej w ciągu dnia przez aktywne przerwy (np. ćwiczenia rozciągające, ćwiczenia oporowe, ćwiczenia oddechowe, ćwiczenia wzroku); wymienia negatywne skutki zdrowotne wynikające z prowadzenia sedentarnego stylu życia (bezczynności ruchowej);"
+  },
+  {
+   "code": "3.5",
+   "text": "systematycznie wykonuje ćwiczenia relaksacyjne, w tym ćwiczenia oddechowe; rozumie znaczenie ćwiczeń fizycznych dla obniżenia stresu;"
+  },
+  {
+   "code": "3.6",
+   "text": "przyjmuje prawidłową pozycję ciała podczas codziennych aktywności; regularnie wykonuje ćwiczenia ukierunkowane na kształtowanie prawidłowej postawy;"
+  },
+  {
+   "code": "3.7",
+   "text": "praktykuje techniki relaksacji przed zaśnięciem i stosuje zasady higieny snu; wyjaśnia znaczenie snu dla zdrowia fizycznego i psychicznego; określa zalecaną długość snu dla osób w jego wieku; opisuje kluczowe czynniki wpływające na jakość snu, ze szczególnym uwzględnieniem negatywnego wpływu korzystania z urządzeń elektronicznych przed zaśnięciem."
+  },
+  {
+   "code": "4.1",
+   "text": "stosuje się do zaleceń zgodnych z talerzem zdrowego żywienia, ze szczególnym uwzględnieniem regularnego spożywania posiłków, w tym dużej ilości warzyw i owoców; dostosowuje wielkość porcji do swoich potrzeb; unika żywności niekorzystnej dla zdrowia (np. fast foodów, słodyczy);"
+  },
+  {
+   "code": "4.2",
+   "text": "stosuje zasady zdrowego nawadniania; rozumie znaczenie wody jako napoju podstawowego; unika słodzonych napojów;"
+  },
+  {
+   "code": "4.3",
+   "text": "samodzielnie przygotowuje proste, zdrowe posiłki oraz zdrowe przekąski; wybiera produkty bogate w podstawowe składniki odżywcze i produkty istotne w profilaktyce próchnicy;"
+  },
+  {
+   "code": "4.4",
+   "text": "uprawia rośliny jadalne w celu przygotowania zdrowych posiłków; wskazuje produkty pochodzenia roślinnego korzystne dla zdrowia;"
+  },
+  {
+   "code": "4.5",
+   "text": "rozpoznaje oznakowania na etykietach produktów spożywczych, w tym informacje o wartości odżywczej i alergenach, a także wyjaśnia ich znaczenie oraz zastosowanie w wyborze produktów; korzysta z wiarygodnych aplikacji mobilnych do analizy składu produktów;"
+  },
+  {
+   "code": "4.6",
+   "text": "ocenia świeżość produktów spożywczych; rozpoznaje oznaki psucia się żywności; stosuje podstawowe metody przechowywania żywności; szacuje zapotrzebowanie na produkty spożywcze, aby unikać ich marnotrawienia."
+  },
+  {
+   "code": "5.1",
+   "text": "omawia pojęcie zdrowia psychicznego, czynniki je chroniące oraz te, które zwiększają ryzyko występowania zaburzeń psychicznych;"
+  },
+  {
+   "code": "5.2",
+   "text": "rozpoznaje i nazywa emocje u siebie i innych osób; omawia i stosuje konstruktywne sposoby radzenia sobie z emocjami, m.in. techniki uważności; omawia zasady pierwszej pomocy emocjonalnej;"
+  },
+  {
+   "code": "5.3",
+   "text": "omawia pojęcie stresu; wyjaśnia wpływ stresu na ciało, myśli, emocje, zdolności poznawcze; stosuje konstruktywne sposoby radzenia sobie ze stresem;"
+  },
+  {
+   "code": "5.4",
+   "text": "omawia pojęcie pozytywnej samooceny i pozytywnego obrazu siebie, a także wymienia sposoby ich budowania w swoim życiu;"
+  },
+  {
+   "code": "5.5",
+   "text": "omawia pojęcie postawy asertywnej; adekwatnie do sytuacji korzysta z asertywności; odróżnia, czym jest postawa asertywna, a czym agresywna i uległa;"
+  },
+  {
+   "code": "5.6",
+   "text": "omawia pojęcie przemocy; wymienia przykłady zachowań przemocowych, w tym przemoc fizyczną, psychiczną, rówieśniczą, cyberprzemoc i zaniedbanie; omawia sposoby reagowania na przemoc i wskazuje miejsca, w których można szukać pomocy, będąc osobą doświadczającą przemocy lub jej świadkiem;"
+  },
+  {
+   "code": "5.7",
+   "text": "omawia pojęcie zachowań autoagresywnych; wymienia konsekwencje zdrowotne związane z zachowaniami autoagresywnymi; wskazuje miejsca, w których można szukać pomocy;"
+  },
+  {
+   "code": "5.8",
+   "text": "omawia zagadnienie komunikacji werbalnej i niewerbalnej oraz ich znaczenie w relacjach interpersonalnych, w tym rówieśniczych, rodzinnych i innych, rozwija umiejętności komunikacyjne;"
+  },
+  {
+   "code": "5.9",
+   "text": "wskazuje miejsca uzyskania pomocy psychologicznej, psychoterapeutycznej i psychiatrycznej dla dzieci i młodzieży, w tym telefony zaufania; omawia sytuacje wymagające reakcji osób dorosłych;"
+  },
+  {
+   "code": "5.10",
+   "text": "omawia potrzeby osób z zaburzeniami neurorozwojowymi, w tym z zaburzeniem ze spektrum autyzmu, ADHD, rozwojowymi zaburzeniami uczenia się, zaburzeniem rozwoju intelektualnego, oraz potrzeby osób z niepełnosprawnościami fizycznymi i osób chorujących na padaczkę, a także rozumie specyfikę ich funkcjonowania i zasady adekwatnego reagowania, w tym udzielania pierwszej pomocy w przypadku napadu padaczkowego."
+  },
+  {
+   "code": "6.1",
+   "text": "wyjaśnia pojęcia: koleżeństwo, przyjaźń, zauroczenie, zakochanie, miłość, a także rozpoznaje niewłaściwe zachowania w tych relacjach;"
+  },
+  {
+   "code": "6.2",
+   "text": "wymienia i omawia funkcje rodziny, opisuje przejawy jej prawidłowego funkcjonowania, omawia wartość rodziny w życiu osobistym człowieka, w tym rodziny wielodzietnej;"
+  },
+  {
+   "code": "6.3",
+   "text": "omawia czynniki wpływające na atmosferę w rodzinie, zna prawa i obowiązki dziecka oraz rodziców;"
+  },
+  {
+   "code": "6.4",
+   "text": "omawia sposoby dbania o więzi rodzinne (relacje z matką, ojcem, rodzeństwem, dziadkami i dalszą rodziną);"
+  },
+  {
+   "code": "6.5",
+   "text": "opisuje zmiany mogące występować w rodzinach, w tym separację, rozwód, wejście rodziców w nowe związki, adopcję, rodzicielstwo zastępcze, pojawienie się rodzeństwa, chorobę i śmierć, a także wymienia sposoby radzenia sobie w takich sytuacjach;"
+  },
+  {
+   "code": "6.6",
+   "text": "omawia sposoby dbania o granice własne i innych osób w relacjach, rozpoznaje sytuacje, w których może dojść do naruszenia granic osobistych jego i innych osób, zapoznaje się z podstawowymi zasadami ochrony prawnej dzieci i młodzieży oraz wie, gdzie można szukać pomocy w sytuacjach zagrożenia."
+  },
+  {
+   "code": "7.1",
+   "text": "opisuje fizyczne, psychiczne, emocjonalne oraz społeczne zmiany występujące w okresie dojrzewania; omawia zmiany zachodzące w mózgu podczas dojrzewania oraz wpływ tych zmian na zachowanie nastolatków; wyjaśnia różnice między dojrzewaniem fizycznym a dojrzałością psychiczną;"
+  },
+  {
+   "code": "7.2",
+   "text": "identyfikuje zmiany dotyczące dojrzewania należące do normy medycznej, a także odbiegające od normy medycznej;"
+  },
+  {
+   "code": "7.3",
+   "text": "wymienia i stosuje zasady higieny osobistej związanej ze zmianami okresu dojrzewania, higieny skóry twarzy, higieny całego ciała, w tym narządów płciowych; wymienia zasady użycia podpasek i tamponów;"
+  },
+  {
+   "code": "7.4",
+   "text": "omawia etapy cyklu miesiączkowego, jego wpływ na codzienne funkcjonowanie i samopoczucie oraz jego zaburzenia."
+  },
+  {
+   "code": "8.1",
+   "text": "omawia wpływ jakości środowiska na zdrowie człowieka, w tym zanieczyszczenia powietrza i wody, zmniejszenie powierzchni terenów zielonych, zmianę klimatu; wyjaśnia, jak wzrost średniej globalnej temperatury wpływa na zdrowie i warunki życia człowieka – moduł klimatyczny;"
+  },
+  {
+   "code": "8.2",
+   "text": "sprawdza aktualny stan zanieczyszczenia powietrza przy użyciu technologii informacyjno-komunikacyjnych (np. specjalistycznych aplikacji mobilnych) oraz podaje przykłady ograniczania jego poziomu w swoim otoczeniu – moduł klimatyczny;"
+  },
+  {
+   "code": "8.3",
+   "text": "wyjaśnia, dlaczego kontakt z naturą jest istotny dla zdrowia; wyjaśnia, czym jest odpowiedzialność za zwierzęta domowe, jak również za dziką przyrodę i ekosystemy – moduł klimatyczny;"
+  },
+  {
+   "code": "8.4",
+   "text": "sprawdza natężenie hałasu przy użyciu technologii informacyjno-komunikacyjnych (np. specjalistycznych aplikacji mobilnych) oraz podaje przykłady ograniczania jego poziomu w swoim otoczeniu; wyjaśnia zasady profilaktyki niedosłuchu;"
+  },
+  {
+   "code": "8.5",
+   "text": "podejmuje działania proekologiczne, aby poprawić stan środowiska przyrodniczego i własne zdrowie – moduł klimatyczny."
+  },
+  {
+   "code": "9.1",
+   "text": "przestrzega zasad higieny cyfrowej; omawia definicje zjawiska: niebieskiego światła, szyi SMS-owej, krótkowzroczności w kontekście nadużywania urządzeń ekranowych; omawia różnice między relacjami międzyludzkimi bez użycia oraz z użyciem technologii i urządzeń elektronicznych;"
+  },
+  {
+   "code": "9.2",
+   "text": "omawia zagrożenia wynikające z niewłaściwego używania technologii informacyjno-komunikacyjnych, w tym cyberprzemoc, hejt, mowa nienawiści, kreowanie cyberrzeczywistości, zjawisko patostreamingu, uzależnienie od Internetu i gier komputerowych, phishing, deepfake, kradzież tożsamości oraz niebezpieczne kontakty w sieci, m.in. uwodzenie w sieci (child grooming) i szantaż, w tym rówieśniczy, omawia korzyści i zagrożenia związane ze sztuczną inteligencją oraz z wirtualną rzeczywistością (VR);"
+  },
+  {
+   "code": "9.3",
+   "text": "omawia korzyści wynikające z przestrzegania domowych zasad ekranowych;"
+  },
+  {
+   "code": "9.4",
+   "text": "omawia zagrożenia związane z zażywaniem substancji psychoaktywnych, w tym alkoholu, wyrobów tytoniowych, napojów energetyzujących;"
+  },
+  {
+   "code": "9.5",
+   "text": "omawia sposoby reagowania w sytuacjach występowania zagrożeń związanych z korzystaniem z Internetu i zażywaniem substancji psychoaktywnych, w tym ze spożywaniem alkoholu, z używaniem wyrobów tytoniowych, ze spożywaniem napojów energetyzujących, a także wymienia sposoby uzyskania pomocy specjalistycznej w tym zakresie;"
+  },
+  {
+   "code": "9.6",
+   "text": "formułuje argumenty dotyczące korzyści wynikających z niezażywania substancji psychoaktywnych, w tym niespożywania alkoholu, nieużywania wyrobów tytoniowych, niespożywania napojów energetyzujących."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć edukacji zdrowotnej uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój fizyczny, psychiczny, społeczny i osobisty oraz budują poczucie sprawczości i odpowiedzialności za własne zdrowie. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje przekrojowe oraz rozwijają umiejętności organizacyjne, komunikacyjne i współpracę. Uczeń realizuje w każdym roku szkolnym przynajmniej jedno doświadczenie edukacyjne wybrane samodzielnie lub z nauczycielem."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas IV–VI w grupie przygotowuje plany pozaszkolnych aktywności fizycznych, w trakcie roku szkolnego pod kierunkiem nauczyciela realizuje przygotowane plany, a następnie podsumowuje ten proces;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas IV–VI samodzielnie wyszukuje przepis na zdrowy posiłek, wybiera produkty, przygotowuje posiłek, analizuje go pod kątem wartości odżywczych i prezentuje jego wynik w formie ustalonej z nauczycielem;"
+  },
+  {
+   "code": "D.3",
+   "text": "W przypadku klas IV–VI przez ustalony z nauczycielem czas prowadzi dziennik, w którym dokonuje pozytywnej autorefleksji – zapisuje lub w inny sposób przedstawia swoje osiągnięcia i powody do dumy;"
+  },
+  {
+   "code": "D.4",
+   "text": "W przypadku klas IV–VI w grupie przygotowuje i wykonuje przedstawienie na temat związany z przyjmowaniem i pełnieniem różnych ról społecznych;"
+  },
+  {
+   "code": "D.5",
+   "text": "W przypadku klas IV–VI przez ustalony z nauczycielem czas prowadzi dziennik, w którym zapisuje swoje obserwacje i refleksje na temat zmian związanych z okresem dojrzewania;"
+  },
+  {
+   "code": "D.6",
+   "text": "W przypadku klas IV–VI pracując w grupie, tworzy prace, z wykorzystaniem różnych środków wyrazu (np. komiks, plakat, opowiadanie), na temat stawiania granic;"
+  },
+  {
+   "code": "D.7",
+   "text": "W przypadku klas IV–VI indywidualnie lub w grupie tworzy mapę swojej okolicy, zaznaczając miejsca, które sprzyjają budowaniu zdrowych nawyków (np. parki, skwery, ścieżki rowerowe), oraz miejsca, w których przebywanie może szkodzić zdrowiu (np. ruchliwe ulice, miejsca bez zieleni);"
+  },
+  {
+   "code": "D.8",
+   "text": "W przypadku klas IV–VI przez czas ustalony z nauczycielem prowadzi ewidencję czasu aktywności w Internecie, podsumowuje ten proces i tworzy listę własnych sposobów na ograniczenie czasu spędzanego w sieci;"
+  },
+  {
+   "code": "D.9",
+   "text": "W przypadku klas IV–VI podejmuje inne działanie w obszarze edukacji zdrowotnej, ustalone z nauczycielem."
+  }
+ ]
+}

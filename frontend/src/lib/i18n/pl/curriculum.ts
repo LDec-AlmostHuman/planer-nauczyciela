@@ -1,0 +1,31 @@
+// Polish - Phase 10 podstawa programowa updates: dashboard banner and review page.
+// Non-breaking spaces after single-letter words and between numbers and units are real U+00A0.
+export const curriculum = {
+	bannerTitle: 'Zmiana podstawy programowej - sprawdź wpływ na plan',
+	bannerBody: 'Aktualizacje do przejrzenia: {n}.',
+	bannerLink: 'Przejrzyj zmiany',
+	title: 'Zmiany podstawy programowej',
+	lead: 'Opublikowano nową wersję podstawy programowej. Sprawdź, co się zmieniło i\u00a0których lekcji to dotyczy, a\u00a0potem zatwierdź aktualizację albo ją pomiń.',
+	empty: 'Brak zmian do przejrzenia.',
+	back: 'Wróć do studia lekcji',
+	classLabel: 'Klasa: {name}',
+	document: '{title}, wersja {version}',
+	published: 'Opublikowano: {date}',
+	received: 'Powiadomienie z\u00a0{date}',
+	source: 'Dokument źródłowy',
+	diffTitle: 'Co się zmieniło',
+	added: 'Dodane: {n}',
+	removed: 'Usunięte: {n}',
+	changed: 'Zmienione: {n}',
+	oldText: 'Było',
+	newText: 'Jest',
+	noDiff: 'Brak zmian w\u00a0wymaganiach.',
+	affectedTitle: 'Lekcje, których to dotyczy',
+	affectedNone: 'Żadna lekcja nie korzysta ze zmienionych ani usuniętych wymagań.',
+	affectedLesson: 'Lekcja {n}: {topic}',
+	approve: 'Zatwierdź aktualizację',
+	dismiss: 'Pomiń',
+	approveHint: 'Zatwierdzenie ustawi nową wersję podstawy dla klasy i\u00a0uaktualni treść zmienionych wymagań w\u00a0lekcjach. Lekcje z\u00a0usuniętymi wymaganiami popraw samodzielnie.',
+	confirmApprove: 'Zatwierdzić aktualizację podstawy programowej dla klasy {name}?',
+	confirmDismiss: 'Pominąć tę aktualizację? Plan klasy {name} pozostanie bez zmian.'
+};

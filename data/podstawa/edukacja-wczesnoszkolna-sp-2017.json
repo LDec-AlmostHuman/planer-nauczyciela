@@ -1,0 +1,1722 @@
+{
+ "subject": "edukacja_wczesnoszkolna",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja wczesnoszkolna, klasy I–III (dział IX w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 21 lipca 2025 r. (Dz.U. 2025 poz. 1052)) - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Edukacja polonistyczna"
+  },
+  {
+   "code": "I.1",
+   "title": "Osiągnięcia w zakresie słuchania"
+  },
+  {
+   "code": "I.2",
+   "title": "Osiągnięcia w zakresie mówienia"
+  },
+  {
+   "code": "I.3",
+   "title": "Osiągnięcia w zakresie czytania"
+  },
+  {
+   "code": "I.4",
+   "title": "Osiągnięcia w zakresie pisania"
+  },
+  {
+   "code": "I.5",
+   "title": "Osiągnięcia w zakresie kształcenia językowego"
+  },
+  {
+   "code": "I.6",
+   "title": "Osiągnięcia w zakresie samokształcenia"
+  },
+  {
+   "code": "IX.1",
+   "title": "Osiągnięcia w zakresie profilaktyki zdrowia i bezpieczeństwa"
+  },
+  {
+   "code": "IX.2",
+   "title": "Osiągnięcia w zakresie sprawności fizycznej"
+  },
+  {
+   "code": "IX.3",
+   "title": "Osiągnięcia w zakresie zabaw i gier ruchowych, gier zespołowych oraz rekreacyjnych"
+  },
+  {
+   "code": "II",
+   "title": "Edukacja matematyczna"
+  },
+  {
+   "code": "II.1",
+   "title": "Osiągnięcia w zakresie rozumienia stosunków przestrzennych i cech wielkościowych"
+  },
+  {
+   "code": "II.2",
+   "title": "Osiągnięcia w zakresie rozumienia liczb i ich własności"
+  },
+  {
+   "code": "II.3",
+   "title": "Osiągnięcia w zakresie posługiwania się liczbami"
+  },
+  {
+   "code": "II.4",
+   "title": "Osiągnięcia w zakresie czytania tekstów matematycznych"
+  },
+  {
+   "code": "II.5",
+   "title": "Osiągnięcia w zakresie rozumienia pojęć geometrycznych"
+  },
+  {
+   "code": "II.6",
+   "title": "Osiągnięcia w zakresie stosowania matematyki w sytuacjach życiowych oraz w innych obszarach edukacji"
+  },
+  {
+   "code": "III",
+   "title": "Edukacja społeczna"
+  },
+  {
+   "code": "III.1",
+   "title": "Osiągnięcia w zakresie rozumienia środowiska społecznego"
+  },
+  {
+   "code": "III.2",
+   "title": "Osiągnięcia w zakresie orientacji w czasie historycznym"
+  },
+  {
+   "code": "IV",
+   "title": "Edukacja przyrodnicza"
+  },
+  {
+   "code": "IV.1",
+   "title": "Osiągnięcia w zakresie rozumienia środowiska przyrodniczego"
+  },
+  {
+   "code": "IV.2",
+   "title": "Osiągnięcia w zakresie funkcji życiowych człowieka, ochrony zdrowia, bezpieczeństwa i odpoczynku"
+  },
+  {
+   "code": "IV.3",
+   "title": "Osiągnięcia w zakresie rozumienia przestrzeni geograficznej"
+  },
+  {
+   "code": "V",
+   "title": "Edukacja plastyczna"
+  },
+  {
+   "code": "V.1",
+   "title": "Osiągnięcia w zakresie percepcji wizualnej, obserwacji i doświadczeń"
+  },
+  {
+   "code": "V.2",
+   "title": "Osiągnięcia w zakresie działalności ekspresji twórczej"
+  },
+  {
+   "code": "V.3",
+   "title": "Osiągnięcia w zakresie recepcji sztuk plastycznych"
+  },
+  {
+   "code": "VI",
+   "title": "Edukacja techniczna"
+  },
+  {
+   "code": "VI.1",
+   "title": "Osiągnięcia w zakresie organizacji pracy"
+  },
+  {
+   "code": "VI.2",
+   "title": "Osiągnięcia w zakresie znajomości informacji technicznej, materiałów i technologii wytwarzania"
+  },
+  {
+   "code": "VI.3",
+   "title": "Osiągnięcia w zakresie stosowania narzędzi i obsługi urządzeń technicznych"
+  },
+  {
+   "code": "VII",
+   "title": "Edukacja informatyczna"
+  },
+  {
+   "code": "VII.1",
+   "title": "Osiągnięcia w zakresie rozumienia, analizowania i rozwiązywania problemów"
+  },
+  {
+   "code": "VII.2",
+   "title": "Osiągnięcia w zakresie programowania i rozwiązywania problemów z wykorzystaniem komputera i innych urządzeń cyfrowych"
+  },
+  {
+   "code": "VII.3",
+   "title": "Osiągnięcia w zakresie posługiwania się komputerem, urządzeniami cyfrowymi i sieciami komputerowymi"
+  },
+  {
+   "code": "VII.4",
+   "title": "Osiągnięcia w zakresie rozwijania kompetencji społecznych"
+  },
+  {
+   "code": "VII.5",
+   "title": "Osiągnięcia w zakresie przestrzegania prawa i zasad bezpieczeństwa"
+  },
+  {
+   "code": "VIII",
+   "title": "Edukacja muzyczna"
+  },
+  {
+   "code": "VIII.1",
+   "title": "Osiągnięcia w zakresie słuchania muzyki"
+  },
+  {
+   "code": "VIII.2",
+   "title": "Osiągnięcia w zakresie ekspresji muzycznej. Śpiew"
+  },
+  {
+   "code": "VIII.3",
+   "title": "Improwizacja ruchowa, rytmika i taniec"
+  },
+  {
+   "code": "VIII.4",
+   "title": "Gra na instrumentach muzycznych"
+  },
+  {
+   "code": "VIII.5",
+   "title": "Osiągnięcia w zakresie znajomości form zapisu dźwięku"
+  },
+  {
+   "code": "IX",
+   "title": "Wychowanie fizyczne"
+  },
+  {
+   "code": "X",
+   "title": "Edukacja językowa. Język obcy nowożytny"
+  },
+  {
+   "code": "X.1",
+   "title": "Uczeń posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów"
+  },
+  {
+   "code": "X.2",
+   "title": "Uczeń rozumie bardzo proste wypowiedzi ustne, artykułowane wyraźnie i powoli, w standardowej odmianie języka"
+  },
+  {
+   "code": "X.3",
+   "title": "Uczeń rozumie wyrazy oraz jedno- lub kilkuzdaniowe, bardzo proste wypowiedzi pisemne (np. historyjki obrazkowe z tekstem, opowiadania)"
+  },
+  {
+   "code": "X.4",
+   "title": "W zakresie wypowiedzi ustnych uczeń:"
+  },
+  {
+   "code": "X.5",
+   "title": "W zakresie wypowiedzi pisemnych uczeń:"
+  },
+  {
+   "code": "X.6",
+   "title": "W zakresie reagowania uczeń:"
+  },
+  {
+   "code": "X.8",
+   "title": "Uczeń"
+  },
+  {
+   "code": "XI",
+   "title": "Edukacja językowa. Język mniejszości narodowej lub etnicznej"
+  },
+  {
+   "code": "XI.1",
+   "title": "Świadomość własnego dziedzictwa narodowego lub etnicznego"
+  },
+  {
+   "code": "XI.2",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "XI.3",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "XII",
+   "title": "Edukacja językowa. Język regionalny ‒ język kaszubski"
+  },
+  {
+   "code": "XII.1",
+   "title": "Znajomość środków językowych"
+  },
+  {
+   "code": "XII.2",
+   "title": "Osiągnięcia w zakresie rozumienia wypowiedzi ustnych"
+  },
+  {
+   "code": "XII.3",
+   "title": "Osiągnięcia w zakresie rozumienia wypowiedzi pisemnych"
+  },
+  {
+   "code": "XII.4",
+   "title": "Osiągnięcia w zakresie tworzenia wypowiedzi ustnych (mówienie)"
+  },
+  {
+   "code": "XII.5",
+   "title": "Osiągnięcia w zakresie tworzenia wypowiedzi pisemnych"
+  },
+  {
+   "code": "XII.6",
+   "title": "Osiągnięcia w zakresie reagowania na wypowiedzi"
+  },
+  {
+   "code": "XII.7",
+   "title": "Osiągnięcia w zakresie przetwarzania wypowiedzi"
+  },
+  {
+   "code": "XII.8",
+   "title": "Znajomość i rozumienie bardzo prostych elementów otaczającego świata przyrodniczo-geograficznego, bardzo prostych treści kultury materialnej, duchowej i tradycji kaszubskiej oraz umiejętność funkcjonowania we wspólnocie kaszubskiej (nabywane w czasie lekcji, wycieczek w środowisko lokalne i regionalne oraz warsztatów i projektów edukacyjnych)"
+  },
+  {
+   "code": "XIII",
+   "title": "Etyka"
+  },
+  {
+   "code": "XIII.1",
+   "title": "Osiągnięcia w zakresie rozumienia podstawowych zasad i pojęć etyki"
+  },
+  {
+   "code": "XIII.2",
+   "title": "Osiągnięcia w zakresie stosowania poznanych zasad"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "słucha z uwagą wypowiedzi nauczyciela, innych osób z otoczenia, w różnych sytuacjach życiowych, wymagających komunikacji i wzajemnego zrozumienia; okazuje szacunek wypowiadającej się osobie;"
+  },
+  {
+   "code": "I.1.2",
+   "text": "wykonuje zadanie według usłyszanej instrukcji; zadaje pytania w sytuacji braku rozumienia lub braku pewności zrozumienia słuchanej wypowiedzi;"
+  },
+  {
+   "code": "I.1.3",
+   "text": "słucha z uwagą lektur i innych tekstów czytanych przez nauczyciela, uczniów i inne osoby;"
+  },
+  {
+   "code": "I.1.4",
+   "text": "słucha uważnie wypowiedzi osób podczas uroczystości, koncertów, przedstawień, świąt narodowych i innych zdarzeń kulturalnych; przejawia zachowanie adekwatne do sytuacji; słucha tekstów interpretowanych artystycznie, szuka własnych wzorców poprawnej artykulacji i interpretacji słownej w języku ojczystym;"
+  },
+  {
+   "code": "I.1.5",
+   "text": "słucha i czeka na swoją kolej, panuje nad chęcią nagłego wypowiadania się, szczególnie w momencie wskazywania tej potrzeby przez drugą osobę."
+  },
+  {
+   "code": "I.2.1",
+   "text": "wypowiada się płynnie, wyraziście, stosując adekwatne do sytuacji techniki języka mówionego: pauzy, zmianę intonacji, tempa i siły głosu;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "formułuje pytania dotyczące sytuacji zadaniowych, wypowiedzi ustnych nauczyciela, uczniów lub innych osób z otoczenia;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "wypowiada się w formie uporządkowanej i rozwiniętej na tematy związane z przeżyciami, zadaniem, sytuacjami szkolnymi, lekturą czy wydarzeniem kulturalnym;"
+  },
+  {
+   "code": "I.2.4",
+   "text": "porządkuje swoją wypowiedź, poprawia w niej błędy, omawia treść przeczytanych tekstów i ilustracji; nadaje znaczenie i tytuł obrazom, a także fragmentom tekstów;"
+  },
+  {
+   "code": "I.2.5",
+   "text": "układa w formie ustnej opowiadanie oraz składa ustne sprawozdanie z wykonanej pracy;"
+  },
+  {
+   "code": "I.2.6",
+   "text": "recytuje wiersze oraz wygłasza z pamięci krótkie teksty prozatorskie;"
+  },
+  {
+   "code": "I.2.7",
+   "text": "dobiera stosowną formę komunikacji werbalnej i własnego zachowania, wyrażającą empatię i szacunek do rozmówcy;"
+  },
+  {
+   "code": "I.2.8",
+   "text": "wykonuje eksperymenty językowe, nadaje znaczenie czynnościom i doświadczeniom, tworząc charakterystyczne dla siebie formy wypowiedzi."
+  },
+  {
+   "code": "I.3.1",
+   "text": "czyta płynnie, poprawnie i wyraziście na głos teksty zbudowane z wyrazów opracowanych w toku zajęć, dotyczące rzeczywistych doświadczeń dzieci i ich oczekiwań poznawczych;"
+  },
+  {
+   "code": "I.3.2",
+   "text": "czyta w skupieniu po cichu teksty zapisane samodzielnie w zeszycie oraz teksty drukowane;"
+  },
+  {
+   "code": "I.3.3",
+   "text": "wyodrębnia postacie i zdarzenia w utworach literackich, ustala kolejność zdarzeń, ich wzajemną zależność, odróżnia zdarzenia istotne od mniej istotnych, postacie główne i drugorzędne; wskazuje cechy i ocenia bohaterów, uzasadnia swą ocenę, wskazuje wydarzenie zmieniające postępowanie bohatera, określa nastrój w utworze; odróżnia elementy świata fikcji od realnej rzeczywistości; byty rzeczywiste od medialnych, byty realistyczne od fikcyjnych;"
+  },
+  {
+   "code": "I.3.4",
+   "text": "wyszukuje w tekstach fragmenty według niego najpiękniejsze, najważniejsze, trudne do zrozumienia lub określone przez nauczyciela;"
+  },
+  {
+   "code": "I.3.5",
+   "text": "eksperymentuje, przekształca tekst, układa opowiadania twórcze, np. dalsze losy bohatera, komponuje początek i zakończenie tekstu na podstawie ilustracji lub przeczytanego fragmentu utworu;"
+  },
+  {
+   "code": "I.3.6",
+   "text": "wyróżnia w czytanych utworach literackich dialog, opowiadanie, opis;"
+  },
+  {
+   "code": "I.3.7",
+   "text": "czyta samodzielnie wybrane książki."
+  },
+  {
+   "code": "I.4.1",
+   "text": "pisze odręcznie, czytelnie, płynnie, zdania i tekst ciągły, w jednej linii; rozmieszcza właściwie tekst ciągły na stronie zeszytu, sprawdza i poprawia napisany tekst;"
+  },
+  {
+   "code": "I.4.2",
+   "text": "układa i zapisuje opowiadanie złożone z 6–10 poprawnych wypowiedzeń w ramach zagadnień opracowanych podczas zajęć; opisuje np. osobę, przedmiot, element świata przyrody na podstawie własnych obserwacji lub lektury;"
+  },
+  {
+   "code": "I.4.3",
+   "text": "pisze notatkę, życzenie, ogłoszenie, zaproszenie, podziękowanie, list; zapisuje adres nadawcy i odbiorcy; pisze krótkie teksty, wykorzystując aplikacje komputerowe;"
+  },
+  {
+   "code": "I.4.4",
+   "text": "pisze z pamięci i ze słuchu; przestrzega poprawności ortograficznej w wyrazach poznanych i opracowanych podczas zajęć;"
+  },
+  {
+   "code": "I.4.5",
+   "text": "stosuje poprawnie znaki interpunkcyjne na końcu zdania i przecinki przy wyliczaniu, zapisuje poznane i najczęściej stosowane skróty, w tym skróty matematyczne;"
+  },
+  {
+   "code": "I.4.6",
+   "text": "porządkuje wyrazy w kolejności alfabetycznej według pierwszej i drugiej litery;"
+  },
+  {
+   "code": "I.4.7",
+   "text": "zapisuje poprawnie liczebniki oraz wybrane, poznane w trakcie zajęć pojęcia dotyczące różnych dyscyplin naukowych;"
+  },
+  {
+   "code": "I.4.8",
+   "text": "stosuje poprawną wielkość liter w zapisie tytułów utworów, książek, poznanych nazw geograficznych, imion i nazwisk;"
+  },
+  {
+   "code": "I.4.9",
+   "text": "układa i zapisuje zdarzenia we właściwej kolejności, układa i zapisuje plan wypowiedzi."
+  },
+  {
+   "code": "I.5.1",
+   "text": "wyróżnia w wypowiedziach zdania, w zdaniach wyrazy, w wyrazach samogłoski i spółgłoski;"
+  },
+  {
+   "code": "I.5.2",
+   "text": "rozpoznaje zdania oznajmujące, pytające, rozkazujące w wypowiedziach ustnych i pisemnych;"
+  },
+  {
+   "code": "I.5.3",
+   "text": "przekształca zdania oznajmujące w pytania i odwrotnie oraz zdania pojedyncze w złożone;"
+  },
+  {
+   "code": "I.5.4",
+   "text": "rozróżnia rzeczowniki, czasowniki, przymiotniki i stosuje je w poprawnej formie;"
+  },
+  {
+   "code": "I.5.5",
+   "text": "rozpoznaje wyrazy o znaczeniu przeciwnym, wyrazy pokrewne i o znaczeniu bliskoznacznym;"
+  },
+  {
+   "code": "I.5.6",
+   "text": "łączy wyrazy w wypowiedzenia i poprawnie formułuje zdanie pojedyncze i zdanie złożone;"
+  },
+  {
+   "code": "I.5.7",
+   "text": "odróżnia i nazywa utwory wierszowane od pisanych prozą, określa, który tekst jest notatką, zagadką, listem, życzeniem, podziękowaniem, ogłoszeniem, opowiadaniem, opisem, listem."
+  },
+  {
+   "code": "I.6.1",
+   "text": "podejmuje próby zapisu nowych, samodzielnie poznanych wyrazów i sprawdza poprawność ich zapisu, korzystając ze słownika ortograficznego;"
+  },
+  {
+   "code": "I.6.2",
+   "text": "korzysta z różnych źródeł informacji, np. atlasów, czasopism dla dzieci, słowników i encyklopedii czy zasobów Internetu i rozwija swoje zainteresowania;"
+  },
+  {
+   "code": "I.6.3",
+   "text": "wykorzystuje nabyte umiejętności do rozwiązywania problemów i eksploracji świata, dbając o własny rozwój i tworząc indywidualne strategie uczenia się."
+  },
+  {
+   "code": "II.1.1",
+   "text": "określa i prezentuje wzajemne położenie przedmiotów na płaszczyźnie i w przestrzeni; określa i prezentuje kierunek ruchu przedmiotów oraz osób; określa położenie przedmiotu na prawo / na lewo od osoby widzianej z przodu (także przedstawionej na fotografii czy obrazku);"
+  },
+  {
+   "code": "II.1.2",
+   "text": "porównuje przedmioty pod względem wyróżnionej cechy wielkościowej, np. długości czy masy; dokonuje klasyfikacji przedmiotów;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "posługuje się pojęciami: pion, poziom, skos."
+  },
+  {
+   "code": "II.2.1",
+   "text": "liczy (w przód i wstecz) od podanej liczby po 1, po 2, po 10 itp.;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "odczytuje i zapisuje, za pomocą cyfr, liczby od zera do tysiąca oraz wybrane liczby do miliona (np. 1 500, 10 000, 800 000);"
+  },
+  {
+   "code": "II.2.3",
+   "text": "wyjaśnia znaczenie cyfr w zapisie liczby; wskazuje jedności, dziesiątki, setki itd., określa kolejność, posługując się liczbą porządkową;"
+  },
+  {
+   "code": "II.2.4",
+   "text": "porównuje liczby; porządkuje liczby od najmniejszej do największej i odwrotnie; rozumie sformułowania typu: liczba o 7 większa, liczba o 10 mniejsza; stosuje znaki: <, =, >."
+  },
+  {
+   "code": "II.3.1",
+   "text": "wyjaśnia istotę działań matematycznych – dodawania, odejmowania, mnożenia, dzielenia oraz związki między nimi; korzysta intuicyjnie z własności działań;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "dodaje do podanej liczby w pamięci i od podanej liczby odejmuje w pamięci: liczbę jednocyfrową, liczbę 10, liczbę 100 oraz wielokrotności 10 i 100 (w prostszych przykładach);"
+  },
+  {
+   "code": "II.3.3",
+   "text": "mnoży i dzieli w pamięci w zakresie tabliczki mnożenia; mnoży w pamięci przez 10 liczby mniejsze od 20; rozwiązuje równania z niewiadomą zapisaną w postaci okienka (uzupełnia okienko); stosuje własne strategie, wykonując obliczenia; posługuje się znakiem równości i znakami czterech podstawowych działań;"
+  },
+  {
+   "code": "II.3.4",
+   "text": "dodaje i odejmuje liczby dwucyfrowe, zapisując w razie potrzeby cząstkowe wyniki działań lub, wykonując działania w pamięci, od razu podaje wynik; oblicza sumy i różnice większych liczb w prostych przykładach typu: 250 + 50, 180 – 30; mnoży liczby dwucyfrowe przez 2, zapisując, jeśli ma taką potrzebę, cząstkowe wyniki działań; przy obliczeniach stosuje własne strategie."
+  },
+  {
+   "code": "II.4.1",
+   "text": "analizuje i rozwiązuje zadania tekstowe proste i wybrane złożone; dostrzega problem matematyczny oraz tworzy własną strategię jego rozwiązania, odpowiednią do warunków zadania; opisuje rozwiązanie za pomocą działań, równości z okienkiem, rysunku lub w inny wybrany przez siebie sposób;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "układa zadania i je rozwiązuje, tworzy łamigłówki matematyczne, wykorzystuje w tym procesie własną aktywność artystyczną, techniczną, konstrukcyjną; wybrane działania realizuje za pomocą prostych aplikacji komputerowych."
+  },
+  {
+   "code": "II.5.1",
+   "text": "rozpoznaje – w naturalnym otoczeniu (w tym na ścianach figur przestrzennych) i na rysunkach – figury geometryczne: prostokąt, kwadrat, trójkąt, koło; wyodrębnia te figury spośród innych figur; kreśli przy linijce odcinki i łamane; rysuje odręcznie prostokąty (w tym kwadraty), wykorzystując sieć kwadratową;"
+  },
+  {
+   "code": "II.5.2",
+   "text": "mierzy długości odcinków, boków figur geometrycznych itp.; podaje wynik pomiaru, posługując się jednostkami długości: centymetr, metr, milimetr; wyjaśnia związki między jednostkami długości; posługuje się wyrażeniami dwumianowanymi; wyjaśnia pojęcie kilometr;"
+  },
+  {
+   "code": "II.5.3",
+   "text": "mierzy obwody różnych figur za pomocą narzędzi pomiarowych, także w kontekstach z życia codziennego; oblicza obwód trójkąta i prostokąta (w tym także kwadratu) o danych bokach;"
+  },
+  {
+   "code": "II.5.4",
+   "text": "dostrzega symetrię w środowisku przyrodniczym, w sztuce użytkowej i innych wytworach człowieka obecnych w otoczeniu dziecka."
+  },
+  {
+   "code": "II.6.1",
+   "text": "klasyfikuje obiekty i różne elementy środowiska społeczno-przyrodniczego z uwagi na wyodrębnione cechy; dostrzega rytm w środowisku przyrodniczym, sztuce użytkowej i innych wytworach człowieka, obecnych w środowisku dziecka;"
+  },
+  {
+   "code": "II.6.2",
+   "text": "dzieli na dwie i cztery równe części, np. kartkę papieru, czekoladę; używa pojęć: połowa, dwa i pół, cztery równe części, czwarta część lub ćwierć;"
+  },
+  {
+   "code": "II.6.3",
+   "text": "wykonuje obliczenia pieniężne; zamienia złote na grosze i odwrotnie, rozróżnia nominały na monetach i banknotach, wskazuje różnice w ich sile nabywczej;"
+  },
+  {
+   "code": "II.6.4",
+   "text": "odczytuje godziny na zegarze ze wskazówkami oraz elektronicznym (wyświetlającym cyfry w systemie 24-godzinnym); wykonuje proste obliczenia dotyczące czasu; posługuje się jednostkami czasu: doba, godzina, minuta, sekunda; posługuje się stoperem, aplikacjami telefonu, tabletu, komputera; zapisuje daty np. swojego urodzenia lub datę bieżącą; posługuje się kalendarzem; odczytuje oraz zapisuje znaki rzymskie co najmniej do XII;"
+  },
+  {
+   "code": "II.6.5",
+   "text": "mierzy temperaturę za pomocą termometru oraz odczytuje ją;"
+  },
+  {
+   "code": "II.6.6",
+   "text": "dokonuje obliczeń szacunkowych w różnych sytuacjach życiowych;"
+  },
+  {
+   "code": "II.6.7",
+   "text": "waży; używa określeń: kilogram, dekagram, gram, tona; zna zależności między tymi jednostkami; odmierza płyny; używa określeń: litr, pół litra, ćwierć litra;"
+  },
+  {
+   "code": "II.6.8",
+   "text": "wykorzystuje warcaby, szachy i inne gry planszowe lub logiczne do rozwijania umiejętności myślenia strategicznego, logicznego, rozumienia zasad itd.; przekształca gry, tworząc własne strategie i zasady organizacyjne;"
+  },
+  {
+   "code": "II.6.9",
+   "text": "wykorzystuje nabyte umiejętności do rozwiązywania problemów, działań twórczych i eksploracji świata, dbając o własny rozwój i tworząc indywidualne strategie uczenia się."
+  },
+  {
+   "code": "III.1.1",
+   "text": "identyfikuje się z grupą społeczną, do której należy: rodzina, klasa w szkole, drużyna sportowa, społeczność lokalna, naród; respektuje normy i reguły postępowania w tych grupach;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "wyjaśnia, iż wszyscy ludzie posiadają prawa i obowiązki, wymienia własne prawa i obowiązki, przestrzega ich i stosuje je w codziennym życiu;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "przyjmuje konsekwencje swojego uczestnictwa w grupie i własnego w niej postępowania w odniesieniu do przyjętych norm i zasad;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "ocenia swoje postępowanie i innych osób, odnosząc się do poznanych wartości, takich jak: godność, honor, sprawiedliwość, obowiązkowość, odpowiedzialność, przyjaźń, życzliwość, umiar, powściągliwość, pomoc, zadośćuczynienie, przepraszanie, uznanie, uczciwość, wdzięczność oraz inne, respektowane przez środowisko szkolne;"
+  },
+  {
+   "code": "III.1.5",
+   "text": "przedstawia siebie i grupę, do której należy, zapisuje swój adres, adres szkoły, zawód i miejsce pracy rodziców; posługuje się danymi osobistymi wyłącznie w sytuacjach bezpiecznych dla siebie i reprezentowanych osób; jest powściągliwy w używaniu takich danych w sytuacjach nowych i wirtualnych;"
+  },
+  {
+   "code": "III.1.6",
+   "text": "rozpoznaje i nazywa wybrane grupy społeczne, do których nie należy, a które wzbudzają jego zainteresowanie, np. drużyny i kluby sportowe, zespoły artystyczne, a także inne narodowości;"
+  },
+  {
+   "code": "III.1.7",
+   "text": "opowiada ciekawostki historyczne dotyczące regionu, kraju, wyróżniając w nich postaci fikcyjne i realne;"
+  },
+  {
+   "code": "III.1.8",
+   "text": "stosuje pojęcia: porozumienie, umowa; uczestniczy w wyborach samorządu uczniowskiego w klasie, w szkole; wymienia przykłady powstałych w efekcie porozumień i umów grup społecznych, np. stowarzyszenia pomocy chorym i niepełnosprawnym dzieciom, organizacje ekologiczne, a także stowarzyszenia dużych grup społecznych, jak miasta i państwa czy Unia Europejska;"
+  },
+  {
+   "code": "III.1.9",
+   "text": "szanuje zwyczaje i tradycje różnych grup społecznych i narodów, przedstawia i porównuje zwyczaje ludzi, np. dotyczące świąt w różnych regionach Polski, a także w różnych krajach;"
+  },
+  {
+   "code": "III.1.10",
+   "text": "wykorzystuje pracę zespołową w procesie uczenia się, w tym przyjmując rolę lidera zespołu i komunikuje się za pomocą nowych technologii."
+  },
+  {
+   "code": "III.2.1",
+   "text": "opowiada o legendarnym powstaniu państwa polskiego, wyjaśnia związek legendy z powstaniem godła i barw narodowych, przedstawia wybrane legendy dotyczące regionu, w którym mieszka lub inne;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "rozpoznaje: godło, barwy, hymn narodowy, mundur wojskowy, wybrane stroje ludowe np. związane z regionem Polski, w którym mieszka;"
+  },
+  {
+   "code": "III.2.3",
+   "text": "uczestniczy w świętach narodowych i innych ważnych dniach pamięci narodowej; wykonuje kokardę narodową, biało-czerwony proporczyk; zachowuje się godnie i z szacunkiem podczas śpiewania lub słuchania hymnu, wciągania flagi na maszt itp.;"
+  },
+  {
+   "code": "III.2.4",
+   "text": "rozpoznaje i nazywa patrona szkoły, miejscowości, w której mieszka, wyjaśnia pojęcie „patron”, wymienia imiona i nazwiska, np. pierwszego władcy i króla Polski, obecnego prezydenta Polski, wymienia nazwę pierwszej stolicy Polski;"
+  },
+  {
+   "code": "III.2.5",
+   "text": "wyjaśnia znaczenie wybranych zwyczajów i tradycji polskich;"
+  },
+  {
+   "code": "III.2.6",
+   "text": "opisuje znaczenie dorobku minionych epok w życiu człowieka, jest świadomy, że stosuje w swej aktywności ten dorobek, np. cyfry arabskie i rzymskie, papier, mydło, instrumenty muzyczne itp.;"
+  },
+  {
+   "code": "III.2.7",
+   "text": "opowiada historię własnej rodziny, przedstawia wybrane postacie i prezentuje informacje o wielkich Polakach: królowa Jadwiga, król Stefan Batory, astronom Mikołaj Kopernik, noblistka Maria Skłodowska-Curie, alpinistka Wanda Rutkiewicz, papież Jan Paweł II, nauczycielka – cichociemna gen. Elżbieta Zawacka „Zo”."
+  },
+  {
+   "code": "IV.1.1",
+   "text": "rozpoznaje w swoim otoczeniu popularne gatunki roślin i zwierząt, w tym zwierząt hodowlanych, a także gatunki objęte ochroną;"
+  },
+  {
+   "code": "IV.1.2",
+   "text": "rozpoznaje i wyróżnia cechy ekosystemów, takich jak: łąka, jezioro, rzeka, morze, pole, staw, las, las gospodarczy; określa składowe i funkcje ekosystemu na wybranym przykładzie, np. las, warstwy lasu, polany, torfowiska, martwe drzewo w lesie;"
+  },
+  {
+   "code": "IV.1.3",
+   "text": "rozpoznaje wybrane zwierzęta i rośliny, których w naturalnych warunkach nie spotyka się w polskim środowisku przyrodniczym;"
+  },
+  {
+   "code": "IV.1.4",
+   "text": "odszukuje w różnych dostępnych zasobach, w tym internetowych, informacje dotyczące środowiska przyrodniczego, potrzebne do wykonania zadania, ćwiczenia;"
+  },
+  {
+   "code": "IV.1.5",
+   "text": "prowadzi proste hodowle roślin, przedstawia zasady opieki nad zwierzętami, domowymi, hodowlanymi i innymi;"
+  },
+  {
+   "code": "IV.1.6",
+   "text": "planuje, wykonuje proste obserwacje, doświadczenia i eksperymenty dotyczące obiektów i zjawisk przyrodniczych, tworzy notatki z obserwacji, wyjaśnia istotę obserwowanych zjawisk według procesu przyczynowo-skutkowego i czasowego;"
+  },
+  {
+   "code": "IV.1.7",
+   "text": "chroni przyrodę, wskazuje wybrane miejsca ochrony przyrody oraz parki narodowe, pomniki przyrody w najbliższym otoczeniu – miejscowości, regionie;"
+  },
+  {
+   "code": "IV.1.8",
+   "text": "segreguje odpady i ma świadomość przyczyn i skutków takiego postępowania."
+  },
+  {
+   "code": "IV.2.1",
+   "text": "przedstawia charakterystykę wybranych zajęć i zawodów ludzi znanych z miejsca zamieszkania oraz zawodów użyteczności publicznej: nauczyciel, żołnierz, policjant, strażak, lekarz, pielęgniarz czy leśnik, a ponadto rozumie istotę pracy w służbach mundurowych i medycznych;"
+  },
+  {
+   "code": "IV.2.2",
+   "text": "posługuje się numerami telefonów alarmowych, formułuje komunikat – wezwanie o pomoc: Policji, Pogotowia Ratunkowego, Straży Pożarnej;"
+  },
+  {
+   "code": "IV.2.3",
+   "text": "posługuje się danymi osobowymi w kontakcie ze służbami mundurowymi i medycznymi, w sytuacji zagrożenia zdrowia i życia;"
+  },
+  {
+   "code": "IV.2.4",
+   "text": "dba o higienę oraz estetykę własną i otoczenia;"
+  },
+  {
+   "code": "IV.2.5",
+   "text": "reaguje stosownym zachowaniem w sytuacji zagrożenia bezpieczeństwa, zdrowia jego lub innej osoby;"
+  },
+  {
+   "code": "IV.2.6",
+   "text": "zna podstawowe zasady udzielania pierwszej pomocy;"
+  },
+  {
+   "code": "IV.2.7",
+   "text": "wymienia wartości odżywcze produktów żywnościowych; ma świadomość znaczenia odpowiedniej diety dla utrzymania zdrowia, ogranicza spożywanie posiłków o niskich wartościach odżywczych i niezdrowych, zachowuje umiar w spożywaniu produktów słodzonych, zna konsekwencje zjadania ich w nadmiarze;"
+  },
+  {
+   "code": "IV.2.8",
+   "text": "przygotowuje posiłki służące utrzymaniu zdrowia;"
+  },
+  {
+   "code": "IV.2.9",
+   "text": "ubiera się odpowiednio do stanu pogody, poszukuje informacji na temat pogody, wykorzystując np. Internet;"
+  },
+  {
+   "code": "IV.2.10",
+   "text": "rozróżnia podstawowe znaki drogowe, stosuje przepisy bezpieczeństwa w ruchu drogowym i miejscach publicznych; przestrzega zasad zachowania się w środkach publicznego transportu zbiorowego;"
+  },
+  {
+   "code": "IV.2.11",
+   "text": "stosuje się do zasad bezpieczeństwa w szkole, odnajduje drogę ewakuacyjną, rozpoznaje znaki i symbole informujące o różnych rodzajach niebezpieczeństw oraz zachowuje się zgodnie z informacją w nich zawartą; stosuje zasady bezpiecznej zabawy w różnych warunkach i porach roku;"
+  },
+  {
+   "code": "IV.2.12",
+   "text": "ma świadomość istnienia zagrożeń ze środowiska naturalnego, np. nagła zmiana pogody, huragan, ulewne deszcze, burza, susza oraz ich następstwa: powódź, pożar, piorun; określa odpowiednie sposoby zachowania się człowieka w takich sytuacjach;"
+  },
+  {
+   "code": "IV.2.13",
+   "text": "ma świadomość obecności nieprawdziwych informacji, np. w przestrzeni wirtualnej, publicznej; sprawdza informacje, zadając pytania nauczycielowi, rodzicom, policjantowi;"
+  },
+  {
+   "code": "IV.2.14",
+   "text": "stosuje zasady bezpieczeństwa podczas korzystania z urządzeń cyfrowych, rozumie i respektuje ograniczenia związane z czasem pracy z takimi urządzeniami, oraz stosuje zasady netykiety;"
+  },
+  {
+   "code": "IV.2.15",
+   "text": "ma świadomość, iż nieodpowiedzialne korzystanie z technologii ma wpływ na utratę zdrowia człowieka;"
+  },
+  {
+   "code": "IV.2.16",
+   "text": "ma świadomość pozytywnego znaczenia technologii w życiu człowieka."
+  },
+  {
+   "code": "IV.3.1",
+   "text": "określa położenie i warunki naturalne swojej miejscowości oraz okolicy, opisuje charakterystyczne formy terenu, składniki przyrody, charakterystyczne miejsca, np. miejsca pamięci narodowej, najważniejsze zakłady pracy, w tym ważniejsze przedsiębiorstwa produkcyjne i usługowe, interesujące zabytki, pomniki, tereny rekreacyjne, parki krajobrazowe, parki narodowe;"
+  },
+  {
+   "code": "IV.3.2",
+   "text": "wskazuje na mapie fizycznej Polski jej granice, główne miasta, rzeki, nazwy krain geograficznych;"
+  },
+  {
+   "code": "IV.3.3",
+   "text": "czyta proste plany, wskazuje kierunki główne na mapie, odczytuje podstawowe znaki kartograficzne map, z których korzysta; za pomocą komputera, wpisując poprawnie adres, wyznacza np. trasę przejazdu rowerem;"
+  },
+  {
+   "code": "IV.3.4",
+   "text": "wymienia nazwę stolicy Polski i charakterystyczne obiekty, wyjaśnia znaczenie stolicy dla całego kraju, wskazuje na mapie jej położenie;"
+  },
+  {
+   "code": "IV.3.5",
+   "text": "przedstawia charakterystyczne dla Polski dyscypliny sportowe, gospodarcze lub inne np. artystyczną działalność człowieka, w której Polska odnosi sukcesy lub z niej słynie;"
+  },
+  {
+   "code": "IV.3.6",
+   "text": "wyznacza kierunki główne w terenie na podstawie cienia, określa, z którego kierunku wieje wiatr, rozpoznaje charakterystyczne rodzaje opadów;"
+  },
+  {
+   "code": "IV.3.7",
+   "text": "przedstawia położenie Ziemi w Układzie Słonecznym."
+  },
+  {
+   "code": "V.1.1",
+   "text": "wyróżnia w obrazach, ilustracjach, impresjach plastycznych, plakatach, na fotografiach: a) kształty obiektów – nadaje im nazwę i znaczenie, podaje części składowe, b) wielkości i proporcje, położenie obiektów i elementów złożonych, różnice i podobieństwa w wyglądzie tego samego przedmiotu w zależności od położenia i zmiany stanowiska osoby patrzącej na obiekt, c) barwę, walor różnych barw, różnice walorowe w zakresie jednej barwy, fakturę, d) cechy charakterystyczne i indywidualne ludzi w zależności od wieku, płci, typu budowy; cechy charakterystyczne zwierząt, różnice w budowie, kształcie, ubarwieniu, sposobach poruszania się;"
+  },
+  {
+   "code": "V.1.2",
+   "text": "określa w swoim otoczeniu kompozycje obiektów i zjawisk, np. zamknięte (mozaiki na dywanie, rytmy na przedmiotach użytkowych), otwarte (chmury, papiery ozdobne, pościel, firany), kompozycje o budowie symetrycznej."
+  },
+  {
+   "code": "V.2.1",
+   "text": "rysuje kredką, kredą, ołówkiem, patykiem (płaskim i okrągłym), piórem, węglem, mazakiem;"
+  },
+  {
+   "code": "V.2.2",
+   "text": "maluje farbami, tuszami przy użyciu pędzli (płaskich, okrągłych), palców, stempli;"
+  },
+  {
+   "code": "V.2.3",
+   "text": "wydziera, wycina, składa, przylepia, wykorzystując gazetę, papier kolorowy, makulaturę, karton, ścinki tekstylne itp.;"
+  },
+  {
+   "code": "V.2.4",
+   "text": "modeluje (lepi i konstruuje) z gliny, modeliny, plasteliny, mas papierowych i innych, zarówno z materiałów naturalnych i przemysłowych;"
+  },
+  {
+   "code": "V.2.5",
+   "text": "powiela za pomocą kalki, tuszu, farby, stempla wykonanego, np. z korka i innych tworzyw, a także przy pomocy prostych programów komputerowych;"
+  },
+  {
+   "code": "V.2.6",
+   "text": "wykonuje prace, modele, rekwizyty, impresje plastyczne potrzebne do aktywności artystycznej i naukowej;"
+  },
+  {
+   "code": "V.2.7",
+   "text": "wykonuje prace i impresje plastyczne jako formy przekazania i przedstawienia uczuć, nastrojów i zachowań (np. prezent, zaproszenie);"
+  },
+  {
+   "code": "V.2.8",
+   "text": "ilustruje sceny i sytuacje (realne i fantastyczne) inspirowane wyobraźnią, baśnią, opowiadaniem i muzyką; korzysta z narzędzi multimedialnych;"
+  },
+  {
+   "code": "V.2.9",
+   "text": "tworzy przy użyciu prostej aplikacji komputerowej, np. plakaty, ulotki i inne wytwory."
+  },
+  {
+   "code": "V.3.1",
+   "text": "nazywa dziedziny sztuk plastycznych, np. malarstwo, rzeźbę, w tym dziedziny sztuki użytkowej, np. meblarstwo, tkactwo, ceramikę, hafciarstwo, architekturę, grafikę komputerową;"
+  },
+  {
+   "code": "V.3.2",
+   "text": "rozpoznaje i nazywa podstawowe gatunki dzieł malarskich i graficznych: pejzaż, portret, scena rodzajowa; nazywa wybrane przykłady dzieł znanych artystów: malarzy, rzeźbiarzy, architektów z regionu swego pochodzenia lub innych;"
+  },
+  {
+   "code": "V.3.3",
+   "text": "wyjaśnia pojęcia: oryginał czy kopia obrazu lub rzeźby; miniatura obrazu lub rzeźby; reprodukcja itp.; wskazuje miejsca prezentacji sztuk plastycznych."
+  },
+  {
+   "code": "VI.1.1",
+   "text": "planuje i realizuje własne projekty / prace; realizując te prace / projekty współdziała w grupie;"
+  },
+  {
+   "code": "VI.1.2",
+   "text": "wyjaśnia znaczenie oraz konieczność zachowania ładu, porządku i dobrej organizacji miejsca pracy ze względów bezpieczeństwa;"
+  },
+  {
+   "code": "VI.1.3",
+   "text": "ocenia projekty / prace, wykorzystując poznane i zaakceptowane wartości: systematyczność działania, pracowitość, konsekwencja, gospodarność, oszczędność, umiar w odniesieniu do korzystania z czasu, materiałów, narzędzi i urządzeń;"
+  },
+  {
+   "code": "VI.1.4",
+   "text": "organizuje pracę, wykorzystuje urządzenia techniczne i technologie; zwraca uwagę na zdrowie i zachowanie bezpieczeństwa, z uwzględnieniem selekcji informacji, wykonywania czynności użytecznych lub potrzebnych."
+  },
+  {
+   "code": "VI.2.1",
+   "text": "odczytuje podstawowe informacje techniczne i stosuje w działaniu sposoby użytkowania: materiału, narzędzi, urządzenia zgodnie z instrukcją, w tym multimedialną;"
+  },
+  {
+   "code": "VI.2.2",
+   "text": "wykonuje przedmioty użytkowe, w tym dekoracyjne i modele techniczne: a) z zastosowaniem połączeń nierozłącznych: sklejanie klejem, wiązanie, szycie lub zszywanie zszywkami, sklejanie taśmą itp., b) używając połączeń rozłącznych: spinanie spinaczami biurowymi, wiązanie sznurkiem lub wstążką ozdobną, c) bez użycia kleju, taśm, zszywek, np. wybrane modele technik origami, modele kartonowe nacinane, d) z wykorzystaniem prądu elektrycznego: lampion, dekoracja świąteczna;"
+  },
+  {
+   "code": "VI.2.3",
+   "text": "stosuje poznaną technologię przy wykonywaniu przedmiotów użytkowych lub montowaniu wybranych modeli urządzeń technicznych;"
+  },
+  {
+   "code": "VI.2.4",
+   "text": "wykonuje przedmiot / model / pracę według własnego planu i opracowanego sposobu działania."
+  },
+  {
+   "code": "VI.3.1",
+   "text": "wyjaśnia działanie i funkcję narzędzi i urządzeń wykorzystywanych w gospodarstwie domowym i szkole;"
+  },
+  {
+   "code": "VI.3.2",
+   "text": "posługuje się bezpiecznie prostymi narzędziami pomiarowymi, urządzeniami z gospodarstwa domowego, a także urządzeniami dostępnymi w szkole."
+  },
+  {
+   "code": "VII.1.1",
+   "text": "układa w logicznym porządku: obrazki, teksty, polecenia (instrukcje) składające się m.in. na codzienne czynności;"
+  },
+  {
+   "code": "VII.1.2",
+   "text": "tworzy polecenie lub sekwencje poleceń dla określonego planu działania prowadzące do osiągnięcia celu;"
+  },
+  {
+   "code": "VII.1.3",
+   "text": "rozwiązuje zadania, zagadki i łamigłówki prowadzące do odkrywania algorytmów."
+  },
+  {
+   "code": "VII.2.1",
+   "text": "programuje wizualnie: proste sytuacje lub historyjki według pomysłów własnych i pomysłów opracowanych wspólnie z innymi uczniami, pojedyncze polecenia, a także ich sekwencje sterujące obiektem na ekranie komputera bądź innego urządzenia cyfrowego;"
+  },
+  {
+   "code": "VII.2.2",
+   "text": "tworzy proste rysunki, dokumenty tekstowe, łącząc tekst z grafiką, np. zaproszenia, dyplomy, ulotki, ogłoszenia; powiększa, zmniejsza, kopiuje, wkleja i usuwa elementy graficzne i tekstowe – doskonali przy tym umiejętności pisania, czytania, rachowania i prezentowania swoich pomysłów;"
+  },
+  {
+   "code": "VII.2.3",
+   "text": "zapisuje efekty swojej pracy we wskazanym miejscu."
+  },
+  {
+   "code": "VII.3.1",
+   "text": "posługuje się komputerem lub innym urządzeniem cyfrowym oraz urządzeniami zewnętrznymi przy wykonywaniu zadania;"
+  },
+  {
+   "code": "VII.3.2",
+   "text": "kojarzy działanie komputera lub innego urządzenia cyfrowego z efektami pracy z oprogramowaniem;"
+  },
+  {
+   "code": "VII.3.3",
+   "text": "korzysta z udostępnionych mu stron i zasobów internetowych."
+  },
+  {
+   "code": "VII.4.1",
+   "text": "współpracuje z uczniami, wymienia się z nimi pomysłami i doświadczeniami, wykorzystując technologię;"
+  },
+  {
+   "code": "VII.4.2",
+   "text": "wykorzystuje możliwości technologii do komunikowania się w procesie uczenia się."
+  },
+  {
+   "code": "VII.5.1",
+   "text": "posługuje się udostępnioną mu technologią zgodnie z ustalonymi zasadami;"
+  },
+  {
+   "code": "VII.5.2",
+   "text": "rozróżnia pożądane i niepożądane zachowania innych osób (również uczniów) korzystających z technologii, zwłaszcza w sieci Internet;"
+  },
+  {
+   "code": "VII.5.3",
+   "text": "przestrzega zasad dotyczących korzystania z efektów pracy innych osób i związanych z bezpieczeństwem w Internecie."
+  },
+  {
+   "code": "VIII.1.1",
+   "text": "słucha, poszukuje źródeł dźwięku i je identyfikuje;"
+  },
+  {
+   "code": "VIII.1.2",
+   "text": "słucha muzyki w połączeniu z aktywnością ruchową, gestami dźwiękotwórczymi: klaskanie, pstrykanie, tupanie, uderzanie o uda itp. oraz z towarzyszeniem prostych opracowań instrumentalnych;"
+  },
+  {
+   "code": "VIII.1.3",
+   "text": "reaguje na sygnały muzyczne w różnych sytuacjach zadaniowych;"
+  },
+  {
+   "code": "VIII.1.4",
+   "text": "odróżnia dźwięki muzyki, np. wysokie – niskie, długie – krótkie, ciche – głośne, głosy ludzkie: sopran, bas; odróżnia i nazywa wybrane instrumenty muzyczne;"
+  },
+  {
+   "code": "VIII.1.5",
+   "text": "rozróżnia muzykę wykonywaną przez solistę, chór, orkiestrę;"
+  },
+  {
+   "code": "VIII.1.6",
+   "text": "rozróżnia na podstawie słuchanego utworu muzykę: smutną, wesołą, skoczną, marszową itp.;"
+  },
+  {
+   "code": "VIII.1.7",
+   "text": "słucha w skupieniu krótkich utworów muzycznych."
+  },
+  {
+   "code": "VIII.2.1",
+   "text": "śpiewa różne zestawy głosek, sylaby, wykorzystuje poznane melodie i tworzy własne, naśladuje odgłosy zwierząt;"
+  },
+  {
+   "code": "VIII.2.2",
+   "text": "nuci poznane melodie, śpiewa piosenki podczas zabawy, nauki, uroczystości szkolnych, świąt w tym świąt narodowych;"
+  },
+  {
+   "code": "VIII.2.3",
+   "text": "śpiewa śpiewanki, piosenki i pieśni charakterystyczne dla tradycji i zwyczajów polskich, kilka utworów patriotycznych i historycznych;"
+  },
+  {
+   "code": "VIII.2.4",
+   "text": "śpiewa dbając o prawidłową postawę, artykulację i oddech, przy zachowaniu naturalnej skali głosu;"
+  },
+  {
+   "code": "VIII.2.5",
+   "text": "rozpoznaje i śpiewa hymn Polski,"
+  },
+  {
+   "code": "VIII.2.6",
+   "text": "śpiewa kilka wybranych krótkich piosenek w języku obcym nowożytnym."
+  },
+  {
+   "code": "VIII.3.1",
+   "text": "przedstawia ruchem treść muzyczną (np. dynamikę, nastrój, wysokość dźwięku, tempo, artykulację) oraz treść pozamuzyczną (np. fabułę, odczucia, przekład znaczeniowy słów);"
+  },
+  {
+   "code": "VIII.3.2",
+   "text": "interpretuje ruchem schematy rytmiczne;"
+  },
+  {
+   "code": "VIII.3.3",
+   "text": "tworzy improwizacje ruchowe inspirowane wyliczankami, rymowankami i rytmizowanymi tekstami;"
+  },
+  {
+   "code": "VIII.3.4",
+   "text": "wykonuje pląsy;"
+  },
+  {
+   "code": "VIII.3.5",
+   "text": "porusza się i tańczy według utworzonych przez siebie układów ruchowych, z rekwizytem, bez rekwizytu do muzyki i przy muzyce;"
+  },
+  {
+   "code": "VIII.3.6",
+   "text": "tworzy sekwencje i układy poruszania się do ulubionych przez siebie utworów muzycznych, wykorzystuje je do animacji i zabawy w grupie;"
+  },
+  {
+   "code": "VIII.3.7",
+   "text": "tańczy według układów ruchowych charakterystycznych dla wybranych tańców (w tym integracyjnych, ludowych polskich oraz innych krajów Europy i świata)."
+  },
+  {
+   "code": "VIII.4.1",
+   "text": "gra zadane przez nauczyciela i własne schematy rytmiczne;"
+  },
+  {
+   "code": "VIII.4.2",
+   "text": "wykonuje tematy rytmiczne wybranych, znanych utworów muzycznych (ludowych, popularnych, dziecięcych, klasycznych, wokalnych, instrumentalnych, polskich i zagranicznych) z użyciem instrumentów perkusyjnych;"
+  },
+  {
+   "code": "VIII.4.3",
+   "text": "realizuje schematy i tematy rytmiczne, eksperymentuje przy użyciu np. patyczków, pudełek, papieru, trawy, piszczałek, gwizdków, kogucików na wodę;"
+  },
+  {
+   "code": "VIII.4.4",
+   "text": "wykonuje instrumenty m.in. z materiałów naturalnych i innych oraz wykorzystuje tak powstałe instrumenty do akompaniamentu, realizacji dźwięku podczas zabaw i zadań edukacyjnych, organizacji koncertów i przedstawień teatralnych;"
+  },
+  {
+   "code": "VIII.4.5",
+   "text": "wykonuje akompaniament do śpiewu, stosuje gesty dźwiękotwórcze (np. tupanie, klaskanie, pstrykanie, uderzanie o uda);"
+  },
+  {
+   "code": "VIII.4.6",
+   "text": "eksperymentuje i poszukuje dźwięków, fragmentów znanych melodii przy użyciu np. dzwonków, ksylofonu, fletu podłużnego, flażoletu – flecika polskiego;"
+  },
+  {
+   "code": "VIII.4.7",
+   "text": "gra melodie piosenek i utworów instrumentalnych, do wyboru: na dzwonkach, ksylofonie, flecie podłużnym, flażolecie – fleciku polskim lub innych."
+  },
+  {
+   "code": "VIII.5.1",
+   "text": "wyjaśnia różne formy zapisu dźwięków, muzyki, np. nagranie przy pomocy komputera, dyktafonu, telefonu, czy zapis przy pomocy notacji muzycznej;"
+  },
+  {
+   "code": "VIII.5.2",
+   "text": "zapisuje w zabawie z instrumentami perkusyjnymi dźwięki np. poprzez układ piktogramów, klocków rytmicznych, kolorów, liczb, czy obrazków; szyfruje, koduje, wykorzystuje utworzony zapis w zabawie;"
+  },
+  {
+   "code": "VIII.5.3",
+   "text": "korzysta z wybranego zapisu melodii w czasie gry na instrumencie: dzwonkach, ksylofonie, flecie podłużnym, flażolecie – fleciku polskim."
+  },
+  {
+   "code": "IX.1.1",
+   "text": "współpracuje z rodzicami w codziennych działaniach na rzecz utrzymania zdrowia (np. zachowanie higieny ciała, wybór stroju sportowego zgodnego z miejscem prowadzenia zajęć oraz pogodą);"
+  },
+  {
+   "code": "IX.1.2",
+   "text": "wymienia przykłady aktywności fizycznej, które może wykonywać w domu, szkole i na świeżym powietrzu (np. wie, jak aktywnie spędzać przerwy, weekendy czy wakacje);"
+  },
+  {
+   "code": "IX.1.3",
+   "text": "rozpoznaje i nazywa różnorodne formy aktywności fizycznej;"
+  },
+  {
+   "code": "IX.1.4",
+   "text": "podejmuje aktywność fizyczną, mającą na celu utrzymanie zdrowia i zapobieganie wadom postawy;"
+  },
+  {
+   "code": "IX.1.5",
+   "text": "wykonuje rozgrzewkę i rozumie jej cel;"
+  },
+  {
+   "code": "IX.1.6",
+   "text": "systematycznie, wytrwale i świadomie wykonuje ćwiczenia fizyczne oraz podejmuje nowe wyzwa-nia ruchowe;"
+  },
+  {
+   "code": "IX.1.7",
+   "text": "respektuje zasady zabaw i gier ruchowych oraz gier zespołowych;"
+  },
+  {
+   "code": "IX.1.8",
+   "text": "omawia zasady bezpiecznego poruszania się pieszo, na rowerze, hulajnodze i rolkach;"
+  },
+  {
+   "code": "IX.1.9",
+   "text": "omawia zasady bezpiecznego przebywania nad wodą i w górach – uwzględniając zasady zachowa-nia w środowisku naturalnym oraz ochrony przyrody."
+  },
+  {
+   "code": "IX.2.1",
+   "text": "posiada umiejętności związane z przemieszczaniem, tj. umiejętność dotyczącą: a) chodzenia i maszerowania ze zmianą kierunku i tempa, z zachowaniem rytmu i koordynacji, b) biegania krótkich dystansów ze zmianą kierunku i tempa, c) skakania, podskakiwania i przeskakiwania (np. skoki obunóż i jednonóż w miejscu i ruchu, po-konywanie przeszkód o różnej wysokości i szerokości, skok w dal dowolnym sposobem z miej-sca i z rozbiegu, skoki przez skakankę lub gumę), d) wspinania się na niskich wysokościach, e) czołgania w różnych kierunkach i pod przeszkodami;"
+  },
+  {
+   "code": "IX.2.2",
+   "text": "posiada umiejętności związane z posługiwaniem się przyborami i manipulowaniem nimi, tj. umie-jętność dotyczącą: a) rzucania jednorącz małymi przyborami do celu nieruchomego i ruchomego, b) podawania przyborów oburącz sprzed klatki piersiowej i znad głowy, w miejscu i ruchu oraz chwytania przyborów w miejscu i ruchu, c) uderzania piłki (kopnięcia) w miejscu i ruchu, do partnera lub celu, z różną siłą i w różnych kie-runkach, d) odbijania piłki – oburącz lub jednorącz w górę i w kierunku partnera, e) uderzania przyborem (np. kijem, rakietą), f) toczenia, podnoszenia i przenoszenia przyborów, g) celowania i trafiania do wyznaczonego celu – rzucając, kopiąc, odbijając i uderzając przybór;"
+  },
+  {
+   "code": "IX.2.3",
+   "text": "posiada umiejętności związane z utrzymywaniem równowagi, kontroli ciała i orientacji w prze-strzeni, tj. umiejętności dotyczące: a) utrzymania równowagi w pozycjach statycznych i dynamicznych z przyborem i bez, b) wykonywania rotacji ciała wokół osi pionowej i poziomej (np. obrót w miejscu i ruchu, przewrót w przód z przysiadu podpartego), c) wykonywania skrętów i zwrotów w sposób kontrolowany, d) przenoszenia ciężaru ciała z jednej strony na drugą, e) utrzymywania prawidłowej postawy w różnych pozycjach."
+  },
+  {
+   "code": "IX.3.1",
+   "text": "wykonuje ćwiczenia rytmiczne przy muzyce;"
+  },
+  {
+   "code": "IX.3.2",
+   "text": "uczestniczy w zabawach i grach ruchowych, grach zespołowych, z wykorzystaniem dostępnego sprzętu sportowego;"
+  },
+  {
+   "code": "IX.3.3",
+   "text": "wykonuje podstawowe elementy techniczne z piłką lub innym przyborem charakterystycznym dla gier zespołowych: kozłowanie w miejscu i ruchu, podawanie i chwytanie, odbijanie, uderzanie i pro-wadzenie, rzucanie, uderzanie do celu;"
+  },
+  {
+   "code": "IX.3.4",
+   "text": "współpracuje z innymi przy tworzeniu i realizacji zabaw ruchowych;"
+  },
+  {
+   "code": "IX.3.5",
+   "text": "korzysta z dostępnego sprzętu sportowego, takiego jak: rolki, łyżwy, sanki, hulajnoga i rower, do-stosowując sposób jazdy do warunków i zasad bezpieczeństwa;"
+  },
+  {
+   "code": "IX.3.6",
+   "text": "przestrzega zasad fair play w zabawach i grach ruchowych oraz grach zespołowych."
+  },
+  {
+   "code": "X.1.1",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: ja i moi bliscy (rodzina, przyjaciele);"
+  },
+  {
+   "code": "X.1.2",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: moje miejsce zamieszkania (mój dom, moja miejscowość);"
+  },
+  {
+   "code": "X.1.3",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: moja szkoła;"
+  },
+  {
+   "code": "X.1.4",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: popularne zawody;"
+  },
+  {
+   "code": "X.1.5",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: mój dzień, moje zabawy;"
+  },
+  {
+   "code": "X.1.6",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: jedzenie;"
+  },
+  {
+   "code": "X.1.7",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: sklep;"
+  },
+  {
+   "code": "X.1.8",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: mój czas wolny i wakacje;"
+  },
+  {
+   "code": "X.1.9",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: święta i tradycje, mój kraj;"
+  },
+  {
+   "code": "X.1.10",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: sport;"
+  },
+  {
+   "code": "X.1.11",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: moje samopoczucie;"
+  },
+  {
+   "code": "X.1.12",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: przyroda wokół mnie;"
+  },
+  {
+   "code": "X.1.13",
+   "text": "posługuje się bardzo podstawowym zasobem środków językowych dotyczących jego samego i jego najbliższego otoczenia, umożliwiającym realizację pozostałych wymagań ogólnych w zakresie następujących tematów: świat baśni i wyobraźni."
+  },
+  {
+   "code": "X.2.1",
+   "text": "rozumie bardzo proste wypowiedzi ustne, artykułowane wyraźnie i powoli, w standardowej odmianie języka: reaguje na polecenia;"
+  },
+  {
+   "code": "X.2.2",
+   "text": "rozumie bardzo proste wypowiedzi ustne, artykułowane wyraźnie i powoli, w standardowej odmianie języka: rozumie sens krótkich wypowiedzi, opowiadań, bajek i historyjek oraz prostych piosenek i wierszyków, szczególnie gdy są wspierane, np. obrazkami, rekwizytami, ruchem, mimiką, gestami, dodatkowymi dźwiękami;"
+  },
+  {
+   "code": "X.2.3",
+   "text": "rozumie bardzo proste wypowiedzi ustne, artykułowane wyraźnie i powoli, w standardowej odmianie języka: znajduje w wypowiedzi określone informacje."
+  },
+  {
+   "code": "X.3.1",
+   "text": "rozumie wyrazy oraz jedno- lub kilkuzdaniowe, bardzo proste wypowiedzi pisemne (np. historyjki obrazkowe z tekstem, opowiadania): rozumie ogólny sens tekstu, szczególnie gdy jest wspierany obrazem lub dźwiękiem;"
+  },
+  {
+   "code": "X.3.2",
+   "text": "rozumie wyrazy oraz jedno- lub kilkuzdaniowe, bardzo proste wypowiedzi pisemne (np. historyjki obrazkowe z tekstem, opowiadania): znajduje w wypowiedzi określone informacje."
+  },
+  {
+   "code": "X.4.1",
+   "text": "powtarza wyrazy i proste zdania;"
+  },
+  {
+   "code": "X.4.2",
+   "text": "tworzy bardzo proste i krótkie wypowiedzi według wzoru, np. nazywa obiekty z otoczenia i opisuje je, nazywa czynności;"
+  },
+  {
+   "code": "X.4.3",
+   "text": "recytuje wiersze, rymowanki, odgrywa dialogi, śpiewa piosenki – samodzielnie lub w grupie np. w realizacji małych form teatralnych;"
+  },
+  {
+   "code": "X.4.4",
+   "text": "używa poznanych wyrazów i zwrotów podczas zabawy."
+  },
+  {
+   "code": "X.5.1",
+   "text": "przepisuje wyrazy i proste zdania;"
+  },
+  {
+   "code": "X.5.2",
+   "text": "pisze pojedyncze wyrazy i zwroty;"
+  },
+  {
+   "code": "X.5.3",
+   "text": "pisze bardzo proste i krótkie zdania według wzoru i samodzielnie."
+  },
+  {
+   "code": "X.6.1",
+   "text": "reaguje werbalnie i niewerbalnie na polecenia;"
+  },
+  {
+   "code": "X.6.2",
+   "text": "przedstawia siebie i inne osoby – mówi np. jak się nazywa, ile ma lat, skąd pochodzi, co potrafi robić;"
+  },
+  {
+   "code": "X.6.3",
+   "text": "zadaje pytania i udziela odpowiedzi w ramach wyuczonych zwrotów;"
+  },
+  {
+   "code": "X.6.4",
+   "text": "stosuje podstawowe zwroty grzecznościowe, np. wita się i żegna, dziękuje, prosi, przeprasza;"
+  },
+  {
+   "code": "X.6.5",
+   "text": "wyraża swoje upodobania."
+  },
+  {
+   "code": "X.7",
+   "text": "W zakresie przetwarzania tekstu uczeń nazywa w języku obcym nowożytnym np. osoby, zwierzęta, przedmioty, czynności – z najbliższego otoczenia oraz przedstawione w materiałach wizualnych i audiowizualnych."
+  },
+  {
+   "code": "X.8.1",
+   "text": "wie, że ludzie posługują się różnymi językami i aby się z nimi porozumieć, warto nauczyć się ich języka;"
+  },
+  {
+   "code": "X.8.2",
+   "text": "posiada podstawowe informacje o krajach, w których ludzie posługują się danym językiem obcym nowożytnym."
+  },
+  {
+   "code": "X.9",
+   "text": "potrafi określić, czego się nauczył, i wie, w jaki sposób może samodzielnie pracować nad językiem (np. przez oglądanie bajek w języku obcym nowożytnym, korzystanie ze słowników obrazkowych i gier edukacyjnych)."
+  },
+  {
+   "code": "X.10",
+   "text": "współpracuje z rówieśnikami w trakcie nauki."
+  },
+  {
+   "code": "X.11",
+   "text": "korzysta ze źródeł informacji w języku obcym nowożytnym (np. ze słowników obrazkowych, książeczek), również za pomocą technologii informacyjno-komunikacyjnych."
+  },
+  {
+   "code": "XI.1.1",
+   "text": "dostrzega i rozumie wartość swego języka ojczystego, ma świadomość swojej tożsamości narodowej lub etnicznej;"
+  },
+  {
+   "code": "XI.1.2",
+   "text": "poznaje elementy przyrody, kultury materialnej i duchowej mniejszości narodowej lub etnicznej, do której należy;"
+  },
+  {
+   "code": "XI.1.3",
+   "text": "poznaje elementy historii mniejszości narodowej lub etnicznej, do której należy."
+  },
+  {
+   "code": "XI.2.1",
+   "text": "uważnie słucha wypowiedzi i korzysta z przekazywanych informacji;"
+  },
+  {
+   "code": "XI.2.2",
+   "text": "czyta ze zrozumieniem teksty literackie oraz informacyjne;"
+  },
+  {
+   "code": "XI.2.3",
+   "text": "wyciąga wnioski z przesłanek zawartych w tekście;"
+  },
+  {
+   "code": "XI.2.4",
+   "text": "wyszukuje w tekście potrzebne informacje i w miarę możliwości korzysta ze słowników i encyklopedii przeznaczonych dla dzieci na I etapie edukacyjnym;"
+  },
+  {
+   "code": "XI.2.5",
+   "text": "zna formy użytkowe: życzenia, zaproszenie, zawiadomienie, list, notatka do kroniki;"
+  },
+  {
+   "code": "XI.2.6",
+   "text": "zna i stosuje formy grzecznościowe w kontaktach międzyludzkich;"
+  },
+  {
+   "code": "XI.2.7",
+   "text": "tworzy w formie ustnej i pisemnej kilkuzdaniową wypowiedź, krótkie opowiadanie i opis, list prywatny, życzenia, zaproszenie;"
+  },
+  {
+   "code": "XI.2.8",
+   "text": "dobiera właściwe formy komunikowania się w różnych sytuacjach społecznych;"
+  },
+  {
+   "code": "XI.2.9",
+   "text": "przejawia wrażliwość estetyczną w wypowiedziach inspirowanych twórczością dla dzieci, tworzy, przekształca i rozwija swoje wypowiedzi;"
+  },
+  {
+   "code": "XI.2.10",
+   "text": "uczestniczy w rozmowach: zadaje pytania, udziela odpowiedzi i prezentuje własne zdanie;"
+  },
+  {
+   "code": "XI.2.11",
+   "text": "poszerza zasób słownictwa, czytając teksty literackie oraz inne teksty kultury;"
+  },
+  {
+   "code": "XI.2.12",
+   "text": "zna alfabet: rozróżnia litery, głoski, znaki fonetyczne; dzieli wyrazy na sylaby; oddziela wyrazy w zdaniu, oddziela zdania w tekście i poprawnie je zapisuje (zgodnie z elementarnymi zasadami ortografii i interpunkcji;"
+  },
+  {
+   "code": "XI.2.13",
+   "text": "pisze czytelnie i estetycznie;"
+  },
+  {
+   "code": "XI.2.14",
+   "text": "przepisuje teksty, pisze z pamięci i ze słuchu; w miarę swoich możliwości samodzielnie realizuje pisemne zadania domowe."
+  },
+  {
+   "code": "XI.3.1",
+   "text": "w tekście literackim wybiera określone fragmenty, określa czas i miejsce akcji, wskazuje głównych bohaterów;"
+  },
+  {
+   "code": "XI.3.2",
+   "text": "czyta i recytuje, z uwzględnieniem interpunkcji, intonacji, akcentów, poprawnej wymowy;"
+  },
+  {
+   "code": "XI.3.3",
+   "text": "wykorzystuje teksty literackie do tworzenia własnych wypowiedzi;"
+  },
+  {
+   "code": "XI.3.4",
+   "text": "czyta wskazane teksty literackie i wypowiada się na ich temat."
+  },
+  {
+   "code": "XII.1.1",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: ja i moi bliscy: rodzina, przyjaciele;"
+  },
+  {
+   "code": "XII.1.2",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: mój dom, pomieszczenia, meble, sprzęty użytku codziennego;"
+  },
+  {
+   "code": "XII.1.3",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: jedzenie, artykuły spożywcze, owoce i warzywa, posiłki i potrawy;"
+  },
+  {
+   "code": "XII.1.4",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: moja szkoła: moja klasa, przybory szkolne;"
+  },
+  {
+   "code": "XII.1.5",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: przyroda wokół mnie;"
+  },
+  {
+   "code": "XII.1.6",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: czas: kalendarz, pory roku, miesiące, dni tygodnia;"
+  },
+  {
+   "code": "XII.1.7",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: Kaszuby, moje środowisko lokalne, moja miejscowość na mapie Kaszub i Polski;"
+  },
+  {
+   "code": "XII.1.8",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: popularne i tradycyjne zawody związane z życiem na Kaszubach;"
+  },
+  {
+   "code": "XII.1.9",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: zakupy, sklep, rynek, targowisko;"
+  },
+  {
+   "code": "XII.1.10",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: mój dzień (plan dnia), mój czas wolny, wakacje;"
+  },
+  {
+   "code": "XII.1.11",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: moje zainteresowania, zabawy i zabawki dziecięce;"
+  },
+  {
+   "code": "XII.1.12",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: święta i tradycje (Gòdë i Jastrë);"
+  },
+  {
+   "code": "XII.1.13",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: świat baśni i wyobraźni, bohaterowie bajek i mitów kaszubskich."
+  },
+  {
+   "code": "XII.2.1",
+   "text": "rozumie proste wypowiedzi ustne artykułowane wyraźnie, powoli;"
+  },
+  {
+   "code": "XII.2.2",
+   "text": "reaguje ruchem, gestem i słownie na polecenia;"
+  },
+  {
+   "code": "XII.2.3",
+   "text": "rozumie sens krótkich wypowiedzi, opowiadań, bajek i historyjek oraz prostych piosenek i wierszyków i innych tekstów, szczególnie gdy są wspierane, np. obrazkami, rekwizytami, ruchem, mimiką, gestami, dodatkowymi dźwiękami;"
+  },
+  {
+   "code": "XII.2.4",
+   "text": "rozumie sens tekstu, szczególnie gdy jest wspierany obrazem lub dźwiękiem;"
+  },
+  {
+   "code": "XII.2.5",
+   "text": "znajduje określone informacje w usłyszanym tekście;"
+  },
+  {
+   "code": "XII.2.6",
+   "text": "potrafi odróżniać ważne i mniej ważne informacje w usłyszanym tekście."
+  },
+  {
+   "code": "XII.3.1",
+   "text": "rozumie sens tekstu, szczególnie gdy jest wspierany obrazem lub dźwiękiem;"
+  },
+  {
+   "code": "XII.3.2",
+   "text": "znajduje określone informacje w tekście pisanym;"
+  },
+  {
+   "code": "XII.3.3",
+   "text": "poprawnie czyta bardzo krótkie teksty literackie;"
+  },
+  {
+   "code": "XII.3.4",
+   "text": "czyta proste nieliterackie teksty;"
+  },
+  {
+   "code": "XII.3.5",
+   "text": "podczas czytania uwzględnia dykcję, pauzy i akcent."
+  },
+  {
+   "code": "XII.4.1",
+   "text": "powtarza wyrazy i proste zdania w języku kaszubskim;"
+  },
+  {
+   "code": "XII.4.2",
+   "text": "wygłasza z pamięci bardzo proste i krótkie teksty w języku kaszubskim: wiersze, rymowanki, piosenki z repertuaru dziecięcego – samodzielnie lub w grupie (np. podczas miniprzedstawienia teatralnego);"
+  },
+  {
+   "code": "XII.4.3",
+   "text": "tworzy bardzo proste i krótkie wypowiedzi według wzoru, np. nazywa obiekty z otoczenia i opisuje je, nazywa czynności;"
+  },
+  {
+   "code": "XII.4.4",
+   "text": "używa poznanych wyrazów i zwrotów podczas zabawy."
+  },
+  {
+   "code": "XII.5.1",
+   "text": "przepisuje pojedyncze wyrazy i zwroty;"
+  },
+  {
+   "code": "XII.5.2",
+   "text": "pisze proste i krótkie zdania według wcześniej poznanych schematów;"
+  },
+  {
+   "code": "XII.5.3",
+   "text": "pisze, stosując w tekstach elementarne zasady ortografii kaszubskiej i interpunkcji."
+  },
+  {
+   "code": "XII.6.1",
+   "text": "reaguje werbalnie i niewerbalnie na polecenia;"
+  },
+  {
+   "code": "XII.6.2",
+   "text": "przedstawia siebie i inne osoby – mówi np. jak się nazywa, ile ma lat, skąd pochodzi;"
+  },
+  {
+   "code": "XII.6.3",
+   "text": "zadaje pytania i udziela odpowiedzi w ramach wyuczonych zwrotów;"
+  },
+  {
+   "code": "XII.6.4",
+   "text": "stosuje podstawowe zwroty grzecznościowe typowe dla kultury kaszubskiej (np. wita się i żegna, dziękuje, prosi, przeprasza)."
+  },
+  {
+   "code": "XII.7.1",
+   "text": "nazywa w języku kaszubskim przedstawione w materiałach wizualnych i audiowizualnych obiekty (np. osoby, zwierzęta, przedmioty) i czynności;"
+  },
+  {
+   "code": "XII.7.2",
+   "text": "podaje w języku polskim znaczenie prostych słów lub zwrotów sformułowanych w języku kaszubskim;"
+  },
+  {
+   "code": "XII.7.3",
+   "text": "podaje w języku kaszubskim znaczenie prostych słów lub zwrotów sformułowanych w języku polskim;"
+  },
+  {
+   "code": "XII.7.4",
+   "text": "przekazuje w języku polskim ogólny sens tekstu słuchanego w języku kaszubskim."
+  },
+  {
+   "code": "XII.8.1",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: perspektywa świata: moja miejscowość, moja gmina i mój powiat na Kaszubach, mój region (geografia i przyroda regionu);"
+  },
+  {
+   "code": "XII.8.2",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: przestrzeń regionu: architektura lokalna i obiekty zabytkowe typowe dla kultury lokalnej;"
+  },
+  {
+   "code": "XII.8.3",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: geografia literacka: moja wieś, miasto, gmina, powiat w legendach i innych tekstach literackich;"
+  },
+  {
+   "code": "XII.8.4",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: symbole Kaszub: godło;"
+  },
+  {
+   "code": "XII.8.5",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: stworzenie świata i świat ludzi w kaszubskojęzycznej biblii dla dzieci i legendach;"
+  },
+  {
+   "code": "XII.8.6",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: rok obrzędowy na Kaszubach: Gòdë, Jastrë, obchodzenie świąt w mojej rodzinie;"
+  },
+  {
+   "code": "XII.8.7",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: obrzędowość rodzinna: ślub, wesele, narodziny, urodziny; tradycja chleba;"
+  },
+  {
+   "code": "XII.8.8",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: wartości w kaszubskich bajkach: mądrość, przyjaźń;"
+  },
+  {
+   "code": "XII.8.9",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: kaszubskie gry i zabawy dziecięce;"
+  },
+  {
+   "code": "XII.8.10",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: skarby Kaszub w bajkach (np. bursztyn);"
+  },
+  {
+   "code": "XII.8.11",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: morze i ziemia w legendach i przysłowiach;"
+  },
+  {
+   "code": "XII.8.12",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: praca związana z morzem i z uprawą ziemi;"
+  },
+  {
+   "code": "XII.8.13",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: sztuka ludowa i rzemiosło użytkowe: zabawki ludowe, tradycyjne malarstwo na szkle, tkactwo na ramkach, kwiaty papierowe, rzeźba w glinie;"
+  },
+  {
+   "code": "XII.8.14",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: haft kaszubski (kolorystyka, wzornictwo na odzież);"
+  },
+  {
+   "code": "XII.8.15",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: edukacja międzykulturowa: różnice między polskimi a kaszubskimi tradycjami Bożego Narodzenia, dialog międzywyznaniowy (świątynie chrześcijańskie na Pomorzu, Boże Narodzenie w tradycjach chrześcijańskich);"
+  },
+  {
+   "code": "XII.8.16",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: kuchnia i tradycyjne przetwórstwo kaszubskie;"
+  },
+  {
+   "code": "XII.8.17",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: wycieczki edukacyjne w miejsca lokalne i do muzeów lokalnych;"
+  },
+  {
+   "code": "XII.8.18",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: warsztaty i projekty edukacyjne, spotkania z ciekawymi ludźmi."
+  },
+  {
+   "code": "XIII.1.1",
+   "text": "ma świadomość, że jako człowiek posiada swoją niezbywalną godność oraz że wszystkie inne osoby posiadają taką godność;"
+  },
+  {
+   "code": "XIII.1.2",
+   "text": "odkrywa wolność jako wartość przypisaną osobie, także osobie w jego wieku;"
+  },
+  {
+   "code": "XIII.1.3",
+   "text": "dostrzega, że granice jego wolności wytycza godność i dobro innych osób, np. z kręgu rodziny, klasy, rówieśników;"
+  },
+  {
+   "code": "XIII.1.4",
+   "text": "odkrywa, że jego wybór rodzi konsekwencje, które dotyczą jego samego;"
+  },
+  {
+   "code": "XIII.1.5",
+   "text": "dostrzega, że każdy powinien brać odpowiedzialność za swoje wybory;"
+  },
+  {
+   "code": "XIII.1.6",
+   "text": "dostrzega, że lepiej poznaje siebie, bardziej się rozwija i czerpie szczęście w relacji z innymi osobami niż w samotności;"
+  },
+  {
+   "code": "XIII.1.7",
+   "text": "odkrywa, że współtworzy różne wspólnoty osób, np. rodzinę, klasę, państwo;"
+  },
+  {
+   "code": "XIII.1.8",
+   "text": "ma świadomość, że każdej osobie ludzkiej, także jemu, należy się szacunek, że szacunkiem należy obdarzać także wspólnoty osób – rodzinę, klasę, naród (ojczyznę), w tym wspólnotę religijną – a także symbole tych wspólnot;"
+  },
+  {
+   "code": "XIII.1.9",
+   "text": "określa, co jest dobre, a co jest złe, w otaczającym go świecie i w świecie poznawanych tekstów oraz podaje uzasadnienie swojego zdania;"
+  },
+  {
+   "code": "XIII.1.10",
+   "text": "odróżnia szczęście od doraźnie odczuwanej przyjemności i poznaje, że dobro jest źródłem szczęścia własnego oraz innych osób;"
+  },
+  {
+   "code": "XIII.1.11",
+   "text": "odkrywa, że wspólnota osób której jest członkiem, ustanawia swoje zasady (normy) i oczekuje ich respektowania."
+  },
+  {
+   "code": "XIII.2.1",
+   "text": "szanuje godność każdej osoby ludzkiej oraz swoją, wyraża swoim komunikatem werbalnym i niewerbalnym;"
+  },
+  {
+   "code": "XIII.2.2",
+   "text": "uwzględnia coraz częściej godność i dobro innych osób, podejmując decyzję o działaniu;"
+  },
+  {
+   "code": "XIII.2.3",
+   "text": "wyraża szacunek wobec osób, wspólnot osób oraz ich symboli w sytuacjach codziennych i uroczystych, przejawiając właściwe zachowanie;"
+  },
+  {
+   "code": "XIII.2.4",
+   "text": "wchodzi w relacje z innymi osobami (rówieśnikami, nauczycielami), szanując to, co jest wartością dla nich i nazywając to, co jest wartością dla niego;"
+  },
+  {
+   "code": "XIII.2.5",
+   "text": "naśladuje i przyjmuje jako własne zachowania dobre na podstawie doświadczeń ze świata realnego oraz przykładów płynących z tekstów literackich, filmów i innych źródeł;"
+  },
+  {
+   "code": "XIII.2.6",
+   "text": "przestrzega zasad obowiązujących we wspólnocie osób, której jest członkiem."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Propozycja lektur do wspólnego i indywidualnego czytania",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Hans Christian Andersen, Baśnie (do wyboru);"
+    },
+    {
+     "code": "L1.2",
+     "text": "Justyna Bednarek, Niesamowite przygody dziesięciu skarpetek (czterech prawych i sześciu lewych);"
+    },
+    {
+     "code": "L1.3",
+     "text": "Jan Brzechwa, Brzechwa dzieciom;"
+    },
+    {
+     "code": "L1.4",
+     "text": "Waldemar Cichoń, Cukierku, ty łobuzie!;"
+    },
+    {
+     "code": "L1.5",
+     "text": "Agnieszka Frączek, Rany Julek! O tym, jak Julian Tuwim został poetą;"
+    },
+    {
+     "code": "L1.6",
+     "text": "Dorota Gellner, Wścibscy;"
+    },
+    {
+     "code": "L1.7",
+     "text": "Julita Grodek, Mania, dziewczyna inna niż wszystkie. Opowieść o Marii Skłodowskiej-Curie;"
+    },
+    {
+     "code": "L1.8",
+     "text": "Tom Justyniarski, Psie troski, czyli o wielkiej przyjaźni na cztery łapy i dwa serca;"
+    },
+    {
+     "code": "L1.9",
+     "text": "Grzegorz Kasdepke, Detektyw Pozytywka;"
+    },
+    {
+     "code": "L1.10",
+     "text": "Piotr Kordyasz, Lolek. Opowiadania o dzieciństwie Karola Wojtyły (fragmenty);"
+    },
+    {
+     "code": "L1.11",
+     "text": "Barbara Kosmowska, Dziewczynka z parku;"
+    },
+    {
+     "code": "L1.12",
+     "text": "Zofia Kossak-Szczucka, Kłopoty Kacperka góreckiego skrzata;"
+    },
+    {
+     "code": "L1.13",
+     "text": "Maria Krüger, Karolcia;"
+    },
+    {
+     "code": "L1.14",
+     "text": "Åsa Lind, Piaskowy Wilk;"
+    },
+    {
+     "code": "L1.15",
+     "text": "Astrid Lindgren, Dzieci z Bullerbyn;"
+    },
+    {
+     "code": "L1.16",
+     "text": "Hugh Lofting, Doktor Dolittle i jego zwierzęta;"
+    },
+    {
+     "code": "L1.17",
+     "text": "Aleksandra i Daniel Mizielińscy, Którędy do Yellowstone? Dzika podróż po parkach narodowych;"
+    },
+    {
+     "code": "L1.18",
+     "text": "Joanna Papuzińska, Asiunia;"
+    },
+    {
+     "code": "L1.19",
+     "text": "Danuta Parlak, Kapelusz Pani Wrony;"
+    },
+    {
+     "code": "L1.20",
+     "text": "Roman Pisarski, O psie, który jeździł koleją;"
+    },
+    {
+     "code": "L1.21",
+     "text": "Janina Porazińska, Pamiętnik Czarnego Noska;"
+    },
+    {
+     "code": "L1.22",
+     "text": "Maria Terlikowska, Drzewo do samego nieba;"
+    },
+    {
+     "code": "L1.23",
+     "text": "Julian Tuwim, Wiersze dla dzieci;"
+    },
+    {
+     "code": "L1.24",
+     "text": "Barbara Tylicka, O krakowskich psach i kleparskich kotach. Polskie miasta w baśni i legendzie;"
+    },
+    {
+     "code": "L1.25",
+     "text": "Danuta Wawiłow, Najpiękniejsze wiersze;"
+    },
+    {
+     "code": "L1.26",
+     "text": "Łukasz Wierzbicki, Afryka Kazika, Dziadek i niedźwiadek."
+    }
+   ]
+  }
+ ]
+}

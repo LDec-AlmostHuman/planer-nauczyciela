@@ -1,0 +1,419 @@
+{
+ "subject": "lacinski_antyk",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - język łaciński i kultura antyczna (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "W zakresie kompetencji językowych"
+  },
+  {
+   "code": "II",
+   "title": "W zakresie kompetencji kulturowych"
+  },
+  {
+   "code": "II.1",
+   "title": "Język łaciński w rodzinie języków indoeuropejskich. Alfabet grecko-łaciński jako alfabet Europy. Vox audita latet, littera scripta manet"
+  },
+  {
+   "code": "II.2",
+   "title": "Po co nam dziś antyk? Antiquitatis et historiae notitia virtutis parens et vitae magistra est (Jan Długosz)"
+  },
+  {
+   "code": "II.3",
+   "title": "Roma antiqua, nova, aeterna. Miasto, dzięki któremu trwa antyk. Roma quanta fuit, ipsa ruina docet (maksyma renesansowa)"
+  },
+  {
+   "code": "II.4",
+   "title": "Mitologia grecka jako medium znaczeń od starożytności po współczesną kulturę popularną. Arma virumque cano (Wergiliusz). In nova fert animus mutatas dicere formas (Owidiusz)"
+  },
+  {
+   "code": "II.5",
+   "title": "Demokracja ateńska: ideał i praktyka. Per terrarum orbem Atheniensium facta pro maximis celebrantur (Salustiusz)"
+  },
+  {
+   "code": "II.6",
+   "title": "Ciało w kulturze grecko-rzymskiej. Balnea vina Venus corrumpunt corpora nostra. Sed vitam faciunt balnea vina Venus (inskrypcja)"
+  },
+  {
+   "code": "II.7",
+   "title": "Klasyczny system wartości estetycznych w sztuce i architekturze. Ad rationem pulchri sive decori concurrit et claritas et debita proportio (św. Tomasz z Akwinu)"
+  },
+  {
+   "code": "II.8",
+   "title": "Rzymskie wzorce osobowe (exempla), pamięć historyczna i kult przodków jako budulec tożsamości, wspólnoty i narzędzie propagandy. Fuit, fuit quondam in hac re publica virtus (Cyceron). Verba docent, exempla trahunt"
+  },
+  {
+   "code": "II.9",
+   "title": "Od Kościoła pierwszych chrześcijan do rzymskiego Kościoła papieży. Et unam sanctam catholicam et apostolicam Ecclesiam (Credo)"
+  },
+  {
+   "code": "II.10",
+   "title": "Cywilizacja imperium rzymskiego i jej znaczenie dla kształtu i rozwoju świata zachodniego. Nos quasi nani super humeros gigantum sumus (Bernard z Chartres)"
+  },
+  {
+   "code": "II.11",
+   "title": "Rzymska forma Rzeczypospolitej Obojga Narodów. Est igitur res publica res populi (Cyceron)"
+  },
+  {
+   "code": "III",
+   "title": "W zakresie kompetencji społecznych"
+  },
+  {
+   "code": "ZR I",
+   "title": "W zakresie kompetencji językowych"
+  },
+  {
+   "code": "ZR II",
+   "title": "W zakresie kompetencji kulturowych"
+  },
+  {
+   "code": "ZR III",
+   "title": "W zakresie kompetencji społecznych"
+  }
+ ],
+ "extended_standalone": true,
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "rozpoznaje (z pomocą tabelek gramatycznych lub bez tej pomocy) formy morfologiczne z zakresu gramatyki języka łacińskiego: a) formy fleksyjne rzeczowników regularnych deklinacji I–V, b) formy fleksyjne przymiotników deklinacji I–III (w stopniu równym), c) formy stopnia wyższego (comparativus) i najwyższego (superlativus) przymiotników: bonus, malus, magnus, parvus, d) formy fleksyjne zaimków osobowych i dzierżawczych, e) formy fleksyjne liczebników głównych i porządkowych 1–3, f) formy strony czynnej i biernej czasowników regularnych koniugacji I–IV w trybie orzekającym w czasie teraźniejszym (indicativus praesentis activi et passivi), formy strony czynnej w trybie orzekającym w czasie przeszłym dokonanym (indicativus perfecti activi) oraz formy strony czynnej w trybie rozkazującym w czasie teraźniejszym (imperativus praesentis activi), g) formy bezokolicznika łacińskiego infinitivus praesentis activi, h) formy czasowników nieregularnych esse i posse w trybie orzekającym w czasie teraźniejszym (indicativus praesentis), i) podstawowe przyimki;"
+  },
+  {
+   "code": "I.2",
+   "text": "rozpoznaje zjawiska składniowe z zakresu gramatyki języka łacińskiego: a) zdania z orzeczeniem imiennym, b) strukturę składniową zdania w stronie czynnej i biernej (twierdzącego i przeczącego);"
+  },
+  {
+   "code": "I.3",
+   "text": "potrafi czytać ze zrozumieniem bardzo prosty oryginalny tekst łaciński prozatorski oraz poetycki, posługując się dołączonym do tekstu słowniczkiem lub słownikiem oraz tabelkami gramatycznymi."
+  },
+  {
+   "code": "II.1.1",
+   "text": "ma świadomość istnienia indoeuropejskiej rodziny języków oraz faktu, że należy do niej większość współczesnych języków europejskich, w tym język polski;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "ma świadomość szczególnej, wynikłej z historii politycznej, pozycji łaciny w grupie języków italskich oraz istnienia na Półwyspie Apenińskim nieindoeuropejskiego języka ludu Etrusków;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "zna i rozumie termin „romańska grupa językowa”;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "potrafi wymienić i wskazać na mapie obszary, na których współcześnie są używane ważniejsze języki z grupy romańskiej (portugalski, hiszpański, kataloński, francuski, włoski, rumuński);"
+  },
+  {
+   "code": "II.1.5",
+   "text": "potrafi wskazać na mapie obszary, na których współcześnie jest używany „wspólny alfabet Europy” w postaci zarówno łacińskiej, jak i greckiej oraz cyrylickiej."
+  },
+  {
+   "code": "II.2.1",
+   "text": "posiada podstawową wiedzę na temat procesu transmisji tekstów antycznych z czasów starożytnych do nowożytnych;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "ma świadomość, że badania nad antykiem i jego tradycją to otwarta i ewoluująca dziedzina wiedzy;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "wie, czym zajmują się badacze antyku i jego recepcji o następujących specjalizacjach: filolog klasyczny, archeolog, papirolog, epigrafik, numizmatyk;"
+  },
+  {
+   "code": "II.2.4",
+   "text": "rozumie znaczenie pojęć: klasyczny (według Władysława Tatarkiewicza), kultura antyczna, tradycja i recepcja antyku, humanizm."
+  },
+  {
+   "code": "II.3.1",
+   "text": "zna mit o założeniu Rzymu oraz jego, przekazaną przez tradycję, datę;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "dostrzega znaczenie Rzymu w różnych epokach jako politycznej, kulturalnej i duchowej stolicy świata zachodniego;"
+  },
+  {
+   "code": "II.3.3",
+   "text": "rozumie Rzym z jego substancją zabytkową jako swoisty przetrwalnik antyku i jego tradycji w sztukach wizualnych i architekturze; rozumie określenie Wieczne Miasto;"
+  },
+  {
+   "code": "II.3.4",
+   "text": "referuje, z wykorzystaniem narzędzi i zasobów cyfrowych, podstawowe informacje na temat wybranych zabytków Rzymu: a) starożytnego: np. kompleks budowli na Forum Romanum, Kapitol i jego muzea, piramida Cestiusza, Ara Pacis, Circus Maximus, Domus Aurea, Koloseum, termy Karakalli, Dioklecjana, łuki triumfalne: Tytusa, Septymiusza Sewera i Konstantyna Wielkiego, kolumna Trajana, Panteon, mauzoleum Hadriana, nekropolia watykańska, katakumby św. Kaliksta, b) nowożytnego: np. kościoły (San Clemente, Santa Maria in Trastevere, Santa Maria Maggiore, Santa Maria del Popolo, San Carlo alle Quattro Fontane, Il Gesù), Piazza del Campidoglio, Piazza Navona, fontanna di Trevi, Palazzo Farnese, Stanze Rafaela, Kaplica Sykstyńska, Bazylika i Plac św. Piotra, c) arcydzieł sztuki: np. Apollo Belwederski, Grupa Laokoona, torso belwederskie, Wilczyca Kapitolińska, Umierający Gal, tzw. togatus Barberini, August z Prima Porta, malowidła z willi Liwii w Prima Porta, posąg konny Marka Aureliusza, św. Piotr tronujący Arnolfa di Cambio, Mojżesz Michała Anioła, Apollo i Dafne Gian Lorenza Berniniego, obrazy Caravaggia w kaplicy św. Mateusza w kościele św. Ludwika Króla Francji, Herkules i Lichas Antonia Canovy."
+  },
+  {
+   "code": "II.4.1",
+   "text": "wykorzystując odpowiednie źródła, potrafi streścić wybrany przez siebie rozbudowany mit (np. cykle: trojański, heraklejski, mit: dionizyjski, apolliński, wybrane metamorfozy Owidiańskie);"
+  },
+  {
+   "code": "II.4.2",
+   "text": "potrafi, korzystając m.in. z zasobów cyfrowych, właściwie zilustrować wybrany przez siebie mit;"
+  },
+  {
+   "code": "II.4.3",
+   "text": "rozumie zjawisko reinterpretacji mitów jako nieodłączną tradycję kultury europejskiej."
+  },
+  {
+   "code": "II.5.1",
+   "text": "zna mowę pogrzebową Peryklesa z drugiej księgi „Wojny Peloponeskiej” Tukidydesa oraz fragmenty „Obrony Sokratesa” Platona (17a – 24b), potrafi dyskutować krytycznie o wartościach w nich przekazywanych: równości wobec praw, równym dostępie do urzędów, tolerancji, dostępie do dóbr materialnych i dóbr kultury;"
+  },
+  {
+   "code": "II.5.2",
+   "text": "dyskutuje o ideałach demokracji i różnicach między demokracją ateńską i współczesną;"
+  },
+  {
+   "code": "II.5.3",
+   "text": "rozumie znaczenie pojęć: polis, demokracja, demagog, demagogia, retoryka: sądowa, polityczna, popisowa."
+  },
+  {
+   "code": "II.6.1",
+   "text": "zna podstawowe fakty dotyczące uprawiania sportu w Grecji, dyscypliny sportowe;"
+  },
+  {
+   "code": "II.6.2",
+   "text": "rozumie rolę igrzysk, w szczególności igrzysk olimpijskich;"
+  },
+  {
+   "code": "II.6.3",
+   "text": "rozumie znaczenie pojęć: kalokagathia, termy, gymnasion, palestra, stadion, cyrk, sympozjon."
+  },
+  {
+   "code": "II.7.1",
+   "text": "dyskutuje na temat ideału piękna i kanonu w rzeźbie greckiej;"
+  },
+  {
+   "code": "II.7.2",
+   "text": "dostrzega antyczny rodowód zjawisk artystycznych, takich jak: pomnik komemoratywny i realistyczny portret, łuk triumfalny, kolumna honoryfikacyjna, statua, pomnik konny, popiersie;"
+  },
+  {
+   "code": "II.7.3",
+   "text": "zna zasadnicze dla sztuki i architektury starożytnej Grecji i starożytnego Rzymu i jej recepcji pojęcia, takie jak: mimesis, symmetria, kanon, klasyczne porządki architektoniczne, złota proporcja, harmonia."
+  },
+  {
+   "code": "II.8.1",
+   "text": "posiada podstawową wiedzę o charakterystycznych dla kultury starożytnego Rzymu zjawiskach, takich jak: a) kult przodków, b) kult sławnych postaci, c) wzorce cnót obywatelskich;"
+  },
+  {
+   "code": "II.8.2",
+   "text": "potrafi, korzystając m.in. z zasobów cyfrowych, zinterpretować rzymskie wzorce osobowe (np. Marek Kurcjusz, Mucjusz Scewola, Koriolan, Cyncynat, Kornelia), ilustrując swoją wypowiedź źródłami ikonograficznymi;"
+  },
+  {
+   "code": "II.8.3",
+   "text": "potrafi, wykorzystując przykłady znanych mu wydarzeń i postaci z historii Polski lub historii lokalnej, wskazać bliskie jego wrażliwości wzorce osobowe;"
+  },
+  {
+   "code": "II.8.4",
+   "text": "rozumie znaczenie pojęć: virtus, gloria maiorum, mores maiorum, homo novus."
+  },
+  {
+   "code": "II.9.1",
+   "text": "ma świadomość doktrynalnej różnorodności świata chrześcijańskiego pierwszych wieków;"
+  },
+  {
+   "code": "II.9.2",
+   "text": "dostrzega wpływ filozofii greckiej na rozwój doktryny chrześcijańskiej;"
+  },
+  {
+   "code": "II.9.3",
+   "text": "zna zarys wydarzeń politycznych związanych z początkami i rozwojem chrześcijaństwa;"
+  },
+  {
+   "code": "II.9.4",
+   "text": "rozumie znaczenie pojęć: herezja, polemika, sobór, a także pojęcia logos."
+  },
+  {
+   "code": "II.10.1",
+   "text": "posiada podstawową wiedzę o cywilizacyjnych osiągnięciach starożytnych Rzymian w zakresie: a) tworzenia zrębów myśli prawnej, uniwersalizacji tworzonych norm prawnych oraz kodyfikacji prawa, b) budownictwa (prywatnego, publicznego, drogowego, wodociągowego) także w wymiarze technologicznym (produkcja oraz wykorzystanie betonu i szkła);"
+  },
+  {
+   "code": "II.10.2",
+   "text": "zna zasięg imperium rzymskiego za panowania Trajana i potrafi podać przykłady współczesnych europejskich miast będących pierwotnie rzymskimi koloniami i obozami wojskowymi;"
+  },
+  {
+   "code": "II.10.3",
+   "text": "ma świadomość, że podstawą rozwoju cywilizacyjnego krajów Europy zachodniej jest fundament cywilizacji rzymskiej;"
+  },
+  {
+   "code": "II.10.4",
+   "text": "rozumie rolę prawa rzymskiego, zwłaszcza prawa cywilnego, w średniowiecznej i nowożytnej Europie;"
+  },
+  {
+   "code": "II.10.5",
+   "text": "rozumie znaczenie pojęć: domus, insula, hypocaustum, kamień milowy, limes, bazylika (rzymska i chrześcijańska), ius, lex, kodyfikacja justyniańska."
+  },
+  {
+   "code": "II.11.1",
+   "text": "ma świadomość, że wielu autorów polskiej literatury pisało (wyłącznie lub w części) po łacinie: Gall Anonim, Wincenty Kadłubek, Jan Długosz, Mikołaj Kopernik, Jan Kochanowski, Andrzej Frycz Modrzewski, Jan Łaski młodszy, Maciej Sarbiewski;"
+  },
+  {
+   "code": "II.11.2",
+   "text": "ma świadomość, że polskie piśmiennictwo XVI i XVII w. (m.in. pamiętniki, korespondencja, uchwały sejmików) powstawało często w języku mieszanym, polsko-łacińskim (makaronizmy);"
+  },
+  {
+   "code": "II.11.3",
+   "text": "rozumie znaczenie opartego na tradycji antycznej wykształcenia elit Rzeczypospolitej Obojga Narodów;"
+  },
+  {
+   "code": "II.11.4",
+   "text": "zna termin „sarmatyzm” i rozumie go jako próbę zakorzenienia narodu i kultury polskiej w tradycji antycznej;"
+  },
+  {
+   "code": "II.11.5",
+   "text": "rozumie znaczenie pojęcia ustrój mieszany i wskazuje na analogie ustrojowe między państwem rzymskim a Rzecząpospolitą Obojga Narodów."
+  },
+  {
+   "code": "III.1",
+   "text": "dostrzega potrzebę aktywnego zdobywania i poszerzania wiedzy i umiejętności, koniecznych w nauce rozumienia tekstów łacińskich;"
+  },
+  {
+   "code": "III.2",
+   "text": "wykształca w sobie postawę otwartości na wyzwania intelektualne i uczy się pokonywać trudności w mierzeniu się z nimi;"
+  },
+  {
+   "code": "III.3",
+   "text": "dostrzega i docenia rolę języka łacińskiego oraz kultury starożytnej Grecji i starożytnego Rzymu w kształtowaniu języków i kultur czerpiących z dziedzictwa antyku;"
+  },
+  {
+   "code": "III.4",
+   "text": "nabiera intelektualnej ciekawości i umiejętności dyskusji nad problemami kulturowej historii Europy;"
+  },
+  {
+   "code": "III.5",
+   "text": "wykształca w sobie kompetencje potrzebne do świadomego uczestnictwa w kulturze."
+  },
+  {
+   "code": "ZR I.1",
+   "text": "zna i rozpoznaje formy morfologiczne z zakresu gramatyki języka łacińskiego: a) formy fleksyjne rzeczowników regularnych deklinacji I–V, b) formy fleksyjne następujących rzeczowników nieregularnych: Iuppiter, deus, domus, vis, c) formy fleksyjne przymiotników deklinacji I–III, d) formy fleksyjne i zasady użycia zaimków: is, quis, qui, hic, ille oraz zaimków osobowych i dzierżawczych, e) formy fleksyjne liczebników głównych i porządkowych: 1–20, 30, 40, 50, 60, 70, 80, 90, 100, 1000, f) zasady stopniowania regularnego przymiotników deklinacji I–III oraz stopniowania nieregularnego następujących przymiotników: bonus, malus, parvus, magnus, multi, g) zasady tworzenia i stopniowania przysłówków pochodzących od przymiotników deklinacji I–III, h) formy strony czynnej i biernej czasowników regularnych koniugacji I–IV w trybie orzekającym (indicativus) i łączącym (coniunctivus) w następujących czasach: praesens, imperfectum, perfectum, plusquamperfectum, futurum I oraz formy trybu rozkazującego w czasie teraźniejszym w stronie czynnej (imperativus praesentis activi), i) formy bezokolicznika łacińskiego: infinitivus praesentis activi, infinitivus praesentis passivi, infinitivus perfecti activi, infinitivus perfecti passivi, j) formy imiesłowów: participium praesentis activi, participium perfecti passivi, participium futuri passivi (gerundivum), k) formy czasowników nieregularnych: − esse i wybrane composita (possum, prosum, adsum, absum), − volo, nolo, − eo i wybrane composita (abeo, redeo, obeo), − fero i wybrane composita (affero, aufero, differo), − verba deponentia;"
+  },
+  {
+   "code": "ZR I.2",
+   "text": "zna i rozpoznaje zjawiska składniowe z zakresu gramatyki języka łacińskiego: a) szyk zdania łacińskiego, b) strukturę składniową zdania w stronie czynnej i biernej, c) funkcje składniowe i semantyczne rzeczownika: nominativus jako orzecznik, nominativus duplex, genetivus partitivus, dativus possessivus, dativus auctoris, accusativus duplex, ablativus temporis, ablativus comparationis, d) konstrukcje składniowe charakterystyczne dla łaciny: accusativus cum infinitivo (ACI), nominativus cum infinitivo (NCI), coniugatio periphrastica passiva (CPP), ablativus absolutus, bezprzyimkowe użycie nazw miast, e) typy zdań podrzędnych w języku łacińskim: zdania okolicznikowe czasu, przyczyny, warunku, celu i skutku, zdania dopełnieniowe;"
+  },
+  {
+   "code": "ZR I.3",
+   "text": "zna i rozpoznaje formy morfologiczne i strukturę składniową tłumaczonego tekstu;"
+  },
+  {
+   "code": "ZR I.4",
+   "text": "identyfikuje, z wykorzystaniem posiadanej wiedzy na temat gramatyki łacińskiej, formy podstawowe słów występujących w tłumaczonym tekście;"
+  },
+  {
+   "code": "ZR I.5",
+   "text": "zapoznaje się z podstawowym słownictwem typowym dla autorów określonych w kanonie;"
+  },
+  {
+   "code": "ZR I.6",
+   "text": "zna zasady tworzenia spójnego i zgodnego z polską normą językową przekładu z języka łacińskiego na język polski;"
+  },
+  {
+   "code": "ZR I.7",
+   "text": "dokonuje następujących transformacji gramatycznych w zakresie morfologii: a) odmienia rzeczowniki regularne deklinacji I–V, b) odmienia rzeczowniki nieregularne: Iuppiter, deus, domus, vis, c) odmienia przymiotniki deklinacji I–III, d) odmienia i poprawnie używa zaimków osobowych i dzierżawczych, e) stopniuje przymiotniki: regularnie – przymiotniki deklinacji I–III oraz nieregularnie – przymiotniki: bonus, malus, parvus, magnus, multi, f) tworzy i stopniuje przysłówki pochodzące od przymiotników deklinacji I–III, g) odmienia czasowniki regularne koniugacji I–IV w trybie orzekającym (indicativus) i łączącym (coniunctivus) w czasach: praesens, imperfectum, perfectum, plusquamperfectum, futurum I oraz tworzy formy trybu rozkazującego w czasie teraźniejszym w stronie czynnej (imperativus praesentis activi), h) tworzy i posługuje się formami bezokolicznika łacińskiego: infinitivus praesentis activi, infinitivus praesentis passivi, infinitivus perfecti activi, infinitivus perfecti passivi, i) tworzy i stosuje formy imiesłowów: participium praesentis activi, participium perfecti passivi, participium futuri passivi (gerundivum), j) odmienia czasowniki nieregularne: − esse i wybrane composita (possum, prosum, adsum, absum), − volo, nolo, − eo i wybrane composita (abeo, redeo, obeo), − fero i wybrane composita (affero, aufero, differo), − verba deponentia, k) dokonuje transformacji gramatycznych w zakresie zjawisk składniowych: − przekształca strukturę składniową zdania łacińskiego, − przy przekształcaniu zdań zawierających charakterystyczne dla łaciny zjawiska składniowe poprawnie posługuje się następującymi funkcjami składniowymi i semantycznymi: nominativus jako orzecznik, nominativus duplex, genetivus partitivus, dativus possessivus, dativus auctoris, accusativus duplex, ablativus temporis, ablativus comparationis, − przy przekształcaniu zdań zawierających charakterystyczne dla łaciny zjawiska składniowe poprawnie posługuje się następującymi konstrukcjami składniowymi: accusativus cum infinitivo (ACI), nominativus cum infinitivo (NCI), coniugatio periphrastica passiva (CPP), ablativus absolutus, bezprzyimkowe użycie nazw miast, l) potrafi poprawnie stosować podstawową terminologię gramatyczną w odniesieniu do opisu łacińskiego systemu językowego, m) potrafi czytać ze zrozumieniem prozatorski tekst łaciński (z zakresu tekstów określonych w kanonie), posługując się słownikiem, n) poprawnie tłumaczy charakterystyczne dla łaciny: − funkcje składniowe i semantyczne: nominativus jako orzecznik, nominativus duplex, genetivus partitivus, dativus possessivus, dativus auctoris, accusativus duplex, ablativus temporis, ablativus comparationis, − zjawiska składniowe: accusativus cum infinitivo (ACI), nominativus cum infinitivo (NCI), coniugatio periphrastica passiva (CPP), ablativus absolutus, bezprzyimkowe użycie nazw miast, − typy zdań podrzędnych: zdania okolicznikowe czasu, przyczyny, warunku, celu i skutku, zdania dopełnieniowe, o) potrafi korzystać ze słownika łacińsko-polskiego przy sporządzaniu przekładu, p) potrafi w przypadku wyrazów wieloznacznych wybrać znaczenie odpowiednie dla kontekstu/tematyki tłumaczonego tekstu, q) dokonuje poprawnego przekładu prozatorskiego tekstu łacińskiego z zakresu tekstów określonych w kanonie na język polski, w tłumaczeniu zachowując polską normę językową."
+  },
+  {
+   "code": "ZR II.1",
+   "text": "posiada podstawową wiedzę o następujących kluczowych zjawiskach z zakresu mitologii greckiej i rzymskiej: a) mity o powstaniu świata, b) mity o bogach olimpijskich i pozostałych bóstwach panteonu greckiego, c) mity o głównych herosach – Prometeusz, Herakles, Tezeusz, Argonauci, d) mity o wojnie trojańskiej i powrocie bohaterów spod Troi, e) mity ajtiologiczne, wyjaśniające powstanie zjawisk i rzeczy, f) związki mitologii greckiej z rzymską, g) mity o wędrówce Eneasza, h) mity o powstaniu Rzymu;"
+  },
+  {
+   "code": "ZR II.2",
+   "text": "posiada podstawową wiedzę o następujących kluczowych zjawiskach z zakresu historii starożytnej: a) historia Grecji: − wielka kolonizacja, − idea państw-miast (poleis: Ateny, Sparta), − formy ustrojowe w Grecji: demokracja ateńska, ustrój spartański, − wojny perskie, − wojna peloponeska, − podboje Aleksandra Wielkiego, b) historia Rzymu: − ekspansja terytorialna Rzymu i podboje; prowincje rzymskie, − wojny punickie – Kartagina, postacie Hannibala, Scypiona Afrykańskiego i Katona Starszego, − upadek republiki i dyktatura Cezara; inne kluczowe postacie życia publicznego późnej republiki: Cezar, Pompejusz, Krassus, Antoniusz, Cyceron, Katon Młodszy, Marek Juniusz Brutus, − droga do władzy i panowanie Oktawiana Augusta, − Rzym pod władzą cesarzy; sylwetki wybranych cesarzy: Tyberiusz, Klaudiusz, Neron, Wespazjan, Trajan, Marek Aureliusz, Konstantyn Wielki, − formy ustrojowe w Rzymie: republika, pryncypat, − upadek cesarstwa zachodniego;"
+  },
+  {
+   "code": "ZR II.3",
+   "text": "posiada podstawową wiedzę o następujących kluczowych zjawiskach z zakresu historii literatury starożytnej: a) literatura grecka: − Homer, Iliada i Odyseja, − liryka grecka (wybrane wiersze Alkajosa, Safony i Anakreonta), − tragedia: wybrane dzieła Ajschylosa (Oresteja), Sofoklesa (Król Edyp) i Eurypidesa (Medea), − historiografia: Herodot, Dzieje, Tukidydes, Wojna peloponeska, b) literatura rzymska: − Cyceron: mowy (Mowy przeciwko Katylinie, Mowa w obronie poety Archiasza), − Cezar, Pamiętniki o wojnie galijskiej, Pamiętniki o wojnie domowej, − Tytus Liwiusz, Dzieje Rzymu od założenia miasta (księga I), − Wergiliusz, Eneida (wybrane księgi: I–IV, VI, XII), − Horacy, Pieśni (wybrane wiersze), − Owidiusz, Metamorfozy (wybrane mity), − Seneka, Listy moralne do Lucyliusza, − Tacyt, Roczniki;"
+  },
+  {
+   "code": "ZR II.4",
+   "text": "posiada podstawową wiedzę o następujących kluczowych zjawiskach i dziełach z obszaru filozofii starożytnej: a) początki filozofii greckiej: Tales z Miletu, Demokryt, Heraklit, Pitagoras, b) Sokrates, c) Platon: Uczta, Obrona Sokratesa, Państwo, d) Arystoteles, e) szkoły filozoficzne: stoicka i epikurejska w Grecji i Rzymie, f) wybrane pisma filozoficzne Cycerona: O przyjaźni, O starości;"
+  },
+  {
+   "code": "ZR II.5",
+   "text": "posiada podstawową wiedzę o następujących kluczowych zjawiskach z zakresu kultury materialnej w starożytności: a) greckie malarstwo wazowe (style w malarstwie wazowym: czarnofigurowy, czerwonofigurowy; dominujące tematy w malarstwie wazowym), b) kluczowe postacie i dzieła rzeźby greckiej: Fidiasz (dekoracja Partenonu, Zeus Olimpijski, Atena Parthenos), Poliklet (Doryforos), Myron (Dyskobol), Praksyteles (Wenus z Knidos), Lizyp (Apoksyomenos, portrety Aleksandra Wielkiego); Wenus z Milo, Grupa Laokoona, c) architektura grecka: porządki architektoniczne (dorycki, joński, koryncki), wybrane typy budowli i ich przeznaczenie (teatr, świątynia, stadion, stoa), najważniejsze budowle starożytnej Grecji: zabudowa Akropolu, d) architektura rzymska: wybrane typy budowli i ich przeznaczenie (amfiteatr, cyrk, stadion, termy, łuk triumfalny, akwedukt, willa rzymska, bazylika), najważniejsze budowle starożytnego Rzymu: Koloseum, kolumna Trajana, Forum Romanum, Panteon; Pompeje jako przykład miasta rzymskiego;"
+  },
+  {
+   "code": "ZR II.6",
+   "text": "posiada podstawową wiedzę o następujących kluczowych zjawiskach z zakresu życia publicznego i prywatnego w starożytnej Grecji i starożytnym Rzymie: a) sport i widowiska w Grecji i Rzymie: igrzyska w Olimpii, igrzyska gladiatorskie w Rzymie, b) życie domowe i rodzinne w Grecji (dom, rodzina, dzieci i edukacja) i Rzymie (dom, rodzina, dzieci i edukacja, imiona i nazwiska rzymskie, ubiór), c) życie społeczne i gospodarcze: miasto i wieś, drogi, handel; religie w świecie greckim i rzymskim; wyrocznie – Delfy, Sybilla; niewola i niewolnicy; fenomen prawa rzymskiego; kalendarz (łacińskie nazwy miesięcy i pojęcia: Kalendae, Nonae, Idus); armia grecka i rzymska; rozrywki;"
+  },
+  {
+   "code": "ZR II.7",
+   "text": "posiada podstawową wiedzę o następujących kluczowych zjawiskach z zakresu tradycji antycznej i recepcji antyku: a) obecność tradycji greckiej i rzymskiej we współczesnym życiu publicznym i kulturalnym, b) przetworzenia motywów kulturowych greckich i rzymskich w kulturze późniejszej, polskiej i światowej na płaszczyznach: literackiej, sztuk plastycznych, sztuk wizualnych;"
+  },
+  {
+   "code": "ZR II.8",
+   "text": "potrafi wskazać najważniejsze cechy charakterystyczne i poddać interpretacji uwzględniającej właściwy kontekst kulturowy następujące kluczowe zjawiska z zakresu mitologii greckiej i rzymskiej: a) mity o powstaniu świata, b) mity o bogach olimpijskich i pozostałych bóstwach panteonu greckiego, c) mity o głównych herosach – Prometeusz, Herakles, Tezeusz, Argonauci, d) mity o wojnie trojańskiej i powrocie bohaterów spod Troi, e) mity ajtiologiczne wyjaśniające powstanie zjawisk i rzeczy, f) związki mitologii greckiej z rzymską, g) mity o wędrówce Eneasza, h) mity o powstaniu Rzymu;"
+  },
+  {
+   "code": "ZR II.9",
+   "text": "potrafi scharakteryzować i poddać interpretacji uwzględniającej właściwy kontekst kulturowy następujące kluczowe zjawiska z zakresu historii starożytnej: a) historia Grecji: − wielka kolonizacja, − idea państw-miast (poleis: Ateny, Sparta), − formy ustrojowe w Grecji: demokracja ateńska, ustrój spartański, − wojny perskie, − wojna peloponeska, − podboje Aleksandra Wielkiego, b) historia Rzymu: − ekspansja terytorialna Rzymu i podboje; prowincje rzymskie, − wojny punickie – Kartagina, postacie Hannibala, Scypiona Afrykańskiego i Katona Starszego, − upadek republiki i dyktatura Cezara; inne kluczowe postacie życia publicznego późnej republiki: Cezar, Pompejusz, Krassus, Antoniusz, Cyceron, Katon Młodszy, Marek Juniusz Brutus, − droga do władzy i panowanie Oktawiana Augusta, − Rzym pod władzą cesarzy; sylwetki wybranych cesarzy: Tyberiusz, Klaudiusz, Neron, Wespazjan, Trajan, Marek Aureliusz, Konstantyn Wielki, − formy ustrojowe w Rzymie: republika, pryncypat, − upadek cesarstwa zachodniego;"
+  },
+  {
+   "code": "ZR II.10",
+   "text": "potrafi wskazać najważniejsze cechy charakterystyczne i poddać interpretacji uwzględniającej właściwy kontekst kulturowy następujące kluczowe zjawiska z zakresu historii literatury starożytnej: a) literatura grecka: − Homer, Iliada i Odyseja, − liryka grecka (wybrane wiersze Alkajosa, Safony i Anakreonta), − tragedia: wybrane dzieła Ajschylosa (Oresteja), Sofoklesa (Król Edyp) i Eurypidesa (Medea), − historiografia: Herodot, Dzieje, Tukidydes, Wojna peloponeska, b) literatura rzymska: − Cyceron: mowy (Mowy przeciwko Katylinie, Mowa w obronie poety Archiasza), − Cezar, Pamiętniki o wojnie galijskiej, Pamiętniki o wojnie domowej, − Tytus Liwiusz, Dzieje Rzymu od założenia miasta (księga I), − Wergiliusz, Eneida (wybrane księgi: I–IV, VI, XII), − Horacy, Pieśni (wybrane wiersze), − Owidiusz, Metamorfozy (wybrane mity), − Seneka, Listy moralne do Lucyliusza, − Tacyt, Roczniki;"
+  },
+  {
+   "code": "ZR II.11",
+   "text": "potrafi wskazać najważniejsze cechy charakterystyczne i poddać interpretacji uwzględniającej właściwy kontekst kulturowy następujące kluczowe zjawiska i dzieła z zakresu filozofii starożytnej: a) początki filozofii greckiej: Tales z Miletu, Demokryt, Heraklit, Pitagoras, b) Sokrates, c) Platon: Uczta, Obrona Sokratesa, Państwo, d) Arystoteles, e) szkoły filozoficzne: stoicka i epikurejska w Grecji i Rzymie, f) wybrane pisma filozoficzne Cycerona: O przyjaźni, O starości;"
+  },
+  {
+   "code": "ZR II.12",
+   "text": "potrafi wskazać najważniejsze cechy charakterystyczne i poddać interpretacji uwzględniającej właściwy kontekst kulturowy następujące kluczowe zjawiska z zakresu kultury materialnej w starożytności: a) greckie malarstwo wazowe (style w malarstwie wazowym: czarnofigurowy, czerwonofigurowy; dominujące tematy w malarstwie wazowym), b) kluczowe postacie i dzieła rzeźby greckiej: Fidiasz (dekoracja Partenonu, Zeus Olimpijski, Atena Parthenos), Poliklet (Doryforos), Myron (Dyskobol), Praksyteles (Wenus z Knidos), Lizyp (Apoksyomenos, portrety Aleksandra Wielkiego); Wenus z Milo, Grupa Laokoona, c) architektura grecka: porządki architektoniczne (dorycki, joński, koryncki), wybrane typy budowli i ich przeznaczenie (teatr, świątynia, stadion, stoa), najważniejsze budowle starożytnej Grecji: zabudowa Akropolu, d) architektura rzymska: wybrane typy budowli i ich przeznaczenie (amfiteatr, cyrk, stadion, termy, łuk triumfalny, akwedukt, willa rzymska, bazylika), najważniejsze budowle starożytnego Rzymu: Koloseum, kolumna Trajana, Forum Romanum, Panteon; Pompeje jako przykład miasta rzymskiego;"
+  },
+  {
+   "code": "ZR II.13",
+   "text": "potrafi scharakteryzować i poddać interpretacji uwzględniającej właściwy kontekst kulturowy następujące kluczowe zjawiska z zakresu życia publicznego i prywatnego w starożytnej Grecji i starożytnym Rzymie: a) sport i widowiska w Grecji i Rzymie: igrzyska w Olimpii, igrzyska gladiatorskie w Rzymie, b) życie domowe i rodzinne w Grecji (dom, rodzina, dzieci i edukacja) i Rzymie (dom, rodzina, dzieci i edukacja, imiona i nazwiska rzymskie, ubiór), c) życie społeczne i gospodarcze: miasto i wieś, drogi, handel; religie w świecie greckim i rzymskim; wyrocznie – Delfy, Sybilla; niewola i niewolnicy; fenomen prawa rzymskiego; kalendarz (łacińskie nazwy miesięcy i pojęcia: Kalendae, Nonae, Idus); armia grecka i rzymska; rozrywki;"
+  },
+  {
+   "code": "ZR II.14",
+   "text": "potrafi rozpoznać i poddać interpretacji w kontekście kultury greckiej i rzymskiej oraz kultur późniejszych następujące kluczowe zjawiska z zakresu tradycji antycznej i recepcji antyku: a) obecność tradycji greckiej i rzymskiej we współczesnym życiu publicznym i kulturalnym, b) przetworzenia motywów kulturowych greckich i rzymskich w kulturze późniejszej polskiej i światowej na płaszczyznach: literackiej, sztuk plastycznych, sztuk wizualnych."
+  },
+  {
+   "code": "ZR III.1",
+   "text": "dostrzega znaczenie języka łacińskiego oraz kultury starożytnej Grecji i starożytnego Rzymu dla kultury polskiej, europejskiej i światowej;"
+  },
+  {
+   "code": "ZR III.2",
+   "text": "jest świadomy antycznych korzeni kultury polskiej, europejskiej i światowej;"
+  },
+  {
+   "code": "ZR III.3",
+   "text": "dzięki poznaniu źródeł kultury polskiej, europejskiej i światowej staje się jej świadomym odbiorcą i uczestnikiem."
+  }
+ ],
+ "readings": [
+  {
+   "code": "ZR L1",
+   "list": "Kanon tekstów dla zakresu rozszerzonego",
+   "obligatory": false,
+   "note": "Kanon tekstów zawiera listę autorów i dzieł zalecanych do wykorzystania w wybranych przez nauczyciela fragmentach, w postaci oryginalnej lub preparowanej. Nauczyciel w zależności od warunków organizacyjnych i potrzeb może dokonać wyboru jednego lub więcej spośród zalecanych tekstów. Wybrany fragment (w wersji oryginalnej lub preparowanej) nie powinien odbiegać pod względem gramatycznym, stylistycznym i leksykalnym od norm językowych łaciny klasycznej.",
+   "items": [
+    {
+     "code": "ZR L1.1",
+     "text": "Cezar: Commentari de bello civili, Commentarii de bello Gallico;"
+    },
+    {
+     "code": "ZR L1.2",
+     "text": "Cyceron: De amicitia, De senectute, Disputationes Tusculanae, In Catilinam, In Verrem, Pro Archia poeta;"
+    },
+    {
+     "code": "ZR L1.3",
+     "text": "Hyginus: Fabulae;"
+    },
+    {
+     "code": "ZR L1.4",
+     "text": "Liwiusz: Ab urbe condita (księga I);"
+    },
+    {
+     "code": "ZR L1.5",
+     "text": "Nepos: De viris illustribus (Alkibiadees, Epaminondas, Hannibal, Temistokles);"
+    },
+    {
+     "code": "ZR L1.6",
+     "text": "Seneka: Epistulae morales ad Lucillium."
+    }
+   ]
+  }
+ ]
+}

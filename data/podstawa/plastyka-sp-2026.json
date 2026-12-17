@@ -1,0 +1,333 @@
+{
+ "subject": "plastyka",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - plastyka - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Własna aktywność twórcza – tworzę, wyrażam, interpretuję. Pytanie wiodące: Po co tworzę sztukę?"
+  },
+  {
+   "code": "1.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "2",
+   "title": "Techniki plastyczne – rozpoznaję, dobieram, stosuję. Pytanie wiodące: Jakimi technikami mogę się posługiwać, aby przez sztukę wyrażać swoje myśli i uczucia?"
+  },
+  {
+   "code": "2.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "3",
+   "title": "Sztuka jako komunikat – rozumiem, interpretuję, dyskutuję. Pytanie wiodące: Jak mogę rozumieć sztukę i o niej opowiadać?"
+  },
+  {
+   "code": "4",
+   "title": "Sztuka w życiu codziennym – poszukuję, dostrzegam, uczestniczę. Pytanie wiodące: W jaki sposób sztuka wpływa na otoczenie i jakość codziennego życia?"
+  },
+  {
+   "code": "4.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "wyraża własne uczucia, wyobrażenia i pomysły przez swobodną ekspresję twórczą;"
+  },
+  {
+   "code": "1.2",
+   "text": "stosuje wybrane środki wyrazu, takie jak linia, plama, kolor, walor, faktura, kompozycja, kształt, posługuje się nimi dla wyrażania treści, nastroju czy emocji;"
+  },
+  {
+   "code": "1.3",
+   "text": "eksperymentuje z barwami podstawowymi, pochodnymi, czystymi, złamanymi, dopełniającymi, ciepłymi, zimnymi i innymi, a zdobyte doświadczenia stosuje w swoich pracach;"
+  },
+  {
+   "code": "1.4",
+   "text": "planuje pracę plastyczną od koncepcji do wykonania, dobierając odpowiednie medium i technikę;"
+  },
+  {
+   "code": "1.5",
+   "text": "maluje, rysuje, rzeźbi z obserwacji i wyobraźni;"
+  },
+  {
+   "code": "1.6",
+   "text": "wypowiada się na ważny dla niego temat społeczny przez działanie artystyczne – moduł kultura;"
+  },
+  {
+   "code": "1.7",
+   "text": "rozpoznaje podstawowe rodzaje sztuk performatywnych i podejmuje działanie twórcze w wybranej formie – moduł kultura;"
+  },
+  {
+   "code": "1.8",
+   "text": "modeluje bryły i reliefy, konstruuje proste formy przestrzenne z zastosowaniem różnych materiałów;"
+  },
+  {
+   "code": "1.9",
+   "text": "wykorzystuje w fotografii wybrany rodzaj światła: miękkie i twarde, rozproszone i punktowe, na wysokim i niskim kluczu, padające z różnych kierunków, ciepłe i zimne – do uzyskania określonego charakteru zdjęcia;"
+  },
+  {
+   "code": "1.10",
+   "text": "inspiruje się sztuką ludową oraz kulturą różnych regionów Polski i świata, tworząc prace plastyczne – moduł kultura;"
+  },
+  {
+   "code": "1.11",
+   "text": "realizuje własne działania twórcze inspirowane sztuką współczesną;"
+  },
+  {
+   "code": "1.12",
+   "text": "rozpoznaje znaczenie aktywności twórczych dla swojego dobrostanu i samopoczucia;"
+  },
+  {
+   "code": "1.13",
+   "text": "podejmuje próby integracji sztuk, tworząc prace z pogranicza plastyki i innych dziedzin (np. wideo-art, street art, land art, komiks 3D, design artystyczny, plakaty interaktywne);"
+  },
+  {
+   "code": "1.14",
+   "text": "tworzy indywidualnie, w parach lub grupie pracę plastyczną inspirowaną obrazem, muzyką, literaturą, filmem lub spektaklem teatralnym."
+  },
+  {
+   "code": "1.F.1",
+   "text": "opisuje warstwę wizualną wybranego spektaklu teatralnego i projektuje związaną z nim dowolną formę grafiki użytkowej (np. plakat teatralny, program teatralny, zaproszenie) – moduł kultura;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.2",
+   "text": "konstruuje lalki teatralne (np. lalki cieniowe, pacynki, kukiełki) i tworzy scenkę z ich użyciem według własnego pomysłu;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.3",
+   "text": "improwizuje krótkie scenki teatralne w parach i grupach, przyjmując pomysły innych i twórczo je rozwijając;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.4",
+   "text": "opowiada o sobie i swojej społeczności za pomocą wybranego grupowego działania teatralnego z użyciem elementów oprawy plastycznej (np. rekwizytów, kostiumów, masek) – moduł kultura;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.5",
+   "text": "opowiada interesującą go historię, tworząc krótką formę filmową lub animację – moduł kultura;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.6",
+   "text": "prezentuje ważne dla siebie treści za pomocą materiałów audiowizualnych;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.7",
+   "text": "tworzy reportaż fotograficzny, wykorzystując różne rodzaje planów: detal, zbliżenie, półzbliżenie, pełny, ogólny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.8",
+   "text": "tworzy pracę site-specific związaną z wybraną przestrzenią w szkole lub jej otoczeniu.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.1",
+   "text": "rozpoznaje podstawowe techniki plastyczne i wykorzystuje je do tworzenia własnych prac plastycznych;"
+  },
+  {
+   "code": "2.2",
+   "text": "dobiera narzędzia i materiały do wybranej techniki plastycznej;"
+  },
+  {
+   "code": "2.3",
+   "text": "łączy różne techniki plastyczne w celu uzyskania zamierzonych efektów wizualnych;"
+  },
+  {
+   "code": "2.4",
+   "text": "eksperymentuje z materiałami i technikami w poszukiwaniu własnego sposobu wypowiedzi plastycznej;"
+  },
+  {
+   "code": "2.5",
+   "text": "rozwija swoje zainteresowania przez tworzenie prac plastycznych z zastosowaniem technik tradycyjnych i technologii cyfrowych;"
+  },
+  {
+   "code": "2.6",
+   "text": "tworzy pracę na zaproponowany przez nauczyciela temat w wybranej technice plastycznej oraz w wybranym medium (np. malarskim, graficznym, rysunkowym, nowych mediów, łączonym, fotograficznym, performatywnym)."
+  },
+  {
+   "code": "2.F.1",
+   "text": "eksperymentuje z kolażem cyfrowym i grafiką 3D, tworząc autorskie realizacje plastyczne;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.2",
+   "text": "stosuje techniki mieszane w celu uzyskania oryginalnych efektów wizualnych oraz wyrażenia indywidualnych przemyśleń i uczuć;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.3",
+   "text": "dokumentuje i prezentuje proces twórczy swojej pracy plastycznej lub pracy innego ucznia, wykorzystując dostępne narzędzia cyfrowe (np. fotografię, aplikacje graficzne, nagrania audio, wideo).",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.1",
+   "text": "rozpoznaje dzieła architektury i sztuk plastycznych należące do dziedzictwa kulturowego Polski, Europy i świata – moduł kultura;"
+  },
+  {
+   "code": "3.2",
+   "text": "porównuje dzieła sztuki z różnych okresów historycznych, takich jak prehistoria, starożytność, średniowiecze, nowożytność, współczesność, oraz wskazuje, jak sztuka odpowiada na potrzeby i charakter swojej epoki – moduł kultura;"
+  },
+  {
+   "code": "3.3",
+   "text": "określa rolę środków plastycznych w mediach, reklamie, filmie, grach komputerowych oraz omawia przykłady ich zastosowania i oddziaływania na odbiorcę – moduł kultura;"
+  },
+  {
+   "code": "3.4",
+   "text": "wyszukuje potrzebne informacje o sztuce, korzystając z różnorodnych źródeł, w tym z narzędzi opartych na sztucznej inteligencji, oraz weryfikuje te informacje;"
+  },
+  {
+   "code": "3.5",
+   "text": "opisuje obraz lub inne dzieło sztuki z wykorzystaniem pojęć języka plastycznego, takich jak linia, barwa, gama barwna, plama, kształt, kontur, światłocień, kompozycja, perspektywa, walor, bryła, faktura – moduł kultura;"
+  },
+  {
+   "code": "3.6",
+   "text": "interpretuje dzieła sztuki współczesnej i podejmuje dyskusję na temat różnych interpretacji tych dzieł – moduł kultura;"
+  },
+  {
+   "code": "3.7",
+   "text": "opisuje wrażenia estetyczne wywołane odbiorem dzieła sztuki, podejmuje dyskusję na ich temat – moduł kultura;"
+  },
+  {
+   "code": "3.8",
+   "text": "opowiada i dzieli się z innymi uczniami swoimi doświadczeniami i wrażeniami jako twórca prac plastycznych – moduł kultura;"
+  },
+  {
+   "code": "3.9",
+   "text": "udziela konstruktywnej informacji zwrotnej dotyczącej prac plastycznych i ją przyjmuje oraz decyduje o jej wykorzystaniu;"
+  },
+  {
+   "code": "3.10",
+   "text": "wyjaśnia najważniejsze zasady prawa autorskiego w odniesieniu do wytworów sztuki, stosuje te zasady w sytuacjach życia codziennego, także w świecie cyfrowym;"
+  },
+  {
+   "code": "3.11",
+   "text": "wyjaśnia, czym jest inspiracja, oryginał, kopia, reprodukcja i falsyfikat, wykorzystuje te pojęcia w rozmowach na temat bieżących lub historycznych wydarzeń dotyczących sztuki – moduł kultura."
+  },
+  {
+   "code": "4.1",
+   "text": "projektuje różne formy grafiki użytkowej (np. plakat, zaproszenie, afisz, kartkę świąteczną, logo) na potrzeby własne i najbliższego środowiska;"
+  },
+  {
+   "code": "4.2",
+   "text": "rozpoznaje dziedziny sztuki użytkowej, takie jak wzornictwo przemysłowe, ceramika, meblarstwo, elementy małej architektury, grafika i projektowanie, w tym grafika komputerowa, i ocenia wybrane obiekty sztuki użytkowej pod względem estetycznym i funkcjonalnym – moduł kultura;"
+  },
+  {
+   "code": "4.3",
+   "text": "projektuje w grupie wybrany obiekt sztuki użytkowej (np. nakrycie głowy, okulary, element zastawy stołowej, mebel), tworzy jego przestrzenny prototyp i modyfikuje go na podstawie informacji zwrotnej;"
+  },
+  {
+   "code": "4.4",
+   "text": "charakteryzuje i ocenia estetykę otoczenia: architekturę, małą architekturę i architekturę krajobrazu w przestrzeni publicznej, formułuje i uzasadnia swoją opinię oraz podejmuje dyskusję na ten temat – moduł kultura;"
+  },
+  {
+   "code": "4.5",
+   "text": "opisuje swoje wrażenia z lokalnego wydarzenia kulturalnego, w którym brał udział, i formułuje jego ocenę – moduł kultura;"
+  },
+  {
+   "code": "4.6",
+   "text": "rozpoznaje zależności między elementami wizualnymi w przyrodzie i architekturze oraz wykorzystuje je podczas tworzenia pracy plastycznej;"
+  },
+  {
+   "code": "4.7",
+   "text": "rozpoznaje w kulturze popularnej źródła inspiracji sztuką dawną i współczesną – moduł kultura;"
+  },
+  {
+   "code": "4.8",
+   "text": "projektuje budowlę przyszłości wkomponowaną w otoczenie;"
+  },
+  {
+   "code": "4.9",
+   "text": "dostrzega obecność sztuki i elementów plastycznych w otaczającej go przestrzeni i codziennym życiu (np. w architekturze, przedmiotach codziennego użytku, wystroju wnętrz, reklamie, modzie), dzieli się swoimi spostrzeżeniami i dyskutuje na ten temat – moduł kultura;"
+  },
+  {
+   "code": "4.10",
+   "text": "eksperymentuje z cyfrową obróbką zdjęć w wybranym programie graficznym."
+  },
+  {
+   "code": "4.F.1",
+   "text": "wykonuje w grupie makietę budowli lub założenia urbanistycznego;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.2",
+   "text": "rozwija swoją uważność, uczestnicząc w spacerze fotograficznym, podczas którego wykonuje zdjęcia tego, co go zainteresowało, i rozmawia o swoim wyborze;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.3",
+   "text": "dostrzega przejawy manipulacji wizualnej w reklamie, filmie, fotografii – w tym, jak są tworzone, wybierane i zestawiane ze sobą treści;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.4",
+   "text": "projektuje w dowolnym programie komputerowym w przestrzeni kolorów RGB wybraną formę grafiki użytkowej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.5",
+   "text": "projektuje i drukuje zaprojektowaną w przestrzeni kolorów CMYK wybraną formę grafiki użytkowej.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć plastyki uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój osobisty, kulturalny, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: odwiedza z klasą wystawę sztuki, wymienia się refleksjami, w jaki sposób dzieła na niego oddziałują oraz dzięki jakim użytym środkom ekspresji artyści osiągnęli zaobserwowane efekty wizualne;"
+  },
+  {
+   "code": "D.2",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: uczestniczy w spotkaniu na żywo lub on-line z artystą lub kuratorem wystawy, słucha podcastu lub ogląda film o artyście; wymienia się refleksjami i dyskutuje o inspiracjach, procesie twórczym i przesłaniu sztuki;"
+  },
+  {
+   "code": "D.3",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: pracując w grupie, realizuje projekt artystyczny, angażuje się w działania twórcze, wykonawcze i organizacyjne;"
+  },
+  {
+   "code": "D.4",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: tworzy w plenerze, decyduje przy tym o formie pracy, technice i zastosowanych środkach wyrazu;"
+  },
+  {
+   "code": "D.5",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: w grupie zwiedza on-line galerię lub muzeum i poznaje prezentowane tam dzieła sztuki, na tej podstawie tworzy własną galerię sztuki;"
+  },
+  {
+   "code": "D.6",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: indywidualnie, w parach lub grupie tworzy wielkoformatową pracę plastyczną;"
+  },
+  {
+   "code": "D.7",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: w grupie organizuje wystawę swoich prac, przygotowuje wernisaż z obudową promocyjną wystawy;"
+  },
+  {
+   "code": "D.8",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: pracując w grupie, wypowiada się na ważny dla grupy temat w krótkiej formie teatralnej, korzystając z języka i narzędzi pedagogiki teatru;"
+  },
+  {
+   "code": "D.9",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: projektuje przestrzeń (np. swój pokój, mieszkanie, klasę szkolną, wybraną przestrzeń na zewnątrz) z uwzględnieniem kryteriów estetycznych i funkcjonalnych;"
+  },
+  {
+   "code": "D.10",
+   "text": "Nauczyciel wybiera z uczniami do realizacji co najmniej dwa doświadczenia edukacyjne w każdym roku szkolnym: tworzy wypowiedź artystyczną na wybrany temat inspirowaną street art (np. plakat, mural w wersji papierowej, projekt szablonu lub kolaż cyfrowy)."
+  }
+ ]
+}

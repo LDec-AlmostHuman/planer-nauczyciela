@@ -1,0 +1,417 @@
+{
+ "subject": "jezyk_mniejszosci.iv-vi",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - język mniejszości narodowej lub etnicznej, klasy IV–VI - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Ja i moja rodzina"
+  },
+  {
+   "code": "2",
+   "title": "W moim domu"
+  },
+  {
+   "code": "3",
+   "title": "Mój dzień"
+  },
+  {
+   "code": "4",
+   "title": "Czas wolny i hobby"
+  },
+  {
+   "code": "5",
+   "title": "W szkole"
+  },
+  {
+   "code": "6",
+   "title": "Człowiek – istota biologiczna i społeczna"
+  },
+  {
+   "code": "7",
+   "title": "Moja miejscowość"
+  },
+  {
+   "code": "8",
+   "title": "Zwiedzam, więc jestem"
+  },
+  {
+   "code": "9",
+   "title": "Środowisko"
+  },
+  {
+   "code": "10",
+   "title": "Pory roku i pogoda"
+  },
+  {
+   "code": "11",
+   "title": "Święta i zwyczaje"
+  },
+  {
+   "code": "12",
+   "title": "W świecie bajek i opowieści"
+  },
+  {
+   "code": "13",
+   "title": "Z książką, pędzlem i mikrofonem"
+  },
+  {
+   "code": "14",
+   "title": "Różnorodność kulturowa i mniejszości narodowe"
+  },
+  {
+   "code": "15",
+   "title": "Zakupy i jedzenie"
+  },
+  {
+   "code": "16",
+   "title": "Zdrowie"
+  },
+  {
+   "code": "17",
+   "title": "Sport i aktywność fizyczna"
+  },
+  {
+   "code": "18",
+   "title": "Kim chcę być? Zawody i przyszłość"
+  },
+  {
+   "code": "19",
+   "title": "Klikam, piszę, rozmawiam"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "przedstawia siebie i członków swojej rodziny;"
+  },
+  {
+   "code": "1.2",
+   "text": "tworzy proste wypowiedzi o swojej rodzinie, opisując relacje między jej członkami;"
+  },
+  {
+   "code": "1.3",
+   "text": "konstruuje krótkie dialogi dotyczące rodziny;"
+  },
+  {
+   "code": "1.4",
+   "text": "opowiada z pomocą nauczyciela o tradycjach rodzinnych w kontekście kultury mniejszości."
+  },
+  {
+   "code": "2.1",
+   "text": "rozpoznaje elementarne słownictwo i proste wypowiedzi dotyczące domu, pomieszczeń i codziennych zwyczajów;"
+  },
+  {
+   "code": "2.2",
+   "text": "opisuje w kilku zdaniach wygląd i funkcje pomieszczeń oraz codzienne czynności domowe;"
+  },
+  {
+   "code": "2.3",
+   "text": "tworzy proste wypowiedzi na temat wyposażenia domu, wykorzystując podstawowe struktury językowe."
+  },
+  {
+   "code": "3.1",
+   "text": "rozpoznaje proste wypowiedzi dotyczące codziennych aktywności, porządku dnia i organizacji czasu;"
+  },
+  {
+   "code": "3.2",
+   "text": "opisuje w kilku zdaniach swój plan dnia i obowiązki, stosując podstawowe słownictwo oraz konstrukcje językowe;"
+  },
+  {
+   "code": "3.3",
+   "text": "wyszukuje informacje o czasie i czynnościach, w tekstach takich jak plan zajęć czy opis dnia;"
+  },
+  {
+   "code": "3.4",
+   "text": "konstruuje proste wypowiedzi o codziennych wydarzeniach, zachowując ogólną kolejność zdarzeń."
+  },
+  {
+   "code": "4.1",
+   "text": "rozpoznaje proste wypowiedzi o sposobach spędzania czasu wolnego i zainteresowaniach;"
+  },
+  {
+   "code": "4.2",
+   "text": "opisuje w kilku zdaniach swoje hobby i popularne formy spędzania wolnego czasu w grupie rówieśniczej;"
+  },
+  {
+   "code": "4.3",
+   "text": "tworzy proste wypowiedzi pisemne, uwzględniając kontekst kulturowy i językowy;"
+  },
+  {
+   "code": "4.4",
+   "text": "wyszukuje ogólne informacje o sposobach spędzania wolnego czasu w prostych tekstach kulturowych."
+  },
+  {
+   "code": "5.1",
+   "text": "opowiada o planie zajęć i zajęciach pozalekcyjnych w szkole;"
+  },
+  {
+   "code": "5.2",
+   "text": "opisuje w kilku zdaniach pomieszczenia szkolne i ich funkcje;"
+  },
+  {
+   "code": "5.3",
+   "text": "przedstawia szkołę jako zintegrowane środowisko uczniów, nauczycieli i rodziców;"
+  },
+  {
+   "code": "5.4",
+   "text": "formułuje krótkie wypowiedzi o szkole i relacjach z rówieśnikami."
+  },
+  {
+   "code": "6.1",
+   "text": "wskazuje elementy różnorodności społecznej i kulturowej;"
+  },
+  {
+   "code": "6.2",
+   "text": "rozróżnia potrzeby człowieka niezbędne do życia i zdrowia oraz potrzeby wynikające z relacji i funkcjonowania społecznego;"
+  },
+  {
+   "code": "6.3",
+   "text": "konstruuje krótkie wypowiedzi na temat relacji międzyludzkich;"
+  },
+  {
+   "code": "6.4",
+   "text": "identyfikuje podstawowe emocje i odpowiednio nimi zarządza."
+  },
+  {
+   "code": "7.1",
+   "text": "opisuje w kilku zdaniach swoją miejscowość;"
+  },
+  {
+   "code": "7.2",
+   "text": "rozpoznaje i nazywa podstawowe symbole lokalne związane z zamieszkiwanym regionem;"
+  },
+  {
+   "code": "7.3",
+   "text": "konstruuje z pomocą nauczyciela wypowiedzi na temat swojej miejscowości lub okolicy;"
+  },
+  {
+   "code": "7.4",
+   "text": "pozyskuje podstawowe informacje na temat swojej miejscowości."
+  },
+  {
+   "code": "8.1",
+   "text": "nazywa z pomocą nauczyciela środki transportu;"
+  },
+  {
+   "code": "8.2",
+   "text": "opisuje w kilku prostych zdaniach miejsca i zabytki związane z kulturą mniejszości;"
+  },
+  {
+   "code": "8.3",
+   "text": "pozyskuje podstawowe informacje na temat zabytków z różnych tekstów kultury;"
+  },
+  {
+   "code": "8.4",
+   "text": "tworzy krótkie wypowiedzi na temat wycieczek szkolnych i wyjść grupowych."
+  },
+  {
+   "code": "9.1",
+   "text": "opisuje w kilku zdaniach świat zwierząt i roślin;"
+  },
+  {
+   "code": "9.2",
+   "text": "tworzy krótkie wypowiedzi na temat krajobrazu swojego regionu;"
+  },
+  {
+   "code": "9.3",
+   "text": "wskazuje zagrożenia związane z niszczeniem środowiska;"
+  },
+  {
+   "code": "9.4",
+   "text": "przedstawia szkodliwe dla przyrody skutki działalności człowieka."
+  },
+  {
+   "code": "10.1",
+   "text": "nazywa z pomocą nauczyciela zjawiska pogodowe i atmosferyczne;"
+  },
+  {
+   "code": "10.2",
+   "text": "wymienia charakterystyczne cechy pór roku;"
+  },
+  {
+   "code": "10.3",
+   "text": "opisuje w kilku zdaniach klimat swojego regionu;"
+  },
+  {
+   "code": "10.4",
+   "text": "tworzy krótkie wypowiedzi na temat ulubionej pory roku."
+  },
+  {
+   "code": "11.1",
+   "text": "wymienia z pomocą nauczyciela najważniejsze święta celebrowane przez mniejszość, do której należy;"
+  },
+  {
+   "code": "11.2",
+   "text": "opisuje w kilku zdaniach tradycyjne potrawy, dekoracje i obrzędy;"
+  },
+  {
+   "code": "11.3",
+   "text": "tworzy proste wypowiedzi na temat wybranych świąt i przygotowań do nich;"
+  },
+  {
+   "code": "11.4",
+   "text": "wskazuje w tekstach elementy tradycji i symboliki świątecznej."
+  },
+  {
+   "code": "12.1",
+   "text": "czyta teksty poprawnie pod względem interpunkcji, intonacji i wymowy;"
+  },
+  {
+   "code": "12.2",
+   "text": "analizuje z pomocą nauczyciela teksty literackie i kulturowe;"
+  },
+  {
+   "code": "12.3",
+   "text": "określa czas i miejsce akcji;"
+  },
+  {
+   "code": "12.4",
+   "text": "odpowiada na proste pytania dotyczące tekstu czytanego lub słuchanego;"
+  },
+  {
+   "code": "12.5",
+   "text": "pisze krótki plan wydarzeń lub krótkie streszczenie tekstu."
+  },
+  {
+   "code": "13.1",
+   "text": "wymienia głównych przedstawicieli artystów danej mniejszości z różnych dziedzin sztuki;"
+  },
+  {
+   "code": "13.2",
+   "text": "korzysta z informacji zawartych w różnych źródłach (np. encyklopediach, słownikach i Internecie);"
+  },
+  {
+   "code": "13.3",
+   "text": "identyfikuje i klasyfikuje teksty kultury (np. rzeźbę, kino, teksty literackie);"
+  },
+  {
+   "code": "13.4",
+   "text": "tworzy krótką wypowiedź na temat wybranego tekstu kultury."
+  },
+  {
+   "code": "14.1",
+   "text": "wymienia podstawowe pojęcia związane z różnorodnością kulturową i tożsamością;"
+  },
+  {
+   "code": "14.2",
+   "text": "przedstawia najważniejsze wydarzenia historyczne i kulturalne danej mniejszości;"
+  },
+  {
+   "code": "14.3",
+   "text": "nazywa i wskazuje na mapie Polski regiony zamieszkiwane przez swoją mniejszość;"
+  },
+  {
+   "code": "14.4",
+   "text": "rozpoznaje podstawowe zjawiska warunkujące równość i różnorodność społeczną."
+  },
+  {
+   "code": "15.1",
+   "text": "wymienia kilka tradycyjnych potraw danej mniejszości;"
+  },
+  {
+   "code": "15.2",
+   "text": "formułuje krótkie wypowiedzi związane z posiłkami i zakupami;"
+  },
+  {
+   "code": "15.3",
+   "text": "tworzy podstawową listę zakupów;"
+  },
+  {
+   "code": "15.4",
+   "text": "konstruuje proste dialogi na temat składania zamówienia w restauracji lub kawiarni."
+  },
+  {
+   "code": "16.1",
+   "text": "nazywa z pomocą nauczyciela instytucje wspierające zdrowie i bezpieczeństwo;"
+  },
+  {
+   "code": "16.2",
+   "text": "wymienia podstawowe zasady pierwszej pomocy przedmedycznej;"
+  },
+  {
+   "code": "16.3",
+   "text": "konstruuje krótkie wypowiedzi na temat zdrowia;"
+  },
+  {
+   "code": "16.4",
+   "text": "opisuje z pomocą nauczyciela podstawowe zasady zdrowego stylu życia;"
+  },
+  {
+   "code": "16.5",
+   "text": "tworzy krótkie teksty informacyjne dotyczące zdrowia."
+  },
+  {
+   "code": "17.1",
+   "text": "wymienia podstawowe dyscypliny sportowe;"
+  },
+  {
+   "code": "17.2",
+   "text": "omawia w prosty sposób wybraną dyscyplinę sportową;"
+  },
+  {
+   "code": "17.3",
+   "text": "formułuje krótkie wypowiedzi związane z aktywnością fizyczną;"
+  },
+  {
+   "code": "17.4",
+   "text": "opisuje w kilku zdaniach znanego sportowca."
+  },
+  {
+   "code": "18.1",
+   "text": "wymienia popularne zawody;"
+  },
+  {
+   "code": "18.2",
+   "text": "opisuje w kilku zdaniach zawody, w tym tradycyjne, wykonywane w danej mniejszości;"
+  },
+  {
+   "code": "18.3",
+   "text": "konstruuje krótkie wypowiedzi na temat wymarzonego zawodu;"
+  },
+  {
+   "code": "18.4",
+   "text": "omawia z pomocą nauczyciela teksty literackie i kulturowe o zawodach."
+  },
+  {
+   "code": "19.1",
+   "text": "wymienia podstawowe pojęcia związane z technologiami informacyjnymi;"
+  },
+  {
+   "code": "19.2",
+   "text": "konstruuje krótkie dialogi na temat najnowszych technologii;"
+  },
+  {
+   "code": "19.3",
+   "text": "formułuje proste wypowiedzi na podstawie informacji wyszukanych w Internecie;"
+  },
+  {
+   "code": "19.4",
+   "text": "korzysta z wybranych zasobów internetowych do nauki języka mniejszości;"
+  },
+  {
+   "code": "19.5",
+   "text": "wskazuje korzyści i zagrożenia związane z wykorzystaniem technologii informacyjnych."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z języka mniejszości narodowej lub etnicznej uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój językowy, osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę. Uczeń przynajmniej raz w trakcie nauki w klasach IV–VI, pracując w grupie, planuje i przeprowadza projekt społeczny, którego celem jest promocja języka oraz kultury mniejszości narodowej lub etnicznej."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas IV–VI uczeń przynajmniej raz w roku szkolnym: bierze udział w wydarzeniu związanym z językiem lub dziedzictwem kulturowym języka mniejszości narodowej lub etnicznej;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas IV–VI uczeń przynajmniej raz w roku szkolnym: w grupie wybiera lekturę w języku mniejszości narodowej lub etnicznej do omówienia podczas lekcji, a następnie indywidualnie lub w grupie tworzy pracę inspirowaną jej treścią."
+  }
+ ]
+}

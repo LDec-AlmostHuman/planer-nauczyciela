@@ -1,0 +1,405 @@
+{
+ "subject": "matematyka.iv-vi",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - matematyka, klasy IV–VI - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Liczby"
+  },
+  {
+   "code": "2",
+   "title": "Miary"
+  },
+  {
+   "code": "3",
+   "title": "Algebra"
+  },
+  {
+   "code": "4",
+   "title": "Figury"
+  },
+  {
+   "code": "5",
+   "title": "Dane"
+  },
+  {
+   "code": "6",
+   "title": "Myślenie matematyczne"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "stosuje dziesiątkowy system zapisu liczb naturalnych, w tym porównuje i zaokrągla liczby naturalne oraz interpretuje je na osi liczbowej;"
+  },
+  {
+   "code": "1.2",
+   "text": "odczytuje i zapisuje liczby naturalne w systemie rzymskim w zakresie od 1 do 3000;"
+  },
+  {
+   "code": "1.3",
+   "text": "rozpoznaje liczby podzielne przez 2, 3, 4, 5, 9, 10;"
+  },
+  {
+   "code": "1.4",
+   "text": "zna pojęcie liczby pierwszej i rozpoznaje liczbę złożoną, gdy jest ona jednocyfrowa lub dwucyfrowa, a także gdy na istnienie dzielnika wskazuje cecha podzielności;"
+  },
+  {
+   "code": "1.5",
+   "text": "rozkłada liczby jedno- lub dwucyfrowe na czynniki pierwsze;"
+  },
+  {
+   "code": "1.6",
+   "text": "znajduje wspólne dzielniki i wspólne wielokrotności dwóch liczb jedno- lub dwucyfrowych, w tym największy wspólny dzielnik i najmniejszą wspólną wielokrotność;"
+  },
+  {
+   "code": "1.7",
+   "text": "posługuje się dzielnikami i wielokrotnościami liczb w obliczeniach i rozumowaniach;"
+  },
+  {
+   "code": "1.8",
+   "text": "określa liczebność zbioru liczb z pewnego niewielkiego zakresu, opisanego za pomocą pewnych warunków;"
+  },
+  {
+   "code": "1.9",
+   "text": "dodaje i odejmuje liczby naturalne w pamięci lub z zapisem obliczeń pośrednich;"
+  },
+  {
+   "code": "1.10",
+   "text": "mnoży i dzieli liczbę naturalną przez liczbę jednocyfrową, dwucyfrową lub trzycyfrową w pamięci lub z zapisem obliczeń pośrednich;"
+  },
+  {
+   "code": "1.11",
+   "text": "interpretuje dzielenie liczb naturalnych jako podział oraz jako mieszczenie;"
+  },
+  {
+   "code": "1.12",
+   "text": "wykonuje działania na liczbach naturalnych, stosując wygodne dla siebie strategie ułatwiające obliczenia, w tym własności przemienności i łączności dodawania i mnożenia oraz rozdzielność mnożenia i dzielenia względem dodawania i odejmowania;"
+  },
+  {
+   "code": "1.13",
+   "text": "wykonuje dzielenie z resztą liczb naturalnych i korzysta z własności reszt;"
+  },
+  {
+   "code": "1.14",
+   "text": "porównuje różnicowo i ilorazowo liczby naturalne;"
+  },
+  {
+   "code": "1.15",
+   "text": "oblicza potęgi liczb naturalnych o wykładnikach całkowitych dodatnich, wśród liczb dwucyfrowych rozpoznaje liczby będące kwadratami i sześcianami liczb całkowitych;"
+  },
+  {
+   "code": "1.16",
+   "text": "posługuje się liczbami całkowitymi także w sytuacjach wynikających z życia codziennego, porównuje liczby całkowite i wykonuje na nich proste rachunki pamięciowe, interpretuje liczby całkowite na osi liczbowej oraz oblicza odległość dwóch liczb całkowitych na osi liczbowej;"
+  },
+  {
+   "code": "1.17",
+   "text": "przedstawia część danej całości za pomocą ułamka oraz interpretuje ułamek właściwy jako część danej całości;"
+  },
+  {
+   "code": "1.18",
+   "text": "interpretuje ułamek jako iloraz liczb naturalnych;"
+  },
+  {
+   "code": "1.19",
+   "text": "skraca i rozszerza ułamki zwykłe, sprowadza ułamki do wspólnego mianownika;"
+  },
+  {
+   "code": "1.20",
+   "text": "przedstawia ułamek niewłaściwy w postaci liczby mieszanej, a liczbę mieszaną w postaci ułamka niewłaściwego;"
+  },
+  {
+   "code": "1.21",
+   "text": "zaznacza ułamki zwykłe i dziesiętne na osi liczbowej oraz odczytuje ułamki zwykłe i dziesiętne zaznaczone na osi liczbowej;"
+  },
+  {
+   "code": "1.22",
+   "text": "zapisuje ułamki dziesiętne skończone w postaci ułamków zwykłych;"
+  },
+  {
+   "code": "1.23",
+   "text": "zamienia ułamki zwykłe o mianownikach będących dzielnikami liczb 10, 100, 1000 itd. na ułamki dziesiętne;"
+  },
+  {
+   "code": "1.24",
+   "text": "zapisuje ułamki zwykłe, których mianowniki nie są dzielnikami liczb 10, 100, 1000 itd., w postaci rozwinięcia dziesiętnego nieskończonego w przypadkach niewymagających skomplikowanych rachunków;"
+  },
+  {
+   "code": "1.25",
+   "text": "zaokrągla ułamki dziesiętne;"
+  },
+  {
+   "code": "1.26",
+   "text": "porównuje ułamki (zwykłe i dziesiętne);"
+  },
+  {
+   "code": "1.27",
+   "text": "dodaje, odejmuje, mnoży i dzieli ułamki zwykłe o mianownikach jedno- i dwucyfrowych;"
+  },
+  {
+   "code": "1.28",
+   "text": "wykonuje obliczenia na ułamkach dziesiętnych w pamięci lub z zapisem obliczeń pośrednich w zakresie: a) dodaje, odejmuje i mnoży ułamki dziesiętne w przypadkach, gdy ułamki mają co najwyżej trzy cyfry po przecinku, b) dzieli ułamki dziesiętne w przypadkach dających się sprowadzić do dzielenia przez liczbę naturalną co najwyżej trzycyfrową;"
+  },
+  {
+   "code": "1.29",
+   "text": "oblicza potęgi o wykładnikach całkowitych dodatnich ułamków zwykłych i dziesiętnych, także za pomocą kalkulatora;"
+  },
+  {
+   "code": "1.30",
+   "text": "porównuje różnicowo ułamki;"
+  },
+  {
+   "code": "1.31",
+   "text": "oblicza ułamek danej wielkości;"
+  },
+  {
+   "code": "1.32",
+   "text": "wykonuje nieskomplikowane rachunki, w których występują liczby wymierne;"
+  },
+  {
+   "code": "1.33",
+   "text": "interpretuje 100 % danej wielkości jako całość, 50 % – jako połowę, 25 % – jako jedną czwartą, 10 % – jako jedną dziesiątą, 1 % – jako jedną setną część tej wielkości;"
+  },
+  {
+   "code": "1.34",
+   "text": "oblicza procent danej wielkości w przypadkach osadzonych w kontekście praktycznym;"
+  },
+  {
+   "code": "1.35",
+   "text": "oblicza cenę jednostkową i koszt zakupu kilku sztuk towaru, porównuje opłacalność różnych opcji zakupu (np. rabat, promocja, zakup w pakiecie) – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "1.36",
+   "text": "stosuje reguły dotyczące kolejności wykonywania działań;"
+  },
+  {
+   "code": "1.37",
+   "text": "szacuje wyniki działań;"
+  },
+  {
+   "code": "1.38",
+   "text": "używa kalkulatora w zadaniach, w których obliczenia są złożone, a ich wykonywanie nie jest głównym celem zadania, na przykład w problemach opartych na rzeczywistych danych."
+  },
+  {
+   "code": "2.1",
+   "text": "mierzy odcinki z dokładnością do 1 mm i szacuje ich długości w sytuacjach praktycznych;"
+  },
+  {
+   "code": "2.2",
+   "text": "posługuje się jednostkami długości: milimetr, centymetr, decymetr, metr i kilometr, w sytuacjach praktycznych przelicza te jednostki z jednej na drugą;"
+  },
+  {
+   "code": "2.3",
+   "text": "mierzy kąty mniejsze niż 180° z dokładnością do jednego stopnia oraz rysuje dowolne kąty, gdy ich miara jest podana w pełnych stopniach;"
+  },
+  {
+   "code": "2.4",
+   "text": "stosuje jednostki pola: mm², cm², dm², m², km², ar, hektar;"
+  },
+  {
+   "code": "2.5",
+   "text": "stosuje jednostki objętości i pojemności: cm³, dm³, m³, mililitr, litr;"
+  },
+  {
+   "code": "2.6",
+   "text": "przelicza jednostki pola i jednostki objętości w kontekstach praktycznych;"
+  },
+  {
+   "code": "2.7",
+   "text": "stosuje, w tym przelicza, jednostki masy w kontekstach praktycznych: gram, dekagram, kilogram, tona;"
+  },
+  {
+   "code": "2.8",
+   "text": "wykonuje proste obliczenia kalendarzowe w dniach, tygodniach, miesiącach i latach;"
+  },
+  {
+   "code": "2.9",
+   "text": "wykonuje proste obliczenia zegarowe w godzinach, minutach i sekundach;"
+  },
+  {
+   "code": "2.10",
+   "text": "zamienia wyrażenia dwumianowane na ułamki dziesiętne, a ułamki dziesiętne na wyrażenia dwumianowane;"
+  },
+  {
+   "code": "2.11",
+   "text": "oblicza rzeczywistą długość odcinka, gdy dana jest jego długość w skali, oraz oblicza długość odcinka w skali, gdy dana jest jego rzeczywista długość;"
+  },
+  {
+   "code": "2.12",
+   "text": "w kontekście praktycznym oblicza: drogę przy danej prędkości i czasie, prędkość przy danej drodze i czasie, czas przy danej drodze i prędkości oraz stosuje jednostki prędkości km/h oraz m/s;"
+  },
+  {
+   "code": "2.13",
+   "text": "wykonuje obliczenia pieniężne związane z codziennymi wydatkami, budżetem, oszczędzaniem, wymianą walut i porównywaniem cen, interpretuje dokumenty z jednostkami miar i cenami – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "2.14",
+   "text": "stosuje proste aplikacje i narzędzia cyfrowe do rozwiązywania problemów związanych z pomiarami i przeliczaniem jednostek."
+  },
+  {
+   "code": "3.1",
+   "text": "opisuje wielkości oraz zależności między wielkościami za pomocą wyrażeń algebraicznych na podstawie informacji osadzonych w kontekście praktycznym;"
+  },
+  {
+   "code": "3.2",
+   "text": "oblicza wartości prostych wyrażeń algebraicznych w sytuacjach niewymagających skomplikowanych rachunków oraz porównuje, analizuje i interpretuje otrzymane wyniki;"
+  },
+  {
+   "code": "3.3",
+   "text": "korzysta z nieskomplikowanych wzorów, w których występują oznaczenia literowe;"
+  },
+  {
+   "code": "3.4",
+   "text": "układa równania na podstawie informacji podanych w zadaniu;"
+  },
+  {
+   "code": "3.5",
+   "text": "rozwiązuje proste równania pierwszego stopnia z jedną niewiadomą występującą po jednej stronie równania."
+  },
+  {
+   "code": "4.1",
+   "text": "rozpoznaje i nazywa figury: punkt, prosta, półprosta, odcinek;"
+  },
+  {
+   "code": "4.2",
+   "text": "rozpoznaje, nazywa i rysuje kąty, rozróżnia kąt ostry, prosty, rozwarty, półpełny, pełny, wklęsły i wypukły, wskazuje wierzchołek i ramiona kąta;"
+  },
+  {
+   "code": "4.3",
+   "text": "rozpoznaje oraz rysuje proste i odcinki prostopadłe i równoległe, także na kartce w kratkę;"
+  },
+  {
+   "code": "4.4",
+   "text": "rozpoznaje kąty przyległe, wierzchołkowe, odpowiadające i naprzemianległe oraz stosuje ich własności;"
+  },
+  {
+   "code": "4.5",
+   "text": "rozpoznaje, nazywa i rysuje wielokąty, wskazuje ich wierzchołki i kąty wewnętrzne, boki, przekątne;"
+  },
+  {
+   "code": "4.6",
+   "text": "rozpoznaje, nazywa i rysuje koło i okrąg, wskazuje ich środek, promień, średnicę, cięciwę, rysuje cięciwę koła i okręgu, a także (przy danym środku) promień i średnicę;"
+  },
+  {
+   "code": "4.7",
+   "text": "rozpoznaje, nazywa, rysuje trójkąt ostrokątny, prostokątny i rozwartokątny oraz różnoboczny, równoramienny i równoboczny;"
+  },
+  {
+   "code": "4.8",
+   "text": "stosuje twierdzenia o sumie miar kątów w trójkącie i sumie miar kątów w czworokącie;"
+  },
+  {
+   "code": "4.9",
+   "text": "wskazuje ramiona trójkąta równoramiennego, korzysta z równości kątów przy podstawie trójkąta równoramiennego oraz z równości jego ramion;"
+  },
+  {
+   "code": "4.10",
+   "text": "konstruuje trójkąt o podanych bokach, ustala możliwość zbudowania trójkąta o danych długościach boków;"
+  },
+  {
+   "code": "4.11",
+   "text": "rozpoznaje, nazywa, rysuje kwadrat, prostokąt, romb, równoległobok, trapez, w tym trapez równoramienny i prostokątny, oraz stosuje ich własności;"
+  },
+  {
+   "code": "4.12",
+   "text": "rozpoznaje i rysuje figury osiowosymetryczne, wskazuje i rysuje ich osie symetrii;"
+  },
+  {
+   "code": "4.13",
+   "text": "rozpoznaje i rysuje wysokości w trójkącie, równoległoboku, trapezie;"
+  },
+  {
+   "code": "4.14",
+   "text": "oblicza pole trójkąta, kwadratu, prostokąta, rombu, równoległoboku, trapezu oraz pola figur, które można z nich zbudować;"
+  },
+  {
+   "code": "4.15",
+   "text": "oblicza obwód wielokąta o podanych długościach boków;"
+  },
+  {
+   "code": "4.16",
+   "text": "zaznacza w układzie współrzędnych punkty o podanych współrzędnych całkowitych oraz odczytuje współrzędne zaznaczonych punktów kratowych;"
+  },
+  {
+   "code": "4.17",
+   "text": "oblicza odległość między punktami w układzie współrzędnych, których pierwsze lub drugie współrzędne są takie same;"
+  },
+  {
+   "code": "4.18",
+   "text": "rozpoznaje ostrosłup, graniastosłup, w tym prostopadłościan i sześcian, rozpoznaje walec, stożek i kulę;"
+  },
+  {
+   "code": "4.19",
+   "text": "wskazuje wierzchołki, krawędzie, ściany boczne i podstawy graniastosłupów i ostrosłupów;"
+  },
+  {
+   "code": "4.20",
+   "text": "rozpoznaje i rysuje siatkę graniastosłupa prostego, w tym sześcianu, ostrosłupa prawidłowego czworokątnego lub trójkątnego, wykonuje model graniastosłupa prostego i ostrosłupa z podanej lub samodzielnie stworzonej siatki;"
+  },
+  {
+   "code": "4.21",
+   "text": "oblicza pole powierzchni prostopadłościanu;"
+  },
+  {
+   "code": "4.22",
+   "text": "oblicza objętość prostopadłościanu o podanych długościach jego krawędzi i objętość bryły zbudowanej z kilku prostopadłościanów."
+  },
+  {
+   "code": "5.1",
+   "text": "interpretuje dane przedstawione w tekście oraz za pomocą tabel, diagramów i wykresów, w tym wykresów wykonanych za pomocą linii ciągłej, w szczególności porównuje ceny, koszty i wydatki przedstawione w tabelach, na wykresach lub paragonach – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "5.2",
+   "text": "przeprowadza proste badania statystyczne: zbiera dane, zapisuje je w uporządkowanej formie i przedstawia wnioski wynikające z zebranych informacji;"
+  },
+  {
+   "code": "5.3",
+   "text": "oblicza średnią arytmetyczną przy opisie zjawisk z życia codziennego;"
+  },
+  {
+   "code": "5.4",
+   "text": "interpretuje dane dotyczące wydatków, oblicza ich średnią wartość oraz formułuje wnioski dotyczące opłacalności różnych rozwiązań – moduł ekonomiczno-finansowy."
+  },
+  {
+   "code": "6.1",
+   "text": "stosuje ogólne metody rozwiązywania problemów matematycznych, w tym: a) zapisuje związki między danymi w zadaniu (np. za pomocą rysunku, diagramu lub innego skrótowego sposobu przedstawiania danych), b) tworzy strategię rozwiązania problemu przez dzielenie rozwiązania na etapy, c) ocenia sensowność rozwiązania (np. przez szacowanie, sprawdzanie wszystkich warunków zadania, ocenianie rzędu wielkości otrzymanego wyniku);"
+  },
+  {
+   "code": "6.2",
+   "text": "wyjaśnia swój sposób myślenia przy rozwiązywaniu problemu matematycznego, w tym: a) opowiada o swoim sposobie rozwiązania zadania, b) podaje argumenty uzasadniające kolejne kroki rozwiązania;"
+  },
+  {
+   "code": "6.3",
+   "text": "prowadzi rozumowania matematyczne, w tym: a) podaje przykłady obiektów matematycznych spełniających dane warunki oraz obiektów ich niespełniających, b) stosuje metodę prób i poprawek, c) rozważa wszystkie przypadki, d) używa rozumowania proporcjonalnego, także jako metody ułatwiającej mnożenie i dzielenie."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z matematyki uczniowie zdobywają doświadczenia edukacyjne, które rozwija ich myślenie krytyczne i analityczne, a także buduje poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas IV–VI indywidualnie lub w grupie opracowuje zestaw danych liczbowych związanych z aktualnym zagadnieniem społecznym lub środowiskowym, oblicza średnie arytmetyczne, interpretuje dane i przedstawia wnioski;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas IV–VI w grupie przygotowuje symulację kosztów wybranego przedsięwzięcia (np. remontu, wycieczki klasowej), zbiera oferty cenowe, tworzy budżet, analizuje opłacalność różnych wariantów, przedstawia i uzasadnia propozycję najlepszego rozwiązania;"
+  },
+  {
+   "code": "D.3",
+   "text": "W przypadku klas IV–VI w grupie na podstawie własnych pomiarów wybranych przez siebie pomieszczeń lub fragmentów terenu sporządza ich plan w wybranej skali albo jego model przestrzenny – rzeczywisty lub w aplikacji cyfrowej;"
+  },
+  {
+   "code": "D.4",
+   "text": "W przypadku klas IV–VI w toku realizacji wymagań szczegółowych każdego z działów, indywidualnie lub w grupie, rozwiązuje interdyscyplinarny problem z życia codziennego, który wymaga zastosowania wiedzy i umiejętności matematycznych z tego działu oraz z dotychczasowego toku nauki, problem definiuje sam lub z pomocą nauczyciela, prezentuje wyniki swojej pracy."
+  }
+ ]
+}

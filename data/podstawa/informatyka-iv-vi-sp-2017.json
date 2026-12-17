@@ -1,0 +1,97 @@
+{
+ "subject": "informatyka.iv-vi",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - informatyka, klasy IV–VI - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozumienie, analizowanie i rozwiązywanie problemów"
+  },
+  {
+   "code": "II",
+   "title": "Programowanie i rozwiązywanie problemów z wykorzystaniem komputera i innych urządzeń cyfrowych"
+  },
+  {
+   "code": "III",
+   "title": "Posługiwanie się komputerem, urządzeniami cyfrowymi i sieciami komputerowymi"
+  },
+  {
+   "code": "IV",
+   "title": "Rozwijanie kompetencji społecznych"
+  },
+  {
+   "code": "V",
+   "title": "Przestrzeganie prawa i zasad bezpieczeństwa"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "tworzy i porządkuje w postaci sekwencji (liniowo) lub drzewa (nieliniowo) informacje, takie jak: a) obrazki i teksty ilustrujące wybrane sytuacje, b) obiekty, z uwzględnieniem ich cech charakterystycznych;"
+  },
+  {
+   "code": "I.2",
+   "text": "formułuje i zapisuje w postaci algorytmów polecenia składające się na: a) rozwiązanie problemów z życia codziennego i z różnych przedmiotów, b) sterowanie robotem lub obiektem na ekranie;"
+  },
+  {
+   "code": "I.3",
+   "text": "wyróżnia podstawowe kroki w podejściu algorytmicznym do rozwiązywania problemów."
+  },
+  {
+   "code": "II.1",
+   "text": "projektuje, tworzy i zapisuje w wizualnym języku programowania: a) pomysły historyjek i rozwiązania problemów, w tym proste algorytmy z wykorzystaniem poleceń sekwencyjnych, warunkowych i iteracyjnych oraz zdarzeń, b) prosty program sterujący robotem lub innym obiektem na ekranie komputera;"
+  },
+  {
+   "code": "II.2",
+   "text": "testuje na komputerze swoje programy pod względem zgodności z przyjętymi założeniami i ewentualnie je poprawia, objaśnia przebieg działania programów;"
+  },
+  {
+   "code": "II.3",
+   "text": "przygotowuje i prezentuje rozwiązania problemów, posługując się podstawowymi aplikacjami (edytor tekstu oraz grafiki, arkusz kalkulacyjny, program do tworzenia prezentacji multimedialnej) na swoim komputerze lub w chmurze, wykazując się przy tym umiejętnościami: a) tworzenia ilustracji w edytorze grafiki: rysuje za pomocą wybranych narzędzi, przekształca obrazy, uzupełnia grafikę tekstem, b) tworzenia dokumentów tekstowych: dobiera czcionkę, formatuje akapity, wstawia do tekstu ilustracje, napisy i kształty, tworzy tabele oraz listy numerowane i punktowane, c) korzystania z arkusza kalkulacyjnego w trakcie rozwiązywania zadań związanych z prostymi obliczeniami: wprowadza dane do arkusza, formatuje komórki, definiuje proste formuły i dobiera wykresy do danych i celów obliczeń, d) tworzenia krótkich prezentacji multimedialnych łączących tekst z grafiką, korzysta przy tym z gotowych szablonów lub projektuje według własnych pomysłów;"
+  },
+  {
+   "code": "II.4",
+   "text": "gromadzi, porządkuje i selekcjonuje efekty swojej pracy oraz potrzebne zasoby w komputerze lub w innych urządzeniach, a także w środowiskach wirtualnych (w chmurze)."
+  },
+  {
+   "code": "III.1",
+   "text": "opisuje funkcje podstawowych elementów komputera i urządzeń zewnętrznych oraz: a) korzysta z urządzeń do nagrywania obrazów, dźwięków i filmów, w tym urządzeń mobilnych, b) wykorzystuje komputer lub inne urządzenie cyfrowe do gromadzenia, porządkowania i selekcjonowania własnych zasobów;"
+  },
+  {
+   "code": "III.2",
+   "text": "wykorzystuje sieć komputerową (szkolną, sieć Internet): a) do wyszukiwania potrzebnych informacji i zasobów edukacyjnych, nawigując między stronami, b) jako medium komunikacyjne, c) do pracy w wirtualnym środowisku (na platformie, w chmurze), stosując się do sposobów i zasad pracy w takim środowisku, d) organizuje swoje pliki w folderach umieszczonych lokalnie lub w sieci;"
+  },
+  {
+   "code": "IV.1",
+   "text": "uczestniczy w zespołowym rozwiązaniu problemu posługując się technologią taką jak: poczta elektroniczna, forum, wirtualne środowisko kształcenia, dedykowany portal edukacyjny;"
+  },
+  {
+   "code": "IV.2",
+   "text": "identyfikuje i docenia korzyści płynące ze współpracy nad wspólnym rozwiązywaniem problemów;"
+  },
+  {
+   "code": "IV.3",
+   "text": "respektuje zasadę równości w dostępie do technologii i informacji, w tym w dostępie do komputerów w społeczności szkolnej;"
+  },
+  {
+   "code": "IV.4",
+   "text": "określa zawody i wymienia przykłady z życia codziennego, w których są wykorzystywane kompetencje informatyczne."
+  },
+  {
+   "code": "V.1",
+   "text": "posługuje się technologią zgodnie z przyjętymi zasadami i prawem; przestrzega zasad bezpieczeństwa i higieny pracy;"
+  },
+  {
+   "code": "V.2",
+   "text": "uznaje i respektuje prawo do prywatności danych i informacji oraz prawo do własności intelektualnej;"
+  },
+  {
+   "code": "V.3",
+   "text": "wymienia zagrożenia związane z powszechnym dostępem do technologii oraz do informacji i opisuje metody wystrzegania się ich."
+  }
+ ]
+}

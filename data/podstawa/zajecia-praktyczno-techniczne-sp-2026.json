@@ -1,0 +1,245 @@
+{
+ "subject": "zajecia_praktyczno_techniczne",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - zajęcia praktyczno-techniczne - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Środowisko techniczne"
+  },
+  {
+   "code": "2",
+   "title": "Koncepcje rozwiązań technicznych"
+  },
+  {
+   "code": "3",
+   "title": "Ocena rozwiązań technicznych"
+  },
+  {
+   "code": "4",
+   "title": "Planowanie pracy wytwórczej"
+  },
+  {
+   "code": "5",
+   "title": "Wykonywanie wytworów technicznych"
+  },
+  {
+   "code": "6",
+   "title": "Eksploatacja, regulacja i konserwacja narzędzi i urządzeń"
+  },
+  {
+   "code": "7",
+   "title": "Zrównoważony rozwój środowiska technicznego"
+  },
+  {
+   "code": "8",
+   "title": "Bezpieczne i odpowiedzialne uczestnictwo w ruchu drogowym"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "stosuje podczas wykonywania zadań technicznych zasady bezpieczeństwa pracy indywidualnej i grupowej, wynikające z regulaminu pracowni technicznej i powszechnie stosowanych znaków informacji – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "1.2",
+   "text": "posługuje się terminologią techniczną zgodną z zasadami języka polskiego, dotyczącą urządzeń wykorzystywanych w domu, szkole i najbliższym otoczeniu oraz analizuje rzeczywiste potrzeby i problemy, które dzięki nim są rozwiązywane;"
+  },
+  {
+   "code": "1.3",
+   "text": "rozpoznaje i opisuje własne zainteresowania, predyspozycje oraz umiejętności techniczne podczas wykonywania działań praktycznych i projektowych, wskazując obszary, które chciałby rozwijać w kontekście dalszego kształcenia;"
+  },
+  {
+   "code": "1.4",
+   "text": "indywidualnie lub w grupie dokonuje oceny wykonanych wytworów technicznych na podstawie ustalonych kryteriów, przy wykorzystaniu dostępnych źródeł informacji, analizując ich wpływ na środowisko i koszty realizacji – moduł ekonomiczno-finansowy i moduł klimatyczny."
+  },
+  {
+   "code": "2.1",
+   "text": "rozpoznaje i opisuje proste problemy techniczne z życia codziennego, w tym związane z bezpiecznym uczestnictwem w ruchu drogowym;"
+  },
+  {
+   "code": "2.2",
+   "text": "określa podstawowe wymagania wobec planowanego rozwiązania: funkcjonalność, wygodę, bezpieczeństwo, wybrane parametry, wpływ na środowisko i przewiduje koszty – moduł ekonomiczno-finansowy i moduł klimatyczny;"
+  },
+  {
+   "code": "2.3",
+   "text": "tworzy propozycje rozwiązań technicznych w formie opisów, prostych szkiców lub prototypów modeli;"
+  },
+  {
+   "code": "2.4",
+   "text": "omawia opracowane koncepcje rozwiązań, wybiera najbardziej odpowiednią koncepcję, uzasadnia swój wybór oraz czerpie inspiracje z pomysłów innych – moduł medialny."
+  },
+  {
+   "code": "3.1",
+   "text": "rozpoznaje i porównuje wybrane materiały i surowce (papiernicze, tekstylne, żywnościowe, drzewne, tworzywa sztuczne i metale) oraz uzasadnia ich zastosowanie na podstawie ich właściwości i funkcji w konkretnych wytworach technicznych – prowadzi analizę materiałową jako etap oceny;"
+  },
+  {
+   "code": "3.2",
+   "text": "testuje w praktyce zmiany konstrukcyjne i materiałowe w wytworach technicznych zgodnie z pomysłami i założeniami projektowymi, doskonaląc wybrane kryteria projektowe – prowadzi ocenę przez modyfikację;"
+  },
+  {
+   "code": "3.3",
+   "text": "wykonuje indywidualnie lub grupowo modyfikacje projektowe, wykorzystując wiedzę o materiałach, ich obróbce i łączeniu oraz ich wpływie na środowisko – ulepszenie z oceną wpływu – moduł klimatyczny;"
+  },
+  {
+   "code": "3.4",
+   "text": "ocenia jakość wytworów technicznych zgodnie z przyjętymi kryteriami – ocena bezpośrednia po ulepszeniu – moduł ekonomiczno-finansowy i moduł klimatyczny."
+  },
+  {
+   "code": "4.1",
+   "text": "czyta rysunek techniczny, ustala liczbę, kształt i wymiary elementów składowych, dobiera materiały i narzędzia, szacuje koszty wykonania na podstawie analizy projektu technicznego – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "4.2",
+   "text": "planuje swoją pracę, tworząc harmonogram czynności;"
+  },
+  {
+   "code": "4.3",
+   "text": "ustala zasady współpracy i komunikacji obowiązujące w grupie podczas realizacji projektu technicznego."
+  },
+  {
+   "code": "5.1",
+   "text": "dobiera narzędzia i materiały do wykonania wytworu technicznego zgodnie z wymaganiami technologicznymi;"
+  },
+  {
+   "code": "5.2",
+   "text": "organizuje stanowisko pracy do określonej obróbki i porządkuje je po zakończeniu realizacji zadania technicznego;"
+  },
+  {
+   "code": "5.3",
+   "text": "przenosi wymiary ze szkicu lub rysunku technicznego na obrabiany materiał;"
+  },
+  {
+   "code": "5.4",
+   "text": "wykonuje czynności technologiczne wynikające z realizacji zadania, stosując narzędzia zgodnie z ich przeznaczeniem oraz przestrzegając zasad bezpieczeństwa i higieny pracy – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "5.5",
+   "text": "współpracuje z innymi uczniami podczas realizacji zadania;"
+  },
+  {
+   "code": "5.6",
+   "text": "porównuje efekt swojej pracy z założeniami, analizuje błędy i wprowadza poprawki w celu doskonalenia wykonanego wytworu technicznego;"
+  },
+  {
+   "code": "5.7",
+   "text": "prezentuje wykonany wytwór techniczny, omawia zastosowane materiały i narzędzia, napotkane trudności, zdobyte umiejętności oraz możliwe usprawnienia, w tym dotyczące obniżenia kosztów – moduł ekonomiczno-finansowy i moduł medialny."
+  },
+  {
+   "code": "6.1",
+   "text": "korzysta z narzędzi i urządzeń, przestrzegając ogólnych zasad bezpieczeństwa – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "6.2",
+   "text": "reguluje urządzenia techniczne zgodnie z instrukcjami obsługi oraz dostosowuje ich parametry do konkretnych warunków pracy – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "6.3",
+   "text": "wykonuje podstawowe czynności konserwacyjne w celu zapewnienia trwałości i niezawodności narzędzi i urządzeń – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "6.4",
+   "text": "rozpoznaje oznaki niesprawności narzędzi i urządzeń, wykonuje proste działania diagnostyczne i wyjaśnia wpływ ich stanu technicznego na bezpieczeństwo i efektywność pracy – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "6.5",
+   "text": "analizuje wpływ regularnej konserwacji urządzeń na ich żywotność i ograniczenie kosztów napraw urządzeń lub zakupu nowych – moduł ekonomiczno-finansowy."
+  },
+  {
+   "code": "7.1",
+   "text": "tworzy wytwory techniczne, stosując podstawowe zasady ograniczania ilości odpadów według reguły: „przemyśl, odrzuć, ogranicz, użyj ponownie, poddaj recyklingowi, napraw” oraz uzasadnia znaczenie tych działań w ochronie środowiska – moduł ekonomiczno-finansowy i moduł klimatyczny;"
+  },
+  {
+   "code": "7.2",
+   "text": "analizuje cykl życia wytworu technicznego, uwzględniając koszty środowiskowe i finansowe na każdym etapie – moduł ekonomiczno-finansowy i moduł klimatyczny;"
+  },
+  {
+   "code": "7.3",
+   "text": "wykorzystuje ponownie materiały i naprawia proste urządzenia, stosując zasady racjonalnego gospodarowania energią i zasobami, segreguje odpady, wyjaśnia wpływ tych działań na środowisko i oszczędności w gospodarstwie domowym – moduł ekonomiczno-finansowy i moduł klimatyczny."
+  },
+  {
+   "code": "8.1",
+   "text": "interpretuje zasady ruchu drogowego podczas poruszania się pieszo, rowerem, hulajnogą elektryczną lub urządzeniem transportu osobistego oraz rozpoznaje i właściwie reaguje na znaki i sygnały drogowe w różnych sytuacjach komunikacyjnych – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.2",
+   "text": "charakteryzuje etyczne aspekty uczestniczenia w ruchu drogowym, w tym szanuje innych uczestników ruchu drogowego i promuje zachowania sprzyjające bezpieczeństwu – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.3",
+   "text": "wyjaśnia warunki dopuszczenia do uczestnictwa w ruchu drogowym kierującego rowerem, hulajnogą elektryczną lub urządzeniem transportu osobistego, uwzględniając przepisy prawa i wymagania bezpieczeństwa (np. obowiązek stosowania kasków do 16 roku życia) – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.4",
+   "text": "ocenia sytuacje na drodze, podejmuje decyzje, opierając się na regułach ustępowania pierwszeństwa, kierując się przepisami dotyczącymi ruchu drogowego – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.5",
+   "text": "wyjaśnia sposób zachowania się w miejscu zdarzenia lub wypadku drogowego, potrafi udzielić pierwszej pomocy oraz potrafi przekazać odpowiednim służbom informacje o wypadku – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.6",
+   "text": "omawia budowę roweru, hulajnogi elektrycznej oraz urządzenia transportu osobistego i wyjaśnia zasady działania jego poszczególnych układów w kontekście bezpieczeństwa i eksploatacji – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.7",
+   "text": "zna obowiązkowe i zalecane wyposażenie roweru zgodne z obowiązującymi przepisami – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.8",
+   "text": "omawia zasady eksploatacji i konserwacji roweru oraz kontroluje i reguluje elementy roweru wpływające na bezpieczeństwo jazdy – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.9",
+   "text": "porównuje koszty zakupu, eksploatacji i konserwacji roweru z innymi środkami transportu oraz analizuje korzyści finansowe i zdrowotne wynikające z codziennego korzystania z roweru – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "8.10",
+   "text": "charakteryzuje zagrożenia wynikające z niewłaściwego zachowania w ruchu drogowym, w tym wpływ nadmiernej prędkości, spożywania alkoholu i innych środków odurzających, oraz negatywnego wpływu korzystania z różnych urządzeń elektronicznych podczas prowadzenia pojazdów – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "8.11",
+   "text": "przygotowuje się do egzaminu na kartę rowerową (fakultatywnie) – moduł bezpieczeństwo i obrona."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć praktyczno-technicznych uczniowie zdobywają doświadczenia edukacyjne, które rozwijają ich umiejętności techniczne, kreatywność, a także budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "indywidualnie lub w grupie w trakcie nauki w klasach IV–VI realizuje co najmniej jedno zadanie techniczne z każdej kategorii: a) konstrukcyjne – wykonuje prostą konstrukcję (np. stojak na książki) lub bardziej skomplikowane konstrukcje z elementami ruchomymi (np. wiatrak, pojazd kołowy), b) użytkowe – wykonuje przedmiot codziennego użytku (np. organizer na biurko, pojemnik na drobiazgi, poduszkę), c) elektryczne lub elektroniczne – wykonuje przedmiot wyposażony w proste obwody elektryczne (np. lampkę, sygnalizator, latarkę, model robota sprzątającego), d) ekologiczne – wykonuje przedmiot z dodatkiem materiałów z recyklingu, z myślą o ich ponownym wykorzystaniu oraz ograniczeniu ich wpływu na środowisko w czasie użytkowania przedmiotu (np. portfel lub torbę na zakupy ze starych dżinsów);"
+  },
+  {
+   "code": "D.2",
+   "text": "indywidualnie lub w grupie planuje i przeprowadza modyfikację wytworu technicznego w wybranym aspekcie – konstrukcyjnym, materiałowym lub technologicznym – z zastosowaniem zasad projektowania, planowania działań technicznych oraz oceny wpływu wprowadzonych zmian na funkcjonalność, estetykę i środowisko, efekty pracy podsumowuje i prezentuje w formie uzgodnionej z nauczycielem;"
+  },
+  {
+   "code": "D.3",
+   "text": "pracując w grupie, realizuje projekt przeglądu i konserwacji sprzętu w pracowni technicznej; działanie obejmuje inwentaryzację i diagnozę stanu wyposażenia, a kończy się podsumowaniem i prezentacją efektów pracy;"
+  },
+  {
+   "code": "D.4",
+   "text": "bierze udział w wycieczce (na żywo lub on-line), która łączy naukę z praktyką i doświadczeniem technicznym, w tym pozwala zapoznać się z zawodami technicznymi, zasadami inżynierii lub technologii;"
+  },
+  {
+   "code": "D.5",
+   "text": "indywidualnie lub w grupie przeprowadza przegląd techniczny roweru szkolnego lub przyprowadzonego przez ucznia; przegląd obejmuje sprawdzenie wyposażenia obowiązkowego wynikającego z przepisów prawa oraz stanu i działania podstawowych układów roweru; w miarę możliwości uczeń wykonuje niezbędne naprawy i regulacje;"
+  },
+  {
+   "code": "D.6",
+   "text": "raz w roku identyfikuje w swoim najbliższym otoczeniu problem, który może zostać rozwiązany przez praktyczne działania techniczne (np. niedomykające się drzwi, brak poręczy dla osób starszych lub cieknący kran), dla wybranego problemu przygotowuje w grupie alternatywne koncepcje rozwiązania i w miarę możliwości wprowadza je w życie;"
+  },
+  {
+   "code": "D.7",
+   "text": "pracując w grupie, przygotowuje zajęcia dotyczące bezpiecznego poruszania się w ruchu drogowym dla dzieci przedszkolnych lub uczniów klas I–III; doświadczenie realizowane w klasie V lub VI."
+  }
+ ]
+}

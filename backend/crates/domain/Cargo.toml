@@ -1,0 +1,14 @@
+[package]
+name = "domain"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+calendar.workspace = true
+serde_json.workspace = true
+regex = "1"
+# Phase 25 (2026-12-11): NFKC for `same_reading` (already in the lockfile via url/idna).
+unicode-normalization = "0.1"

@@ -1,0 +1,41 @@
+// Polish - calendar and schedule. Non-breaking spaces after single-letter words are real U+00A0.
+export const calendar = {
+	title: 'Kalendarz zajęć',
+	start: 'Pierwszy dzień zajęć',
+	end: 'Ostatni dzień zajęć',
+	weeklyTitle: 'Liczba lekcji w\u00a0poszczególne dni tygodnia',
+	zjazdTitle: 'Zjazdy',
+	zjazdLead: 'Wpisz każdy dzień zjazdu i\u00a0liczbę godzin. Kolejne dni tworzą jeden zjazd.',
+	date: 'Data',
+	hours: 'Liczba godzin',
+	addDay: 'Dodaj dzień',
+	remove: 'Usuń',
+	breaksTitle: 'Przerwy i\u00a0dni wolne',
+	breaksEmpty: 'Brak przerw.',
+	loadDefaults: 'Wczytaj domyślne przerwy',
+	defaultsHint: 'Wybierz rok szkolny (wyżej), aby wczytać daty i\u00a0przerwy. Województwo dodaje ferie zimowe.',
+	addBreak: 'Dodaj przerwę',
+	from: 'Od',
+	to: 'Do',
+	label: 'Opis',
+	range: '{from} - {to}',
+	previewTitle: 'Podgląd planu',
+	previewEmpty: 'Podaj daty i\u00a0liczbę lekcji, aby zobaczyć podgląd.',
+	totalSlots: 'Lekcje: {n}',
+	teachingWeeks: 'Tygodnie nauki: {n}',
+	teachingZjazdy: 'Zjazdy: {n}',
+	calendarWeeks: 'Tygodnie kalendarzowe: {n}',
+	colPeriod: 'Okres',
+	colDates: 'Daty',
+	colLessons: 'Lekcje',
+	weekShort: 'W{n}',
+	zjazdShort: 'Z{n}',
+	lessonShort: 'L{n}',
+	scheduleTitle: 'Plan lekcji',
+	errInvalidRange: 'Sprawdź daty - ostatni dzień musi być po pierwszym.',
+	// Phase 21: a class may be saved without its timetable - the year plan asks for it here.
+	// Phase 22 (C2): a rozkład in hours needs the hours when the class has no timetable.
+	errNoLessons:
+		'Ta klasa nie ma jeszcze lekcji w\u00a0kalendarzu. Podaj liczbę godzin (od 1 do 400) - rozkład będzie w\u00a0godzinach, bez dat - albo uzupełnij „Kalendarz zajęć”: Edytuj klasę → Więcej o\u00a0klasie.',
+	errUnknownYear: 'Nieznany rok szkolny.'
+};

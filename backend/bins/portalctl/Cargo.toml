@@ -1,0 +1,19 @@
+[package]
+name = "portalctl"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+api.workspace = true
+db.workspace = true
+domain.workspace = true
+licence.workspace = true
+tokio.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+sqlx.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+calendar.workspace = true
+serde.workspace = true

@@ -1,0 +1,569 @@
+{
+ "subject": "geografia",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - geografia - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Mapa Polski: mapa ogólnogeograficzna, krajobrazowa, turystyczna (drukowana i cyfrowa), skala mapy, znaki na mapie, treść mapy"
+  },
+  {
+   "code": "II",
+   "title": "Krajobrazy Polski: wysokogórski (Tatry), wyżynny (Wyżyna Krakowsko-Częstochowska), nizinny (Nizina Mazowiecka), pojezierny (Pojezierze Mazurskie), nadmorski (Pobrzeże Słowińskie), wielkomiejski (Warszawa), miejsko-przemysłowy (Wyżyna Śląska), rolniczy (Wyżyna Lubelska)"
+  },
+  {
+   "code": "III",
+   "title": "Lądy i oceany na Ziemi: rozmieszczenie lądów i oceanów, pierwsze wyprawy geograficzne"
+  },
+  {
+   "code": "IV",
+   "title": "Krajobrazy świata: wilgotnego lasu równikowego i lasu strefy umiarkowanej, sawanny i stepu, pustyni gorącej i lodowej, tajgi i tundry, śródziemnomorski, wysokogórski Himalajów; strefowość a piętrowość klimatyczno-roślinna na świecie"
+  },
+  {
+   "code": "V",
+   "title": "Ruchy Ziemi: Ziemia w Układzie Słonecznym; ruch obrotowy i obiegowy; następstwa ruchów Ziemi"
+  },
+  {
+   "code": "VI",
+   "title": "Współrzędne geograficzne: szerokość i długość geograficzna; położenie matematyczno-geograficzne punktów i obszarów; rozciągłość południkowa i równoleżnikowa"
+  },
+  {
+   "code": "VII",
+   "title": "Geografia Europy: położenie i granice kontynentu; podział polityczny Europy; rola Unii Europejskiej; główne cechy środowiska przyrodniczego Europy; zjawiska występujące na granicach płyt litosfery; rozmieszczenie i migracje ludności oraz starzenie się społeczeństw; wielkie europejskie metropolie; zróżnicowanie źródeł energii w krajach europejskich; przemysł i usługi w wybranych krajach europejskich; turystyka w Europie Południowej"
+  },
+  {
+   "code": "VIII",
+   "title": "Sąsiedzi Polski: przemiany przemysłu w Niemczech; dziedzictwo kulturowe Litwy i Białorusi; środowisko przyrodnicze i atrakcje turystyczne Czech i Słowacji; problemy polityczne, społeczne i gospodarcze Ukrainy; zróżnicowanie przyrodnicze Rosji; relacje Polski z sąsiadami"
+  },
+  {
+   "code": "IX",
+   "title": "Środowisko przyrodnicze Polski na tle Europy: położenie geograficzne Polski; wpływ ruchów górotwórczych i zlodowaceń na rzeźbę Europy i Polski; przejściowość klimatu Polski; Morze Bałtyckie; główne rzeki Polski i ich systemy; główne typy gleb w Polsce; lasy w Polsce; dziedzictwo przyrodnicze Polski, surowce mineralne Polski"
+  },
+  {
+   "code": "X",
+   "title": "Społeczeństwo i gospodarka Polski na tle Europy: rozmieszczenie ludności, struktura ludności Polski (wiekowa, narodowościowa, wyznaniowa, zatrudnienia); migracje Polaków; zróżnicowanie polskich miast; sektory gospodarki Polski; rolnictwo Polski; zmiany struktury przemysłu Polski; zróżnicowanie usług i ich rola w rozwoju gospodarki; rozwój komunikacji; atrakcyjność turystyczna Polski"
+  },
+  {
+   "code": "XI",
+   "title": "Relacje między elementami środowiska geograficznego na przykładzie wybranych obszarów Polski. Wpływ: sposobu zagospodarowania dorzecza na występowanie powodzi; warunków przyrodniczych (zasobów surowców mineralnych, wiatru, wód i usłonecznienia) i pozaprzyrodniczych na energetykę; rozwoju dużych miast na przekształcenia strefy podmiejskiej; procesów migracyjnych na strukturę wieku i zmiany w zaludnieniu obszarów wiejskich; przemian gospodarczych po 1989 r. na zmiany struktury zatrudnienia; transportu na rozwój działalności gospodarczej; walorów środowiska przyrodniczego i dziedzictwa kulturowego na rozwój turystyki"
+  },
+  {
+   "code": "XII",
+   "title": "Własny region: źródła informacji o regionie; dominujące cechy środowiska przyrodniczego i gospodarki; walory turystyczne"
+  },
+  {
+   "code": "XIII",
+   "title": "„Mała ojczyzna”: obszar, środowisko geograficzne, atrakcyjność, tożsamość"
+  },
+  {
+   "code": "XIV",
+   "title": "Wybrane problemy i regiony geograficzne Azji: Azja jako kontynent kontrastów geograficznych; pacyficzny „pierścień ognia”; klimat monsunowy w Azji Południowo-Wschodniej; Japonia – gospodarka na tle warunków przyrodniczych i społeczno-kulturowych; Chiny – rozmieszczenie ludności, problemy demograficzne oraz znaczenie w gospodarce światowej; Indie krajem wielkich możliwości rozwojowych oraz kontrastów społecznych i gospodarczych; Bliski Wschód – kultura regionu, ropa naftowa, obszar konfliktów zbrojnych"
+  },
+  {
+   "code": "XV",
+   "title": "Wybrane problemy i regiony geograficzne Afryki: położenie Afryki i jego wpływ na cyrkulację powietrza i rozmieszczenie opadów atmosferycznych; strefowość klimatyczno-roślinno-glebowa; warunki gospodarowania człowieka w strefie Sahelu – problem zachowania równowagi ekologicznej; rozwój turystyki w Afryce; przyczyny niedożywienia w Afryce; tradycyjna i nowoczesna gospodarka w Afryce"
+  },
+  {
+   "code": "XVI",
+   "title": "Wybrane problemy i regiony geograficzne Ameryki Północnej i Południowej: rozciągłość południkowa i ukształtowanie powierzchni; cyklony w Ameryce Północnej; problemy zagospodarowania Amazonii; sytuacja rdzennej ludności; slumsy w wielkich miastach; megalopolis; Dolina Krzemowa jako przykład technopolii; znaczenie gospodarcze Stanów Zjednoczonych w świecie"
+  },
+  {
+   "code": "XVII",
+   "title": "Wybrane problemy i regiony geograficzne Australii i Oceanii: środowisko przyrodnicze; rozmieszczenie ludności i gospodarka"
+  },
+  {
+   "code": "XVIII",
+   "title": "Geografia obszarów okołobiegunowych: środowisko przyrodnicze; skutki zmian klimatu"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "stosuje legendę mapy do odczytywania informacji oraz skalę mapy do obliczania odległości między wybranymi obiektami;"
+  },
+  {
+   "code": "I.2",
+   "text": "rozpoznaje na mapie składniki krajobrazu Polski;"
+  },
+  {
+   "code": "I.3",
+   "text": "czyta treść mapy Polski;"
+  },
+  {
+   "code": "I.4",
+   "text": "czyta treść mapy lub planu najbliższego otoczenia szkoły, odnosząc je do elementów środowiska geograficznego obserwowanych w terenie."
+  },
+  {
+   "code": "II.1",
+   "text": "wskazuje na mapie położenie krain geograficznych Polski;"
+  },
+  {
+   "code": "II.2",
+   "text": "przedstawia główne cechy krajobrazów Polski oraz wykazuje ich zróżnicowanie;"
+  },
+  {
+   "code": "II.3",
+   "text": "rozpoznaje krajobrazy Polski w opisach oraz na filmach i ilustracjach;"
+  },
+  {
+   "code": "II.4",
+   "text": "przedstawia podstawowe zależności między składnikami poznawanych krajobrazów;"
+  },
+  {
+   "code": "II.5",
+   "text": "opisuje najważniejsze obiekty dziedzictwa przyrodniczego i kulturowego Polski oraz wskazuje je na mapie;"
+  },
+  {
+   "code": "II.6",
+   "text": "przedstawia pozytywne i negatywne zmiany w krajobrazach powstałe w wyniku działalności człowieka;"
+  },
+  {
+   "code": "II.7",
+   "text": "dokonuje oceny krajobrazu najbliższego otoczenia szkoły pod względem jego ładu i estetyki zagospodarowania podczas zajęć realizowanych w terenie oraz proponuje zmiany w jego zagospodarowaniu."
+  },
+  {
+   "code": "III.1",
+   "text": "wskazuje na globusie i mapie świata: bieguny, równik, południk zerowy i 180°, półkule, zwrotniki i koła podbiegunowe;"
+  },
+  {
+   "code": "III.2",
+   "text": "wymienia nazwy kontynentów i oceanów oraz wskazuje ich położenie na globusie i mapie świata oraz określa ich położenie względem równika i południka zerowego;"
+  },
+  {
+   "code": "III.3",
+   "text": "wskazuje na mapie wielkie formy ukształtowania powierzchni Ziemi i akweny morskie na trasach pierwszych wypraw geograficznych."
+  },
+  {
+   "code": "IV.1",
+   "text": "wskazuje na mapie położenie poznawanych typów krajobrazów;"
+  },
+  {
+   "code": "IV.2",
+   "text": "odczytuje wartość i opisuje przebieg temperatury powietrza oraz rozkład opadów atmosferycznych na podstawie klimatogramów i map klimatycznych;"
+  },
+  {
+   "code": "IV.3",
+   "text": "przedstawia główne cechy i porównuje poznawane krajobrazy świata oraz rozpoznaje je w opisach, na filmach i ilustracjach;"
+  },
+  {
+   "code": "IV.4",
+   "text": "rozpoznaje rośliny i zwierzęta typowe dla poznawanych krajobrazów;"
+  },
+  {
+   "code": "IV.5",
+   "text": "prezentuje niektóre przykłady budownictwa, sposobów gospodarowania, głównych zajęć mieszkańców poznawanych obszarów;"
+  },
+  {
+   "code": "IV.6",
+   "text": "identyfikuje przykłady współzależności między składnikami poznawanych krajobrazów i warunkami życia człowieka;"
+  },
+  {
+   "code": "IV.7",
+   "text": "wykazuje związek między położeniem wybranych krajobrazów na kuli ziemskiej, warunkami klimatycznymi i głównymi cechami krajobrazów."
+  },
+  {
+   "code": "V.1",
+   "text": "porównuje wyniki pomiaru wysokości Słońca w różnych porach dnia i roku;"
+  },
+  {
+   "code": "V.2",
+   "text": "demonstruje przy użyciu modeli (np. tellurium lub globusa) ruch obrotowy Ziemi, określa jego kierunek, czas trwania, miejsca wschodu i zachodu Słońca oraz południa słonecznego;"
+  },
+  {
+   "code": "V.3",
+   "text": "wyjaśnia związek między ruchem obrotowym a widomą wędrówką i górowaniem Słońca, istnieniem dnia i nocy, występowaniem stref czasowych;"
+  },
+  {
+   "code": "V.4",
+   "text": "demonstruje przy użyciu modeli (np. tellurium lub globusów) ruch obiegowy Ziemi;"
+  },
+  {
+   "code": "V.5",
+   "text": "porównuje oświetlenie Ziemi w pierwszych dniach astronomicznych pór roku;"
+  },
+  {
+   "code": "V.6",
+   "text": "wykazuje związek między ruchem obiegowym Ziemi a strefami jej oświetlenia oraz strefowym zróżnicowaniem klimatu i krajobrazów na Ziemi."
+  },
+  {
+   "code": "VI.1",
+   "text": "odczytuje szerokość i długość geograficzną wybranych punktów na globusie i mapie;"
+  },
+  {
+   "code": "VI.2",
+   "text": "na podstawie podanych współrzędnych geograficznych wskazuje położenie punktów i obszarów na mapach w różnych skalach;"
+  },
+  {
+   "code": "VI.3",
+   "text": "wyznacza w terenie współrzędne geograficzne dowolnych punktów (za pomocą mapy lub GPS)."
+  },
+  {
+   "code": "VII.1",
+   "text": "charakteryzuje położenie, przebieg granic oraz linii brzegowej Europy;"
+  },
+  {
+   "code": "VII.2",
+   "text": "wskazuje na mapie państwa Europy oraz przedstawia rolę Unii Europejskiej w przemianach społecznych i gospodarczych kontynentu;"
+  },
+  {
+   "code": "VII.3",
+   "text": "charakteryzuje ukształtowanie powierzchni Europy;"
+  },
+  {
+   "code": "VII.4",
+   "text": "na przykładzie Islandii określa związek między położeniem na granicy płyt litosfery a występowaniem wulkanów i trzęsień ziemi;"
+  },
+  {
+   "code": "VII.5",
+   "text": "przedstawia zróżnicowanie klimatyczne Europy oraz czynniki, które o nim decydują;"
+  },
+  {
+   "code": "VII.6",
+   "text": "wyjaśnia rozmieszczenie ludności oraz główne przyczyny i skutki starzenia się społeczeństw w Europie;"
+  },
+  {
+   "code": "VII.7",
+   "text": "przedstawia społeczno-ekonomiczne i kulturowe konsekwencje migracji ludności na obszarze Europy;"
+  },
+  {
+   "code": "VII.8",
+   "text": "określa podobieństwa i różnice między wielkimi miastami Europy: Londynem i Paryżem;"
+  },
+  {
+   "code": "VII.9",
+   "text": "wykazuje związek między cechami środowiska przyrodniczego wybranych krajów Europy a wykorzystaniem różnych źródeł energii oraz wyszukuje i prezentuje informacje o skutkach ich wykorzystywania dla środowiska geograficznego;"
+  },
+  {
+   "code": "VII.10",
+   "text": "przedstawia znaczenie nowoczesnego przemysłu i usług w gospodarce na przykładzie Francji;"
+  },
+  {
+   "code": "VII.11",
+   "text": "wykazuje związki między rozwojem turystyki w Europie Południowej a warunkami przyrodniczymi oraz dziedzictwem kultury śródziemnomorskiej."
+  },
+  {
+   "code": "VIII.1",
+   "text": "charakteryzuje przemiany w strukturze przemysłu w Niemczech na przykładzie Nadrenii Północnej-Westfalii;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "przedstawia wybrane walory środowiska przyrodniczego i kulturowego Litwy i Białorusi;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "przedstawia przykłady atrakcji turystycznych Czech i Słowacji;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "rozumie problemy polityczne, społeczne i gospodarcze Ukrainy;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "wykazuje zróżnicowanie środowiska przyrodniczego Rosji;"
+  },
+  {
+   "code": "VIII.6",
+   "text": "charakteryzuje relacje Polski z krajami sąsiadującymi;"
+  },
+  {
+   "code": "VIII.7",
+   "text": "uzasadnia potrzebę kształtowania dobrych relacji Polski z jej sąsiadami."
+  },
+  {
+   "code": "IX.1",
+   "text": "określa położenie fizycznogeograficzne i polityczne Polski, wskazuje na mapie przebieg jej granic (w tym morskich wód wewnętrznych);"
+  },
+  {
+   "code": "IX.2",
+   "text": "odczytuje szerokość i długość geograficzną wybranych punktów na mapie Polski i Europy;"
+  },
+  {
+   "code": "IX.3",
+   "text": "na podstawie podanych współrzędnych geograficznych wskazuje skrajne punkty Polski i Europy oraz wyjaśnia konsekwencje rozciągłości południkowej i równoleżnikowej ich obszarów;"
+  },
+  {
+   "code": "IX.4",
+   "text": "wskazuje na mapie województwa i ich stolice;"
+  },
+  {
+   "code": "IX.5",
+   "text": "przedstawia wpływ ruchów górotwórczych i zlodowaceń w Europie na ukształtowanie powierzchni Polski;"
+  },
+  {
+   "code": "IX.6",
+   "text": "wymienia główne czynniki kształtujące klimat Polski;"
+  },
+  {
+   "code": "IX.7",
+   "text": "charakteryzuje elementy klimatu Polski oraz długość okresu wegetacyjnego;"
+  },
+  {
+   "code": "IX.8",
+   "text": "wyszukuje i prezentuje informacje z zakresu prognozowania pogody i zmian klimatu Polski oraz wyjaśnia wpływ zmienności pogody w Polsce na rolnictwo, transport i turystykę;"
+  },
+  {
+   "code": "IX.9",
+   "text": "przedstawia główne cechy przyrodnicze Morza Bałtyckiego oraz przyczyny degradacji jego wód;"
+  },
+  {
+   "code": "IX.10",
+   "text": "opisuje walory przyrodnicze Wisły i Odry oraz charakteryzuje systemy rzeczne tych rzek;"
+  },
+  {
+   "code": "IX.11",
+   "text": "wyróżnia najważniejsze cechy gleb charakterystycznych dla obszaru Polski, wskazuje ich rozmieszczenie na mapie oraz ocenia przydatność rolniczą;"
+  },
+  {
+   "code": "IX.12",
+   "text": "rozróżnia rodzaje lasów w Polsce (na podstawie filmu, ilustracji lub w terenie);"
+  },
+  {
+   "code": "IX.13",
+   "text": "wskazuje na mapie parki narodowe oraz podaje przykłady rezerwatów przyrody, parków krajobrazowych i pomników przyrody występujących na obszarze własnego regionu;"
+  },
+  {
+   "code": "IX.14",
+   "text": "podaje argumenty za koniecznością zachowania walorów dziedzictwa przyrodniczego;"
+  },
+  {
+   "code": "IX.15",
+   "text": "wskazuje na mapie rozmieszczenie głównych surowców mineralnych Polski oraz omawia ich znaczenie gospodarcze."
+  },
+  {
+   "code": "X.1",
+   "text": "wyjaśnia zróżnicowanie gęstości zaludnienia na obszarze Polski na podstawie map tematycznych;"
+  },
+  {
+   "code": "X.2",
+   "text": "analizuje zmiany liczby ludności Polski po 1945 r. na podstawie danych statystycznych;"
+  },
+  {
+   "code": "X.3",
+   "text": "analizuje piramidę wieku i płci ludności Polski;"
+  },
+  {
+   "code": "X.4",
+   "text": "porównuje zmiany w przyroście naturalnym i rzeczywistym ludności w Polsce i wybranych krajach Europy;"
+  },
+  {
+   "code": "X.5",
+   "text": "przedstawia przyczyny i skutki migracji zagranicznych w Polsce;"
+  },
+  {
+   "code": "X.6",
+   "text": "przedstawia na podstawie materiałów źródłowych zróżnicowanie narodowościowe, etniczne i wyznaniowe ludności Polski;"
+  },
+  {
+   "code": "X.7",
+   "text": "wykazuje znaczenie poszczególnych sektorów gospodarki w rozwoju kraju oraz określa różnice w strukturze zatrudnienia ludności w Polsce i wybranych państwach europejskich;"
+  },
+  {
+   "code": "X.8",
+   "text": "analizuje poziom urbanizacji w Polsce i Europie, rozmieszczenie i wielkość miast w Polsce oraz identyfikuje przyczyny rozwoju największych polskich miast;"
+  },
+  {
+   "code": "X.9",
+   "text": "opisuje warunki przyrodnicze i pozaprzyrodnicze rozwoju rolnictwa w Polsce;"
+  },
+  {
+   "code": "X.10",
+   "text": "przedstawia na podstawie map przestrzenne zróżnicowanie głównych upraw i chowu zwierząt w Polsce oraz ich znaczenie gospodarcze;"
+  },
+  {
+   "code": "X.11",
+   "text": "wyjaśnia przyczyny zmian w strukturze przemysłu Polski;"
+  },
+  {
+   "code": "X.12",
+   "text": "podaje przykłady różnych rodzajów usług w Polsce;"
+  },
+  {
+   "code": "X.13",
+   "text": "charakteryzuje na przykładach walory turystyczne Polski oraz wybrane obiekty z Listy Światowego Dziedzictwa Kulturowego i Przyrodniczego Ludzkości położone w Polsce;"
+  },
+  {
+   "code": "X.14",
+   "text": "podaje przykłady osiągnięć Polaków w różnych dziedzinach życia społeczno-gospodarczego oraz sukcesów polskich przedsiębiorstw na arenie międzynarodowej."
+  },
+  {
+   "code": "XI.1",
+   "text": "przedstawia metody ochrony przeciwpowodziowej oraz określa wpływ zabudowy obszarów zalewowych i tworzenia sztucznych zbiorników wodnych na występowanie i skutki powodzi na przykładzie Dolnego Śląska i Małopolski;"
+  },
+  {
+   "code": "XI.2",
+   "text": "analizuje warunki przyrodnicze i pozaprzyrodnicze sprzyjające produkcji energii ze źródeł nieodnawialnych i odnawialnych oraz określa ich wpływ na rozwój energetyki na przykładzie województw pomorskiego i łódzkiego;"
+  },
+  {
+   "code": "XI.3",
+   "text": "identyfikuje związki między rozwojem dużych miast a zmianami w strefach podmiejskich w zakresie użytkowania i zagospodarowania terenu, stylu zabudowy oraz struktury ludności na przykładzie obszarów metropolitalnych Warszawy i Krakowa;"
+  },
+  {
+   "code": "XI.4",
+   "text": "wyjaśnia wpływ migracji na strukturę wieku i zmiany w zaludnieniu na obszarach wiejskich na przykładach wybranych gmin województw zachodniopomorskiego i podlaskiego;"
+  },
+  {
+   "code": "XI.5",
+   "text": "wykazuje wpływ przemian gospodarczych w Polsce po 1989 r. na zmiany struktury zatrudnienia na przykładzie konurbacji katowickiej i aglomeracji łódzkiej;"
+  },
+  {
+   "code": "XI.6",
+   "text": "identyfikuje związki między transportem morskim a lokalizacją inwestycji przemysłowych i usługowych na przykładzie Trójmiasta;"
+  },
+  {
+   "code": "XI.7",
+   "text": "określa wpływ walorów przyrodniczych Pobrzeża Bałtyku oraz dziedzictwa kulturowego Małopolski na rozwój turystyki na tych obszarach."
+  },
+  {
+   "code": "XII.1",
+   "text": "wskazuje położenie swojego regionu geograficznego na mapie Polski;"
+  },
+  {
+   "code": "XII.2",
+   "text": "podaje główne cechy środowiska przyrodniczego regionu na podstawie map tematycznych;"
+  },
+  {
+   "code": "XII.3",
+   "text": "prezentuje główne cechy gospodarki regionu na podstawie wyszukanych danych statystycznych i map tematycznych;"
+  },
+  {
+   "code": "XII.4",
+   "text": "przedstawia w wybranej formie (np. prezentacji multimedialnej, plakatu, filmu, wystawy fotograficznej) przyrodnicze i kulturowe walory regionu;"
+  },
+  {
+   "code": "XII.5",
+   "text": "projektuje trasę wycieczki krajoznawczej po własnym regionie na podstawie wyszukanych źródeł informacji;"
+  },
+  {
+   "code": "XII.6",
+   "text": "wykazuje zależności między elementami środowiska geograficznego na podstawie obserwacji terenowych przeprowadzonych w wybranym miejscu własnego regionu."
+  },
+  {
+   "code": "XIII.1",
+   "text": "określa obszar utożsamiany z własną „małą ojczyzną” jako symboliczną przestrzenią w wymiarze lokalnym (np. gmina, miasto, wieś, dzielnica dużego miasta lub układ lokalny o nieokreślonych granicach administracyjnych);"
+  },
+  {
+   "code": "XIII.2",
+   "text": "rozpoznaje w terenie główne obiekty decydujące o atrakcyjności „małej ojczyzny”;"
+  },
+  {
+   "code": "XIII.3",
+   "text": "przedstawia w wybranej formie (np. prezentacji multimedialnej, plakatu, filmu, wystawy fotograficznej) atrakcyjność „małej ojczyzny” jako miejsca zamieszkania i działalności gospodarczej na podstawie informacji wyszukanych w różnych źródłach;"
+  },
+  {
+   "code": "XIII.4",
+   "text": "projektuje na podstawie własnych obserwacji terenowych działania służące zachowaniu walorów środowiska geograficznego (przyrodniczego i kulturowego) oraz poprawie warunków życia lokalnej społeczności."
+  },
+  {
+   "code": "XIV.1",
+   "text": "wykazuje na podstawie map ogólnogeograficznych i tematycznych, że Azja jest obszarem wielkich geograficznych kontrastów;"
+  },
+  {
+   "code": "XIV.2",
+   "text": "identyfikuje związki między przebiegiem granic płyt litosfery a występowaniem rowów tektonicznych, wulkanów, trzęsień ziemi i tsunami;"
+  },
+  {
+   "code": "XIV.3",
+   "text": "dyskutuje na temat sposobów zapobiegania tragicznym skutkom trzęsień ziemi i tsunami;"
+  },
+  {
+   "code": "XIV.4",
+   "text": "wykazuje związek między cechami klimatu monsunowego a rytmem upraw i „kulturą ryżu” w Azji Południowo-Wschodniej;"
+  },
+  {
+   "code": "XIV.5",
+   "text": "przedstawia znaczenie warunków przyrodniczych i czynników społeczno-kulturowych w tworzeniu nowoczesnej gospodarki Japonii;"
+  },
+  {
+   "code": "XIV.6",
+   "text": "na podstawie mapy wyjaśnia zróżnicowanie gęstości zaludnienia na obszarze Chin;"
+  },
+  {
+   "code": "XIV.7",
+   "text": "przedstawia kierunki rozwoju gospodarczego Chin oraz ocenia ich znaczenie w gospodarce światowej;"
+  },
+  {
+   "code": "XIV.8",
+   "text": "przedstawia możliwości rozwoju gospodarczego Indii oraz kontrasty społeczne w tym kraju;"
+  },
+  {
+   "code": "XIV.9",
+   "text": "charakteryzuje region Bliskiego Wschodu pod względem cech kulturowych oraz zasobów ropy naftowej i poziomu rozwoju gospodarczego;"
+  },
+  {
+   "code": "XIV.10",
+   "text": "wskazuje na mapie miejsca konfliktów zbrojnych na Bliskim Wschodzie, identyfikuje ich główne przyczyny i skutki."
+  },
+  {
+   "code": "XV.1",
+   "text": "wykazuje związek rozmieszczenia opadów w Afryce z cyrkulacją powietrza w strefie międzyzwrotnikowej;"
+  },
+  {
+   "code": "XV.2",
+   "text": "wyjaśnia na podstawie map tematycznych istnienie strefowości klimatyczno-roślinno-glebowej w Afryce;"
+  },
+  {
+   "code": "XV.3",
+   "text": "wyjaśnia związki między warunkami przyrodniczymi a możliwościami gospodarowania w strefie Sahelu oraz przyczyny procesu pustynnienia;"
+  },
+  {
+   "code": "XV.4",
+   "text": "określa związki między walorami przyrodniczymi i kulturowymi a rozwojem turystyki na przykładzie wybranego kraju Afryki;"
+  },
+  {
+   "code": "XV.5",
+   "text": "identyfikuje na podstawie tekstów źródłowych przyczyny i skutki niedożywienia ludności Afryki;"
+  },
+  {
+   "code": "XV.6",
+   "text": "określa rolę tradycyjnych i nowoczesnych działów gospodarki w rozwoju wybranych krajów Afryki."
+  },
+  {
+   "code": "XVI.1",
+   "text": "przedstawia cechy ukształtowania powierzchni Ameryki Północnej i Południowej na podstawie map;"
+  },
+  {
+   "code": "XVI.2",
+   "text": "identyfikuje skutki występowania tornad i cyklonów tropikalnych w Ameryce Północnej;"
+  },
+  {
+   "code": "XVI.3",
+   "text": "identyfikuje konflikt interesów między gospodarczym wykorzystaniem Amazonii a ekologicznymi skutkami jej wylesiania;"
+  },
+  {
+   "code": "XVI.4",
+   "text": "ocenia sytuację rdzennej ludności na przykładzie Ameryki Północnej lub Południowej;"
+  },
+  {
+   "code": "XVI.5",
+   "text": "określa cechy megalopolis w Ameryce Północnej oraz wyjaśnia przyczyny powstawania slumsów w wielkich miastach na przykładzie Ameryki Południowej;"
+  },
+  {
+   "code": "XVI.6",
+   "text": "na przykładzie Doliny Krzemowej wyjaśnia przyczyny rozwoju technopolii oraz jej znaczenie w rozwoju gospodarki opartej na wiedzy;"
+  },
+  {
+   "code": "XVI.7",
+   "text": "na podstawie danych statystycznych określa rolę Stanów Zjednoczonych w gospodarce światowej."
+  },
+  {
+   "code": "XVII.1",
+   "text": "przedstawia specyfikę środowiska przyrodniczego Australii i Oceanii;"
+  },
+  {
+   "code": "XVII.2",
+   "text": "przedstawia rozmieszczenie ludności i główne cechy gospodarki Australii na tle warunków przyrodniczych."
+  },
+  {
+   "code": "XVIII.1",
+   "text": "charakteryzuje położenie i środowisko przyrodnicze Antarktydy oraz wyjaśnia konieczność zachowania jej statusu określonego Traktatem Antarktycznym;"
+  },
+  {
+   "code": "XVIII.2",
+   "text": "wyszukuje i prezentuje informacje o skutkach zmian klimatycznych, w tym zmianach zlodzenia, dla środowiska geograficznego obszarów okołobiegunowych."
+  }
+ ]
+}

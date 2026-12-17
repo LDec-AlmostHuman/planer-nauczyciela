@@ -1,0 +1,209 @@
+{
+ "subject": "chemia",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - chemia - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Metale i niemetale"
+  },
+  {
+   "code": "II",
+   "title": "Związki nieorganiczne i ich znaczenie"
+  },
+  {
+   "code": "III",
+   "title": "Chemia gleby"
+  },
+  {
+   "code": "IV",
+   "title": "Paliwa – obecnie i w przyszłości"
+  },
+  {
+   "code": "V",
+   "title": "Chemia środków czystości"
+  },
+  {
+   "code": "VI",
+   "title": "Chemia wspomaga nasze zdrowie. Chemia w kuchni"
+  },
+  {
+   "code": "VII",
+   "title": "Chemia opakowań i odzieży"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "korzysta z układu okresowego, wskazuje położenie (numer grupy i okresu) w układzie okresowym metali i niemetali; podaje liczbę atomową oraz masę atomową pierwiastka;"
+  },
+  {
+   "code": "I.2",
+   "text": "wyszukuje, porządkuje, porównuje i prezentuje informacje o właściwościach oraz zastosowaniach wybranych metali: miedzi, cynku, glinu, żelaza, cyny, chromu, srebra i złota oraz ich wybranych stopów: mosiądzu, brązu, duraluminium, stali, żeliwa, stopów cyny (odlewniczy, lutowniczy);"
+  },
+  {
+   "code": "I.3",
+   "text": "stosuje pojęcia: utleniacz, reduktor, utlenianie, redukcja; półogniwo, anoda, katoda, ogniwo galwaniczne; pisze i rysuje schemat ogniwa odwracalnego;"
+  },
+  {
+   "code": "I.4",
+   "text": "wyjaśnia przebieg korozji elektrochemicznej stali i żeliwa; wskazuje sposoby zapobiegania korozji;"
+  },
+  {
+   "code": "I.5",
+   "text": "wyszukuje, porządkuje, porównuje i prezentuje informacje o: a) współczesnych źródłach prądu stałego (akumulator, bateria, ogniwo paliwowe), b) właściwościach i zastosowaniach wybranych niemetali: wodoru, tlenu, azotu, chloru, jodu, gazów szlachetnych;"
+  },
+  {
+   "code": "I.6",
+   "text": "wyjaśnia pojęcie alotropii pierwiastków; opisuje właściwości fizyczne i zastosowania odmian alotropowych węgla i tlenu."
+  },
+  {
+   "code": "II.1",
+   "text": "na podstawie wzoru sumarycznego, opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do tlenków, wodorków, wodorotlenków, kwasów, soli, w tym hydratów;"
+  },
+  {
+   "code": "II.2",
+   "text": "na podstawie wzoru sumarycznego związku nieorganicznego pisze jego nazwę, na podstawie nazwy pisze jego wzór sumaryczny;"
+  },
+  {
+   "code": "II.3",
+   "text": "wnioskuje o charakterze chemicznym tlenku na podstawie wyników doświadczenia;"
+  },
+  {
+   "code": "II.4",
+   "text": "wyszukuje, porządkuje, porównuje i prezentuje informacje o: a) właściwościach fizycznych i chemicznych oraz zastosowaniach wybranych tlenków (CaO, MgO, CO, CO₂, SiO₂, SO₂, SO₃), b) właściwościach fizycznych i chemicznych oraz zastosowaniach wybranych wodorków (HCl, H₂S, NH₃), c) właściwościach fizycznych i chemicznych oraz zastosowaniach wybranych wodorotlenków (NaOH, KOH, Mg(OH)₂, Ca(OH)₂); na podstawie tabeli rozpuszczalności wskazuje, które wodorotlenki są rozpuszczalne w wodzie, d) właściwościach fizycznych i chemicznych oraz zastosowaniach wybranych kwasów (HCl, H₂SO₄, HNO₃, H₃PO₄), e) zastosowaniach wybranych soli (Na₂SO₄, MgSO₄, NaCl, NaNO₃); na podstawie tabeli rozpuszczalności wskazuje sole, które są trudno i dobrze rozpuszczalne w wodzie, f) skałach wapiennych (wapień, marmur, kreda); projektuje wykrycie skał wapiennych wśród innych skał i minerałów, g) skałach gipsowych; wyjaśnia proces twardnienia zaprawy gipsowej;"
+  },
+  {
+   "code": "II.5",
+   "text": "przygotowuje roztwór nasycony w określonej temperaturze na podstawie danych uzyskanych z wykresu lub tabeli rozpuszczalności;"
+  },
+  {
+   "code": "II.6",
+   "text": "przygotowuje roztwór o określonym stężeniu procentowym."
+  },
+  {
+   "code": "III.1",
+   "text": "klasyfikuje związki chemiczne na elektrolity i nieelektrolity na podstawie wyników doświadczeń;"
+  },
+  {
+   "code": "III.2",
+   "text": "bada pH wodnych roztworów związków chemicznych za pomocą wskaźników lub pehametru;"
+  },
+  {
+   "code": "III.3",
+   "text": "projektuje i przeprowadza badanie kwasowości gleby;"
+  },
+  {
+   "code": "III.4",
+   "text": "tłumaczy, na czym polegają sorpcyjne właściwości gleby; planuje i przeprowadza badanie właściwości sorpcyjnych gleby; opisuje znaczenie tego zjawiska;"
+  },
+  {
+   "code": "III.5",
+   "text": "wyszukuje i prezentuje informacje na temat składu nawozów naturalnych i sztucznych, oraz klasyfikuje je pod kątem zawartości pierwiastków;"
+  },
+  {
+   "code": "III.6",
+   "text": "wyszukuje, porządkuje, porównuje i prezentuje informacje o: a) rodzajach i źródłach zanieczyszczeń powietrza, wody, gleby oraz o sposobach ochrony środowiska naturalnego przed zanieczyszczeniem i degradacją, b) sposobach pozyskiwania wody pitnej."
+  },
+  {
+   "code": "IV.1",
+   "text": "podaje nazwy systematyczne węglowodorów (alkanów, alkenów i alkinów – do 8 atomów węgla w cząsteczce) na podstawie wzorów strukturalnych lub półstrukturalnych (grupowych); rysuje wzory strukturalne, półstrukturalne (grupowe) węglowodorów na podstawie ich nazw;"
+  },
+  {
+   "code": "IV.2",
+   "text": "określa tendencje zmian właściwości fizycznych (temperatura topnienia, temperatura wrzenia, rozpuszczalność w wodzie) w szeregach homologicznych węglowodorów; porównuje właściwości chemiczne węglowodorów należących do różnych szeregów homologicznych (reakcja spalania, substytucji, addycji, polimeryzacji);"
+  },
+  {
+   "code": "IV.3",
+   "text": "wskazuje przykłady surowców mineralnych wykorzystywanych do uzyskiwania energii;"
+  },
+  {
+   "code": "IV.4",
+   "text": "opisuje przebieg destylacji ropy naftowej i pirolizy węgla kamiennego; wymienia nazwy produktów tych procesów i ich zastosowania;"
+  },
+  {
+   "code": "IV.5",
+   "text": "wyjaśnia pojęcie liczby oktanowej (LO) i podaje sposoby zwiększania LO benzyny; tłumaczy na czym polega kraking oraz reforming i uzasadnia konieczność prowadzenia tych procesów w przemyśle;"
+  },
+  {
+   "code": "IV.6",
+   "text": "wyszukuje, porządkuje, porównuje i prezentuje informacje o właściwościach fizycznych i zastosowaniach konwencjonalnych (LPG, benzyna, olej napędowy) oraz alternatywnych źródeł energii (biopaliwa, wodór, energia jądrowa)."
+  },
+  {
+   "code": "V.1",
+   "text": "rozróżnia układy homogeniczne i heterogeniczne; wymienia różnice we właściwościach roztworów właściwych, koloidów i zawiesin; opisuje sposób tworzenia się emulsji i ich zastosowania;"
+  },
+  {
+   "code": "V.2",
+   "text": "opisuje sposoby rozdzielenia roztworów właściwych (ciał stałych w cieczach, cieczy w cieczach) na składniki;"
+  },
+  {
+   "code": "V.3",
+   "text": "projektuje i przeprowadza doświadczenie pozwalające rozdzielić mieszaninę niejednorodną (ciał stałych w cieczach) na składniki;"
+  },
+  {
+   "code": "V.4",
+   "text": "przedstawia budowę tłuszczów stałych i ciekłych (jako estrów glicerolu i długołańcuchowych kwasów tłuszczowych); wyszukuje, porządkuje, porównuje i prezentuje informacje o właściwościach oraz zastosowaniach tłuszczów;"
+  },
+  {
+   "code": "V.5",
+   "text": "wyjaśnia, w jaki sposób z glicerydów otrzymuje się kwasy tłuszczowe lub mydła;"
+  },
+  {
+   "code": "V.6",
+   "text": "porównuje rozpuszczalność substancji w rozpuszczalnikach polarnych (woda) i niepolarnych (benzyna); wskazuje cząsteczki i fragmenty cząsteczek, które są polarne, oraz te, które są niepolarne;"
+  },
+  {
+   "code": "V.7",
+   "text": "wyjaśnia, na czym polega proces usuwania brudu, i bada wpływ twardości wody na powstawanie związków trudno rozpuszczalnych;"
+  },
+  {
+   "code": "V.8",
+   "text": "wyszukuje, porządkuje, porównuje i prezentuje informacje o chemicznym składzie środków do mycia szkła, przetykania rur, czyszczenia metali i biżuterii w aspekcie zastosowań tych produktów; stosuje te środki, z uwzględnieniem zasad bezpieczeństwa."
+  },
+  {
+   "code": "VI.1",
+   "text": "na podstawie wzoru sumarycznego, półstrukturalnego (grupowego), opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do węglowodorów, związków jednofunkcyjnych (fluorowcopochodnych, alkoholi, aldehydów, kwasów karboksylowych, estrów), związków wielofunkcyjnych (aminokwasów, peptydów, białek, cukrów);"
+  },
+  {
+   "code": "VI.2",
+   "text": "porównuje na wybranych przykładach właściwości fizyczne (stan skupienia, zapach, temperaturę wrzenia, rozpuszczalność w wodzie) jednofunkcyjnych pochodnych węglowodorów oraz ich zastosowania;"
+  },
+  {
+   "code": "VI.3",
+   "text": "opisuje na wybranych przykładach właściwości fizyczne wielofunkcyjnych pochodnych węglowodorów oraz ich zastosowania;"
+  },
+  {
+   "code": "VI.4",
+   "text": "wyszukuje, porządkuje, porównuje i prezentuje informacje: a) o właściwościach leczniczych i toksycznych substancji chemicznych (dawka, rozpuszczalność w wodzie, rozdrobnienie, sposób przenikania do organizmu), leków, nikotyny, etanolu, b) na temat działania składników popularnych leków (węgla aktywowanego, kwasu acetylosalicylowego, środków neutralizujących nadmiar kwasów w żołądku), c) na temat składników napojów dnia codziennego (kawa, herbata, mleko, woda mineralna, napoje typu cola) w aspekcie ich działania na organizm ludzki, d) o procesach zachodzących podczas wyrabiania ciasta i pieczenia chleba, produkcji wina, otrzymywania kwaśnego mleka, jogurtów, serów; e) o przyczynach psucia się żywności i proponuje sposoby zapobiegania temu procesowi; przedstawia znaczenie i konsekwencje stosowania dodatków do żywności w tym konserwantów;"
+  },
+  {
+   "code": "VI.5",
+   "text": "przedstawia przebieg procesu utwardzania tłuszczów ciekłych."
+  },
+  {
+   "code": "VII.1",
+   "text": "porównuje procesy polimeryzacji i polikondensacji; wyszukuje, porządkuje, porównuje i prezentuje informacje o właściwościach tworzyw sztucznych (termoplasty i duroplasty), ich zastosowaniach oraz zagrożeniach związanych z gazami powstającymi w wyniku spalania PVC;"
+  },
+  {
+   "code": "VII.2",
+   "text": "klasyfikuje włókna na naturalne (białkowe i celulozowe), sztuczne i syntetyczne; wyszukuje, porządkuje, porównuje i prezentuje informacje o zastosowaniach włókien;"
+  },
+  {
+   "code": "VII.3",
+   "text": "projektuje doświadczenie pozwalające zidentyfikować włókna białkowe i celulozowe, sztuczne i syntetyczne;"
+  },
+  {
+   "code": "VII.4",
+   "text": "podaje przykłady opakowań (celulozowych, szklanych, metalowych, z tworzyw sztucznych) stosowanych w życiu codziennym; opisuje ich wady i zalety;"
+  },
+  {
+   "code": "VII.5",
+   "text": "uzasadnia potrzebę zagospodarowania odpadów pochodzących z różnych opakowań."
+  }
+ ]
+}

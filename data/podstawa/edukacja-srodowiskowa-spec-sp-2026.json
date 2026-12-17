@@ -1,0 +1,161 @@
+{
+ "subject": "edukacja_srodowiskowa",
+ "school_type": "spec_sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla uczniów z niepełnosprawnością intelektualną w stopniu umiarkowanym lub znacznym w szkole podstawowej - edukacja środowiskowa - załącznik nr 3 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Porozumiewanie się"
+  },
+  {
+   "code": "2",
+   "title": "Edukacja środowiskowa"
+  },
+  {
+   "code": "2.1",
+   "title": "obszar przyrodniczo-matematyczny"
+  },
+  {
+   "code": "2.2",
+   "title": "obszar techniki i technologii informacyjno-komunikacyjnej"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "reaguje na obecność drugiej osoby, na dotyk, mimikę, dźwięk, używa do komunikacji dźwięków, mowy ciała, mimiki, gestów;"
+  },
+  {
+   "code": "1.2",
+   "text": "zwraca na siebie uwagę, kieruje uwagą drugiej osoby, sygnalizuje, że czegoś potrzebuje lub chce więcej, protestuje, odmawia;"
+  },
+  {
+   "code": "1.3",
+   "text": "reaguje na komunikaty werbalne i niewerbalne kierowane do niego lub do grupy, w tym patrzy na mówiącego, odpowiada słowem lub gestem, wykonuje polecenia, stosuje wokalizacje, pojedyncze słowa, frazy, zdania;"
+  },
+  {
+   "code": "1.4",
+   "text": "rozmawia zgodnie z zasadami interakcji społecznej z drugą osobą lub w grupie, w tym zwraca się w kierunku rozmówcy, nawiązuje kontakt wzrokowy, inicjuje kontakt, zachowuje akceptowalny dystans, rozpoczyna rozmowę, dostosowuje się do rozmówcy i tematu rozmowy, podtrzymuje rozmowę, dopytuje, czeka na swoją kolej, kończy rozmowę;"
+  },
+  {
+   "code": "1.5",
+   "text": "rozmawia z różnymi osobami w różnych sytuacjach, w różnych miejscach w dostępny dla siebie sposób, w tym z pomocą komunikacji wspomagającej i alternatywnej (AAC) i polskiego języka migowego (PJM);"
+  },
+  {
+   "code": "1.6",
+   "text": "przedstawia się, mówi o sobie i swoich planach, wyraża potrzeby, emocje i opinie, uzasadnia swoje zdanie, wyjaśnia zachowania oraz motywacje, opowiada o wydarzeniach z przeszłości, teraźniejszości i przyszłości, stosując odpowiednie określenia czasu;"
+  },
+  {
+   "code": "1.7",
+   "text": "przekazuje informacje, formułuje instrukcje, komentuje, żartuje, mówi komplementy, prosi o pomoc, stosuje formy grzecznościowe, informuje o sytuacjach niebezpiecznych i przekraczających jego granice;"
+  },
+  {
+   "code": "1.8",
+   "text": "używa technologii asystującej w celu wsparcia komunikacji, programów notujących oraz narzędzi komunikacji wspomagającej i alternatywnej (AAC);"
+  },
+  {
+   "code": "1.9",
+   "text": "przepisuje i zapisuje litery, słowa, zdania oraz krótkie teksty – po śladzie, ze słuchu i z pamięci;"
+  },
+  {
+   "code": "1.10",
+   "text": "używa umiejętności pisania w codziennych sytuacjach, w tym podpisuje się, sporządza notatkę, opracowuje proste teksty użytkowe, posługuje się pismem jako narzędziem komunikacji;"
+  },
+  {
+   "code": "1.11",
+   "text": "odczytuje litery, pojedyncze wyrazy, zdania, odczytuje w różnych sytuacjach życiowych dane oraz proste teksty użytkowe, w tym teksty w języku prostym i teksty łatwe do czytania i rozumienia (ETR);"
+  },
+  {
+   "code": "1.12",
+   "text": "wypowiada się na temat wysłuchanego tekstu, w tym krótkich tekstów literackich, tekstów piosenek i tekstów użytkowych, rozpoznaje głównych bohaterów bajek, baśni i legend, wskazuje charakterystyczne elementy utworu oraz porządkuje wydarzenia według kolejności, odróżnia postacie pozytywne i negatywne."
+  },
+  {
+   "code": "2.1.a",
+   "text": "uczestniczy w procesie uczenia się, w tym celowo posługuje się zmysłami, aby świadomie poznawać otaczającą rzeczywistość, obserwuje, naśladuje, wyciąga wnioski,"
+  },
+  {
+   "code": "2.1.b",
+   "text": "rozpoznaje i porządkuje obiekty według różnych cech i określa ich położenie w przestrzeni,"
+  },
+  {
+   "code": "2.1.c",
+   "text": "stosuje podstawowe pojęcia matematyczne, rozpoznaje podstawowe figury geometryczne, liczy elementy zbiorów, posługuje się liczbami, wykonuje działania na obiektach i z pomocą kalkulatora,"
+  },
+  {
+   "code": "2.1.d",
+   "text": "rozpoznaje monety i banknoty, wyjaśnia ich przeznaczenie, wykonuje proste operacje pieniężne, korzystając także z nowoczesnych form płatności,"
+  },
+  {
+   "code": "2.1.e",
+   "text": "korzysta z narzędzi pomiarowych, w tym miarki, termometru, zegara, stosuje określenia związane z czasem, w tym: wczoraj, dzisiaj, jutro, nazwy dni tygodnia, korzysta z kalendarza,"
+  },
+  {
+   "code": "2.1.f",
+   "text": "obserwuje i opisuje zjawiska przyrodnicze, w tym pogodowe, oraz cykliczne zmiany zachodzące w przyrodzie, w tym związane z porami roku,"
+  },
+  {
+   "code": "2.1.g",
+   "text": "rozpoznaje wybrane rośliny i je pielęgnuje przez sianie, sadzenie, podlewanie, wskazuje rośliny jadalne i niejadalne, rozpoznaje części jadalne roślin,"
+  },
+  {
+   "code": "2.1.h",
+   "text": "opisuje zwierzęta domowe, hodowlane, leśne, omawia sposoby opieki nad nimi i reagowania na sytuacje ich krzywdzenia,"
+  },
+  {
+   "code": "2.1.i",
+   "text": "wskazuje na mapie Polski ważne miejsca i krainy geograficzne, stosuje nazwy wybranych obszarów przyrodniczych, takich jak las, góry, morze, oraz wskazuje charakterystyczne dla nich rośliny i zwierzęta,"
+  },
+  {
+   "code": "2.1.j",
+   "text": "nazywa swoją ojczyznę, jej stolicę, państwa sąsiadujące, nazywa i opisuje swoją miejscowość i region, wskazuje ich charakterystyczne cechy,"
+  },
+  {
+   "code": "2.1.k",
+   "text": "opisuje Ziemię jako planetę będącą częścią Układu Słonecznego,"
+  },
+  {
+   "code": "2.1.l",
+   "text": "wymienia i stosuje zachowania proekologiczne, w tym zbieranie i segregowanie odpadów, oszczędzanie energii i wody,"
+  },
+  {
+   "code": "2.1.m",
+   "text": "okazuje wrażliwość na piękno i różnorodność przyrody;"
+  },
+  {
+   "code": "2.2.a",
+   "text": "rozpoznaje proste urządzenia techniczne, określa ich zastosowanie i zasady bezpiecznego użytkowania,"
+  },
+  {
+   "code": "2.2.b",
+   "text": "planuje i wykonuje proste prace techniczne, rozpoznaje materiały i narzędzia, realizuje konstrukcje według instrukcji lub własnych pomysłów,"
+  },
+  {
+   "code": "2.2.c",
+   "text": "przestrzega zasad bezpieczeństwa podczas pracy technicznej, rozróżnia narzędzia wymagające ostrożności i unika sytuacji zagrożenia,"
+  },
+  {
+   "code": "2.2.d",
+   "text": "wymienia i opisuje środki transportu lądowego, wodnego i powietrznego oraz ich infrastrukturę, korzysta ze środków transportu publicznego,"
+  },
+  {
+   "code": "2.2.e",
+   "text": "rozpoznaje zawody rzemieślnicze, w tym zawody związane z naprawą zepsutego sprzętu;"
+  },
+  {
+   "code": "2.2.f",
+   "text": "korzysta z urządzeń cyfrowych w codziennym życiu, obsługuje podstawowe funkcje w telefonie i komputerze, w tym używa aplikacji oraz przeglądarek internetowych,"
+  },
+  {
+   "code": "2.2.g",
+   "text": "przestrzega zasad higieny cyfrowej i cyberbezpieczeństwa, w tym wskazuje osobę dorosłą, do której może zgłosić niepokojącą sytuację w sieci,"
+  },
+  {
+   "code": "2.2.h",
+   "text": "odróżnia świat realny od wirtualnego, w tym w grach, reklamach, mediach społecznościowych."
+  }
+ ]
+}

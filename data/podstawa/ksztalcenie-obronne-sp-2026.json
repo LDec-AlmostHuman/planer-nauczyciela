@@ -1,0 +1,214 @@
+{
+ "subject": "ksztalcenie_obronne",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - kształcenie obronne - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378) w części dodanej rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 958), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/958",
+ "published": "2026-07-17",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Bezpieczeństwo i ochrona ludności przed skutkami zagrożeń nadzwyczajnych. Pytanie wiodące: Czym jest bezpieczeństwo państwa i ludzi oraz jak pozostać bezpiecznym?"
+  },
+  {
+   "code": "1.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "2",
+   "title": "Podstawy pierwszej pomocy. Pytanie wiodące: Jak udzielać pierwszej pomocy?"
+  },
+  {
+   "code": "2.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "3",
+   "title": "Kształtowanie postaw proobronnych. Pytanie wiodące: Jak przetrwać w przypadku wystąpienia zagrożeń nadzwyczajnych?"
+  },
+  {
+   "code": "3.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "wyjaśnia, od jakich czynników zależy bezpieczeństwo Polski, ocenia aktualną sytuację bezpieczeństwa kraju oraz identyfikuje działania obywateli i władz państwa wzmacniające bezpieczeństwo Polski;"
+  },
+  {
+   "code": "1.2",
+   "text": "rozpoznaje komunikaty alarmowe i ostrzegawcze, w szczególności alerty Rządowego Centrum Bezpieczeństwa i regionalnego systemu ostrzegania, sygnały dźwiękowe i stosuje się do nich w sytuacji wystąpienia zagrożenia oraz weryfikuje informacje o zagrożeniach w wiarygodnych źródłach;"
+  },
+  {
+   "code": "1.3",
+   "text": "wyjaśnia zasady ewakuacji w sytuacjach zagrożenia i przygotowuje się do niej;"
+  },
+  {
+   "code": "1.4",
+   "text": "wyjaśnia rolę Sił Zbrojnych Rzeczypospolitej Polskiej, służb ratowniczych i innych podmiotów odpowiedzialnych za bezpieczeństwo państwa;"
+  },
+  {
+   "code": "1.5",
+   "text": "identyfikuje zagrożenia nadzwyczajne, w szczególności klęski żywiołowe, pożar, powódź, awarie, wypadki komunikacyjne, katastrofy, epidemie, działania terrorystyczne, cyberzagrożenia, a także wyjaśnia najważniejsze zasady zachowania się w przypadku wystąpienia wybranych spośród tych zagrożeń;"
+  },
+  {
+   "code": "1.6",
+   "text": "rozpoznaje dezinformację w obszarze bezpieczeństwa i wyjaśnia jej możliwe skutki."
+  },
+  {
+   "code": "1.F.1",
+   "text": "posługuje się gaśnicą lub innym podręcznym sprzętem gaśniczym;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.2",
+   "text": "ocenia bezpieczeństwo wybranych miejsc, zwłaszcza domu, przestrzeni publicznej i cyfrowej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.3",
+   "text": "opisuje działania informacyjne kierowane do społeczności lokalnej w sytuacjach kryzysowych i potrafi podjąć je w sytuacji zagrożenia;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.4",
+   "text": "charakteryzuje wybrane organizacje społeczne działające na rzecz bezpieczeństwa i w miarę możliwości angażuje się w działania jednej z nich.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.1",
+   "text": "uzasadnia konieczność udzielania pierwszej pomocy i wyjaśnia obowiązki świadka zdarzenia;"
+  },
+  {
+   "code": "2.2",
+   "text": "potrafi zastosować zasady bezpiecznego postępowania przy udzielaniu pierwszej pomocy;"
+  },
+  {
+   "code": "2.3",
+   "text": "potrafi wezwać pomoc w sytuacjach zagrożenia;"
+  },
+  {
+   "code": "2.4",
+   "text": "opisuje konieczną zawartość apteczki pierwszej pomocy;"
+  },
+  {
+   "code": "2.5",
+   "text": "dobiera środki opatrunkowe odpowiednio do rodzaju urazu oraz proponuje zastępcze środki opatrunkowe;"
+  },
+  {
+   "code": "2.6",
+   "text": "wyjaśnia zasady postępowania z osobą przytomną, nieprzytomną oddychającą i nieoddychającą oraz potrafi podjąć odpowiednie działania ratunkowe z zastosowaniem algorytmu pierwszej pomocy;"
+  },
+  {
+   "code": "2.7",
+   "text": "wykonuje podstawowe czynności resuscytacyjne z wykorzystaniem fantomów i defibrylatora zewnętrznego AED oraz wyszukuje lokalizacje defibrylatorów AED w przestrzeni publicznej za pomocą aplikacji mobilnych;"
+  },
+  {
+   "code": "2.8",
+   "text": "potrafi udzielić pierwszej pomocy osobie poszkodowanej, zwłaszcza w przypadku urazów kostno-stawowych kończyn i krwawień kończyn, tonięcia, oparzeń i zadławienia, w tym z użyciem aplikacji mobilnych wspierających udzielanie pierwszej pomocy."
+  },
+  {
+   "code": "2.F.1",
+   "text": "wykonuje na fantomach dziecka i niemowlęcia rękoczyn ratunkowy w przypadku zadławienia;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.2",
+   "text": "przedstawia zasady pierwszej pomocy w przypadkach nagłego zagrożenia zdrowotnego, w szczególności zawału serca, wstrząsu, udaru, utraty przytomności, cukrzycy, wstrząsu mózgu, porażenia prądem, epilepsji, zatrucia, w tym czadem, ukąszenia i użądlenia;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.3",
+   "text": "demonstruje techniki i zasady podnoszenia oraz ewakuacji poszkodowanych;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.4",
+   "text": "opisuje sposoby radzenia sobie ze stresem i z lękiem w sytuacji zagrożenia i potrafi je zastosować;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.5",
+   "text": "wyjaśnia zasady pierwszej pomocy w sytuacji użycia broni konwencjonalnej.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.1",
+   "text": "dokonuje prostych pomiarów drogi marszu oraz pomiarów przybliżonych odległości od przedmiotów terenowych;"
+  },
+  {
+   "code": "3.2",
+   "text": "orientuje się w terenie za pomocą identyfikowania charakterystycznych obiektów i za pomocą mapy;"
+  },
+  {
+   "code": "3.3",
+   "text": "wyjaśnia i potrafi zastosować podstawowe zasady działania związane z koniecznością przetrwania w warunkach terenowych w sytuacji zagrożenia, uwzględniając ograniczenia ludzkiego organizmu;"
+  },
+  {
+   "code": "3.4",
+   "text": "wyjaśnia podstawowe zasady działania związane z koniecznością przetrwania w terenie zurbanizowanym w sytuacji masowych zniszczeń, braku dostaw energii elektrycznej, braku ogrzewania, braku kanalizacji oraz dostępu do wody;"
+  },
+  {
+   "code": "3.5",
+   "text": "zna podstawowe zasady zachowania się w sytuacji wzięcia zakładnika i reagowania w przypadku zachowań napastnika oraz potrafi zastosować zasadę „uciekaj, schowaj się, walcz” w konkretnym scenariuszu."
+  },
+  {
+   "code": "3.F.1",
+   "text": "wyznacza azymut za pomocą kompasu i maszeruje w terenie, utrzymując wyznaczony kierunek;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.2",
+   "text": "wyznacza kierunki stron świata za pomocą ciał niebieskich, zegarka i kompasu;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.3",
+   "text": "wykonuje szkic drogi marszu i plan sytuacyjny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.4",
+   "text": "wybiera miejsce i planuje wyposażenie schronienia lub miejsca przetrwania w warunkach kryzysowych.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć kształcenie obronne uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój fizyczny, psychiczny, społeczny i osobisty oraz budują poczucie sprawczości i odpowiedzialności. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje przekrojowe oraz rozwijają umiejętności organizacyjne, komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "podejmuje działania w symulowanych sytuacjach zagrożeń nadzwyczajnych, w tym uczestniczy w ewakuacji szkoły lub budynku użyteczności publicznej, opracowuje klasowy plan zachowania się w przypadku wybranych zagrożeń, z uwzględnieniem potrzeb uczniów ze szczególnymi potrzebami, w tym z niepełnosprawnościami, bierze udział w ćwiczeniach rozpoznawania sygnałów alarmowych i reagowania na komunikaty ostrzegawcze;"
+  },
+  {
+   "code": "D.2",
+   "text": "analizuje minimum dwa rzeczywiste przypadki zagrożeń nadzwyczajnych, w tym jeden będący efektem działania człowieka i jeden przykład katastrofy naturalnej, oraz proponuje strategie działania w tych sytuacjach;"
+  },
+  {
+   "code": "D.3",
+   "text": "bierze udział w warsztatach z udzielania pierwszej pomocy, w czasie których ćwiczy wzywanie pomocy, stosowanie środków ochrony, w tym bezpieczne zdejmowanie rękawiczek z imitacją krwi, układanie poszkodowanego w pozycji bezpiecznej, wykonywanie resuscytacji krążeniowo-oddechowej, w tym z użyciem defibrylatora AED, zachowanie się w sytuacji wstrząsu anafilaktycznego i kardiogennego, omdlenia i napadu padaczki, tamowanie różnych rodzajów krwotoków, wykonywanie temblaka, bandażowanie i unieruchamianie kończyn przy różnych urazach, udzielanie pierwszej pomocy i ewakuacji poszkodowanych w symulacji wypadku w ruchu lądowym;"
+  },
+  {
+   "code": "D.4",
+   "text": "pracując w grupie, wykonuje obliczenia podczas marszu, mierzy czas i odległości (w metrach, krokach, parokrokach), szacuje dystans do obiektów terenowych i porównuje mapę z otaczającym ją terenem, identyfikując charakterystyczne punkty i obiekty, aby określić swoje położenie;"
+  },
+  {
+   "code": "D.5",
+   "text": "kompletuje plecak przetrwania (dobierając wyposażenie do przewidywanych warunków terenowych, własnych potrzeb oraz możliwości), porównuje propozycje z innymi, omawia je na forum klasy;"
+  },
+  {
+   "code": "D.6",
+   "text": "pracując w grupie, wykonuje różnymi sposobami proste urządzenia do pozyskiwania wody pitnej w terenie;"
+  },
+  {
+   "code": "D.7",
+   "text": "w sytuacji kryzysowej wyszukuje informacje oraz komunikaty bez możliwości skorzystania z telefonu i Internetu, a także identyfikuje sposoby przekazania zdobytych informacji innym potrzebującym."
+  }
+ ]
+}

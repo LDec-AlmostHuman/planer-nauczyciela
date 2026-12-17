@@ -1,0 +1,169 @@
+{
+ "subject": "edb",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja dla bezpieczeństwa - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Bezpieczeństwo państwa"
+  },
+  {
+   "code": "II",
+   "title": "Działania w sytuacjach nadzwyczajnych zagrożeń (katastrof i wypadków masowych)"
+  },
+  {
+   "code": "III",
+   "title": "Podstawy pierwszej pomocy"
+  },
+  {
+   "code": "IV",
+   "title": "Kształtowanie postaw obronnych"
+  },
+  {
+   "code": "IV.1",
+   "title": "Terenoznawstwo"
+  },
+  {
+   "code": "IV.2",
+   "title": "Cyberbezpieczeństwo w wymiarze wojskowym"
+  },
+  {
+   "code": "IV.3",
+   "title": "Przygotowanie do szkolenia strzeleckiego"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "zna i charakteryzuje podstawowe pojęcia związane z bezpieczeństwem państwa, rozumie istotę problemu bezpieczeństwa; wymienia składniki bezpieczeństwa państwa;"
+  },
+  {
+   "code": "I.2",
+   "text": "jest zorientowany w geopolitycznych uwarunkowaniach bezpieczeństwa wynikających z położenia Polski;"
+  },
+  {
+   "code": "I.3",
+   "text": "zna i przedstawia rolę organizacji międzynarodowych w zapewnieniu bezpieczeństwa Polski;"
+  },
+  {
+   "code": "I.4",
+   "text": "zna misję Sił Zbrojnych Rzeczypospolitej Polskiej, ich rolę, podstawowe zadania w systemie obronności państwa oraz strukturę organizacyjną i uzbrojenie."
+  },
+  {
+   "code": "II.1",
+   "text": "wymienia przykłady nadzwyczajnych zagrożeń (pochodzenia naturalnego i wywołanych przez człowieka);"
+  },
+  {
+   "code": "II.2",
+   "text": "wymienia zasady ostrzegania ludności o zagrożeniach; rozróżnia poszczególne sygnały alarmowe i środki alarmowe; omawia zasady właściwego zachowania się w razie uruchomienia sygnałów alarmowych;"
+  },
+  {
+   "code": "II.3",
+   "text": "przedstawia obowiązki ludności w sytuacjach wymagających ewakuacji;"
+  },
+  {
+   "code": "II.4",
+   "text": "omawia rolę różnych służb i innych podmiotów, uzasadnia znaczenie bezwzględnego stosowania się do ich zaleceń;"
+  },
+  {
+   "code": "II.5",
+   "text": "wymienia przykłady zagrożeń środowiskowych, w tym zna zasady postępowania w razie pożaru, wypadku komunikacyjnego, zagrożenia powodzią, intensywnej śnieżycy, uwolnienia niebezpiecznych środków chemicznych, zdarzenia terrorystycznego."
+  },
+  {
+   "code": "III.1",
+   "text": "rozumie znaczenie podejmowania działań z zakresu udzielania pierwszej pomocy przez świadka zdarzenia oraz przedstawia jego rolę;"
+  },
+  {
+   "code": "III.2",
+   "text": "zna zasady bezpiecznego postępowania w miejscu zdarzenia, w tym: a) unikania narażania własnego zdrowia, b) oceniania własnych możliwości, c) rozpoznawania potencjalnych źródeł zagrożenia w kontakcie z poszkodowanym, d) wskazywania sposobu zabezpieczenia się przed zakażeniem w kontakcie z krwią i płynami ustrojowymi, stosowania uniwersalnych środków ochrony osobistej;"
+  },
+  {
+   "code": "III.3",
+   "text": "podaje przykłady zagrożeń w środowisku domowym, ulicznym, wodnym, w przestrzeniach podziemnych, w lasach;"
+  },
+  {
+   "code": "III.4",
+   "text": "przedstawia metody zapewnienia bezpieczeństwa własnego, osoby poszkodowanej i otoczenia w sytuacjach symulowanych podczas zajęć;"
+  },
+  {
+   "code": "III.5",
+   "text": "potrafi rozpoznać osobę w stanie zagrożenia życia: a) wyjaśnia pojęcie stanu zagrożenia życia, b) wskazuje przyczyny i okoliczności prowadzące do szybkiego pogorszenia stanu zdrowia lub zagrożenia życia, c) wyjaśnia rolę układu nerwowego, układu krążenia i układu oddechowego w utrzymywaniu podstawowych funkcji życiowych;"
+  },
+  {
+   "code": "III.6",
+   "text": "wie, jak prawidłowo wezwać pomoc: a) wymienia nazwy służb ratunkowych i podaje ich numery alarmowe, b) wskazuje, kiedy wezwać pomoc i w jaki sposób przekazać informacje o zdarzeniu;"
+  },
+  {
+   "code": "III.7",
+   "text": "podaje przykład aplikacji na telefon komórkowy wspierającej udzielanie pierwszej pomocy;"
+  },
+  {
+   "code": "III.8",
+   "text": "zna zasady postępowania z osobą nieprzytomną: a) wymienia objawy utraty przytomności, b) ocenia przytomność poszkodowanego, c) ocenia czynność oddychania u osoby nieprzytomnej (trzema zmysłami przez okres do 10 sekund), d) wyjaśnia mechanizm niedrożności dróg oddechowych u osoby nieprzytomnej, e) udrażnia drogi oddechowe rękoczynem czoło – żuchwa, f) układa osobę nieprzytomną w pozycji bocznej bezpiecznej, g) zapewnia osobie nieprzytomnej komfort termiczny;"
+  },
+  {
+   "code": "III.9",
+   "text": "systematycznie ponawia ocenę oddychania u osoby nieprzytomnej;"
+  },
+  {
+   "code": "III.10",
+   "text": "zna i wykonuje podstawowe czynności resuscytacji krążeniowo-oddechowej: a) wyjaśnia pojęcie nagłego zatrzymania krążenia i wymienia jego oznaki, b) wymienia warunki i czynniki zapewniające resuscytację wysokiej jakości, c) omawia uniwersalny algorytm w nagłym zatrzymaniu krążenia, d) wykonuje na manekinie uciski klatki piersiowej i sztuczne oddychanie samodzielnie i we współpracy z drugą osobą, e) opisuje zastosowanie automatycznego defibrylatora zewnętrznego (AED) oraz wskazuje na jego znaczenie dla zwiększenia skuteczności akcji resuscytacyjnej;"
+  },
+  {
+   "code": "III.11",
+   "text": "wykonuje podstawowe czynności pierwszej pomocy w zadławieniu: a) wyjaśnia pojęcie i mechanizm zadławienia, b) omawia schemat postępowania w przypadku zadławienia, c) wykonuje na manekinie rękoczyny ratunkowe w przypadku zadławienia, d) wymienia przykłady działań zapobiegających zadławieniu u małych dzieci;"
+  },
+  {
+   "code": "III.12",
+   "text": "zna wyposażenie apteczki pierwszej pomocy: wymienia przedmioty, które powinny znaleźć się w apteczce domowej, samochodowej, przygotowanej na wyprawę turystyczną;"
+  },
+  {
+   "code": "III.13",
+   "text": "zna zasady pierwszej pomocy w urazach kończyn: a) wyjaśnia pojęcia rany, krwotoku, b) wykonuje opatrunek osłaniający na ranę w obrębie kończyny, c) wyjaśnia, jak rozpoznać krwotok zewnętrzny, d) wykonuje opatrunek uciskowy, e) bezpiecznie zdejmuje rękawiczki ochronne, f) wyjaśnia pojęcia złamania, skręcenia, zwichnięcia, g) stosuje zasady unieruchamiania doraźnego kości i stawów, h) wymienia przykłady zapobiegania urazom w sporcie, w domu, w pracy;"
+  },
+  {
+   "code": "III.14",
+   "text": "rozumie, na czym polega udzielenie pierwszej pomocy w oparzeniach: a) wyjaśnia pojęcie oparzenia, b) omawia zasady postępowania w przypadku oparzenia termicznego, c) demonstruje metodę chłodzenia w przypadku oparzenia kończyny, d) wymienia przykłady zapobiegania oparzeniom, ze szczególnym uwzględnieniem małych dzieci i środowiska domowego;"
+  },
+  {
+   "code": "III.15",
+   "text": "zna zasady pierwszej pomocy w sytuacji wystąpienia zagrożenia z użyciem broni konwencjonalnej: a) potrafi rozróżnić rodzaje krwotoków, potrafi zatamować krwotok przy użyciu dłoni oraz opatrunku uciskowego, b) zna zasady zachowania się w sytuacji zagrożenia (zasada „uciekaj, schowaj się, walcz”)."
+  },
+  {
+   "code": "IV.1.1",
+   "text": "zna podstawy orientowania się w terenie, w tym potrafi wskazywać kierunki stron świata za pomocą np. kompasu, busoli, GPS oraz orientować się w terenie za pomocą charakterystycznych przedmiotów terenowych;"
+  },
+  {
+   "code": "IV.1.2",
+   "text": "potrafi używać różnych rodzajów map do orientacji w terenie."
+  },
+  {
+   "code": "IV.2.1",
+   "text": "zna istotę cyberbezpieczeństwa;"
+  },
+  {
+   "code": "IV.2.2",
+   "text": "potrafi odbierać ze zrozumieniem, tworzyć i przedstawiać umiarkowanie złożone wypowiedzi dotyczące roli i miejsca cyberbezpieczeństwa militarnego w systemie cyberbezpieczeństwa państwa."
+  },
+  {
+   "code": "IV.3.1",
+   "text": "zna zasady bezpiecznego i efektywnego posługiwania się bronią strzelecką;"
+  },
+  {
+   "code": "IV.3.2",
+   "text": "zna podstawowe części składowe broni strzeleckiej;"
+  },
+  {
+   "code": "IV.3.3",
+   "text": "potrafi przyjmować postawy strzeleckie;"
+  },
+  {
+   "code": "IV.3.4",
+   "text": "potrafi prawidłowo zgrywać przyrządy celownicze, regulować oddech w czasie składania się do strzału oraz ściągać język spustowy."
+  }
+ ]
+}

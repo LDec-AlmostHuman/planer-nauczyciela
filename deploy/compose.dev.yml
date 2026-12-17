@@ -1,0 +1,60 @@
+# Development toolbox: Rust + Node containers for builds/tests, LibreOffice for export render
+# checks, and a throwaway Postgres.
+# Nothing is installed on the host - everything runs via `docker exec`.
+name: planer-nauczyciela-dev
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18-trixie
+    container_name: planer-devdb
+    environment:
+      POSTGRES_USER: portal_owner
+      POSTGRES_PASSWORD: devpass
+      POSTGRES_DB: portal
+      PORTAL_APP_PASSWORD: devpass
+    volumes:
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal_owner -d portal"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+  rust:
+    image: rust:1.99.0-trixie
+    container_name: planer-rust
+    working_dir: /src/backend
+    # Fonts for PDF export tests and lint tools; reinstalled whenever the container is recreated.
+    command: bash -c "apt-get update -qq && apt-get install -y -qq fonts-dejavu-core && rustup component add clippy rustfmt; sleep infinity"
+    environment:
+      CARGO_TARGET_DIR: /target
+      DATABASE_URL: postgres://portal_owner:devpass@db:5432/portal
+      APP_DATABASE_URL: postgres://portal_app:devpass@db:5432/portal
+    volumes:
+      - ..:/src
+      - cargo-registry:/usr/local/cargo/registry
+      - cargo-git:/usr/local/cargo/git
+      - target:/target
+    restart: unless-stopped
+  node:
+    image: node:24.21.0-trixie
+    container_name: planer-node
+    working_dir: /src/frontend
+    command: sleep infinity
+    volumes:
+      - ..:/src
+      - node-modules:/src/frontend/node_modules
+    restart: unless-stopped
+  office:
+    build:
+      context: .
+      dockerfile: Dockerfile.office
+    image: planer-office:dev
+    container_name: planer-office
+    # LibreOffice render checks of exports: soffice --headless --convert-to pdf ...; pdftoppm.
+    volumes:
+      - ..:/src
+    restart: unless-stopped
+volumes:
+  cargo-registry:
+  cargo-git:
+  target:
+  node-modules:

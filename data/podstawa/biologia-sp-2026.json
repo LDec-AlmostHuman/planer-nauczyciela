@@ -1,0 +1,554 @@
+{
+ "subject": "biologia",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - biologia - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Biolog badaczem życia. Pytanie wiodące: Jak nauka pomaga w poszukiwaniu rozwiązań problemów nurtujących człowieka?"
+  },
+  {
+   "code": "1.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "2",
+   "title": "Od komórki do organizmu człowieka. Pytanie wiodące: Jak zróżnicowanie i specjalizacja komórek umożliwiają efektywne funkcjonowanie organizmu jako całości?"
+  },
+  {
+   "code": "2.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "3",
+   "title": "Materia i energia w organizmie człowieka. Pytanie wiodące: W jaki sposób organizm człowieka pozyskuje i wykorzystuje materię oraz energię potrzebną do życia?"
+  },
+  {
+   "code": "3.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "4",
+   "title": "Kontakt ze środowiskiem, integrowanie i koordynowanie funkcji życiowych. Pytanie wiodące: Jak organizm człowieka odbiera bodźce ze środowiska, integruje je i kontroluje funkcje życiowe?"
+  },
+  {
+   "code": "4.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "5",
+   "title": "Homeostaza. Pytanie wiodące: Jak organizm człowieka zachowuje równowagę wewnętrzną?"
+  },
+  {
+   "code": "5.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "6",
+   "title": "Rozmnażanie. Pytanie wiodące: W jaki sposób organizm człowieka realizuje funkcję rozrodczą?"
+  },
+  {
+   "code": "6.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "7",
+   "title": "Człowiek w zdrowiu i chorobie. Pytanie wiodące: Dlaczego zdrowie jest wartością i jak rozwijać odpowiedzialność za zdrowie własne i innych osób?"
+  },
+  {
+   "code": "7.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "8",
+   "title": "Dziedziczność, zmienność i ewolucja. Pytanie wiodące: Jak dziedziczenie, zmienność i dobór naturalny przyczyniają się do różnorodności organizmów?"
+  },
+  {
+   "code": "8.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "9",
+   "title": "Różnorodność biologiczna. Pytanie wiodące: Co świadczy o jedności organizmów w bogactwie ich różnorodności?"
+  },
+  {
+   "code": "9.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "10",
+   "title": "Ochrona przyrodniczego dziedzictwa Ziemi. Pytanie wiodące: Dlaczego różnorodność biologiczna jest wartością, jakie ma znaczenie, co jej zagraża i jak ją chronić?"
+  },
+  {
+   "code": "10.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "11",
+   "title": "Ekologia. Pytanie wiodące: Jakie zależności występują między organizmami oraz między organizmami a środowiskiem i jakie ma to znaczenie dla ekosystemów?"
+  },
+  {
+   "code": "11.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "12",
+   "title": "Biologia jutra. Pytanie wiodące: Jakie szanse i zagrożenia wiążą się z rozwojem nauk biologicznych?"
+  },
+  {
+   "code": "12.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "posługuje się podstawowymi pojęciami stosowanymi w nauce: metoda naukowa, eksperyment, obserwacja, hipoteza, zmienna, dowód, teoria, twierdzenie, model;"
+  },
+  {
+   "code": "1.2",
+   "text": "planuje i przeprowadza obserwacje i eksperymenty zgodnie z procedurą badawczą, w tym formułuje problemy badawcze i pytania badawcze, stawia hipotezy, określa próby badawcze i kontrolne, analizuje i prezentuje wyniki w formie tekstowej, graficznej, liczbowej, oraz wnioskuje na podstawie wyników, wyjaśnia znaczenie rzetelności badawczej: powtarzalności badań, dokładności pomiarów, dokumentowania wyników;"
+  },
+  {
+   "code": "1.3",
+   "text": "przedstawia argumenty za znaczeniem i potrzebą aktualizowania wiedzy w codziennym życiu na temat współczesnych problemów: zmiany klimatu, ochrony środowiska i różnorodności biologicznej – moduł klimatyczny."
+  },
+  {
+   "code": "1.F.1",
+   "text": "ocenia znaczenie badań naukowych pozwalających rozwiązać problemy współczesnego świata: opanowanie epidemii chorób zakaźnych, zmianę klimatu i ochronę różnorodności biologicznej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.2",
+   "text": "wyjaśnia związek badań wybitnych naukowców: Antoniego van Leeuwenhoeka, Karola Linneusza, Ludwika Pasteura, Gregora Mendla, Karola Darwina i Alfreda Russela Wallace’a z wielkimi ideami biologicznymi i rozwojem mikrobiologii, systematyki, genetyki i ewolucjonizmu;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.3",
+   "text": "analizuje źródła informacji medialnych o treściach biologicznych, rozpoznaje informacje niepełne i nieobiektywne, rozpoznaje przykłady manipulacji informacją.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.1",
+   "text": "przedstawia założenia teorii komórkowej, przeprowadza pod mikroskopem optycznym obserwacje komórek zwierzęcych, rozpoznaje podstawowe elementy budowy: błonę komórkową, jądro komórkowe, cytozol, podaje funkcje zaobserwowanych elementów;"
+  },
+  {
+   "code": "2.2",
+   "text": "rozpoznaje pod mikroskopem optycznym podstawowe tkanki zwierzęce: nabłonkową, mięśniową, kostną, chrzęstną, tłuszczową, krew i nerwową, opisuje kształt i ułożenie komórek w tkance, przedstawia związek budowy tkanek z pełnionymi funkcjami, wskazuje przykłady miejsc występowania wymienionych tkanek w organizmie człowieka;"
+  },
+  {
+   "code": "2.3",
+   "text": "rozpoznaje narządy człowieka: mózg, rdzeń kręgowy, serce, naczynia krwionośne, płuca, żołądek, wątrobę, trzustkę, nerki, pęcherz moczowy, jądra, jajniki, macicę oraz podaje funkcje tych narządów;"
+  },
+  {
+   "code": "2.4",
+   "text": "opisuje hierarchiczną budowę organizmu człowieka i wnioskuje o jego funkcjonalnej całości."
+  },
+  {
+   "code": "2.F.1",
+   "text": "wyjaśnia znaczenie komórek macierzystych dla wzrostu i regeneracji organizmu, wskazuje miejsca występowania komórek macierzystych w organizmie człowieka;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.2",
+   "text": "opisuje komórki somatyczne i rozrodcze, przedstawia ich budowę i funkcje w organizmie.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.1",
+   "text": "przedstawia drogę treści pokarmowej w przewodzie pokarmowym, wyjaśnia udział narządów układu pokarmowego w trawieniu i wchłanianiu produktów trawienia;"
+  },
+  {
+   "code": "3.2",
+   "text": "przedstawia drogę tlenu, dwutlenku węgla i substancji odżywczych w organizmie, wyjaśnia udział narządów układu oddechowego i narządów układu krwionośnego w transporcie substratów i produktów oddychania komórkowego, podaje miejsce uwolnienia energii w procesie oddychania komórkowego, przedstawia sposób wykorzystania energii w organizmie człowieka;"
+  },
+  {
+   "code": "3.3",
+   "text": "bada wpływ aktywności fizycznej na częstość oddechów i tętno, uzasadnia, dlaczego praca układów oddechowego i krwionośnego musi być skoordynowana, oraz podaje skutki zaburzeń tej współpracy dla organizmu;"
+  },
+  {
+   "code": "3.4",
+   "text": "przedstawia budowę i funkcje biernej i czynnej części układu ruchu, wyjaśnia współdziałanie elementów układu ruchu oraz ocenia wpływ aktywności fizycznej na prawidłowe funkcjonowanie układu ruchu."
+  },
+  {
+   "code": "3.F.1",
+   "text": "analizuje informacje na temat składników pokarmu: węglowodanów, białek, tłuszczów, wody, składników mineralnych: sodu, wapnia, magnezu, żelaza i witamin: A, D, B12, C i kwasu foliowego, wyjaśnia, dlaczego wymienione składniki są niezbędne dla organizmu, oraz wyjaśnia rolę błonnika w funkcjonowaniu układu pokarmowego;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.2",
+   "text": "omawia rolę mikroorganizmów jelitowych w prawidłowym funkcjonowaniu układu pokarmowego, w tym w wytwarzaniu witaminy K i witamin z grupy B;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.3",
+   "text": "bada obecność składników mineralnych w kości, wyjaśnia wpływ składników mineralnych na właściwości kości; wyjaśnia, na czym polega oraz jak długo trwa wzrost i rozwój kości u człowieka, proponuje, co może zrobić, aby jego kości rozwijały się prawidłowo;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.4",
+   "text": "wyjaśnia związek między pracą mięśni a uwalnianiem energii w postaci ciepła i regulacją temperatury ciała;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.5",
+   "text": "wyjaśnia, w jaki sposób weryfikować wiarygodność treści na temat odżywiania zamieszczonych w mediach, argumentuje zasadność takiej weryfikacji.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.1",
+   "text": "rozpoznaje elementy i podaje funkcje ośrodkowego układu nerwowego: mózgu, pnia mózgu, móżdżka, rdzenia kręgowego oraz obwodowego układu nerwowego;"
+  },
+  {
+   "code": "4.2",
+   "text": "opisuje odruchy bezwarunkowe i warunkowe, omawia znaczenie odruchów dla organizmu;"
+  },
+  {
+   "code": "4.3",
+   "text": "omawia rolę zmysłów w kontakcie ze środowiskiem, rozpoznaje elementy budowy oka biorące udział w powstawaniu obrazu, przedstawia sposób powstawania wrażeń wzrokowych oraz rozpoznaje elementy budowy ucha i opisuje sposób powstawania wrażeń słuchowych;"
+  },
+  {
+   "code": "4.4",
+   "text": "planuje i przeprowadza eksperyment, który umożliwia ocenę roli zmysłu wzroku w utrzymywaniu równowagi w staniu na jednej nodze; planuje i przeprowadza eksperyment, który bada współdziałanie zmysłów smaku i węchu, analizuje wyniki przeprowadzonych eksperymentów oraz wymienia sytuacje życiowe, w których dochodzi do współpracy zmysłów."
+  },
+  {
+   "code": "4.F.1",
+   "text": "wyjaśnia wpływ światła, w tym wytwarzanego przez urządzenia elektroniczne, na rytm dobowy i sen człowieka;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.2",
+   "text": "rozpoznaje fizjologiczne reakcje organizmu w sytuacji pobudzenia i relaksacji oraz wykazuje związek reakcji pobudzenia i relaksacji organizmu z działaniem autonomicznego układu nerwowego.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.1",
+   "text": "wyjaśnia pojęcie homeostaza i opisuje udział skóry w utrzymaniu homeostazy, rozpoznaje elementy budowy skóry i wyjaśnia związek budowy skóry z pełnionymi przez nią funkcjami: ochronną, zmysłową, termoregulacyjną, wydzielniczą, wydalniczą;"
+  },
+  {
+   "code": "5.2",
+   "text": "bada zagęszczenie receptorów dotyku w różnych obszarach kończyny górnej i omawia praktyczne znaczenie rozpoznanych zależności;"
+  },
+  {
+   "code": "5.3",
+   "text": "wyjaśnia znaczenie wydalania dla zachowania równowagi wewnętrznej organizmu i zdrowia, lokalizuje narządy biorące udział w wydalaniu, wyjaśnia związek budowy tych narządów z pełnioną funkcją i wymienia substancje wydalane z organizmu człowieka;"
+  },
+  {
+   "code": "5.4",
+   "text": "podaje miejsce wydzielania i funkcje: tyroksyny, insuliny, glukagonu, adrenaliny oraz omawia zintegrowane działanie układu krwionośnego i układu hormonalnego w utrzymaniu homeostazy;"
+  },
+  {
+   "code": "5.5",
+   "text": "wyjaśnia antagonistyczne działanie insuliny i glukagonu w utrzymaniu prawidłowego stężenia glukozy we krwi;"
+  },
+  {
+   "code": "5.6",
+   "text": "analizuje współdziałanie skóry i układów: ruchu, pokarmowego, krwionośnego, oddechowego w utrzymaniu względnie stałej temperatury ciała oraz współdziałanie skóry i układów: pokarmowego, krwionośnego, oddechowego, hormonalnego i wydalniczego w regulowaniu zawartości wody w organizmie."
+  },
+  {
+   "code": "5.F.1",
+   "text": "formułuje wnioski o następstwach fizjologicznych stosowania środków ograniczających pocenie się;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.F.2",
+   "text": "wyjaśnia, jak zmiana stylu życia może zatrzymać lub spowolnić rozwój cukrzycy typu 2;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.F.3",
+   "text": "bada i interpretuje zmiany tętna i poziomu tlenu we krwi w zależności od aktywności fizycznej oraz wyjaśnia ich znaczenie dla funkcjonowania organizmu.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "6.1",
+   "text": "rozpoznaje żeńskie i męskie narządy rozrodcze i przedstawia ich funkcje, wyjaśnia wpływ hormonów płciowych: estrogenu, progesteronu i testosteronu na zmiany w budowie i funkcjonowaniu organizmu;"
+  },
+  {
+   "code": "6.2",
+   "text": "opisuje fazy cyklu miesiączkowego kobiety, wymienia czynniki wpływające na przebieg cyklu miesiączkowego;"
+  },
+  {
+   "code": "6.3",
+   "text": "przedstawia rolę gamet w procesie zapłodnienia, omawia wpływ czynników wewnętrznych i zewnętrznych na przebieg ciąży."
+  },
+  {
+   "code": "6.F.1",
+   "text": "opisuje przebieg dojrzewania fizycznego, psychicznego i społecznego dziewcząt i chłopców;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "6.F.2",
+   "text": "przedstawia zasady profilaktyki zdrowotnej kobiety w ciąży, uzasadnia konieczność wykonywania badań kontrolnych w czasie ciąży;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "6.F.3",
+   "text": "przedstawia zasady profilaktyki chorób przenoszonych drogą płciową;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "6.F.4",
+   "text": "omawia zasady higieny osobistej związanej ze zmianami w okresie dojrzewania.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.1",
+   "text": "interpretuje definicję zdrowia Światowej Organizacji Zdrowia, przedstawia czynniki wpływające na zdrowie, analizuje swój wpływ na zdrowie własne i innych osób;"
+  },
+  {
+   "code": "7.2",
+   "text": "podaje przykłady czynników chorobotwórczych, opisuje drogi zakażenia czynnikami chorobotwórczymi: drogę kropelkową, pokarmową, kontaktową, przez krew, wektorową, podaje przykłady chorób przenoszonych każdą z podanych dróg;"
+  },
+  {
+   "code": "7.3",
+   "text": "wyjaśnia znaczenie profilaktyki schorzeń narządów i układów narządów dla utrzymania zdrowia osobistego i społecznego;"
+  },
+  {
+   "code": "7.4",
+   "text": "wyjaśnia przyczyny i objawy wybranych zaburzeń odżywiania: bulimii, anoreksji, ortoreksji, opisuje ich wpływ na organizm człowieka oraz przedstawia sposoby udzielania wsparcia osobom dotkniętym tymi zaburzeniami;"
+  },
+  {
+   "code": "7.5",
+   "text": "wyjaśnia zagrożenia związane z chorobami epidemicznymi (COVID-19, grypa) dla zdrowia publicznego oraz opisuje sposoby zmniejszania ryzyka zachorowania, takie jak szczepienia i izolacja."
+  },
+  {
+   "code": "7.F.1",
+   "text": "interpretuje zawartość cukru i składników mineralnych w: wodach mineralnych, wodach źródlanych, słodkich napojach gazowanych i napojach owocowych, ocenia swoje nawyki żywieniowe, identyfikuje ewentualne błędy i wyjaśnia ich skutki zdrowotne;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.2",
+   "text": "przedstawia znaczenie wiedzy na temat otyłości, cukrzycy typu 2, alergii, nadciśnienia tętniczego, depresji i zaburzeń lękowych występujących u dzieci i młodzieży w dokonywaniu osobistych wyborów związanych ze stylem życia;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.3",
+   "text": "wyjaśnia znaczenie różnych sposobów radzenia sobie w sytuacjach stresowych oraz rolę grup wsparcia i pomocy specjalistycznej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.4",
+   "text": "wyjaśnia, dlaczego należy chronić skórę przed promieniowaniem UV, i przedstawia sposoby dbania o skórę;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.5",
+   "text": "interpretuje dane źródłowe dotyczące zachorowalności na choroby nowotworowe i wyjaśnia znaczenie wczesnej diagnostyki chorób nowotworowych;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.6",
+   "text": "omawia negatywny wpływ na zdrowie substancji psychoaktywnych: alkoholu, nikotyny, w tym w e-papierosach, narkotyków, dopalaczy i kofeiny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.7",
+   "text": "analizuje czas spędzany w kontakcie z przyrodą, ocenia wpływ kontaktu z przyrodą na samopoczucie fizyczne i psychiczne oraz planuje działania zwiększające regularność przebywania w środowisku naturalnym.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.1",
+   "text": "stosuje pierwsze prawo Mendla do zapisywania i analizy krzyżówek jednogenowych oraz mechanizmu dziedziczenia płci u człowieka, posługuje się podstawowymi pojęciami: gen, allel, allel dominujący i allel recesywny, chromosom, genotyp, fenotyp, homozygota, heterozygota w przedstawianiu podstaw dziedziczenia cech i zmienności organizmów;"
+  },
+  {
+   "code": "8.2",
+   "text": "przedstawia rolę DNA w komórkach wszystkich organizmów oraz omawia znaczenie mutacji w zmienności organizmów;"
+  },
+  {
+   "code": "8.3",
+   "text": "rozróżnia zmienność środowiskową i genetyczną mutacyjną oraz na przykładach wyjaśnia ich wpływ na różnorodność organizmów;"
+  },
+  {
+   "code": "8.4",
+   "text": "przedstawia znaczenie procesu ewolucji w kształtowaniu różnorodności biologicznej, podaje przykłady dowodów ewolucji, wyjaśnia, na czym polega dobór naturalny, i podaje przykłady wpływu doboru naturalnego na różnorodność gatunkową."
+  },
+  {
+   "code": "8.F.1",
+   "text": "wyjaśnia związek mutacji genetycznych z występowaniem chorób dziedzicznych: hemofilii i mukowiscydozy, analizuje rolę poradnictwa genetycznego w podejmowaniu decyzji zdrowotnych przez osoby obciążone rodzinnym ryzykiem chorób genetycznych lub planujące potomstwo;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.2",
+   "text": "obserwuje przykłady zmienności roślin tego samego gatunku zajmujących siedliska różniące się przynajmniej jednym z czynników abiotycznych: nasłonecznieniem, ekspozycją na wiatr, rodzajem gleby, dostępnością wody, analizuje wartość przystosowawczą zaobserwowanych przejawów zmienności morfologicznej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.3",
+   "text": "wyjaśnia, na czym polega dobór sztuczny, podaje jego przykłady, przedstawia różnice między doborem naturalnym a sztucznym;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.4",
+   "text": "identyfikuje przyczyny obserwowanego obecnie szybkiego tempa wymierania gatunków, przewiduje konsekwencje utraty różnorodności biologicznej – moduł klimatyczny.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "9.1",
+   "text": "rozpoznaje komórki: bakterii, grzybów, roślin i zwierząt, porównuje ich budowę i na tej podstawie wnioskuje o jedności i różnorodności budowy organizmów;"
+  },
+  {
+   "code": "9.2",
+   "text": "przedstawia podstawowe czynności życiowe charakterystyczne dla wszystkich organizmów; odróżnia organizmy samożywne od cudzożywnych, przedstawia substraty i produkty procesu fotosyntezy oraz określa znaczenie procesu fotosyntezy dla życia na Ziemi – moduł klimatyczny;"
+  },
+  {
+   "code": "9.3",
+   "text": "przeprowadza obserwacje makroskopowe i na tej podstawie porównuje budowę morfologiczną roślin nagonasiennych i okrytonasiennych, podaje znaczenie roślin nasiennych w środowisku przyrodniczym – moduł klimatyczny;"
+  },
+  {
+   "code": "9.4",
+   "text": "przeprowadza obserwacje makroskopowe cech morfologicznych bezkręgowców: pierścienic, skorupiaków, owadów, pajęczaków, ślimaków i małży i na tej podstawie rozpoznaje przedstawicieli danych grup;"
+  },
+  {
+   "code": "9.5",
+   "text": "przeprowadza obserwacje makroskopowe cech morfologicznych kręgowców: ryb, płazów, gadów, ptaków, ssaków i na tej podstawie rozpoznaje przedstawicieli danych grup, klasyfikuje je na kręgowce zmienno- i stałocieplne."
+  },
+  {
+   "code": "9.F.1",
+   "text": "przeprowadza obserwacje tkanek zwierzęcych i preparatów świeżych tkanek roślinnych, wykazuje jedność i różnorodność w budowie i czynnościach życiowych komórki roślinnej i zwierzęcej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "9.F.2",
+   "text": "wyjaśnia, dlaczego nazwy gatunkowe są dwuimienne, ocenia znaczenie stosowania jednolitego nazewnictwa gatunków;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "9.F.3",
+   "text": "rozpoznaje mchy i paprocie, opisuje znaczenie tych roślin w środowisku przyrodniczym – moduł klimatyczny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "9.F.4",
+   "text": "przedstawia przystosowania tasiemca nieuzbrojonego, owsika i glisty ludzkiej do pasożytniczego trybu życia, omawia profilaktykę zakażeń wymienionymi pasożytami;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "9.F.5",
+   "text": "przedstawia podobieństwo budowy i funkcji życiowych człowieka do innych zwierząt, omawia swoiste cechy człowieka.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "10.1",
+   "text": "omawia wybrane formy ochrony przyrody w Polsce: park narodowy, rezerwat przyrody, pomnik przyrody, ochrona gatunkowa, identyfikuje w najbliższej okolicy obiekty i obszary chronione oraz uzasadnia konieczność stosowania różnych form ochrony ze względu na wartość przyrodniczą, ekonomiczną i społeczną;"
+  },
+  {
+   "code": "10.2",
+   "text": "wymienia sposoby czynnej ochrony przyrody na wybranym przykładzie: korytarzy ekologicznych, budek lęgowych, utrzymania siedlisk organizmów chronionych, uzasadnia potrzebę prowadzenia zabiegów ochronnych;"
+  },
+  {
+   "code": "10.3",
+   "text": "formułuje opinię na temat zależności człowieka od innych organizmów żyjących na Ziemi i odpowiedzialności człowieka wobec nich oraz konsekwencji działań lub zaniechań człowieka wobec przyrody – moduł klimatyczny;"
+  },
+  {
+   "code": "10.4",
+   "text": "oblicza swój ślad węglowy i ślad wodny, analizuje zebrane dane i formułuje wnioski oraz proponuje działania, które wpływają na ograniczenie śladu węglowego i śladu wodnego – moduł klimatyczny."
+  },
+  {
+   "code": "10.F.1",
+   "text": "wyjaśnia zagrożenia wynikające z zanieczyszczenia środowiska plastikiem i proponuje działania zmniejszające zużycie plastiku – moduł klimatyczny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "10.F.2",
+   "text": "wyjaśnia znaczenie działań człowieka dla zmiany klimatu i współodpowiedzialność za klimat – moduł klimatyczny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "10.F.3",
+   "text": "wyjaśnia różnice między gatunkiem zawleczonym a inwazyjnym, analizuje prawdopodobne skutki rozprzestrzeniania się w ekosystemie gatunków zawleczonych i inwazyjnych oraz proponuje sposoby zapobiegania tym skutkom;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "10.F.4",
+   "text": "przedstawia w dyskusji argumenty o przyczynach i skutkach środowiskowych powodzi błyskawicznych, proponuje sposoby łagodzenia tych skutków – moduł klimatyczny.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "11.1",
+   "text": "opisuje antagonistyczne oddziaływania między organizmami: roślinożerność, pasożytnictwo, drapieżnictwo, konkurencję, przedstawia oddziaływania nieantagonistyczne: mutualizm, komensalizm, podaje przykłady wymienionych oddziaływań, posługuje się pojęciami: gatunek, populacja, biocenoza, biotop, ekosystem;"
+  },
+  {
+   "code": "11.2",
+   "text": "wyjaśnia podstawowe cechy populacji: liczebność, rozmieszczenie, struktura płciowa i wiekowa, rozrodczość, śmiertelność oraz formułuje wnioski dotyczące jej stanu i prognozuje zmiany w przyszłości;"
+  },
+  {
+   "code": "11.3",
+   "text": "wyjaśnia rolę producentów, konsumentów i destruentów w obiegu materii i przepływie energii przez ekosystem."
+  },
+  {
+   "code": "11.F.1",
+   "text": "wyjaśnia wpływ eliminacji gatunku na przeżywalność innego gatunku pozostającego z nim w zależności ekologicznej, przewiduje konsekwencje eliminacji gatunku dla danego ekosystemu;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "11.F.2",
+   "text": "wyjaśnia wpływ zmian wartości wybranego czynnika abiotycznego na populacje gatunków o różnym zakresie tolerancji wobec tego czynnika, wyjaśnia znaczenie gatunków wskaźnikowych w ocenie stanu środowiska;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "11.F.3",
+   "text": "wyjaśnia zależności pokarmowe w ekosystemach wodnych i lądowych oraz projektuje i przedstawia fragmenty sieci troficznych ilustrujących te zależności, uwzględnia człowieka w wybranych sieciach.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "12.1",
+   "text": "wymienia interdyscyplinarne dziedziny wiedzy powstałe w powiązaniu z biologią: bioinformatykę, biotechnologię, inżynierię biomedyczną, opisuje przełomowe odkrycia i związane z nimi potencjalne zagrożenia, przedstawia przykłady rozwiązań stosowanych w medycynie, przemyśle, rolnictwie, ochronie środowiska i klimatu – moduł klimatyczny;"
+  },
+  {
+   "code": "12.2",
+   "text": "opisuje najważniejsze osiągnięcia transplantologii i ich znaczenie dla medycyny i zdrowia człowieka, wyjaśnia znaczenie krwiodawstwa i transplantacji narządów dla ratowania życia;"
+  },
+  {
+   "code": "12.3",
+   "text": "opisuje znaczenie efektów badań nad komórkami macierzystymi w leczeniu takich schorzeń, jak: choroba Parkinsona, urazy rdzenia kręgowego, cukrzyca i choroby serca."
+  },
+  {
+   "code": "12.F.1",
+   "text": "opisuje korzyści i zagrożenia wynikające z zastosowania sztucznej inteligencji w naukach biologicznych i medycynie, w tym w obrazowaniu medycznym;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "12.F.2",
+   "text": "omawia innowacyjne metody przetwarzania odpadów, w tym wykorzystanie mikroorganizmów i nowych technologii recyklingu w kontekście ochrony środowiska i zrównoważonego rozwoju – moduł klimatyczny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "12.F.3",
+   "text": "wyjaśnia, w jaki sposób budowa i funkcjonowanie organizmów stanowią inspirację dla rozwiązań technologicznych, podaje kilka przykładów zastosowania takich rozwiązań w życiu codziennym i technice oraz wymienia korzyści wynikające z tych zastosowań – moduł klimatyczny.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z biologii uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "w cyklu kształcenia biologii: realizuje indywidualny lub grupowy projekt na wybrany przez siebie temat w jednym z poniższych obszarów, tj.: a) jakości powietrza, stanu wód lub degradacji środowiska w najbliższej okolicy, b) ochrony zdrowia własnego lub innych osób, c) zachowania różnorodności biologicznej albo racjonalnego wykorzystania zasobów – oraz prezentuje jego rezultaty i ocenia jego realizację;"
+  },
+  {
+   "code": "D.2",
+   "text": "w cyklu kształcenia biologii: bierze udział w debacie, dyskusji, symulacji lub odgrywaniu ról prezentujących stanowiska przedstawicieli różnych grup społecznych na temat wpływu człowieka na świat przyrody, przedstawia fakty, proponuje rozwiązania naprawcze i przedstawia je na forum;"
+  },
+  {
+   "code": "D.3",
+   "text": "w cyklu kształcenia biologii: indywidualnie lub w grupie planuje i przeprowadza długoterminową obserwację lub eksperyment biologiczny, w tym obserwuje zjawisko lub proces, określa problem badawczy, stawia i weryfikuje hipotezę, formułuje wnioski oraz je interpretuje; wyniki obserwacji uczeń prezentuje w formie ustalonej z nauczycielem;"
+  },
+  {
+   "code": "D.4",
+   "text": "w cyklu kształcenia biologii: przynajmniej raz bierze udział w spacerze badawczym po najbliższej okolicy ukierunkowanym na obiekty błękitno-zielonej infrastruktury, analizuje wartość tych obiektów dla środowiska i klimatu, proponuje działania, które mogą pozytywnie wpłynąć na stan badanego terenu;"
+  },
+  {
+   "code": "D.5",
+   "text": "w cyklu kształcenia biologii: przeprowadza tygodniową obserwację własnej aktywności przed ekranem telefonu, komputera i innych urządzeń telekomunikacyjnych, identyfikuje momenty nadmiernego używania urządzeń cyfrowych, opracowuje i wdraża plan działań służących ograniczeniu czasu ekranowego; swoje wnioski prezentuje w formie ustalonej z nauczycielem."
+  }
+ ]
+}

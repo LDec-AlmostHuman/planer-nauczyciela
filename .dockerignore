@@ -1,0 +1,10 @@
+.git
+**/target
+**/node_modules
+frontend/build
+frontend/.svelte-kit
+docs
+rules
+deploy/.env
+**/._*
+**/.DS_Store

@@ -1,0 +1,429 @@
+{
+ "subject": "fizyka",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - fizyka - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Wymagania przekrojowe"
+  },
+  {
+   "code": "II",
+   "title": "Mechanika i grawitacja"
+  },
+  {
+   "code": "III",
+   "title": "Elektryczność i magnetyzm"
+  },
+  {
+   "code": "IV",
+   "title": "Ciepło"
+  },
+  {
+   "code": "V",
+   "title": "Fale"
+  },
+  {
+   "code": "VI",
+   "title": "Atom i jego jądro"
+  },
+  {
+   "code": "VII",
+   "title": "Moduły fakultatywne"
+  },
+  {
+   "code": "VII.1",
+   "title": "Moduł A. Tematy:"
+  },
+  {
+   "code": "VII.2",
+   "title": "Moduł B. Tematy:"
+  },
+  {
+   "code": "VII.3",
+   "title": "Moduł C. Tematy:"
+  },
+  {
+   "code": "VII.4",
+   "title": "Moduł D. Tematy:"
+  },
+  {
+   "code": "VII.5",
+   "title": "Moduł E. Tematy:"
+  },
+  {
+   "code": "VII.6",
+   "title": "Moduł F. Tematy:"
+  },
+  {
+   "code": "VII.7",
+   "title": "Moduł G. Tematy:"
+  },
+  {
+   "code": "VII.8",
+   "title": "Moduł H. Tematy:"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "wyodrębnia z tekstów, tabel, diagramów lub wykresów, rysunków schematycznych lub blokowych informacje kluczowe dla opisywanego zjawiska bądź problemu; przedstawia te informacje w różnych postaciach;"
+  },
+  {
+   "code": "I.2",
+   "text": "wyodrębnia zjawisko z kontekstu, nazywa je oraz wskazuje czynniki istotne i nieistotne dla jego przebiegu;"
+  },
+  {
+   "code": "I.3",
+   "text": "przeprowadza wybrane obserwacje, pomiary i doświadczenia na podstawie ich opisów;"
+  },
+  {
+   "code": "I.4",
+   "text": "opisuje przebieg doświadczenia lub pokazu; wyróżnia kluczowe kroki i sposób postępowania oraz wskazuje rolę użytych przyrządów;"
+  },
+  {
+   "code": "I.5",
+   "text": "ilustruje prawa i zależności fizyczne z wykorzystaniem modelu fizycznego;"
+  },
+  {
+   "code": "I.6",
+   "text": "rozróżnia wielkości wektorowe i skalarne;"
+  },
+  {
+   "code": "I.7",
+   "text": "wyznacza średnią z kilku pomiarów jako końcowy wynik pomiaru powtarzalnego;"
+  },
+  {
+   "code": "I.8",
+   "text": "posługuje się pojęciem niepewności pomiarowej; zapisuje wynik pomiaru wraz z jego jednostką, oraz z uwzględnieniem informacji o niepewności;"
+  },
+  {
+   "code": "I.9",
+   "text": "przeprowadza obliczenia i zapisuje wynik zaokrąglony do zadanej liczby cyfr znaczących;"
+  },
+  {
+   "code": "I.10",
+   "text": "prowadzi obliczenia szacunkowe i poddaje analizie otrzymany wynik;"
+  },
+  {
+   "code": "I.11",
+   "text": "rozpoznaje zależność rosnącą bądź malejącą na podstawie danych z tabeli lub na podstawie wykresu; rozpoznaje proporcjonalność prostą na podstawie wykresu;"
+  },
+  {
+   "code": "I.12",
+   "text": "przestrzega zasad bezpieczeństwa podczas wykonywania obserwacji, pomiarów i doświadczeń;"
+  },
+  {
+   "code": "I.13",
+   "text": "przedstawia własnymi słowami główne tezy tekstu popularnonaukowego z dziedziny fizyki, biofizyki lub astronomii."
+  },
+  {
+   "code": "II.1",
+   "text": "rozróżnia ruchy postępowe i obrotowe;"
+  },
+  {
+   "code": "II.2",
+   "text": "posługuje się pojęciami położenie, tor i droga;"
+  },
+  {
+   "code": "II.3",
+   "text": "opisuje ruchy prostoliniowe jednostajne i zmienne; analizuje ruchy jednostajnie zmienne: przyspieszony oraz opóźniony;"
+  },
+  {
+   "code": "II.4",
+   "text": "stosuje zasady dynamiki do opisu zachowania się ciał;"
+  },
+  {
+   "code": "II.5",
+   "text": "opisuje ruch jednostajny po okręgu, posługując się pojęciami okresu, częstotliwości i prędkości wraz z ich jednostkami;"
+  },
+  {
+   "code": "II.6",
+   "text": "analizuje jakościowo przykłady ruchu jednostajnego po okręgu, posługując się pojęciem siły dośrodkowej;"
+  },
+  {
+   "code": "II.7",
+   "text": "rozróżnia opory ruchu (opory ośrodka i tarcie) oraz opisuje jakościowo ich wpływ na ruch ciał;"
+  },
+  {
+   "code": "II.8",
+   "text": "wyjaśnia zasadę działania dźwigni jednostronnej i dwustronnej oraz stosuje ją do obliczeń;"
+  },
+  {
+   "code": "II.9",
+   "text": "posługuje się pojęciami pracy mechanicznej, mocy, energii kinetycznej wraz z ich jednostkami;"
+  },
+  {
+   "code": "II.10",
+   "text": "omawia prawo powszechnego ciążenia;"
+  },
+  {
+   "code": "II.11",
+   "text": "wskazuje siłę grawitacji jako przyczynę spadania ciał;"
+  },
+  {
+   "code": "II.12",
+   "text": "oblicza pracę mechaniczną przy zmianie wysokości w pobliżu powierzchni Ziemi; posługuje się pojęciem energii potencjalnej grawitacji;"
+  },
+  {
+   "code": "II.13",
+   "text": "wyjaśnia wpływ siły grawitacji Słońca na ruch planet i siły grawitacji planet na ruch ich księżyców;"
+  },
+  {
+   "code": "II.14",
+   "text": "opisuje stan nieważkości oraz wskazuje przykłady jego występowania;"
+  },
+  {
+   "code": "II.15",
+   "text": "opisuje budowę Układu Słonecznego; wskazuje Słońce jako jedną z wielu gwiazd w Galaktyce oraz Galaktykę jako jedną z wielu galaktyk we Wszechświecie;"
+  },
+  {
+   "code": "II.16",
+   "text": "opisuje Wielki Wybuch jako początek znanego nam Wszechświata; zna przybliżony wiek Wszechświata;"
+  },
+  {
+   "code": "II.17",
+   "text": "doświadczalnie: a) demonstruje zachowanie ciał w układach poruszających się z przyspieszeniem, b) bada warunki równowagi dźwigni jednostronnej i dwustronnej."
+  },
+  {
+   "code": "III.1",
+   "text": "posługuje się pojęciami natężenia prądu elektrycznego, napięcia elektrycznego oraz oporu elektrycznego wraz z ich jednostkami;"
+  },
+  {
+   "code": "III.2",
+   "text": "opisuje zasadę dodawania napięć w układzie ogniw połączonych szeregowo;"
+  },
+  {
+   "code": "III.3",
+   "text": "stosuje do obliczeń proporcjonalność natężenia prądu do napięcia (prawo Ohma) dla przewodników;"
+  },
+  {
+   "code": "III.4",
+   "text": "opisuje sieć domową jako przykład obwodu rozgałęzionego; posługuje się I prawem Kirchhoffa;"
+  },
+  {
+   "code": "III.5",
+   "text": "posługuje się pojęciem pola magnetycznego; rysuje linie pola magnetycznego w pobliżu magnesów stałych i przewodników z prądem;"
+  },
+  {
+   "code": "III.6",
+   "text": "opisuje jakościowo oddziaływanie pola magnetycznego na przewodniki z prądem;"
+  },
+  {
+   "code": "III.7",
+   "text": "opisuje zjawisko indukcji elektromagnetycznej;"
+  },
+  {
+   "code": "III.8",
+   "text": "opisuje cechy prądu przemiennego;"
+  },
+  {
+   "code": "III.9",
+   "text": "doświadczalnie: a) ilustruje I prawo Kirchhoffa, b) bada zjawisko indukcji elektromagnetycznej w przypadku względnego ruchu magnesu i zwojnicy lub zmiany natężenia prądu w elektromagnesie."
+  },
+  {
+   "code": "IV.1",
+   "text": "odróżnia przekaz energii w formie pracy mechanicznej od przekazu energii w postaci ciepła między układami o różnych temperaturach;"
+  },
+  {
+   "code": "IV.2",
+   "text": "stosuje zasadę zachowania energii do opisu zjawisk cieplnych i mechanicznych;"
+  },
+  {
+   "code": "IV.3",
+   "text": "analizuje przepływ ciepła i wykonywaną pracę w silnikach cieplnych i chłodziarkach;"
+  },
+  {
+   "code": "IV.4",
+   "text": "posługuje się pojęciem wartości energetycznej paliw i żywności;"
+  },
+  {
+   "code": "IV.5",
+   "text": "doświadczalnie: demonstruje rozszerzalność cieplną gazów."
+  },
+  {
+   "code": "V.1",
+   "text": "opisuje rozchodzenie się fal na podstawie obrazu powierzchni falowych, posługując się przykładami fal na wodzie i dźwięku w powietrzu;"
+  },
+  {
+   "code": "V.2",
+   "text": "opisuje jakościowo dyfrakcję fali na przeszkodzie;"
+  },
+  {
+   "code": "V.3",
+   "text": "opisuje jakościowo efekt Dopplera;"
+  },
+  {
+   "code": "V.4",
+   "text": "ilustruje prostoliniowe rozchodzenie się światła w ośrodku jednorodnym;"
+  },
+  {
+   "code": "V.5",
+   "text": "opisuje jakościowo zjawisko jednoczesnego odbicia i załamania światła na granicy dwóch ośrodków;"
+  },
+  {
+   "code": "V.6",
+   "text": "opisuje jakościowo zjawisko całkowitego wewnętrznego odbicia (światłowody);"
+  },
+  {
+   "code": "V.7",
+   "text": "opisuje widmo światła białego jako mieszaniny fal o różnych częstotliwościach;"
+  },
+  {
+   "code": "V.8",
+   "text": "analizuje na wybranych przykładach zjawiska optyczne w przyrodzie;"
+  },
+  {
+   "code": "V.9",
+   "text": "doświadczalnie: a) demonstruje zjawisko ugięcia fali na przeszkodzie lub szczelinie, b) bada zjawisko całkowitego wewnętrznego odbicia, c) demonstruje jednoczesne odbicie i załamania światła na granicy dwóch ośrodków."
+  },
+  {
+   "code": "VI.1",
+   "text": "opisuje pochodzenie widm emisyjnych rozrzedzonych gazów;"
+  },
+  {
+   "code": "VI.2",
+   "text": "opisuje zjawisko jonizacji;"
+  },
+  {
+   "code": "VI.3",
+   "text": "posługuje się pojęciami: pierwiastek, elektron, jądro atomowe, proton, neutron, izotop; opisuje skład jądra atomowego na podstawie liczby masowej i atomowej;"
+  },
+  {
+   "code": "VI.4",
+   "text": "posługuje się pojęciem jądra stabilnego i niestabilnego; opisuje rozpad jądra izotopu promieniotwórczego; wymienia rodzaje i właściwości promieniowania jądrowego;"
+  },
+  {
+   "code": "VI.5",
+   "text": "wskazuje wpływ promieniowania jonizującego na organizmy żywe;"
+  },
+  {
+   "code": "VI.6",
+   "text": "wymienia przykłady zastosowania zjawiska promieniotwórczości w technice i medycynie;"
+  },
+  {
+   "code": "VI.7",
+   "text": "opisuje reakcję rozszczepienia jądra uranu ²³⁵U zachodzącą w wyniku pochłonięcia neutronu; wymienia warunki zajścia reakcji łańcuchowej;"
+  },
+  {
+   "code": "VI.8",
+   "text": "doświadczalnie: obserwuje widmo ciągłe i liniowe."
+  },
+  {
+   "code": "VII.1.1",
+   "text": "eksploracja Kosmosu: uwarunkowania i ograniczenia, loty kosmiczne, pojazdy i aparatura pomiarowa;"
+  },
+  {
+   "code": "VII.1.2",
+   "text": "narzędzia obserwacyjne astronomii;"
+  },
+  {
+   "code": "VII.1.3",
+   "text": "elementy kosmologii: ewolucja i struktura Wszechświata, budowa i ewolucja gwiazd, fale grawitacyjne."
+  },
+  {
+   "code": "VII.2.1",
+   "text": "ruchy ciał, z uwzględnieniem oporów ośrodka;"
+  },
+  {
+   "code": "VII.2.2",
+   "text": "mechanika cieczy i gazów: warunki pływania, urządzenia wykorzystujące prawa hydrostatyki, mechanika lotu;"
+  },
+  {
+   "code": "VII.2.3",
+   "text": "silniki: spalinowe, odrzutowe oraz napędy hybrydowe."
+  },
+  {
+   "code": "VII.3.1",
+   "text": "fizyka w medycynie: metody diagnozowania i terapii;"
+  },
+  {
+   "code": "VII.3.2",
+   "text": "fizyka w sporcie;"
+  },
+  {
+   "code": "VII.3.3",
+   "text": "fizyka w domu: np. kuchenka mikrofalowa, płyta indukcyjna, systemy alarmowe."
+  },
+  {
+   "code": "VII.4.1",
+   "text": "elementy elektroniki: półprzewodniki i ich rola, bramki i elementy logiczne, układy scalone i procesory;"
+  },
+  {
+   "code": "VII.4.2",
+   "text": "materiały magnetyczne: właściwości i charakterystyki, zapis i przechowywanie informacji;"
+  },
+  {
+   "code": "VII.4.3",
+   "text": "fale radiowe: zakresy i zastosowania, metody modulacji, zabezpieczenie przed szkodliwym wpływem;"
+  },
+  {
+   "code": "VII.4.4",
+   "text": "sieć domowa jako przykład obwodu elektrycznego rozgałęzionego; funkcje bezpieczników różnicowych i przewodu uziemiającego;"
+  },
+  {
+   "code": "VII.4.5",
+   "text": "budowa, działanie i zastosowanie transformatorów."
+  },
+  {
+   "code": "VII.5.1",
+   "text": "własności materii: sprężystość, plastyczność i wytrzymałość materiałów, rozszerzalność;"
+  },
+  {
+   "code": "VII.5.2",
+   "text": "budowa materii: kryształy i ich zastosowania, grafen, nadprzewodniki, plazma;"
+  },
+  {
+   "code": "VII.5.3",
+   "text": "elementarne składniki materii: kwarki, leptony, nośniki oddziaływań."
+  },
+  {
+   "code": "VII.6.1",
+   "text": "mechanizmy widzenia: widzenie barwne, wady wzroku, widzenie przestrzenne, projekcja 3D;"
+  },
+  {
+   "code": "VII.6.2",
+   "text": "zjawisko polaryzacji światła i jego zastosowania;"
+  },
+  {
+   "code": "VII.6.3",
+   "text": "przyrządy optyczne: lupa, mikroskop, teleskop, światłowód itp."
+  },
+  {
+   "code": "VII.7.1",
+   "text": "odnawialne źródła energii;"
+  },
+  {
+   "code": "VII.7.2",
+   "text": "fizyka Ziemi i atmosfery: wyładowania atmosferyczne, ruchy powietrza, ruchy tektoniczne, pływy i prądy morskie;"
+  },
+  {
+   "code": "VII.7.3",
+   "text": "elementy akustyki: instrumenty muzyczne, akustyka pomieszczeń, ochrona przed hałasem;"
+  },
+  {
+   "code": "VII.7.4",
+   "text": "przykłady promieniowania termicznego ciał i jego zależność od temperatury;"
+  },
+  {
+   "code": "VII.7.5",
+   "text": "ogólne zasady działania elektrowni jądrowej oraz korzyści i zagrożenia płynące z energetyki jądrowej."
+  },
+  {
+   "code": "VII.8.1",
+   "text": "polscy badacze przyrody i ich odkrycia;"
+  },
+  {
+   "code": "VII.8.2",
+   "text": "wynalazki, które zmieniły świat;"
+  },
+  {
+   "code": "VII.8.3",
+   "text": "laboratoria i metody badawcze współczesnej fizyki: akcelerator, reaktor jądrowy, spektroskopia."
+  }
+ ]
+}

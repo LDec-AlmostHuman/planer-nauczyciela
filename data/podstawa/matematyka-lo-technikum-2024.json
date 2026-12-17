@@ -1,0 +1,544 @@
+{
+ "subject": "matematyka",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - matematyka (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Liczby rzeczywiste"
+  },
+  {
+   "code": "II",
+   "title": "Wyrażenia algebraiczne"
+  },
+  {
+   "code": "III",
+   "title": "Równania i nierówności"
+  },
+  {
+   "code": "IV",
+   "title": "Układy równań"
+  },
+  {
+   "code": "V",
+   "title": "Funkcje"
+  },
+  {
+   "code": "VI",
+   "title": "Ciągi"
+  },
+  {
+   "code": "VII",
+   "title": "Trygonometria"
+  },
+  {
+   "code": "VIII",
+   "title": "Planimetria"
+  },
+  {
+   "code": "IX",
+   "title": "Geometria analityczna na płaszczyźnie kartezjańskiej"
+  },
+  {
+   "code": "X",
+   "title": "Stereometria"
+  },
+  {
+   "code": "XI",
+   "title": "Kombinatoryka"
+  },
+  {
+   "code": "XII",
+   "title": "Rachunek prawdopodobieństwa i statystyka"
+  },
+  {
+   "code": "XIII",
+   "title": "Optymalizacja i rachunek różniczkowy"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "wykonuje działania (dodawanie, odejmowanie, mnożenie, dzielenie, potęgowanie, pierwiastkowanie, logarytmowanie) w zbiorze liczb rzeczywistych;"
+  },
+  {
+   "code": "I.2",
+   "text": "przeprowadza proste dowody dotyczące podzielności liczb całkowitych i reszt z dzielenia, np.: a) dowód podzielności przez 24 iloczynu czterech kolejnych liczb naturalnych, b) dowód własności: jeśli liczba przy dzieleniu przez 4 daje resztę 3, to nie jest kwadratem liczby całkowitej;"
+  },
+  {
+   "code": "I.3",
+   "text": "stosuje własności pierwiastków dowolnego stopnia, w tym pierwiastków stopnia nieparzystego z liczb ujemnych;"
+  },
+  {
+   "code": "I.4",
+   "text": "stosuje związek pierwiastkowania z potęgowaniem oraz prawa działań na potęgach i pierwiastkach;"
+  },
+  {
+   "code": "I.5",
+   "text": "stosuje monotoniczność potęgowania, w szczególności własności: jeśli x < y oraz a > 1, to aˣ < aʸ, zaś gdy x < y i 0 < a < 1, to aˣ > aʸ;"
+  },
+  {
+   "code": "I.6",
+   "text": "posługuje się pojęciem przedziału liczbowego, zaznacza przedziały na osi liczbowej;"
+  },
+  {
+   "code": "I.7",
+   "text": "stosuje interpretację geometryczną i algebraiczną wartości bezwzględnej, rozwiązuje równania typu: |x + 4| = 5;"
+  },
+  {
+   "code": "I.8",
+   "text": "wykorzystuje własności potęgowania i pierwiastkowania w sytuacjach praktycznych, w tym do obliczania procentów składanych, zysków z lokat i kosztów kredytów;"
+  },
+  {
+   "code": "I.9",
+   "text": "stosuje związek logarytmowania z potęgowaniem, posługuje się wzorami na logarytm iloczynu, logarytm ilorazu i logarytm potęgi."
+  },
+  {
+   "code": "ZR I",
+   "text": "stosuje wzór na zamianę podstawy logarytmu."
+  },
+  {
+   "code": "II.1",
+   "text": "stosuje wzory skróconego mnożenia na: (a + b)², (a − b)², a² − b²;"
+  },
+  {
+   "code": "II.2",
+   "text": "dodaje, odejmuje i mnoży wielomiany jednej i wielu zmiennych;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyłącza poza nawias jednomian z sumy algebraicznej;"
+  },
+  {
+   "code": "II.4",
+   "text": "mnoży i dzieli wyrażenia wymierne."
+  },
+  {
+   "code": "ZR II.1",
+   "text": "dzieli wielomian jednej zmiennej W(x) przez dwumian postaci x − a;"
+  },
+  {
+   "code": "ZR II.2",
+   "text": "rozkłada wielomiany na czynniki metodą wyłączania wspólnego czynnika przed nawias oraz metodą grupowania wyrazów;"
+  },
+  {
+   "code": "ZR II.3",
+   "text": "znajduje pierwiastki całkowite wielomianu o współczynnikach całkowitych;"
+  },
+  {
+   "code": "ZR II.4",
+   "text": "stosuje podstawowe własności trójkąta Pascala oraz następujące własności współczynnika dwumianowego (symbolu Newtona): (n nad 0) = 1, (n nad 1) = n, (n nad n−1) = n, (n nad k) = (n nad n−k), (n nad k) + (n nad k+1) = (n+1 nad k+1);"
+  },
+  {
+   "code": "ZR II.5",
+   "text": "korzysta ze wzorów na: a³ + b³, a³ − b³, aⁿ − bⁿ, (a + b)ⁿ i (a − b)ⁿ;"
+  },
+  {
+   "code": "ZR II.6",
+   "text": "dodaje i odejmuje wyrażenia wymierne, np.: 1/(x + 1) − 1/x, 1/x + 1/x² + 1/x³, (x + 1)/(x + 2) + (x − 1)/(x + 1)."
+  },
+  {
+   "code": "III.1",
+   "text": "przekształca równania i nierówności w sposób równoważny, w tym np. przekształca równoważnie równanie 5/(x + 1) = (x + 3)/(2x − 1);"
+  },
+  {
+   "code": "III.2",
+   "text": "interpretuje równania i nierówności liniowe sprzeczne oraz tożsamościowe;"
+  },
+  {
+   "code": "III.3",
+   "text": "rozwiązuje nierówności liniowe z jedną niewiadomą;"
+  },
+  {
+   "code": "III.4",
+   "text": "rozwiązuje równania i nierówności kwadratowe;"
+  },
+  {
+   "code": "III.5",
+   "text": "rozwiązuje równania wielomianowe postaci W(x) = 0 dla wielomianów doprowadzonych do postaci iloczynowej."
+  },
+  {
+   "code": "ZR III.1",
+   "text": "rozwiązuje równania wielomianowe postaci W(x) = 0 oraz nierówności wielomianowe typu: W(x) > 0, W(x) ≥ 0, W(x) < 0, W(x) ≤ 0 dla wielomianów doprowadzonych do postaci iloczynowej lub takich, które dają się doprowadzić do postaci iloczynowej metodą wyłączania wspólnego czynnika przed nawias lub metodą grupowania;"
+  },
+  {
+   "code": "ZR III.2",
+   "text": "rozwiązuje równania i nierówności wymierne, które dadzą się sprowadzić do równania lub nierówności liniowej lub kwadratowej;"
+  },
+  {
+   "code": "ZR III.3",
+   "text": "stosuje wzory Viète’a dla równań kwadratowych;"
+  },
+  {
+   "code": "ZR III.4",
+   "text": "rozwiązuje równania i nierówności z wartością bezwzględną;"
+  },
+  {
+   "code": "ZR III.5",
+   "text": "analizuje równania i nierówności liniowe z parametrami oraz równania i nierówności kwadratowe z parametrami, w szczególności: wyznacza liczbę rozwiązań w zależności od parametrów, podaje warunki, przy których rozwiązania mają określone znaki bądź należą do określonego przedziału, wyznacza rozwiązania w zależności od parametrów;"
+  },
+  {
+   "code": "ZR III.6",
+   "text": "rozwiązuje równania wielomianowe, które dają się doprowadzić do równania kwadratowego, w szczególności równania dwukwadratowe;"
+  },
+  {
+   "code": "ZR III.7",
+   "text": "rozwiązuje równania wymierne postaci V(x)/W(x) = 0, gdzie wielomiany V(x) i W(x) są zapisane w postaci iloczynowej."
+  },
+  {
+   "code": "IV.1",
+   "text": "rozwiązuje układy równań liniowych z dwiema niewiadomymi, podaje interpretację geometryczną układów oznaczonych, nieoznaczonych i sprzecznych;"
+  },
+  {
+   "code": "IV.2",
+   "text": "stosuje układy równań do rozwiązywania zadań tekstowych."
+  },
+  {
+   "code": "ZR IV",
+   "text": "rozwiązuje układy równań liniowych i kwadratowych z dwiema niewiadomymi, które można sprowadzić do równania kwadratowego lub liniowego, a które nie są trudniejsze niż {x² + y² + ax + by = c; x² + y² + dx + ey = f}."
+  },
+  {
+   "code": "V.1",
+   "text": "określa funkcje jako jednoznaczne przyporządkowanie za pomocą opisu słownego, tabeli, wykresu, wzoru (także różnymi wzorami na różnych przedziałach);"
+  },
+  {
+   "code": "V.2",
+   "text": "oblicza wartość funkcji zadanej wzorem algebraicznym;"
+  },
+  {
+   "code": "V.3",
+   "text": "odczytuje i interpretuje wartości funkcji określonych za pomocą tabel, wykresów, wzorów itp., również w sytuacjach wielokrotnego użycia tego samego źródła informacji lub kilku źródeł jednocześnie;"
+  },
+  {
+   "code": "V.4",
+   "text": "odczytuje z wykresu funkcji: dziedzinę, zbiór wartości, miejsca zerowe, przedziały monotoniczności, przedziały, w których funkcja przyjmuje wartości większe (nie mniejsze) lub mniejsze (nie większe) od danej liczby, największe i najmniejsze wartości funkcji (o ile istnieją) w danym przedziale domkniętym oraz argumenty, dla których wartości największe i najmniejsze są przez funkcję przyjmowane;"
+  },
+  {
+   "code": "V.5",
+   "text": "interpretuje współczynniki występujące we wzorze funkcji liniowej;"
+  },
+  {
+   "code": "V.6",
+   "text": "wyznacza wzór funkcji liniowej na podstawie informacji o jej wykresie lub o jej własnościach;"
+  },
+  {
+   "code": "V.7",
+   "text": "szkicuje wykres funkcji kwadratowej zadanej wzorem;"
+  },
+  {
+   "code": "V.8",
+   "text": "interpretuje współczynniki występujące we wzorze funkcji kwadratowej w postaci ogólnej, kanonicznej i iloczynowej (jeśli istnieje);"
+  },
+  {
+   "code": "V.9",
+   "text": "wyznacza wzór funkcji kwadratowej na podstawie informacji o tej funkcji lub o jej wykresie;"
+  },
+  {
+   "code": "V.10",
+   "text": "wyznacza największą i najmniejszą wartość funkcji kwadratowej w przedziale domkniętym;"
+  },
+  {
+   "code": "V.11",
+   "text": "wykorzystuje własności funkcji liniowej i kwadratowej do interpretacji zagadnień geometrycznych, fizycznych itp., także osadzonych w kontekście praktycznym;"
+  },
+  {
+   "code": "V.12",
+   "text": "na podstawie wykresu funkcji y = f(x) szkicuje wykresy funkcji y = f(x − a), y = f(x) + b;"
+  },
+  {
+   "code": "V.13",
+   "text": "posługuje się funkcją f(x) = a/x, w tym jej wykresem, do opisu i interpretacji zagadnień związanych z wielkościami odwrotnie proporcjonalnymi, również w zastosowaniach praktycznych;"
+  },
+  {
+   "code": "V.14",
+   "text": "posługuje się funkcjami wykładniczą i logarytmiczną, w tym ich wykresami, do opisu i interpretacji zagadnień związanych z zastosowaniami praktycznymi."
+  },
+  {
+   "code": "ZR V.1",
+   "text": "na podstawie wykresu funkcji y = f(x) rysuje wykresy funkcji y = −f(x), y = f(−x);"
+  },
+  {
+   "code": "ZR V.2",
+   "text": "posługuje się złożeniami funkcji;"
+  },
+  {
+   "code": "ZR V.3",
+   "text": "dowodzi monotoniczności funkcji zadanej wzorem, jak w przykładzie: wykaż, że funkcja f(x) = (x − 1)/(x + 2) jest monotoniczna w przedziale (−∞, −2)."
+  },
+  {
+   "code": "VI.1",
+   "text": "oblicza wyrazy ciągu określonego wzorem ogólnym;"
+  },
+  {
+   "code": "VI.2",
+   "text": "oblicza początkowe wyrazy ciągów określonych rekurencyjnie;"
+  },
+  {
+   "code": "VI.3",
+   "text": "w prostych przypadkach bada, czy ciąg jest rosnący, czy malejący;"
+  },
+  {
+   "code": "VI.4",
+   "text": "sprawdza, czy dany ciąg jest arytmetyczny lub geometryczny;"
+  },
+  {
+   "code": "VI.5",
+   "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu arytmetycznego;"
+  },
+  {
+   "code": "VI.6",
+   "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu geometrycznego;"
+  },
+  {
+   "code": "VI.7",
+   "text": "wykorzystuje własności ciągów, w tym arytmetycznych i geometrycznych, do rozwiązywania zadań, również osadzonych w kontekście praktycznym."
+  },
+  {
+   "code": "ZR VI.1",
+   "text": "oblicza granice ciągów, korzystając z granic ciągów typu 1/n, ⁿ√a oraz twierdzeń o granicach sumy, różnicy, iloczynu i ilorazu ciągów zbieżnych, a także twierdzenia o trzech ciągach;"
+  },
+  {
+   "code": "ZR VI.2",
+   "text": "rozpoznaje zbieżne szeregi geometryczne i oblicza ich sumę."
+  },
+  {
+   "code": "VII.1",
+   "text": "wykorzystuje definicje funkcji: sinus, cosinus i tangens dla kątów od 0° do 180°, w szczególności wyznacza wartości funkcji trygonometrycznych dla kątów 30°, 45°, 60°;"
+  },
+  {
+   "code": "VII.2",
+   "text": "korzysta z wzorów sin²α + cos²α = 1, tg α = sin α / cos α;"
+  },
+  {
+   "code": "VII.3",
+   "text": "stosuje twierdzenie cosinusów oraz wzór na pole trójkąta P = 1/2 ⋅ a ⋅ b ⋅ sin γ;"
+  },
+  {
+   "code": "VII.4",
+   "text": "oblicza kąty trójkąta prostokątnego i długości jego boków przy odpowiednich danych (rozwiązuje trójkąty prostokątne, w tym z wykorzystaniem funkcji trygonometrycznych)."
+  },
+  {
+   "code": "ZR VII.1",
+   "text": "stosuje miarę łukową, zamienia stopnie na radiany i odwrotnie;"
+  },
+  {
+   "code": "ZR VII.2",
+   "text": "posługuje się wykresami funkcji trygonometrycznych: sinus, cosinus, tangens;"
+  },
+  {
+   "code": "ZR VII.3",
+   "text": "wykorzystuje okresowość funkcji trygonometrycznych;"
+  },
+  {
+   "code": "ZR VII.4",
+   "text": "stosuje wzory redukcyjne dla funkcji trygonometrycznych;"
+  },
+  {
+   "code": "ZR VII.5",
+   "text": "korzysta z wzorów na sinus, cosinus i tangens sumy i różnicy kątów, a także na funkcje trygonometryczne kątów podwojonych;"
+  },
+  {
+   "code": "ZR VII.6",
+   "text": "rozwiązuje równania trygonometryczne;"
+  },
+  {
+   "code": "ZR VII.7",
+   "text": "stosuje twierdzenie sinusów;"
+  },
+  {
+   "code": "ZR VII.8",
+   "text": "oblicza kąty trójkąta i długości jego boków przy odpowiednich danych (rozwiązuje trójkąty)."
+  },
+  {
+   "code": "VIII.1",
+   "text": "wyznacza promienie i średnice okręgów, długości cięciw okręgów oraz odcinków stycznych, w tym z wykorzystaniem twierdzenia Pitagorasa;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "rozpoznaje trójkąty ostrokątne, prostokątne i rozwartokątne przy danych długościach boków (m.in. stosuje twierdzenie odwrotne do twierdzenia Pitagorasa i twierdzenie cosinusów); stosuje twierdzenie: w trójkącie naprzeciw większego kąta wewnętrznego leży dłuższy bok;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "rozpoznaje wielokąty foremne i korzysta z ich podstawowych własności;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "korzysta z własności kątów i przekątnych w prostokątach, równoległobokach, rombach i trapezach;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "stosuje własności kątów wpisanych i środkowych;"
+  },
+  {
+   "code": "VIII.6",
+   "text": "stosuje wzory na pole wycinka koła i długość łuku okręgu;"
+  },
+  {
+   "code": "VIII.7",
+   "text": "stosuje twierdzenie Talesa;"
+  },
+  {
+   "code": "VIII.8",
+   "text": "korzysta z cech podobieństwa trójkątów;"
+  },
+  {
+   "code": "VIII.9",
+   "text": "wykorzystuje zależności między obwodami oraz między polami figur podobnych;"
+  },
+  {
+   "code": "VIII.10",
+   "text": "wskazuje podstawowe punkty szczególne w trójkącie: środek okręgu wpisanego w trójkąt, środek okręgu opisanego na trójkącie, ortocentrum, środek ciężkości oraz korzysta z ich własności;"
+  },
+  {
+   "code": "VIII.11",
+   "text": "przeprowadza dowody geometryczne;"
+  },
+  {
+   "code": "VIII.12",
+   "text": "stosuje funkcje trygonometryczne do wyznaczania długości odcinków w figurach płaskich oraz obliczania pól figur."
+  },
+  {
+   "code": "ZR VIII.1",
+   "text": "stosuje własności czworokątów wpisanych w okrąg i opisanych na okręgu;"
+  },
+  {
+   "code": "ZR VIII.2",
+   "text": "stosuje twierdzenie odwrotne do twierdzenia Talesa."
+  },
+  {
+   "code": "IX.1",
+   "text": "rozpoznaje wzajemne położenie prostych na płaszczyźnie na podstawie ich równań, w tym znajduje wspólny punkt dwóch prostych, jeśli taki istnieje;"
+  },
+  {
+   "code": "IX.2",
+   "text": "posługuje się równaniami prostych na płaszczyźnie, w postaci kierunkowej i ogólnej, w tym wyznacza równanie prostej o zadanych własnościach (takich, jak np. przechodzenie przez dwa dane punkty, znany współczynnik kierunkowy, równoległość do innej prostej);"
+  },
+  {
+   "code": "IX.3",
+   "text": "oblicza odległość dwóch punktów w układzie współrzędnych;"
+  },
+  {
+   "code": "IX.4",
+   "text": "posługuje się równaniem okręgu (x − a)² + (y − b)² = r²;"
+  },
+  {
+   "code": "IX.5",
+   "text": "wyznacza obrazy okręgów i wielokątów w symetriach osiowych względem osi układu współrzędnych, symetrii środkowej (o środku w początku układu współrzędnych)."
+  },
+  {
+   "code": "ZR IX.1",
+   "text": "znajduje punkty wspólne prostej i okręgu;"
+  },
+  {
+   "code": "ZR IX.2",
+   "text": "znajduje punkty wspólne dwóch okręgów;"
+  },
+  {
+   "code": "ZR IX.3",
+   "text": "zna pojęcie wektora i oblicza jego współrzędne oraz długość, dodaje wektory i mnoży wektor przez liczbę, oba te działania wykonuje zarówno analitycznie, jak i geometrycznie;"
+  },
+  {
+   "code": "ZR IX.4",
+   "text": "wyznacza równanie prostej prostopadłej do zadanej prostej i prostej stycznej do zadanego okręgu."
+  },
+  {
+   "code": "X.1",
+   "text": "rozpoznaje wzajemne położenie prostych w przestrzeni, w szczególności proste prostopadłe nieprzecinające się;"
+  },
+  {
+   "code": "X.2",
+   "text": "posługuje się pojęciem kąta między prostą a płaszczyzną oraz pojęciem kąta dwuściennego między półpłaszczyznami;"
+  },
+  {
+   "code": "X.3",
+   "text": "rozpoznaje w graniastosłupach i ostrosłupach kąty między odcinkami (np. krawędziami, krawędziami i przekątnymi) oraz kąty między ścianami, oblicza miary tych kątów;"
+  },
+  {
+   "code": "X.4",
+   "text": "rozpoznaje w walcach i w stożkach kąt między odcinkami oraz kąt między odcinkami i płaszczyznami (np. kąt rozwarcia stożka, kąt między tworzącą a podstawą), oblicza miary tych kątów;"
+  },
+  {
+   "code": "X.5",
+   "text": "oblicza objętości i pola powierzchni graniastosłupów, ostrosłupów, walca, stożka i kuli, również z wykorzystaniem trygonometrii;"
+  },
+  {
+   "code": "X.6",
+   "text": "wykorzystuje zależność między objętościami brył podobnych."
+  },
+  {
+   "code": "ZR X.1",
+   "text": "zna i stosuje twierdzenie o prostej prostopadłej do płaszczyzny i o trzech prostopadłych;"
+  },
+  {
+   "code": "ZR X.2",
+   "text": "wyznacza przekroje sześcianu i ostrosłupów prawidłowych oraz oblicza ich pola, także z wykorzystaniem trygonometrii."
+  },
+  {
+   "code": "XI.1",
+   "text": "zlicza obiekty w prostych sytuacjach kombinatorycznych;"
+  },
+  {
+   "code": "XI.2",
+   "text": "zlicza obiekty, stosując reguły mnożenia i dodawania (także łącznie) dla dowolnej liczby czynności, np.: a) obliczenie, ile jest czterocyfrowych nieparzystych liczb całkowitych dodatnich takich, że w ich zapisie dziesiętnym występuje dokładnie jedna cyfra 1 i dokładnie jedna cyfra 2, b) obliczenie, ile jest czterocyfrowych parzystych liczb całkowitych dodatnich takich, że w ich zapisie dziesiętnym występuje dokładnie jedna cyfra 0 i dokładnie jedna cyfra 1."
+  },
+  {
+   "code": "ZR XI.1",
+   "text": "oblicza liczbę możliwych sytuacji, spełniających określone kryteria, z wykorzystaniem reguły mnożenia i dodawania (także łącznie) oraz wzorów na liczbę: permutacji, kombinacji i wariacji;"
+  },
+  {
+   "code": "ZR XI.2",
+   "text": "stosuje współczynnik dwumianowy (symbol Newtona) i jego własności przy rozwiązywaniu problemów kombinatorycznych."
+  },
+  {
+   "code": "XII.1",
+   "text": "oblicza prawdopodobieństwo w modelu klasycznym;"
+  },
+  {
+   "code": "XII.2",
+   "text": "oblicza średnią arytmetyczną i średnią ważoną, znajduje medianę i dominantę."
+  },
+  {
+   "code": "ZR XII.1",
+   "text": "oblicza prawdopodobieństwo warunkowe i stosuje wzór Bayesa, stosuje twierdzenie o prawdopodobieństwie całkowitym;"
+  },
+  {
+   "code": "ZR XII.2",
+   "text": "stosuje schemat Bernoullego."
+  },
+  {
+   "code": "XIII",
+   "text": "rozwiązuje zadania optymalizacyjne w sytuacjach dających się opisać funkcją kwadratową."
+  },
+  {
+   "code": "ZR XIII.1",
+   "text": "oblicza granice funkcji (w tym jednostronne);"
+  },
+  {
+   "code": "ZR XIII.2",
+   "text": "stosuje własność Darboux do uzasadniania istnienia miejsca zerowego funkcji;"
+  },
+  {
+   "code": "ZR XIII.3",
+   "text": "stosuje definicję pochodnej funkcji, podaje interpretację geometryczną i fizyczną pochodnej;"
+  },
+  {
+   "code": "ZR XIII.4",
+   "text": "oblicza pochodną funkcji potęgowej o wykładniku rzeczywistym oraz oblicza pochodną, korzystając z twierdzeń o pochodnej sumy, różnicy, iloczynu, ilorazu i funkcji złożonej;"
+  },
+  {
+   "code": "ZR XIII.5",
+   "text": "stosuje pochodną do badania monotoniczności funkcji;"
+  },
+  {
+   "code": "ZR XIII.6",
+   "text": "rozwiązuje zadania optymalizacyjne z zastosowaniem pochodnej."
+  }
+ ]
+}

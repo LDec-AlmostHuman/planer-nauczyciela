@@ -1,0 +1,73 @@
+{
+ "subject": "wf",
+ "school_type": "policealna",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły policealnej - wychowanie fizyczne - załącznik nr 3 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozwój fizyczny oraz sprawność i aktywność fizyczna"
+  },
+  {
+   "code": "II",
+   "title": "Bezpieczeństwo w aktywności fizycznej"
+  },
+  {
+   "code": "III",
+   "title": "Kompetencje społeczne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "uczestniczy w grach zespołowych i rekreacyjnych dostosowanych do możliwości i potrzeb;"
+  },
+  {
+   "code": "I.2",
+   "text": "diagnozuje swoją sprawność fizyczną;"
+  },
+  {
+   "code": "I.3",
+   "text": "dostosowuje intensywność aktywności fizycznej do własnych potrzeb i możliwości, wykorzystując nowoczesne technologie (np. aplikacje mobilne monitorujące postępy), co sprzyja świadomej kontroli i efektywnemu planowaniu aktywności;"
+  },
+  {
+   "code": "I.4",
+   "text": "potrafi wyciszyć się i zrelaksować przy pomocy oddechu i ćwiczeń rozciągających;"
+  },
+  {
+   "code": "I.5",
+   "text": "wspiera proces odnowy organizmu przez stosowanie technik regeneracyjnych, co zmniejsza ryzyko urazów, pozwala utrzymać gotowość do dalszej aktywności fizycznej oraz kształtuje nawyki przydatne w pracy zawodowej;"
+  },
+  {
+   "code": "I.6",
+   "text": "korzysta z aktywności na świeżym powietrzu, w tym biegu, jako formy regeneracji organizmu i poprawy sprawności fizycznej;"
+  },
+  {
+   "code": "I.7",
+   "text": "wykonuje ćwiczenia kształtujące postawę ciała i zapobiegające przeciążeniom układu ruchowego spowodowanych pracą zawodową."
+  },
+  {
+   "code": "II.1",
+   "text": "dba o bezpieczeństwo swoje i innych uczestników podczas ćwiczeń oraz współzawodnictwa;"
+  },
+  {
+   "code": "II.2",
+   "text": "stosuje zasady bezpiecznego zachowania podczas aktywności fizycznej poza szkołą (np. podczas pływania, kąpieli, wypoczynku nad wodą, jazdy rowerem, hulajnogą i innymi środkami transportu osobistego);"
+  },
+  {
+   "code": "II.3",
+   "text": "omawia i stosuje zasady dotyczące aktywności fizycznej oraz poruszania się w terenie."
+  },
+  {
+   "code": "III.1",
+   "text": "angażuje się w inicjatywy promujące aktywność fizyczną;"
+  },
+  {
+   "code": "III.2",
+   "text": "prezentuje postawy akceptacji, szacunku i wsparcia wobec innych słuchaczy niezależnie od ich umiejętności, osiągnięć czy stopnia sprawności fizycznej, przez budowanie atmosfery równości, empatii i współpracy w grupie."
+  }
+ ]
+}

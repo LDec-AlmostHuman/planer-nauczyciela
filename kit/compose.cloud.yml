@@ -1,0 +1,16 @@
+# Phase 21 (2026-12-10): a kit started for Claude / ChatGPT (the user: "choosing of the provider
+# when we launch the app, so user doesn't have to download models that are not required"). Bielik
+# (fetch, model) is in the `local` profile and is not started, so nothing is downloaded. Lessons
+# are written with the teacher's or school's own API key, entered in Planer: Asystent AI. The
+# gateway's own provider is only a placeholder - the portal (KIT_AI=cloud) never sends a task
+# without a key, and its status shows "model w chmurze".
+# Phase 22: also the kit started for the teacher's own ChatGPT or Claude chat (KIT_AI=chat) - the
+# gateway only builds the prompts and checks the pasted answers (/v1/prompts, /v1/paste).
+services:
+  gateway:
+    environment:
+      LLM_PROVIDER: anthropic
+      LLM_BASE_URL: https://api.anthropic.com
+      LLM_API_KEY: ""
+      LLM_JSON_MODE: "true"
+      MODELS_DIR: ""

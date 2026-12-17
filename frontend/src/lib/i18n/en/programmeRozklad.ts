@@ -1,0 +1,25 @@
+// English - Phase 16 (the pilot teacher's feedback), merged into `programme`.
+export const programmeRozklad = {
+	rozkladTitle: 'Syllabus plan',
+	rozkladLead: 'Topics and number of hours in each unit - not spread over weekdays.',
+	rozkladHours: '{n} h',
+	rozkladTotal: 'Total: {n} h',
+	rozkladShow: 'Show topics',
+	filesTitle: 'Your own syllabus plan',
+	filesLead: 'Already have one from your school? Attach it (up to 10 MB). Text files read best: Excel (.xlsx), Word (.docx), plain text (.txt, .md) or .csv. PDFs, scans and photos are read by text recognition (OCR) - a poor scan may leave errors to fix.',
+	filesAdd: 'Attach a file',
+	filesEmpty: 'No file attached yet.',
+	filesDelete: 'Delete',
+	filesConfirmDelete: 'Delete the file "{name}"?',
+	filesDemo: 'Files cannot be attached in the demo version.',
+	cultureRefs: 'Culture references',
+	cultureRefsEdit: 'Culture references (one per line)',
+	suggest: 'Fit the lesson to the new topic (AI)',
+	suggestHint: 'Changed the topic? The assistant prepares goals, course, requirements and references for it. Check them and save the lesson.',
+	suggesting: 'The assistant is fitting the lesson… On a computer without internet this can take a few minutes.',
+	suggestDone: 'Done - check the suggestion and save the lesson.',
+	regenUnitTitle: 'Create the lessons of unit {i} again?',
+	regenUnitBody: 'The assistant rewrites the topics, goals and course of the lessons in this unit. Lessons you changed stay as they are. Useful when the split of topics in the unit does not suit you.',
+	regenUnitYes: 'Yes, create again',
+	reqHeading: 'Curriculum requirements - what we do in this lesson:'
+};

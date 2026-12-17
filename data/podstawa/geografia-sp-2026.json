@@ -1,0 +1,405 @@
+{
+ "subject": "geografia",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - geografia - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Mała ojczyzna – zagospodarowanie przestrzeni i działalność człowieka"
+  },
+  {
+   "code": "1.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "2",
+   "title": "Położenie Polski i jego konsekwencje"
+  },
+  {
+   "code": "2.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "3",
+   "title": "Przemiany społeczne w Polsce"
+  },
+  {
+   "code": "3.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "4",
+   "title": "Przemiany gospodarcze w Polsce na tle Europy"
+  },
+  {
+   "code": "4.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "5",
+   "title": "Przyrodnicze, społeczno-gospodarcze i kulturowe zróżnicowanie świata – na wybranych przykładach"
+  },
+  {
+   "code": "5.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "6",
+   "title": "Geozagrożenia i globalne zmiany środowiskowe"
+  },
+  {
+   "code": "6.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "7",
+   "title": "Problemy demograficzne, społeczno-gospodarcze i geopolityczne na świecie"
+  },
+  {
+   "code": "7.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "8",
+   "title": "Turystyka w Polsce i na świecie"
+  },
+  {
+   "code": "8.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "charakteryzuje położenie swojego regionu, wskazuje główne cechy jego środowiska geograficznego oraz identyfikuje zależności między elementami przyrodniczymi a działalnością człowieka;"
+  },
+  {
+   "code": "1.2",
+   "text": "obserwuje w terenie cechy miejscowości zamieszkania, identyfikuje dominanty krajobrazowe w swojej okolicy oraz proponuje działania służące zachowaniu i promowaniu ich walorów;"
+  },
+  {
+   "code": "1.3",
+   "text": "na podstawie swoich obserwacji w terenie oraz analizy dawnych map i innych źródeł informacji przedstawia zmiany w zagospodarowaniu miejsca zamieszkania – wsi, miasta, dzielnicy miasta;"
+  },
+  {
+   "code": "1.4",
+   "text": "projektuje zagospodarowanie fragmentu małej ojczyzny, z uwzględnieniem zachowania ładu i harmonii oraz potrzeb mieszkańców i dbałości o stan środowiska."
+  },
+  {
+   "code": "1.F.1",
+   "text": "na podstawie materiałów źródłowych i swoich obserwacji w terenie podejmuje dyskusję o antropogenicznym przekształceniu środowiska przyrodniczego w miejscu zamieszkania;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.2",
+   "text": "dyskutuje o wpływie dostępności usług i infrastruktury na jakość życia różnych grup społecznych w miejscu zamieszkania;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "1.F.3",
+   "text": "analizuje zagospodarowanie przestrzenne i kierunki rozwoju przestrzennego swojego miejsca zamieszkania oraz formułuje propozycje działań lub rozwiązań sprzyjających zrównoważonemu rozwojowi tego obszaru – moduł klimatyczny.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.1",
+   "text": "opisuje przebieg granic Polski na podstawie map, zdjęć satelitarnych i innych źródeł informacji;"
+  },
+  {
+   "code": "2.2",
+   "text": "wymienia główne czynniki kształtujące klimat Polski oraz wyjaśnia – na podstawie danych z wybranych stacji meteorologicznych – dlaczego klimat Polski jest klasyfikowany jako umiarkowany ciepły przejściowy;"
+  },
+  {
+   "code": "2.3",
+   "text": "przedstawia przyczyny zróżnicowania rzeźby terenu Polski oraz wyjaśnia jego wpływ na krajobraz, sieć wodną, osadnictwo i działalność gospodarczą;"
+  },
+  {
+   "code": "2.4",
+   "text": "identyfikuje źródła zanieczyszczenia Morza Bałtyckiego w kontekście wybranych cech jego środowiska oraz uzasadnia potrzebę współpracy krajów nadbałtyckich w celu racjonalnego gospodarowania zasobami Morza Bałtyckiego;"
+  },
+  {
+   "code": "2.5",
+   "text": "ocenia przyrodnicze i pozaprzyrodnicze konsekwencje położenia Polski;"
+  },
+  {
+   "code": "2.6",
+   "text": "odczytuje współrzędne geograficzne wybranych punktów na mapie, oblicza czas słoneczny oraz wyjaśnia różnice między czasem strefowym a czasem urzędowym na przykładzie krajów europejskich, w tym sąsiadów Polski."
+  },
+  {
+   "code": "2.F.1",
+   "text": "omawia położenie Polski na tle trzech głównych jednostek geologiczno-tektonicznych Europy oraz ocenia jego wpływ na warunki sejsmiczne obszaru naszego kraju;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.2",
+   "text": "wyszukuje przykłady i ocenia efekty lokalnej współpracy transgranicznej Polski w ramach struktur Unii Europejskiej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.3",
+   "text": "uzasadnia potrzebę współpracy z Polonią oraz wyszukuje informacje o wybranych wydarzeniach lub inicjatywach polonijnych.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.1",
+   "text": "analizuje dynamikę zmian liczby ludności i przemiany w strukturze wieku ludności Polski oraz miejscowości zamieszkania;"
+  },
+  {
+   "code": "3.2",
+   "text": "stosuje mapy statystyczne do analizy przyczyn i skutków migracji wewnętrznych oraz do identyfikowania przyczyn zróżnicowania gęstości zaludnienia w Polsce, z uwzględnieniem obszarów wyludniających się i obszarów, w których rośnie koncentracja ludności;"
+  },
+  {
+   "code": "3.3",
+   "text": "na podstawie danych statystycznych dostrzega zmiany struktury narodowościowo-etnicznej i wyznaniowej Polski, wyjaśnia ich przyczyny oraz szuka przykładów tych procesów w swoim najbliższym otoczeniu lub w regionie;"
+  },
+  {
+   "code": "3.4",
+   "text": "charakteryzuje ewolucję przyczyn, rodzajów oraz skutków migracji zewnętrznych w Polsce, zauważa ich przykłady w swoim otoczeniu, przyjmując postawę szacunku i otwartości wobec osób odmiennych kulturowo;"
+  },
+  {
+   "code": "3.5",
+   "text": "przedstawia zmiany funkcji i struktury przestrzennej miast oraz ocenia efekty transformacji miast poprzemysłowych w Polsce;"
+  },
+  {
+   "code": "3.6",
+   "text": "identyfikuje zmiany na rynku pracy wynikające z uwarunkowań demograficznych, gospodarczych i technologicznych – moduł ekonomiczno-finansowy."
+  },
+  {
+   "code": "3.F.1",
+   "text": "wyszukuje dane o strukturze wieku i płci ludności wybranego obszaru oraz wykonuje w arkuszu kalkulacyjnym piramidę wieku i płci;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.2",
+   "text": "wyszukuje dane o sytuacji demograficznej wybranego obszaru oraz wykonuje mapę statystyczną (kartogram lub kartodiagram) w aplikacji GIS, edytorze graficznym, arkuszu kalkulacyjnym lub korzystając z wybranego geoportalu;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.3",
+   "text": "na wybranych przykładach przedstawia przyczyny i skutki wykluczenia transportowego i cyfrowego;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.4",
+   "text": "przewiduje konsekwencje senioralizacji i depopulacji dla rozwoju gospodarczego i jakości życia – moduł ekonomiczno-finansowy.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.1",
+   "text": "wyjaśnia znaczenie poszczególnych sektorów gospodarki w rozwoju swojego regionu lub miejscowości zamieszkania, Polski i innych krajów Europy – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "4.2",
+   "text": "analizuje wpływ czynników przyrodniczych i pozaprzyrodniczych na rolnictwo w Polsce i jego przemiany oraz wyszukuje informacje o zmianach w przestrzennym zróżnicowaniu głównych upraw roślin i chowu zwierząt w Polsce;"
+  },
+  {
+   "code": "4.3",
+   "text": "charakteryzuje zmiany w strukturze przemysłu Polski oraz wyszukuje przejawy podnoszenia jego konkurencyjności na rynkach światowych – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "4.4",
+   "text": "przedstawia zmiany w strukturze produkcji energii elektrycznej w Polsce oraz wyzwania związane z transformacją energetyczną – moduł klimatyczny;"
+  },
+  {
+   "code": "4.5",
+   "text": "na wybranych przykładach wyjaśnia znaczenie poszczególnych działów usług, w tym transportu, w rozwoju społeczno-gospodarczym Polski – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "4.6",
+   "text": "wyjaśnia zmiany kierunków i struktury towarowej handlu zagranicznego Polski."
+  },
+  {
+   "code": "4.F.1",
+   "text": "wyjaśnia wpływ przynależności Polski do Unii Europejskiej na funkcjonowanie sektorów rolnictwa, przemysłu i usług – moduł ekonomiczno-finansowy;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.2",
+   "text": "wyszukuje i przedstawia informacje o wielkości i strukturze przeładunków w portach morskich w Polsce;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.3",
+   "text": "wyjaśnia znaczenie przemysłu i usług zaawansowanych technologii w rozwoju gospodarczym Polski i Europy na przykładach wybranych przedsiębiorstw – moduł ekonomiczno-finansowy;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.4",
+   "text": "wyjaśnia różnice gospodarcze między regionami Polski oraz wykazuje wpływ innowacyjności i przedsiębiorczości na ich gospodarkę – moduł ekonomiczno-finansowy.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.1",
+   "text": "wyjaśnia na podstawie map tematycznych istnienie strefowości klimatyczno-roślinno-glebowej w Afryce;"
+  },
+  {
+   "code": "5.2",
+   "text": "wykazuje wpływ środowiska przyrodniczego Sahelu na gospodarkę i na warunki życia jego mieszkańców;"
+  },
+  {
+   "code": "5.3",
+   "text": "porównuje środowisko przyrodnicze i zróżnicowanie kulturowe Indii, Indonezji i Japonii oraz wykazuje ich wpływ na gospodarkę;"
+  },
+  {
+   "code": "5.4",
+   "text": "charakteryzuje kraje położone nad Zatoką Perską pod względem cech kulturowych oraz wykazuje związek poziomu rozwoju gospodarczego tych krajów z eksploatacją zasobów surowców energetycznych;"
+  },
+  {
+   "code": "5.5",
+   "text": "na przykładzie Stanów Zjednoczonych i Francji przedstawia przyczyny rozwoju technopolii oraz wyjaśnia ich znaczenie w gospodarce opartej na wiedzy;"
+  },
+  {
+   "code": "5.6",
+   "text": "wyjaśnia zmiany znaczenia Stanów Zjednoczonych i Chin w gospodarce światowej;"
+  },
+  {
+   "code": "5.7",
+   "text": "identyfikuje konflikt interesów między gospodarczym wykorzystaniem Amazonii a skutkami jej wylesiania – moduł klimatyczny;"
+  },
+  {
+   "code": "5.8",
+   "text": "przedstawia rozmieszczenie ludności i cechy gospodarki Australii na tle warunków przyrodniczych;"
+  },
+  {
+   "code": "5.9",
+   "text": "porównuje środowisko geograficzne Arktyki i Antarktydy."
+  },
+  {
+   "code": "5.F.1",
+   "text": "porównuje rolnictwo wybranych krajów Ameryki Północnej i Ameryki Południowej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.F.2",
+   "text": "identyfikuje działy gospodarki stanowiące podstawę rozwoju w wybranych krajach Europy i Afryki.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "6.1",
+   "text": "na podstawie map, wyników analiz w aplikacjach GIS i innych źródeł informacji wskazuje obszary występowania geozagrożeń hydrometeorologicznych oraz geologicznych na świecie i w Polsce – moduł klimatyczny;"
+  },
+  {
+   "code": "6.2",
+   "text": "analizuje przyrodnicze i antropogeniczne uwarunkowania zmiany klimatu w skalach lokalnej, regionalnej i globalnej oraz formułuje hipotezy dotyczące ich skutków – moduł klimatyczny;"
+  },
+  {
+   "code": "6.3",
+   "text": "dyskutuje o przyczynach i skutkach zmian środowiskowych, w tym pustynnienia, deforestacji, zaniku pokrywy lodowej, podnoszenia się poziomu oceanów – moduł klimatyczny;"
+  },
+  {
+   "code": "6.4",
+   "text": "proponuje sposoby przystosowywania się społeczeństwa do życia w obliczu zmiany klimatu lub występowania klęsk żywiołowych – moduł klimatyczny;"
+  },
+  {
+   "code": "6.5",
+   "text": "ocenia ryzyko występowania geozagrożeń w miejscu zamieszkania lub na trasie planowanej podróży – moduł klimatyczny."
+  },
+  {
+   "code": "6.F.1",
+   "text": "na wybranych przykładach z obszaru Polski wykazuje związek niedoboru wody z cechami środowiska przyrodniczego lub z jego antropogenicznym przekształceniem – moduł klimatyczny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "6.F.2",
+   "text": "wyjaśnia wpływ ekstremalnych opadów i zmian pokrywy śnieżnej na stan wody w rzekach Europy, żeglugę śródlądową, produkcję rolną i produkcję energii elektrycznej – moduł klimatyczny.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.1",
+   "text": "przedstawia przyczyny i skutki nierównomiernego rozmieszczenia ludności na świecie oraz identyfikuje obszary wyludniające się i obszary, w których rośnie koncentracja ludności;"
+  },
+  {
+   "code": "7.2",
+   "text": "przedstawia przyczyny i skutki migracji ludności na świecie ze szczególnym uwzględnieniem migracji ekonomicznych, politycznych i klimatycznych – moduł klimatyczny;"
+  },
+  {
+   "code": "7.3",
+   "text": "na przykładzie wybranych metropolii świata analizuje wyzwania związane z rozwojem przestrzennym miast oraz ocenia dysproporcje w warunkach życia ich mieszkańców;"
+  },
+  {
+   "code": "7.4",
+   "text": "przedstawia nierówności w poziomie rozwoju gospodarczego świata oraz ocenia działania społeczności międzynarodowej wspierające kraje o niższym poziomie rozwoju w przeciwdziałaniu problemom społecznym – moduł ekonomiczno-finansowy;"
+  },
+  {
+   "code": "7.5",
+   "text": "wskazuje na mapie świata kraje toczące spory terytorialne oraz identyfikuje przyczyny i skutki wybranych konfliktów zbrojnych."
+  },
+  {
+   "code": "7.F.1",
+   "text": "wyszukuje przykłady przekazów medialnych o konfliktach zbrojnych na świecie oraz argumentuje, jak te przekazy wpływają na postrzeganie konfliktów – moduł medialny;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.2",
+   "text": "analizuje i ocenia przykłady działań społeczności międzynarodowej mających na celu rozwiązywanie konfliktów zbrojnych na świecie;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "7.F.3",
+   "text": "ocenia wpływ globalnych procesów ekonomicznych na środowisko przyrodnicze i społeczeństwa krajów na wybranych przykładach – moduł ekonomiczno-finansowy.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.1",
+   "text": "charakteryzuje walory turystyczne Polski i znaczenie usług turystycznych w rozwoju społeczno-gospodarczym swojego regionu i innych wybranych regionów, a także zagrożenie dla środowiska geograficznego z tym związane;"
+  },
+  {
+   "code": "8.2",
+   "text": "na wybranym przykładzie z obszaru Polski (trasy wycieczki lub szlaku turystycznego) wykazuje związek atrakcyjności turystycznej z warunkami przyrodniczymi lub z dziedzictwem kultury;"
+  },
+  {
+   "code": "8.3",
+   "text": "na przykładzie krajów sąsiadujących z Polską i innych wybranych krajów Europy wyjaśnia przyczyny różnic w wielkości ruchu turystycznego między Polską a innymi krajami;"
+  },
+  {
+   "code": "8.4",
+   "text": "na przykładach ze świata wykazuje wpływ turystyki na gospodarkę lokalną oraz wyjaśnia, dlaczego turystyka może stanowić zagrożenie dla środowiska geograficznego i miejscowych społeczności – moduł klimatyczny;"
+  },
+  {
+   "code": "8.5",
+   "text": "dyskutuje nad korzyściami i kosztami wynikającymi z masowego ruchu turystycznego, z uwzględnieniem zasad zrównoważonej turystyki i możliwości ich stosowania podczas podróży – moduł klimatyczny."
+  },
+  {
+   "code": "8.F.1",
+   "text": "na podstawie map, opisów tras i innych źródeł informacji (na przykładzie Alp lub Himalajów) przedstawia przygotowania do uprawiania turystyki wysokogórskiej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.2",
+   "text": "na podstawie map, opisów tras żeglugi i innych źródeł informacji porównuje przyrodnicze i pozaprzyrodnicze walory turystyczne wybrzeży Szwecji i Włoch;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "8.F.3",
+   "text": "ocenia atrakcyjność turystyczną wybranego kraju pozaeuropejskiego, z uwzględnieniem obiektów z listy światowego dziedzictwa UNESCO.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z geografii uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę. Przykładowe formy pracy z uczniami stosowane podczas doświadczeń edukacyjnych: gra edukacyjna (terenowa, planszowa, komputerowa), prezentacja multimedialna, wystawa fotograficzna, plakat, ankieta, wywiad (przeprowadzany w terenie lub on-line), wydarzenie o charakterze edukacyjnym, konkurs, projekt ścieżki dydaktycznej lub trasy wycieczki, obserwacje i pomiary w terenie. Doświadczenia edukacyjne wymagają pozyskania przez uczniów danych z różnych materiałów źródłowych lub zebrania ich podczas obserwacji w terenie, a następnie analizy, przetwarzania i wizualizacji danych, sformułowania wniosków i przedstawienia wyników w formie ustalonej z nauczycielem."
+  },
+  {
+   "code": "D.1",
+   "text": "realizuje, indywidualnie lub w grupie, z pomocą nauczyciela w każdym roku szkolnym nauki geografii co najmniej jedno doświadczenie edukacyjne dotyczące: stosowania i oceniania przydatności technologii informacyjno-komunikacyjnych do pozyskiwania, przetwarzania, wizualizacji i analizy danych o środowisku geograficznym, w którego ramach uczeń przykładowo: a) opracowuje plan wycieczki w swoim regionie, z charakterystyką walorów przyrodniczych i miejsc związanych z dziedzictwem kultury, oraz przygotowuje się do odgrywania roli przewodnika turystycznego podczas jego realizacji, b) przygotowuje plan podróży zagranicznej, w której uwzględnia odwiedzenie obiektów z listy światowego dziedzictwa UNESCO, oraz szacuje koszty jego realizacji, c) przedstawia w formie prezentacji multimedialnej, filmu lub wystawy fotograficznej atrakcyjność małej ojczyzny jako miejsca zamieszkania i działalności gospodarczej;"
+  },
+  {
+   "code": "D.2",
+   "text": "realizuje, indywidualnie lub w grupie, z pomocą nauczyciela w każdym roku szkolnym nauki geografii co najmniej jedno doświadczenie edukacyjne dotyczące: rozumienia i wyjaśniania zjawisk oraz procesów zachodzących w środowisku geograficznym, w którego ramach uczeń przykładowo: a) przedstawia w formie plakatu lub prezentacji multimedialnej (ilustrowanych zdjęciami z dronów, zdjęciami lotniczymi lub satelitarnymi) wybrane zjawiska lub procesy zachodzące w środowisku geograficznym, charakterystyczne dla wybranego kraju, wraz z ich interpretacją, b) przygotowuje i przeprowadza szkolną kampanię informacyjną lub działanie edukacyjne z zakresu wybranego geozagrożenia lub zagadnienia społeczno-gospodarczego, c) przeprowadza wywiad z lokalnym przedsiębiorcą lub rolnikiem na temat jego działalności gospodarczej oraz wykazuje jej związek z warunkami środowiska geograficznego;"
+  },
+  {
+   "code": "D.3",
+   "text": "realizuje, indywidualnie lub w grupie, z pomocą nauczyciela w każdym roku szkolnym nauki geografii co najmniej jedno doświadczenie edukacyjne dotyczące: poszukiwania rozwiązań redukujących niepożądane skutki działalności człowieka w środowisku geograficznym, w którego ramach uczeń przykładowo: a) przeprowadza analizę wpływu transformacji energetycznej w wybranym regionie na środowisko geograficzne, b) sprawdza pochodzenie wybranych produktów oraz proponuje rozwiązania zmierzające do zmniejszenia obciążenia środowiska geograficznego ich produkcją i transportem;"
+  },
+  {
+   "code": "D.4",
+   "text": "realizuje, indywidualnie lub w grupie, z pomocą nauczyciela w każdym roku szkolnym nauki geografii co najmniej jedno doświadczenie edukacyjne dotyczące: wykorzystywania wiedzy i umiejętności geograficznych do rozwiązywania problemów z życia codziennego oraz analizy zjawisk zachodzących w otoczeniu, w którego ramach uczeń przykładowo: a) przeprowadza ankietę na temat potrzeb wybranej grupy społecznej oraz proponuje działania w zakresie poprawy jakości życia możliwe do zrealizowania (np. w ramach budżetu obywatelskiego swojej miejscowości), b) przedstawia prognozę wpływu zmiany klimatu na środowisko geograficzne wybranego obszaru na świecie oraz proponuje sposoby przystosowywania się jego społeczeństwa do życia w obliczu zmiany klimatu lub występowania klęsk żywiołowych."
+  }
+ ]
+}

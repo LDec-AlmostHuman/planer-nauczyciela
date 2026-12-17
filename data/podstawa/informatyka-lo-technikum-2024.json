@@ -1,0 +1,212 @@
+{
+ "subject": "informatyka",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - informatyka (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozumienie, analizowanie i rozwiązywanie problemów"
+  },
+  {
+   "code": "II",
+   "title": "Programowanie i rozwiązywanie problemów z wykorzystaniem komputera oraz innych urządzeń cyfrowych"
+  },
+  {
+   "code": "I+II",
+   "title": "Rozumienie, analizowanie i rozwiązywanie problemów + Programowanie i rozwiązywanie problemów z wykorzystaniem komputera oraz innych urządzeń cyfrowych"
+  },
+  {
+   "code": "III",
+   "title": "Posługiwanie się komputerem, urządzeniami cyfrowymi i sieciami komputerowymi"
+  },
+  {
+   "code": "IV",
+   "title": "Rozwijanie kompetencji społecznych"
+  },
+  {
+   "code": "V",
+   "title": "Przestrzeganie prawa i zasad bezpieczeństwa"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "planuje kolejne kroki rozwiązywania problemu, z uwzględnieniem podstawowych etapów myślenia komputacyjnego (określenie problemu, definicja modeli i pojęć, znalezienie rozwiązania, zaprogramowanie i testowanie rozwiązania);"
+  },
+  {
+   "code": "I.2",
+   "text": "stosuje przy rozwiązywaniu problemów z różnych dziedzin algorytmy poznane w szkole podstawowej oraz algorytmy: a) na liczbach: badania pierwszości liczby, zamiany reprezentacji liczb między pozycyjnymi systemami liczbowymi, działań na ułamkach z wykorzystaniem NWD i NWW, b) na tekstach: porównywania tekstów, wyszukiwania wzorca w tekście metodą naiwną, szyfrowania tekstu metodą Cezara, c) porządkowania ciągu liczb przez wstawianie i metodą bąbelkową, d) obliczania wartości elementów ciągu metodą iteracyjną w tym wartości elementów ciągu Fibonacciego;"
+  },
+  {
+   "code": "I.3",
+   "text": "sprawdza poprawność działania algorytmów dla przykładowych danych."
+  },
+  {
+   "code": "ZR I.1",
+   "text": "wyróżnia w problemie podproblemy i charakteryzuje: metodę połowienia, stosuje podejście zachłanne i rekurencję;"
+  },
+  {
+   "code": "ZR I.2",
+   "text": "porównuje działanie różnych algorytmów dla wybranego problemu, analizuje algorytmy na podstawie ich gotowych implementacji;"
+  },
+  {
+   "code": "ZR I.3",
+   "text": "w zależności od problemu rozwiązuje go, stosując metodę wstępującą lub zstępującą;"
+  },
+  {
+   "code": "ZR I.4",
+   "text": "do realizacji rozwiązania problemu dobiera odpowiednią metodę lub technikę algorytmiczną i struktury danych;"
+  },
+  {
+   "code": "ZR I.5",
+   "text": "objaśnia dobrany algorytm, uzasadnia poprawność rozwiązania na wybranych przykładach danych i ocenia jego efektywność;"
+  },
+  {
+   "code": "ZR I.6",
+   "text": "ilustruje i wyjaśnia rolę pojęć, obiektów i operacji matematycznych w projektowaniu rozwiązań problemów informatycznych i z innych dziedzin, posługuje się pojęciem logarytmu;"
+  },
+  {
+   "code": "ZR I.7",
+   "text": "przedstawia sposoby reprezentowania w komputerze znaków, liczb, wartości logicznych;"
+  },
+  {
+   "code": "ZR I.8",
+   "text": "objaśnia sposoby wykonywania przez komputer działań arytmetycznych i operacji logicznych;"
+  },
+  {
+   "code": "ZR I.9",
+   "text": "wyjaśnia, jakie może być źródło błędów pojawiających się w obliczeniach komputerowych: błąd zaokrąglenia, błąd przybliżenia;"
+  },
+  {
+   "code": "ZR I.10",
+   "text": "dyskutuje na temat roli myślenia komputacyjnego i jego metod, takich jak: abstrakcja, reprezentacja danych, dekompozycja problemu, redukcja, myślenie rekurencyjne, podejście heurystyczne w rozwiązywaniu problemów z różnych dziedzin."
+  },
+  {
+   "code": "II.1",
+   "text": "projektuje i programuje rozwiązania problemów z różnych dziedzin, stosując: instrukcje wejścia/wyjścia, wyrażenia arytmetyczne i logiczne, instrukcje warunkowe, instrukcje iteracyjne, funkcje z parametrami i bez parametrów, testuje poprawność programów dla różnych danych, w szczególności programuje algorytmy z punktu I.2;"
+  },
+  {
+   "code": "II.2",
+   "text": "do realizacji rozwiązań problemów prawidłowo dobiera środowiska informatyczne, aplikacje oraz zasoby, wykorzystuje również elementy robotyki;"
+  },
+  {
+   "code": "II.3",
+   "text": "przygotowuje opracowania rozwiązań problemów, posługując się wybranymi aplikacjami: a) projektuje modele dwuwymiarowe i trójwymiarowe, tworzy i edytuje projekty w grafice rastrowej i wektorowej, wykorzystuje różne formaty obrazów, przekształca pliki graficzne, uwzględniając wielkość i jakość obrazów, b) opracowuje dokumenty o różnorodnej tematyce, w tym informatycznej, i o rozbudowanej strukturze, dzieli tekst na sekcje i kolumny, tworzy spisy treści, rysunków i tabel, pracuje nad dokumentem w trybie recenzji, definiuje korespondencję seryjną, c) gromadzi dane pochodzące z różnych źródeł w tabeli arkusza kalkulacyjnego, korzysta z różnorodnych funkcji arkusza w zależności od rodzaju danych, filtruje dane według kilku kryteriów, dobiera odpowiednie wykresy do zaprezentowania danych, analizuje dane, korzystając z dodatkowych narzędzi, w tym z tabel i wykresów przestawnych, d) wyszukuje informacje, korzystając z bazy danych opartej na co najmniej dwóch tabelach, definiuje relacje, stosuje filtrowanie, formułuje kwerendy, e) tworzy prezentacje, w tym z wykorzystaniem technik multimedialnych, f) tworzy stronę internetową zgodnie ze standardami, wzbogaconą tabelami, listami, posługuje się arkuszem stylów, korzysta z oprogramowania i serwisów przeznaczonych do tworzenia stron; potrafi opublikować własną stronę w Internecie;"
+  },
+  {
+   "code": "II.4",
+   "text": "wyszukuje w sieci potrzebne informacje i zasoby, ocenia ich przydatność oraz wykorzystuje w rozwiązywanych problemach."
+  },
+  {
+   "code": "ZR II.1",
+   "text": "projektuje i tworzy programy w procesie rozwiązywania problemów, wykorzystuje w programach dobrane do algorytmów struktury danych, w tym struktury dynamiczne i korzysta z dostępnych bibliotek dla tych struktur;"
+  },
+  {
+   "code": "ZR II.2",
+   "text": "sprawnie posługuje się zintegrowanym środowiskiem programistycznym przy pisaniu, uruchamianiu i testowaniu programów;"
+  },
+  {
+   "code": "ZR II.3",
+   "text": "przygotowując opracowania rozwiązań złożonych problemów, posługuje się wybranymi aplikacjami w stopniu zaawansowanym: a) tworzy i edytuje dwuwymiarowe oraz trójwymiarowe wizualizacje i animacje, stosuje właściwe formaty plików graficznych, b) stosuje zaawansowane funkcje arkusza kalkulacyjnego w zależności od rodzaju danych, c) projektuje i tworzy relacyjną bazę złożoną z wielu tabel, formułuje kwerendy, stosuje język SQL do wyszukiwania informacji w bazie i do jej modyfikacji, uwzględnia kwestie integralności danych, bezpieczeństwa i ochrony danych w bazie;"
+  },
+  {
+   "code": "ZR II.4",
+   "text": "współtworzy otwarte zasoby i aktywności oraz umieszcza je w sieci."
+  },
+  {
+   "code": "ZR I+II.1",
+   "text": "zapisuje za pomocą listy kroków lub pseudokodu i implementuje w wybranym języku programowania algorytmy poznane na wcześniejszych etapach oraz algorytmy: a) algorytm Euklidesa w wersji iteracyjnej i rekurencyjnej wraz z zastosowaniami, b) znajdowania określonego elementu w zbiorze uporządkowanym metodą binarnego wyszukiwania, c) generowania liczb pierwszych metodą sita Eratostenesa, d) jednoczesnego wyszukiwania elementu najmniejszego i największego, e) sortowania ciągu liczb przez scalanie, f) wyznaczania miejsc zerowych funkcji metodą połowienia, g) obliczania przybliżonej wartości pierwiastka kwadratowego, h) obliczania wartości wielomianu za pomocą schematu Hornera, i) szybkiego potęgowania liczb w wersji iteracyjnej i rekurencyjnej, j) rekurencyjnego tworzenia fraktali;"
+  },
+  {
+   "code": "ZR I+II.2",
+   "text": "wykorzystuje znane sobie algorytmy przy rozwiązywaniu i programowaniu rozwiązań następujących problemów: a) rozkładania liczby na czynniki pierwsze, b) wykonywania działań na liczbach w systemach innych niż dziesiętny, c) znajdowania w ciągu podciągów o różnorodnych własnościach, np. najdłuższego spójnego podciągu niemalejącego, spójnego podciągu o największej sumie, d) zamiany wyrażenia na postać w odwrotnej notacji polskiej i obliczanie jego wartości na podstawie tej postaci;"
+  },
+  {
+   "code": "ZR I+II.3",
+   "text": "objaśnia oraz porównuje podstawowe metody i techniki algorytmiczne oraz struktury danych, wykorzystując przykłady problemów i algorytmów, w szczególności: a) wyszukiwanie elementów liniowe i przez połowienie (do znajdowania elementów w zbiorze, sortowania przez wstawianie, przybliżonego rozwiązywania równań), b) rekurencję (do generowania ciągów liczb, potęgowania, sortowania liczb, generowania fraktali), c) metodę dziel i zwyciężaj (jednoczesne znajdowanie minimum i maksimum, sortowanie przez scalanie i szybkie), d) podejście zachłanne (do wydawania reszty, szukania najkrótszej drogi), e) programowanie dynamiczne (do szukania najdłuższego wspólnego podciągu), f) metodę szyfrowania z kluczem publicznym i jej zastosowanie w podpisie elektronicznym, g) struktury dynamiczne: stos, kolejka, lista (do realizacji algorytmu ONP), h) grafy (do przedstawiania abstrakcyjnego modelu sytuacji problemowych)."
+  },
+  {
+   "code": "III.1",
+   "text": "zapoznaje się z możliwościami nowych urządzeń cyfrowych i towarzyszącego im oprogramowania;"
+  },
+  {
+   "code": "III.2",
+   "text": "objaśnia funkcje innych niż komputer urządzeń cyfrowych i korzysta z ich możliwości;"
+  },
+  {
+   "code": "III.3",
+   "text": "rozwiązuje problemy korzystając z różnych systemów operacyjnych;"
+  },
+  {
+   "code": "III.4",
+   "text": "charakteryzuje sieć Internet, jej ogólną budowę i usługi, opisuje sposoby identyfikowania komputerów w sieci."
+  },
+  {
+   "code": "ZR III.1",
+   "text": "dokonuje kompresji informacji, objaśnia różnice między kompresją stratną i bezstratną tekstów, obrazów, dźwięków, filmów;"
+  },
+  {
+   "code": "ZR III.2",
+   "text": "opisuje podstawowe funkcje urządzeń i protokoły stosowane w przepływie informacji i w zarządzaniu siecią."
+  },
+  {
+   "code": "IV.1",
+   "text": "aktywnie uczestniczy w realizacji projektów rozwiązujących problemy z różnych dziedzin;"
+  },
+  {
+   "code": "IV.2",
+   "text": "podaje przykłady wpływu informatyki i technologii komputerowej na najważniejsze sfery życia osobistego i zawodowego; korzysta z wybranych e-usług; przedstawia wpływ technologii na dobrobyt społeczeństw i komunikację społeczną;"
+  },
+  {
+   "code": "IV.3",
+   "text": "objaśnia konsekwencje wykluczenia i pozytywne aspekty włączenia cyfrowego; przedstawia korzyści, jakie przynosi informatyka i technologia komputerowa osobom o specjalnych potrzebach;"
+  },
+  {
+   "code": "IV.4",
+   "text": "bezpiecznie buduje swój wizerunek w przestrzeni medialnej;"
+  },
+  {
+   "code": "IV.5",
+   "text": "poszerza i uzupełnia swoją wiedzę korzystając z zasobów udostępnionych na platformach do e-nauczania."
+  },
+  {
+   "code": "ZR IV.1",
+   "text": "przy realizacji zespołowego projektu programistycznego posługuje się środowiskiem przeznaczonym do współpracy i realizacji projektów zespołowych;"
+  },
+  {
+   "code": "ZR IV.2",
+   "text": "przygotowuje się do świadomego wyboru kierunku i zakresu dalszego kształcenia, głównie informatycznego, z myślą o przyszłej karierze zawodowej."
+  },
+  {
+   "code": "V.1",
+   "text": "postępuje zgodnie z zasadami netykiety oraz regulacjami prawnymi dotyczącymi: ochrony danych osobowych, ochrony informacji oraz prawa autorskiego i ochrony własności intelektualnej w dostępie do informacji; jest świadomy konsekwencji łamania tych zasad;"
+  },
+  {
+   "code": "V.2",
+   "text": "respektuje obowiązujące prawo i normy etyczne dotyczące korzystania i rozpowszechniania oprogramowania komputerowego, aplikacji cudzych i własnych oraz dokumentów elektronicznych;"
+  },
+  {
+   "code": "V.3",
+   "text": "stosuje dobre praktyki w zakresie ochrony informacji wrażliwych (np. hasła, pin), danych i bezpieczeństwa systemu operacyjnego, objaśnia rolę szyfrowania informacji;"
+  },
+  {
+   "code": "V.4",
+   "text": "opisuje szkody, jakie mogą spowodować działania pirackie w sieci, w odniesieniu do indywidualnych osób, wybranych instytucji i całego społeczeństwa."
+  },
+  {
+   "code": "ZR V.1",
+   "text": "objaśnia rolę technik uwierzytelniania, kryptografii i podpisu elektronicznego w ochronie i dostępie do informacji;"
+  },
+  {
+   "code": "ZR V.2",
+   "text": "omawia znaczenie algorytmów szyfrowania i składania podpisu elektronicznego."
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "subject": "matematyka",
+ "school_type": "bs2",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły II stopnia - matematyka - załącznik nr 3 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Liczby rzeczywiste"
+  },
+  {
+   "code": "II",
+   "title": "Wyrażenia algebraiczne"
+  },
+  {
+   "code": "III",
+   "title": "Równania"
+  },
+  {
+   "code": "IV",
+   "title": "Układy równań"
+  },
+  {
+   "code": "V",
+   "title": "Funkcje"
+  },
+  {
+   "code": "VI",
+   "title": "Ciągi"
+  },
+  {
+   "code": "VII",
+   "title": "Trygonometria"
+  },
+  {
+   "code": "VIII",
+   "title": "Planimetria"
+  },
+  {
+   "code": "IX",
+   "title": "Geometria analityczna na płaszczyźnie kartezjańskiej"
+  },
+  {
+   "code": "X",
+   "title": "Stereometria"
+  },
+  {
+   "code": "XI",
+   "title": "Kombinatoryka"
+  },
+  {
+   "code": "XII",
+   "title": "Rachunek prawdopodobieństwa i statystyka"
+  },
+  {
+   "code": "XIII",
+   "title": "Optymalizacja"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "wykonuje działania (dodawanie, odejmowanie, mnożenie, dzielenie, potęgowanie, pierwiastkowanie, logarytmowanie) w zbiorze liczb rzeczywistych;"
+  },
+  {
+   "code": "I.2",
+   "text": "przeprowadza proste dowody dotyczące podzielności liczb całkowitych i reszt z dzielenia, np.: a) dowód podzielności przez 24 iloczynu czterech kolejnych liczb naturalnych, b) dowód własności: jeśli liczba przy dzieleniu przez 4 daje resztę 3, to nie jest kwadratem liczby całkowitej;"
+  },
+  {
+   "code": "I.3",
+   "text": "stosuje związek pierwiastkowania z potęgowaniem oraz prawa działań na potęgach i pierwiastkach;"
+  },
+  {
+   "code": "I.4",
+   "text": "stosuje monotoniczność potęgowania, w szczególności własności: jeśli x < y oraz a > 1, to aˣ < aʸ, zaś gdy x < y i 0 < a < 1, to aˣ > aʸ;"
+  },
+  {
+   "code": "I.5",
+   "text": "stosuje interpretację geometryczną i algebraiczną wartości bezwzględnej, rozwiązuje równania typu: |x + 4| = 5;"
+  },
+  {
+   "code": "I.6",
+   "text": "stosuje związek logarytmowania z potęgowaniem, posługuje się wzorami na logarytm iloczynu, logarytm ilorazu i logarytm potęgi."
+  },
+  {
+   "code": "II.1",
+   "text": "dodaje, odejmuje i mnoży wielomiany jednej i wielu zmiennych;"
+  },
+  {
+   "code": "II.2",
+   "text": "mnoży i dzieli wyrażenia wymierne."
+  },
+  {
+   "code": "III",
+   "text": "rozwiązuje równania wielomianowe postaci W(x) = 0 dla wielomianów doprowadzonych do postaci iloczynowej."
+  },
+  {
+   "code": "IV",
+   "text": "stosuje układy równań do rozwiązywania zadań tekstowych."
+  },
+  {
+   "code": "V.1",
+   "text": "odczytuje i interpretuje wartości funkcji, określonych za pomocą tabel, wykresów, wzorów itp., również w sytuacjach wielokrotnego użycia tego samego źródła informacji lub kilku źródeł jednocześnie;"
+  },
+  {
+   "code": "V.2",
+   "text": "wykorzystuje własności funkcji liniowej, kwadratowej i funkcji f(x) = a/x do rozwiązywania zadań, również w zastosowaniach praktycznych;"
+  },
+  {
+   "code": "V.3",
+   "text": "posługuje się funkcjami wykładniczą i logarytmiczną, w tym ich wykresami do opisu i interpretacji zagadnień związanych z zastosowaniami praktycznymi."
+  },
+  {
+   "code": "VI.1",
+   "text": "oblicza wyrazy ciągu określonego wzorem ogólnym;"
+  },
+  {
+   "code": "VI.2",
+   "text": "oblicza początkowe wyrazy ciągów określonych rekurencyjnie;"
+  },
+  {
+   "code": "VI.3",
+   "text": "w prostych przypadkach bada, czy ciąg jest rosnący, czy malejący;"
+  },
+  {
+   "code": "VI.4",
+   "text": "sprawdza, czy dany ciąg jest arytmetyczny, czy geometryczny;"
+  },
+  {
+   "code": "VI.5",
+   "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu arytmetycznego;"
+  },
+  {
+   "code": "VI.6",
+   "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu geometrycznego;"
+  },
+  {
+   "code": "VI.7",
+   "text": "wykorzystuje własności ciągów, w tym arytmetycznych i geometrycznych do rozwiązywania zadań, również osadzonych w kontekście praktycznym."
+  },
+  {
+   "code": "VII.1",
+   "text": "wykorzystuje definicję funkcji: sinus, cosinus i tangens dla kątów od 0° do 180°;"
+  },
+  {
+   "code": "VII.2",
+   "text": "korzysta z wzorów sin²α + cos²α = 1, tg α = sin α / cos α;"
+  },
+  {
+   "code": "VII.3",
+   "text": "stosuje twierdzenie cosinusów oraz wzór na pole trójkąta P = 1/2 ⋅ a ⋅ b ⋅ sin γ."
+  },
+  {
+   "code": "VIII.1",
+   "text": "wyznacza promienie i średnice okręgów, długości cięciw okręgów oraz odcinków stycznych, w tym z wykorzystaniem twierdzenia Pitagorasa;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "rozpoznaje trójkąty ostrokątne, prostokątne i rozwartokątne przy danych długościach boków (stosuje m.in. twierdzenie cosinusów), stosuje twierdzenie: w trójkącie naprzeciw większego kąta wewnętrznego leży dłuższy bok;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "stosuje twierdzenie Talesa;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "przeprowadza dowody geometryczne;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "stosuje funkcje trygonometryczne do wyznaczania długości odcinków w figurach płaskich oraz obliczania pól figur."
+  },
+  {
+   "code": "IX.1",
+   "text": "posługuje się równaniami prostych na płaszczyźnie, w postaci ogólnej, w tym wyznacza równanie prostej o zadanych własnościach (przechodzenie przez dwa dane punkty, znany współczynnik kierunkowy, równoległość do innej prostej);"
+  },
+  {
+   "code": "IX.2",
+   "text": "posługuje się równaniem okręgu (x − a)² + (y − b)² = r²;"
+  },
+  {
+   "code": "IX.3",
+   "text": "wyznacza obrazy okręgów i wielokątów w symetriach osiowych względem osi układu współrzędnych, symetrii środkowej (o środku w początku układu współrzędnych)."
+  },
+  {
+   "code": "X.1",
+   "text": "rozpoznaje wzajemne położenie prostych w przestrzeni, w szczególności proste prostopadłe nieprzecinające się;"
+  },
+  {
+   "code": "X.2",
+   "text": "posługuje się pojęciem kąta dwuściennego między półpłaszczyznami;"
+  },
+  {
+   "code": "X.3",
+   "text": "rozpoznaje w graniastosłupach i ostrosłupach kąty między odcinkami (np. krawędziami, krawędziami i przekątnymi) oraz kąty między ścianami, oblicza miary tych kątów;"
+  },
+  {
+   "code": "X.4",
+   "text": "rozpoznaje w walcach i stożkach kąt między odcinkami oraz kąt między odcinkami i płaszczyznami (np. kąt rozwarcia stożka, kąt między tworzącą a podstawą), oblicza miary tych kątów;"
+  },
+  {
+   "code": "X.5",
+   "text": "wykorzystuje zależność między objętościami brył podobnych."
+  },
+  {
+   "code": "XI.1",
+   "text": "zlicza obiekty, stosując reguły mnożenia i dodawania (także łącznie) dla dowolnej liczby czynności, np.: obliczenie, ile jest czterocyfrowych nieparzystych liczb całkowitych dodatnich takich, że w ich zapisie dziesiętnym występuje dokładnie jedna cyfra 1 i dokładnie jedna cyfra 2;"
+  },
+  {
+   "code": "XI.2",
+   "text": "zlicza obiekty, stosując reguły mnożenia i dodawania (także łącznie) dla dowolnej liczby czynności, np.: obliczenie, ile jest czterocyfrowych parzystych liczb całkowitych dodatnich takich, że w ich zapisie dziesiętnym występuje dokładnie jedna cyfra 0 i dokładnie jedna cyfra 1."
+  },
+  {
+   "code": "XII",
+   "text": "oblicza prawdopodobieństwo w modelu klasycznym."
+  },
+  {
+   "code": "XIII",
+   "text": "rozwiązuje zadania optymalizacyjne w sytuacjach dających się opisać funkcją kwadratową."
+  }
+ ]
+}

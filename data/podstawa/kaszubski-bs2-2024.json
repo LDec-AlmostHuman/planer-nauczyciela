@@ -1,0 +1,258 @@
+{
+ "subject": "kaszubski",
+ "school_type": "bs2",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły II stopnia - język regionalny - język kaszubski - załącznik nr 3 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Świadomość własnego dziedzictwa regionalnego. Świadomość regionalna"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Odbiór przekazu językowego"
+  },
+  {
+   "code": "III",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "III.1",
+   "title": "Analiza i interpretacja utworów literackich"
+  },
+  {
+   "code": "III.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "IV",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "IV.1",
+   "title": "Mówienie"
+  },
+  {
+   "code": "IV.2",
+   "title": "Pisanie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "analizuje różne wzorce postaw i w ich kontekście kształtuje swoją tożsamość;"
+  },
+  {
+   "code": "I.2",
+   "text": "rozumie tematy, motywy, toposy charakterystyczne dla literatury kaszubskiej;"
+  },
+  {
+   "code": "I.3",
+   "text": "rozumie kontekst kulturowy poznawanych utworów literackich;"
+  },
+  {
+   "code": "I.4",
+   "text": "dostrzega korzyści wynikające z wzajemnego przenikania się kultur;"
+  },
+  {
+   "code": "I.5",
+   "text": "dostrzega wartości tkwiące w szeroko pojętym nazewnictwie regionalnym."
+  },
+  {
+   "code": "II.1.1",
+   "text": "wykazuje się wiedzą z zakresu fonetyki, fleksji, słowotwórstwa i składni;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "odnosi się z szacunkiem do lokalnych odmian języka regionalnego;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "stosuje w tekście zasady ortografii i interpunkcji."
+  },
+  {
+   "code": "II.2.1",
+   "text": "wie, że język jest systemem znaków, a komunikacja odbywa się na poziomie werbalnym i niewerbalnym;"
+  },
+  {
+   "code": "II.2.2",
+   "text": "rozpoznaje wyrazy wieloznaczne i rozumie ich znaczenia w tekście;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "dostrzega wpływ leksyki na tworzenie różnych odmian języka."
+  },
+  {
+   "code": "II.3.1",
+   "text": "stosuje poprawne formy wyrazów w komunikowaniu się za pomocą środków elektronicznych;"
+  },
+  {
+   "code": "II.3.2",
+   "text": "rozróżnia pojęcia błędu językowego i innowacji językowej, poprawności i stosowności wypowiedzi."
+  },
+  {
+   "code": "II.4.1",
+   "text": "rozpoznaje charakterystyczne cechy stylu danego tekstu;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "odczytuje sens tekstu (np. znaczenia wyrazów, związków frazeologicznych, zdań, grup zdań porządkowanych w akapicie), potrafi wydzielić jego fragmenty i objaśnić ich sens oraz funkcję na tle całości;"
+  },
+  {
+   "code": "II.4.3",
+   "text": "odczytuje sens tekstów artystycznych, publicystycznych, popularnonaukowych, prasowych."
+  },
+  {
+   "code": "III.1.1",
+   "text": "rozpoznaje rodzaje i gatunki literackie, potrafi wymienić ich cechy;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "rozpoznaje w utworze sposoby kreowania bohatera i świata przedstawionego;"
+  },
+  {
+   "code": "III.1.3",
+   "text": "rozpoznaje podstawowe motywy i toposy (np. ojczyzny, poety, matki, ziemi, wędrówki, inne) oraz ich funkcje w utworze;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "wykorzystuje w interpretacji elementy znaczące dla odczytania sensu utworu (tytuł, podtytuł, puenta, kompozycja, słowa klucze, motto);"
+  },
+  {
+   "code": "III.1.5",
+   "text": "dostrzega obecne w utworach literackich oraz innych tekstach kultury wartości regionalne, narodowe i uniwersalne."
+  },
+  {
+   "code": "III.2.1",
+   "text": "interpretuje dzieła sztuki;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "określa wartości poznawanych tekstów kultury."
+  },
+  {
+   "code": "IV.1.1",
+   "text": "tworzy samodzielną wypowiedź argumentacyjną według podstawowych zasad logiki i retoryki;"
+  },
+  {
+   "code": "IV.1.2",
+   "text": "wypowiada się na tematy poruszane w toku edukacji;"
+  },
+  {
+   "code": "IV.1.3",
+   "text": "publicznie wygłasza przygotowaną przez siebie wypowiedź."
+  },
+  {
+   "code": "IV.2.1",
+   "text": "hierarchizuje informacje zawarte w tekście;"
+  },
+  {
+   "code": "IV.2.2",
+   "text": "tworzy tekst własny, stosując adekwatną do tematu formę wypowiedzi;"
+  },
+  {
+   "code": "IV.2.3",
+   "text": "opracowuje redakcyjnie własny tekst."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Lista lektur",
+   "title": "Proza",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Hieronim Derdowski, Ò panu Czôrlińsczim, co do Pùcka pò sécë jachôł (całość);"
+    },
+    {
+     "code": "L1.2",
+     "text": "Jan Drzeżdżon, Twarz Smętka (fragmenty);"
+    },
+    {
+     "code": "L1.3",
+     "text": "Stanisław Janke, Psë (całość);"
+    },
+    {
+     "code": "L1.4",
+     "text": "Aleksander Labuda, Guczów Mack gôdô (wybrane felietony);"
+    },
+    {
+     "code": "L1.5",
+     "text": "Anna Łajming, Czterolistna koniczyna (wybrane opowiadania lub fragmenty); Dzieciństwo, Młodość (wybrane fragmenty);"
+    },
+    {
+     "code": "L1.6",
+     "text": "Aleksander Majkowski, Żëcé i przigòdë Remùsa (całość);"
+    },
+    {
+     "code": "L1.7",
+     "text": "Jan Walkusz, Sztrądã słowa (fragmenty);"
+    },
+    {
+     "code": "L1.8",
+     "text": "inne teksty wybrane przez nauczyciela i uczniów."
+    }
+   ]
+  },
+  {
+   "code": "L2",
+   "list": "Lista lektur",
+   "title": "Poezja",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L2.1",
+     "text": "wybór wierszy następujących poetów: Stefan Bieszk, Ida Czaja, Jan Drzeżdżon, Leon Heyke, Stanisław Janke, Jan Karnowski, Aleksander Labuda, Aleksander Majkowski, Krystyna Muza, Alojzy Nagel, Antoni Pepliński, Franciszek Sędzicki, Jerzy Stachurski, Bożena Szymańska-Ugowska, Jan Trepczyk;"
+    },
+    {
+     "code": "L2.2",
+     "text": "inne utwory wybrane przez nauczyciela i uczniów."
+    }
+   ]
+  },
+  {
+   "code": "L3",
+   "list": "Lista lektur",
+   "title": "Dramat",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L3.1",
+     "text": "wybrane dramaty w całości lub fragmentach, np. Jana Karnowskiego (Scynanié kani – całość) oraz Jana Rompskiego (Òżniwinë – całość, Jô chcã na swiat – całość);"
+    },
+    {
+     "code": "L3.2",
+     "text": "Bernard Sychta, Hanka sã żeni (całość), inny dramat we fragmentach."
+    }
+   ]
+  },
+  {
+   "code": "L4",
+   "list": "Lista lektur",
+   "obligatory": false,
+   "note": "Przekłady: tłumaczenia literatury polskiej i światowej na język kaszubski (wybrane utwory lub ich fragmenty).",
+   "items": []
+  }
+ ]
+}

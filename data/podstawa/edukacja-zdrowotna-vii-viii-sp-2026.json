@@ -1,0 +1,293 @@
+{
+ "subject": "edukacja_zdrowotna.vii-viii",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja zdrowotna, klasy VII i VIII - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 958), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/958",
+ "published": "2026-07-17",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Wartości i postawy. Pytanie wiodące: Jak kształtować postawy i wartości związane z godnością, szacunkiem i prospołecznym podejściem do zdrowia oraz z troską o środowisko?"
+  },
+  {
+   "code": "2",
+   "title": "Zdrowie fizyczne. Pytanie wiodące: Jak zapobiegać najczęstszym chorobom cywilizacyjnym i zakaźnym oraz jak budować empatyczną postawę wobec osób z chorobami przewlekłymi i niepełnosprawnościami?"
+  },
+  {
+   "code": "2.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "3",
+   "title": "Aktywność fizyczna. Pytanie wiodące: Jak promować aktywny styl życia, zastępować bezruch ruchem, korzystać z aktywnego transportu oraz podejmować aktywność fizyczną, aby zapobiegać chorobom?"
+  },
+  {
+   "code": "3.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "4",
+   "title": "Odżywianie. Pytanie wiodące: Jak samodzielnie planować i komponować zbilansowane posiłki oraz przeciwdziałać niezdrowym zachowaniom żywieniowym?"
+  },
+  {
+   "code": "5",
+   "title": "Zdrowie psychiczne. Pytanie wiodące: Jakie są uwarunkowania zdrowia psychicznego i emocjonalnego oraz czynników je chroniących?"
+  },
+  {
+   "code": "5.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "6",
+   "title": "Zdrowie społeczne. Pytanie wiodące: Jak rozwijać relacje interpersonalne oparte na otwartości, zaufaniu i podmiotowości w otoczeniu rodzinnym, szkolnym, rówieśniczym i lokalnym?"
+  },
+  {
+   "code": "7",
+   "title": "Dojrzewanie. Pytanie wiodące: Jak w okresie dojrzewania troszczyć się o swoje ciało?"
+  },
+  {
+   "code": "8",
+   "title": "Zdrowie środowiskowe. Pytanie wiodące: Jak rozpoznać i ocenić poziom zagrożeń zdrowotnych związanych z degradacją środowiska oraz zmianą klimatu i jakie działania mogą pomóc w minimalizowaniu tych zagrożeń dla zdrowia człowieka?"
+  },
+  {
+   "code": "9",
+   "title": "Internet i profilaktyka uzależnień. Pytanie wiodące: Jak identyfikować zachowania ryzykowne u siebie i innych osób w zakresie szkodliwego korzystania z technologii informacyjno-komunikacyjnych, zażywania substancji psychoaktywnych oraz występowania uzależnień behawioralnych?"
+  },
+  {
+   "code": "9.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "rozumie, że godność człowieka stanowi fundamentalną wartość na wszystkich etapach jego życia;"
+  },
+  {
+   "code": "1.2",
+   "text": "potrafi w imię godności i ludzkiego szacunku akceptować człowieka bez względu na jego indywidualne cechy, choroby, niepełnosprawności;"
+  },
+  {
+   "code": "1.3",
+   "text": "rozumie, że zdrowie stanowi wartość nadrzędną w różnych kręgach kulturowych;"
+  },
+  {
+   "code": "1.4",
+   "text": "dba o poczucie własnej sprawczości w odniesieniu do zdrowia własnego i innych osób oraz stanu środowiska i klimatu – moduł klimatyczny;"
+  },
+  {
+   "code": "1.5",
+   "text": "przyjmuje postawę prospołeczną w odniesieniu do zdrowia innych osób, rozumie ideę zachowań prozdrowotnych w kontekście zdrowia publicznego, w tym donacji krwi, szczepień ochronnych, badań profilaktycznych oraz unikania zażywania substancji psychoaktywnych, rozumie, na czym polega kultura wolontariatu, i ma świadomość, że służy ona dobru innych osób, w tym działaniom na rzecz ochrony środowiska."
+  },
+  {
+   "code": "2.1",
+   "text": "omawia czynniki, które wpływają pozytywnie i negatywnie na zdrowie i samopoczucie, wyjaśnia, w jaki sposób sam może wpływać na zdrowie;"
+  },
+  {
+   "code": "2.2",
+   "text": "wyjaśnia, czym są choroby zakaźne, jakie są drogi ich przenoszenia, w tym droga kropelkowa, płciowa, przez krew, przez kontakt, a także wyjaśnia, jak można ograniczyć ryzyko zakażenia, opisuje objawy najczęstszych chorób zakaźnych oraz wymienia, które z nich mogą być groźne; wymienia objawy sepsy;"
+  },
+  {
+   "code": "2.3",
+   "text": "stosuje zasady profilaktyki epidemiologicznej, wyjaśnia, czym są epidemie i pandemie oraz jak do nich dochodzi;"
+  },
+  {
+   "code": "2.4",
+   "text": "wyjaśnia znaczenie szczepień w przeszłości i obecnie, rozróżnia szczepienia obowiązkowe i zalecane, omawia, czym są ruchy antyszczepionkowe, czym jest dezinformacja o szczepieniach i jak ją rozpoznać;"
+  },
+  {
+   "code": "2.5",
+   "text": "identyfikuje i omawia kluczowe modyfikowalne czynniki zdrowia, obejmujące zarówno podstawowe parametry zdrowotne (takie jak ciśnienie tętnicze, stężenie glukozy, profil lipidowy, masa ciała), jak i elementy stylu życia (aktywność fizyczna, sposób odżywiania, jakość snu, poziom stresu oraz unikanie używek), rozumie ich wpływ na ryzyko rozwoju chorób cywilizacyjnych oraz odnosi je do monitorowania własnego stanu zdrowia;"
+  },
+  {
+   "code": "2.6",
+   "text": "identyfikuje przeszkody społeczne, techniczne i architektoniczne w życiu osób z niepełnosprawnością oraz podaje przykłady rozwiązań pozwalających na tworzenie przestrzeni przyjaznej osobom z niepełnosprawnością."
+  },
+  {
+   "code": "2.F.1",
+   "text": "wymienia choroby przenoszone przez zwierzęta na ludzi oraz sposoby ochrony przed nimi; opisuje, jak usunąć kleszcza;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.2",
+   "text": "omawia najczęstsze choroby przewlekłe i cywilizacyjne (np. otyłość, próchnica zębów, nadciśnienie tętnicze, różne typy cukrzycy, zaburzenia lipidowe, choroby nerek, choroby wątroby, choroby serca, alergie, nowotwory, zaburzenia psychiczne, choroby otępienne), a także konsekwencje zdrowotne i potrzeby osób po udarze mózgu; opisuje wyzwania osób żyjących z chorobami przewlekłymi, prezentuje postawę opartą na zrozumieniu problemów stojących przed osobami chorymi przewlekle.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.1",
+   "text": "promuje aktywność fizyczną, inicjując i organizując różnorodne wydarzenia i projekty oraz podejmując wyzwania, które zachęcają do aktywności fizycznej, a także uczestnicząc w nich; angażuje społeczność szkolną i lokalną do wykonywania regularnych ćwiczeń, wyjaśnia korzyści zdrowotne wynikające z aktywności fizycznej w kontekście profilaktyki chorób;"
+  },
+  {
+   "code": "3.2",
+   "text": "planuje i monitoruje własną 24-godzinną aktywność, w tym aktywność fizyczną, wypoczynek i sen, także z wykorzystaniem technologii informacyjno-komunikacyjnych;"
+  },
+  {
+   "code": "3.3",
+   "text": "regularnie wykonuje ćwiczenia, które wspierają prawidłową postawę ciała oraz zapobiegają bólom pleców i dysfunkcjom mięśni dna miednicy;"
+  },
+  {
+   "code": "3.4",
+   "text": "zastępuje bezruch ruchem w codziennych czynnościach (np. wybiera schody zamiast windy) oraz systematycznie korzysta z aktywnego transportu (np. chodzenie pieszo, jazda na rowerze), uzasadnia znaczenie aktywnego stylu życia dla zdrowia fizycznego, psychicznego oraz środowiska;"
+  },
+  {
+   "code": "3.5",
+   "text": "korzysta z różnych metod hartowania organizmu, wymienia różne metody i korzyści zdrowotne hartowania organizmu."
+  },
+  {
+   "code": "3.F.1",
+   "text": "formułuje argumenty na temat korzyści zdrowotnych wynikających z aktywności fizycznej w kontekście profilaktyki wybranych chorób niezakaźnych (np. otyłości, chorób sercowo-naczyniowych, cukrzycy typu 2, zaburzeń metabolicznych, niepłodności, zwyrodnienia stawów i osteoporozy, depresji i innych zaburzeń psychicznych), wyjaśnia krótko- oraz długoterminowe konsekwencje zdrowotne wynikające z braku aktywności fizycznej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.2",
+   "text": "formułuje argumenty na temat motywów uczestnictwa w aktywności fizycznej, a także omawia bariery i sposoby ich pokonywania; omawia znaczenie aktywności fizycznej dla rozwoju psychospołecznego.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.1",
+   "text": "samodzielnie planuje i komponuje zbilansowane posiłki zgodnie z zaleceniami talerza zdrowego żywienia, w tym z wykorzystaniem technologii informacyjno-komunikacyjnych (np. wiarygodnych aplikacji mobilnych, programów komputerowych);"
+  },
+  {
+   "code": "4.2",
+   "text": "przygotowuje napój izotoniczny oraz posiłki przedwysiłkowe i powysiłkowe;"
+  },
+  {
+   "code": "4.3",
+   "text": "wymienia konsekwencje zdrowotne wynikające z niewłaściwego odżywiania (np. nadwagę, otyłość, insulinooporność, cukrzycę typu 2, choroby układu krążenia), omawia znaczenie diety w kontekście chorób autoimmunologicznych (np. celiakii, cukrzycy typu 1, choroby Hashimoto) i alergii pokarmowych;"
+  },
+  {
+   "code": "4.4",
+   "text": "opisuje negatywne skutki stosowania nieprawidłowych diet, nadużywania suplementów, spożywania napojów energetyzujących oraz stosowania środków dopingujących."
+  },
+  {
+   "code": "5.1",
+   "text": "omawia zależność między emocjami, myślami a objawami fizycznymi i zachowaniem;"
+  },
+  {
+   "code": "5.2",
+   "text": "analizuje swoje zachowanie, uczucia i potrzeby w różnych sytuacjach pod kątem budowania poczucia własnej wartości;"
+  },
+  {
+   "code": "5.3",
+   "text": "dba o pozytywny obraz własnego ciała, analizuje, jaki wpływ na obraz ciała mają m.in. Internet oraz media społecznościowe;"
+  },
+  {
+   "code": "5.4",
+   "text": "stosuje zasady pierwszej pomocy emocjonalnej wobec osób ze swojego otoczenia."
+  },
+  {
+   "code": "5.F.1",
+   "text": "identyfikuje czynniki indywidualne i środowiskowe mające wpływ na jego dobrostan (np. aktywność fizyczna, dieta, higiena snu, higiena cyfrowa) i stosuje adekwatne techniki radzenia sobie z trudnościami;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.F.2",
+   "text": "omawia potrzeby osób z zaburzeniami psychicznymi występującymi najczęściej w okresie dojrzewania, w tym z zaburzeniami depresyjnymi, lękowymi, psychotycznymi, zaburzeniami odżywiania (bulimią, anoreksją), dysmorfofobią.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "6.1",
+   "text": "opisuje oznaki zakochania, odróżnia zakochanie od popędu seksualnego oraz od miłości, a także miłość młodzieńczą od miłości dojrzałej; rozumie znaczenie odpowiedzialności w odniesieniu do budowania relacji;"
+  },
+  {
+   "code": "6.2",
+   "text": "nawiązuje i utrzymuje relacje, dbając o swoje potrzeby oraz jednocześnie szanując potrzeby innych osób, rozumie swoją rolę w budowaniu pozytywnej atmosfery w rodzinie; omawia rolę rodzin wielodzietnych w społeczeństwie;"
+  },
+  {
+   "code": "6.3",
+   "text": "rozpoznaje manipulację w najbliższym otoczeniu oraz asertywnie na nią reaguje;"
+  },
+  {
+   "code": "6.4",
+   "text": "omawia sposoby rozwiązywania problemów i konfliktów, w tym alternatywne metody rozwiązywania sporów, w szczególności mediacje."
+  },
+  {
+   "code": "7.1",
+   "text": "omawia cele rozwojowe i wyzwania etapu dojrzewania oraz kolejnych etapów życia człowieka, w tym menopauzy, andropauzy, starości;"
+  },
+  {
+   "code": "7.2",
+   "text": "omawia czynniki wpływające na prawidłowy rozwój płciowy; monitoruje stan swojego ciała oraz identyfikuje możliwe nieprawidłowości i urazy układu moczowo-płciowego;"
+  },
+  {
+   "code": "7.3",
+   "text": "charakteryzuje dostępne na rynku produkty menstruacyjne, wyjaśnia zjawisko ubóstwa menstruacyjnego i sposoby przeciwdziałania temu problemowi."
+  },
+  {
+   "code": "8.1",
+   "text": "opisuje, jak zmiana klimatu i degradacja środowiska wpływają na zdrowie indywidualne i publiczne, wymienia choroby, które mogą być ich wynikiem, w tym zaburzenia psychiczne, choroby układu oddechowego, układu sercowo-naczyniowego, choroby skóry, a także wskazuje negatywne następstwa ekstremalnych zjawisk pogodowych dla zdrowia – moduł klimatyczny;"
+  },
+  {
+   "code": "8.2",
+   "text": "wyjaśnia, jak utrata różnorodności biologicznej wpływa na zdrowie indywidualne i zdrowie publiczne – moduł klimatyczny;"
+  },
+  {
+   "code": "8.3",
+   "text": "realizuje działania na rzecz poprawy stanu środowiska, uczestniczy w działaniach promujących zdrowie środowiskowe – moduł klimatyczny."
+  },
+  {
+   "code": "9.1",
+   "text": "opisuje specyfikę cyfrowych relacji i zachowań, wymienia konsekwencje dzielenia się informacjami osobistymi i danymi wrażliwymi w Internecie oraz konsekwencje odbioru niewłaściwych treści, takich jak patostreaming, internetowe wyzwania (challenge);"
+  },
+  {
+   "code": "9.2",
+   "text": "analizuje własną aktywność w Internecie pod kątem potencjalnych zagrożeń (np. cyberprzemocy, hejtu i mowy nienawiści, sekstingu, korzystania z pornografii, uzależnienia od mediów społecznościowych i gier komputerowych);"
+  },
+  {
+   "code": "9.3",
+   "text": "wymienia konsekwencje zdrowotne i psychospołeczne zażywania substancji psychoaktywnych (np. spożywania alkoholu, używania wyrobów tytoniowych, zażywania narkotyków, nowych substancji psychoaktywnych, leków przyjmowanych w celach innych niż wskazania medyczne, niezgodnie z zaleceniami lekarza i potrzebami zdrowotnymi) oraz korzystania z technologii informacyjno-komunikacyjnych w sposób szkodliwy dla siebie oraz najbliższego otoczenia;"
+  },
+  {
+   "code": "9.4",
+   "text": "wykorzystuje sposoby chroniące przed szkodliwym korzystaniem z technologii informacyjno-komunikacyjnych i przed zażywaniem substancji psychoaktywnych (np. spożywaniem alkoholu, używaniem wyrobów tytoniowych, zażywaniem narkotyków, nowych substancji psychoaktywnych, leków przyjmowanych w celach innych niż wskazania medyczne, niezgodnie z zaleceniami lekarza i potrzebami zdrowotnymi), a także stosuje postawę asertywną i nie ulega presji otoczenia."
+  },
+  {
+   "code": "9.F.1",
+   "text": "formułuje argumenty zachęcające do unikania ryzykownych zachowań wpływających na rozwój uzależnień;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "9.F.2",
+   "text": "realizuje działania promujące higienę cyfrową i styl życia wolny od ryzykownych zachowań we współpracy ze środowiskiem rówieśniczym, rodzinnym, szkolnym i lokalnym.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć edukacji zdrowotnej uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój fizyczny, psychiczny, społeczny i osobisty oraz budują poczucie sprawczości i odpowiedzialności za własne zdrowie. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje przekrojowe oraz rozwijają umiejętności organizacyjne, komunikacyjne i współpracę. Uczeń realizuje w każdym roku szkolnym przynajmniej jedno doświadczenie edukacyjne wybrane samodzielnie lub z nauczycielem."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas VII i VIII przygotowuje debatę na wybrany temat dotyczący zdrowia i bierze w niej udział;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas VII i VIII przez ustalony z nauczycielem czas monitoruje spożywane posiłki, ich kaloryczność oraz zawartość składników odżywczych, dokonuje podsumowania i formułuje wnioski o wpływie tej diety na jego zdrowie i samopoczucie;"
+  },
+  {
+   "code": "D.3",
+   "text": "W przypadku klas VII i VIII indywidualnie lub w grupie wyszukuje dostępne stacjonarnie lub przez Internet miejsca, które oferują nastolatkom wsparcie w trudnych sytuacjach;"
+  },
+  {
+   "code": "D.4",
+   "text": "W przypadku klas VII i VIII indywidualnie lub w grupie przygotowuje i prowadzi prostą kampanię informacyjną dotyczącą wyzwań zdrowotnych okresu dojrzewania;"
+  },
+  {
+   "code": "D.5",
+   "text": "W przypadku klas VII i VIII w grupie przygotowuje i przeprowadza zajęcia dotyczące wybranego aspektu zdrowia dla młodszych klas;"
+  },
+  {
+   "code": "D.6",
+   "text": "W przypadku klas VII i VIII przeprowadza wywiad z osobą zajmującą się profilaktyką uzależnień lub z innym ekspertem zajmującym się zdrowiem, utrwala wywiad w wybranej formie i prezentuje wnioski z rozmowy w formie ustalonej z nauczycielem;"
+  },
+  {
+   "code": "D.7",
+   "text": "W przypadku klas VII i VIII podejmuje inne działanie w obszarze edukacji zdrowotnej, ustalone z nauczycielem."
+  }
+ ]
+}

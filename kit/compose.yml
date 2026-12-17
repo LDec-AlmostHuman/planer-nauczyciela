@@ -1,0 +1,150 @@
+# Planer nauczyciela - laptop demo kit (Phase 15, 2026-11-05). Everything runs on this computer:
+# database, portal, AI gateway and the Bielik model (llama.cpp). The first start downloads the
+# images and the model; after that no internet is needed.
+# Phase 21 (2026-12-10): the AI assistant is chosen at the first start (kit.sh / kit.ps1). Bielik's
+# services are in the `local` profile; a kit started for Claude / ChatGPT (compose.cloud.yml) never
+# downloads or starts them. Teachers may use their own Claude / OpenAI key in either mode. Started and stopped by the
+# "Start Planer" / "Stop Planer" scripts - no restart policy, so a reboot leaves it all off.
+# Settings come from `.env` (written by the kit builder; never contains real school data).
+name: planer
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18-trixie
+    environment:
+      POSTGRES_USER: portal_owner
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:?}
+      POSTGRES_DB: portal
+      PORTAL_APP_PASSWORD: ${DB_APP_PASSWORD:?}
+    volumes:
+      - db-data:/var/lib/postgresql
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+      # 2026-11-12: bin/db-passwords.sh, run at every start - a newer kit on older data.
+      - ./bin:/kit:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal_owner -d portal"]
+      interval: 3s
+      retries: 40
+
+  # Chooses Bielik 11B or 7B from the memory Docker has and downloads it once (resumable).
+  fetch:
+    profiles: ["local"]
+    image: curlimages/curl:8.17.0
+    user: "0"
+    entrypoint: ["sh", "/kit/fetch.sh"]
+    environment:
+      KIT_MODEL: ${KIT_MODEL:-auto}
+    volumes:
+      - models:/models
+      - ./bin:/kit:ro
+
+  # Bielik behind an OpenAI-compatible API; waits until the model file is complete.
+  model:
+    profiles: ["local"]
+    image: ghcr.io/ggml-org/llama.cpp:server-b12124
+    entrypoint: ["sh", "/kit/model.sh"]
+    environment:
+      MODEL_CTX: ${MODEL_CTX:-16384}
+      MODEL_THREADS: ${MODEL_THREADS:-auto}
+    volumes:
+      - models:/models:ro
+      - ./bin:/kit:ro
+
+  gateway:
+    image: planer-gateway:kit
+    environment:
+      PORTAL_LICENCE_PUBKEYS: ${PORTAL_LICENCE_PUBKEYS:?}
+      LLM_PROVIDER: openai
+      LLM_BASE_URL: http://model:8080
+      LLM_MODEL_OUTLINE: bielik
+      LLM_MODEL_LESSONS: bielik
+      LLM_MODEL_BULK: bielik
+      LLM_TIMEOUT_SECS: ${LLM_TIMEOUT_SECS:-3600}
+      # llama.cpp's chat JSON modes fail for Bielik v3 (they add the chat template's assistant
+      # header to the grammar); the gateway uses the raw /completion endpoint with our schema.
+      LLM_JSON_MODE: schema
+      GATEWAY_DAILY_TOKENS: "1000000000"
+      MODELS_DIR: /models
+      # Phase 21: a teacher's own Claude / OpenAI key (entered in Planer: Asystent AI).
+      ALLOW_OWN_KEYS: "true"
+    volumes:
+      - models:/models:ro
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+  portal:
+    image: planer-portal:kit
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${KIT_BIND:-127.0.0.1}:${KIT_PORT:-5190}:5190"
+      # Phase 23 Stage 1: the pupils' pages only (no login, nothing of the teacher's) - on the
+      # laptop's address in the school's network in class mode ("Start Planer - lekcja z
+      # uczniami"), on the laptop only otherwise. The teacher's port above stays on the laptop.
+      - "${KIT_CLASS_BIND:-127.0.0.1}:${KIT_CLASS_PORT:-5191}:5191"
+    environment:
+      DATABASE_URL: postgres://portal_owner:${DB_OWNER_PASSWORD}@db:5432/portal
+      APP_DATABASE_URL: postgres://portal_app:${DB_APP_PASSWORD}@db:5432/portal
+      PORTAL_LICENCE_PUBKEYS: ${PORTAL_LICENCE_PUBKEYS:?}
+      APP_VERSION: "1"
+      APP_BUILD: ${APP_BUILD:-kit}
+      GATEWAY_URL: http://gateway:5192
+      GATEWAY_TIMEOUT_SECS: ${GATEWAY_TIMEOUT_SECS:-3700}
+      KIT_MODE: "true"
+      # Phase 21: the assistant chosen at the first start (`local` | `cloud`) and the secret the
+      # own API keys are encrypted with - both kept outside the kit folder by kit.sh / kit.ps1,
+      # so a newer kit keeps them (the keys stay readable).
+      KIT_AI: ${KIT_AI:-local}
+      AI_KEY_SECRET: ${AI_KEY_SECRET:-}
+      PORTAL_DEMO_ACCOUNTS: ${PORTAL_DEMO_ACCOUNTS:-}
+      # COMPLIANCE-REVIEW: CR-01..CR-04 - on in the demo kit only (fictional data).
+      # 2026-11-11: student list (CR-01) and grading (CR-02) off, as Phase 16 decided for "the demo
+      # and the kit" (the pilot teacher: no student list in the planner; grading is his later Module 4). Only
+      # the live site and the static demo had been switched; the kits still showed both.
+      FEATURE_STUDENT_INPUT: "true"
+      FEATURE_MULTIMEDIA: "true"
+      FEATURE_STUDENT_ROSTER: "false"
+      FEATURE_GRADING: "false"
+      # Phase 22 (D3) / Phase 23 Stage 1: the pupils' module - lessons shared with a class code,
+      # nothing about pupils kept. The pupils' port and the address in their links and QR codes.
+      FEATURE_PUPIL_MODULE: "true"
+      # Phase 23 Stage 2: homework - pupils sign in with register number and PIN (work in class
+      # on the kit's classroom network; from home only on a hosted portal).
+      FEATURE_HOMEWORK: "true"
+      # Phase 23 Stage 3: adapting lessons to each pupil (zalecenia per register number).
+      FEATURE_ADAPTATION: "true"
+      PUPIL_LISTEN: "0.0.0.0:5191"
+      PUPIL_BASE_URL: ${PUPIL_BASE_URL:-}
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+  # First start only: loads the demo class 4A and the demo accounts (skipped once they exist).
+  setup:
+    image: planer-portal:kit
+    depends_on:
+      portal:
+        condition: service_healthy
+    entrypoint: ["sh", "/kit/setup.sh"]
+    environment:
+      DATABASE_URL: postgres://portal_owner:${DB_OWNER_PASSWORD}@db:5432/portal
+      APP_DATABASE_URL: postgres://portal_app:${DB_APP_PASSWORD}@db:5432/portal
+      PORTAL_LICENCE_PUBKEYS: ${PORTAL_LICENCE_PUBKEYS:?}
+      KIT_LICENCE_CODE: ${KIT_LICENCE_CODE:?}
+      KIT_SCHOOL_ID: ${KIT_SCHOOL_ID:?}
+      KIT_TEACHER_PASSWORD: ${KIT_TEACHER_PASSWORD:?}
+      KIT_ADMIN_PASSWORD: ${KIT_ADMIN_PASSWORD:?}
+    volumes:
+      - ./bin:/kit:ro
+      - ./demo:/demo:ro
+
+volumes:
+  db-data:
+  models:

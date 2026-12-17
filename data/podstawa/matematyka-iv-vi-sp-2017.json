@@ -1,0 +1,461 @@
+{
+ "subject": "matematyka.iv-vi",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - matematyka, klasy IV–VI - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Liczby naturalne w dziesiątkowym układzie pozycyjnym"
+  },
+  {
+   "code": "II",
+   "title": "Działania na liczbach naturalnych"
+  },
+  {
+   "code": "III",
+   "title": "Liczby całkowite"
+  },
+  {
+   "code": "IV",
+   "title": "Ułamki zwykłe i dziesiętne"
+  },
+  {
+   "code": "V",
+   "title": "Działania na ułamkach zwykłych i dziesiętnych"
+  },
+  {
+   "code": "VI",
+   "title": "Elementy algebry"
+  },
+  {
+   "code": "VII",
+   "title": "Proste i odcinki"
+  },
+  {
+   "code": "VIII",
+   "title": "Kąty"
+  },
+  {
+   "code": "IX",
+   "title": "Wielokąty, koła i okręgi"
+  },
+  {
+   "code": "X",
+   "title": "Bryły"
+  },
+  {
+   "code": "XI",
+   "title": "Obliczenia w geometrii"
+  },
+  {
+   "code": "XII",
+   "title": "Obliczenia praktyczne"
+  },
+  {
+   "code": "XIII",
+   "title": "Elementy statystyki opisowej"
+  },
+  {
+   "code": "XIV",
+   "title": "Zadania tekstowe"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "zapisuje i odczytuje liczby naturalne wielocyfrowe;"
+  },
+  {
+   "code": "I.2",
+   "text": "interpretuje liczby naturalne na osi liczbowej;"
+  },
+  {
+   "code": "I.3",
+   "text": "porównuje liczby naturalne;"
+  },
+  {
+   "code": "I.4",
+   "text": "zaokrągla liczby naturalne;"
+  },
+  {
+   "code": "I.5",
+   "text": "liczby w zakresie do 3000 zapisane w systemie rzymskim przedstawia w systemie dziesiątkowym, a zapisane w systemie dziesiątkowym przedstawia w systemie rzymskim."
+  },
+  {
+   "code": "II.1",
+   "text": "dodaje i odejmuje w pamięci liczby naturalne dwucyfrowe lub większe, liczbę jednocyfrową dodaje do dowolnej liczby naturalnej i odejmuje od dowolnej liczby naturalnej;"
+  },
+  {
+   "code": "II.2",
+   "text": "dodaje i odejmuje liczby naturalne wielocyfrowe sposobem pisemnym i za pomocą kalkulatora;"
+  },
+  {
+   "code": "II.3",
+   "text": "mnoży i dzieli liczbę naturalną przez liczbę naturalną jednocyfrową, dwucyfrową lub trzycyfrową sposobem pisemnym, w pamięci (w najprostszych przykładach) i za pomocą kalkulatora (w trudniejszych przykładach);"
+  },
+  {
+   "code": "II.4",
+   "text": "stosuje wygodne dla siebie sposoby ułatwiające obliczenia, w tym przemienność i łączność dodawania i mnożenia oraz rozdzielność mnożenia względem dodawania;"
+  },
+  {
+   "code": "II.5",
+   "text": "porównuje liczby naturalne z wykorzystaniem ich różnicy lub ilorazu;"
+  },
+  {
+   "code": "II.6",
+   "text": "rozpoznaje liczby podzielne przez 2, 3, 4, 5, 9, 10, 100;"
+  },
+  {
+   "code": "II.7",
+   "text": "rozpoznaje liczbę złożoną, gdy jest ona jednocyfrowa lub dwucyfrowa, a także gdy na istnienie dzielnika właściwego wskazuje cecha podzielności;"
+  },
+  {
+   "code": "II.8",
+   "text": "oblicza kwadraty i sześciany liczb naturalnych;"
+  },
+  {
+   "code": "II.9",
+   "text": "stosuje reguły dotyczące kolejności wykonywania działań;"
+  },
+  {
+   "code": "II.10",
+   "text": "szacuje wyniki działań;"
+  },
+  {
+   "code": "II.11",
+   "text": "znajduje największy wspólny dzielnik (NWD) i najmniejszą wspólną wielokrotność (NWW) dwóch liczb naturalnych co najwyżej trzycyfrowych metodą rozkładu na czynniki;"
+  },
+  {
+   "code": "II.12",
+   "text": "rozpoznaje wielokrotności danej liczby, kwadraty, sześciany, liczby pierwsze, liczby złożone;"
+  },
+  {
+   "code": "II.13",
+   "text": "odpowiada na pytania dotyczące liczebności zbiorów różnych rodzajów liczb wśród liczb z pewnego niewielkiego zakresu (np. od 1 do 200 czy od 100 do 1000), o ile liczba w odpowiedzi jest na tyle mała, że wszystkie rozważane liczby uczeń może wypisać;"
+  },
+  {
+   "code": "II.14",
+   "text": "rozkłada liczby naturalne na czynniki pierwsze, co najwyżej trzycyfrowe, w przypadku gdy co najwyżej jeden z tych czynników jest liczbą większą niż 10;"
+  },
+  {
+   "code": "II.15",
+   "text": "wyznacza wynik dzielenia z resztą liczby a przez liczbę b i zapisuje liczbę a w postaci a = b ∙ q + r, gdzie 0 ≤ r < b."
+  },
+  {
+   "code": "III.1",
+   "text": "podaje praktyczne przykłady stosowania liczb ujemnych;"
+  },
+  {
+   "code": "III.2",
+   "text": "interpretuje liczby całkowite na osi liczbowej;"
+  },
+  {
+   "code": "III.3",
+   "text": "oblicza wartość bezwzględną;"
+  },
+  {
+   "code": "III.4",
+   "text": "porównuje liczby całkowite;"
+  },
+  {
+   "code": "III.5",
+   "text": "wykonuje proste rachunki pamięciowe na liczbach całkowitych."
+  },
+  {
+   "code": "IV.1",
+   "text": "opisuje część danej całości za pomocą ułamka;"
+  },
+  {
+   "code": "IV.2",
+   "text": "przedstawia ułamek jako iloraz liczb naturalnych, a iloraz liczb naturalnych jako ułamek zwykły;"
+  },
+  {
+   "code": "IV.3",
+   "text": "skraca i rozszerza ułamki zwykłe;"
+  },
+  {
+   "code": "IV.4",
+   "text": "sprowadza ułamki zwykłe do wspólnego mianownika;"
+  },
+  {
+   "code": "IV.5",
+   "text": "przedstawia ułamki niewłaściwe w postaci liczby mieszanej, a liczbę mieszaną w postaci ułamka niewłaściwego;"
+  },
+  {
+   "code": "IV.6",
+   "text": "zapisuje wyrażenia dwumianowane w postaci ułamka dziesiętnego i odwrotnie;"
+  },
+  {
+   "code": "IV.7",
+   "text": "zaznacza ułamki zwykłe i dziesiętne na osi liczbowej oraz odczytuje ułamki zwykłe i dziesiętne zaznaczone na osi liczbowej;"
+  },
+  {
+   "code": "IV.8",
+   "text": "zapisuje ułamki dziesiętne skończone w postaci ułamków zwykłych;"
+  },
+  {
+   "code": "IV.9",
+   "text": "zamienia ułamki zwykłe o mianownikach będących dzielnikami liczb 10, 100, 1000 itd. na ułamki dziesiętne skończone dowolną metodą (przez rozszerzanie lub skracanie ułamków zwykłych, dzielenie licznika przez mianownik w pamięci, pisemnie lub za pomocą kalkulatora);"
+  },
+  {
+   "code": "IV.10",
+   "text": "zapisuje ułamki zwykłe o mianownikach innych niż wymienione w pkt 9 w postaci rozwinięcia dziesiętnego nieskończonego, uzyskane w wyniku dzielenia licznika przez mianownik w pamięci, pisemnie lub za pomocą kalkulatora;"
+  },
+  {
+   "code": "IV.11",
+   "text": "w sytuacjach praktycznych zaokrągla ułamki dziesiętne do co najwyżej drugiego miejsca po przecinku (zł, gr, m, cm, mm itp.);"
+  },
+  {
+   "code": "IV.12",
+   "text": "porównuje ułamki (zwykłe i dziesiętne);"
+  },
+  {
+   "code": "IV.13",
+   "text": "oblicza liczbę, której część jest podana (wyznacza całość, której część określono za pomocą ułamka)"
+  },
+  {
+   "code": "IV.14",
+   "text": "wyznacza liczbę, która powstaje po powiększeniu lub pomniejszeniu o pewną część innej liczby."
+  },
+  {
+   "code": "V.1",
+   "text": "dodaje, odejmuje, mnoży i dzieli ułamki zwykłe o mianownikach jedno- lub dwucyfrowych, a także liczby mieszane;"
+  },
+  {
+   "code": "V.2",
+   "text": "dodaje, odejmuje, mnoży i dzieli ułamki dziesiętne w pamięci (w przykładach najprostszych), pisemnie (w przypadku gdy ułamki mają razem co najwyżej 6 cyfr różnych od zera) i za pomocą kalkulatora (w przykładach trudniejszych);"
+  },
+  {
+   "code": "V.3",
+   "text": "porównuje ułamki z wykorzystaniem ich różnicy;"
+  },
+  {
+   "code": "V.4",
+   "text": "oblicza ułamek danej liczby całkowitej;"
+  },
+  {
+   "code": "V.5",
+   "text": "oblicza kwadraty i sześciany ułamków zwykłych i dziesiętnych oraz liczb mieszanych;"
+  },
+  {
+   "code": "V.6",
+   "text": "wykonuje działania na ułamkach dziesiętnych, używając własnych, poprawnych strategii lub za pomocą kalkulatora;"
+  },
+  {
+   "code": "V.7",
+   "text": "oblicza wartości wyrażeń arytmetycznych, wymagających stosowania działań arytmetycznych na liczbach całkowitych lub na liczbach zapisanych za pomocą ułamków zwykłych, liczb mieszanych i ułamków dziesiętnych, także wymiernych ujemnych, z uwzględnieniem reguł dotyczących kolejności wykonywania działań, o stopniu trudności nie większym niż w przykładzie: −½ : 0,25 + 5,25 : 0,05 − 7½ ⋅ (2,5 − 3⅔) + 1,25."
+  },
+  {
+   "code": "VI.1",
+   "text": "korzysta z nieskomplikowanych wzorów, w których występują oznaczenia literowe, opisuje wzór słowami;"
+  },
+  {
+   "code": "VI.2",
+   "text": "stosuje oznaczenia literowe nieznanych wielkości liczbowych i zapisuje proste wyrażenia algebraiczne na podstawie informacji osadzonych w kontekście praktycznym, np. zapisuje obwód trójkąta o bokach: a, a + 2, b;"
+  },
+  {
+   "code": "VI.3",
+   "text": "rozwiązuje równania pierwszego stopnia z jedną niewiadomą występującą po jednej stronie równania (przez zgadywanie, dopełnianie lub wykonanie działania odwrotnego), np. (x − 2)/3 = 4."
+  },
+  {
+   "code": "VII.1",
+   "text": "rozpoznaje i nazywa figury: punkt, prosta, półprosta, odcinek;"
+  },
+  {
+   "code": "VII.2",
+   "text": "rozpoznaje proste, odcinki prostopadłe i równoległe;"
+  },
+  {
+   "code": "VII.3",
+   "text": "rysuje pary odcinków prostopadłych i równoległych;"
+  },
+  {
+   "code": "VII.4",
+   "text": "mierzy odcinek z dokładnością do 1 mm;"
+  },
+  {
+   "code": "VII.5",
+   "text": "znajduje odległość punktu od prostej."
+  },
+  {
+   "code": "VIII.1",
+   "text": "wskazuje w dowolnym kącie ramiona i wierzchołek;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "mierzy z dokładnością do 1° kąty mniejsze niż 180°;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "rysuje kąty mniejsze od 180°;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "rozpoznaje kąt prosty, ostry i rozwarty;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "porównuje kąty;"
+  },
+  {
+   "code": "VIII.6",
+   "text": "rozpoznaje kąty wierzchołkowe i przyległe oraz korzysta z ich własności."
+  },
+  {
+   "code": "IX.1",
+   "text": "rozpoznaje i nazywa trójkąty ostrokątne, prostokątne, rozwartokątne, równoboczne i równoramienne;"
+  },
+  {
+   "code": "IX.2",
+   "text": "konstruuje trójkąt o danych trzech bokach i ustala możliwość zbudowania trójkąta o zadanych bokach;"
+  },
+  {
+   "code": "IX.3",
+   "text": "stosuje twierdzenie o sumie kątów wewnętrznych trójkąta;"
+  },
+  {
+   "code": "IX.4",
+   "text": "rozpoznaje i nazywa: kwadrat, prostokąt, romb, równoległobok i trapez;"
+  },
+  {
+   "code": "IX.5",
+   "text": "zna najważniejsze własności kwadratu, prostokąta, rombu, równoległoboku i trapezu, rozpoznaje figury osiowosymetryczne i wskazuje osie symetrii figur;"
+  },
+  {
+   "code": "IX.6",
+   "text": "wskazuje na rysunku cięciwę, średnicę oraz promień koła i okręgu;"
+  },
+  {
+   "code": "IX.7",
+   "text": "rysuje cięciwę koła i okręgu, a także, jeżeli dany jest środek okręgu, promień i średnicę;"
+  },
+  {
+   "code": "IX.8",
+   "text": "w trójkącie równoramiennym wyznacza przy danym jednym kącie: miary pozostałych kątów; oraz przy danych obwodzie i długości jednego boku – długości pozostałych boków."
+  },
+  {
+   "code": "X.1",
+   "text": "rozpoznaje graniastosłupy proste, ostrosłupy, walce, stożki i kule w sytuacjach praktycznych i wskazuje te bryły wśród innych modeli brył;"
+  },
+  {
+   "code": "X.2",
+   "text": "wskazuje wśród graniastosłupów prostopadłościany i sześciany oraz uzasadnia swój wybór;"
+  },
+  {
+   "code": "X.3",
+   "text": "rozpoznaje siatki graniastosłupów prostych i ostrosłupów;"
+  },
+  {
+   "code": "X.4",
+   "text": "rysuje siatki prostopadłościanów;"
+  },
+  {
+   "code": "X.5",
+   "text": "wykorzystuje podane zależności między długościami krawędzi graniastosłupa do wyznaczania długości poszczególnych krawędzi."
+  },
+  {
+   "code": "XI.1",
+   "text": "oblicza miary kątów, stosując przy tym poznane własności kątów i wielokątów;"
+  },
+  {
+   "code": "XI.2",
+   "text": "oblicza obwód wielokąta o danych długościach boków;"
+  },
+  {
+   "code": "XI.3",
+   "text": "oblicza pola: trójkąta, kwadratu, prostokąta, rombu, równoległoboku, trapezu, przedstawionych na rysunku oraz w sytuacjach praktycznych, w tym także dla danych wymagających zamiany jednostek;"
+  },
+  {
+   "code": "XI.4",
+   "text": "stosuje jednostki pola: mm², cm², dm², m², km², ar, hektar (bez zamiany jednostek w trakcie obliczeń);"
+  },
+  {
+   "code": "XI.5",
+   "text": "oblicza pola wielokątów metodą podziału na mniejsze wielokąty lub uzupełniania do większych wielokątów jak w sytuacjach:"
+  },
+  {
+   "code": "XI.6",
+   "text": "oblicza objętość i pole powierzchni prostopadłościanu przy danych długościach krawędzi;"
+  },
+  {
+   "code": "XI.7",
+   "text": "stosuje jednostki objętości i pojemności: cm³, dm³, m³, mililitr, litr."
+  },
+  {
+   "code": "XII.1",
+   "text": "interpretuje 100 % danej wielkości jako całość, 50 % – jako połowę, 25 % – jako jedną czwartą, 10 % – jako jedną dziesiątą, 1 % – jako jedną setną części danej wielkości liczbowej;"
+  },
+  {
+   "code": "XII.2",
+   "text": "w przypadkach osadzonych w kontekście praktycznym oblicza procent danej wielkości w stopniu trudności typu 50 %, 20 %, 10 %;"
+  },
+  {
+   "code": "XII.3",
+   "text": "wykonuje proste obliczenia zegarowe na godzinach, minutach i sekundach;"
+  },
+  {
+   "code": "XII.4",
+   "text": "wykonuje proste obliczenia kalendarzowe na dniach, tygodniach, miesiącach, latach;"
+  },
+  {
+   "code": "XII.5",
+   "text": "odczytuje temperaturę (dodatnią i ujemną);"
+  },
+  {
+   "code": "XII.6",
+   "text": "zamienia i prawidłowo stosuje jednostki długości: milimetr, centymetr, decymetr, metr, kilometr;"
+  },
+  {
+   "code": "XII.7",
+   "text": "zamienia i prawidłowo stosuje jednostki masy: gram, dekagram, kilogram, tona;"
+  },
+  {
+   "code": "XII.8",
+   "text": "oblicza rzeczywistą długość odcinka, gdy dana jest jego długość w skali oraz długość odcinka w skali, gdy dana jest jego rzeczywista długość;"
+  },
+  {
+   "code": "XII.9",
+   "text": "w sytuacji praktycznej oblicza: drogę przy danej prędkości i czasie, prędkość przy danej drodze i czasie, czas przy danej drodze i prędkości oraz stosuje jednostki prędkości km/h i m/s."
+  },
+  {
+   "code": "XIII.1",
+   "text": "gromadzi i porządkuje dane;"
+  },
+  {
+   "code": "XIII.2",
+   "text": "odczytuje i interpretuje dane przedstawione w tekstach, tabelach, na diagramach i na wykresach, np.: wartości z wykresu, wartość największą, najmniejszą, opisuje przedstawione w tekstach, tabelach, na diagramach i na wykresach zjawiska przez określenie przebiegu zmiany wartości danych, np. z użyciem określenia „wartości rosną”, „wartości maleją”, „wartości są takie same” („przyjmowana wartość jest stała”)."
+  },
+  {
+   "code": "XIV.1",
+   "text": "czyta ze zrozumieniem tekst zawierający informacje liczbowe;"
+  },
+  {
+   "code": "XIV.2",
+   "text": "wykonuje wstępne czynności ułatwiające rozwiązanie zadania, w tym rysunek pomocniczy lub wygodne dla niego zapisanie informacji i danych z treści zadania;"
+  },
+  {
+   "code": "XIV.3",
+   "text": "dostrzega zależności między podanymi informacjami;"
+  },
+  {
+   "code": "XIV.4",
+   "text": "dzieli rozwiązanie zadania na etapy, stosując własne, poprawne, wygodne dla niego strategie rozwiązania;"
+  },
+  {
+   "code": "XIV.5",
+   "text": "do rozwiązywania zadań osadzonych w kontekście praktycznym stosuje poznaną wiedzę z zakresu arytmetyki i geometrii oraz nabyte umiejętności rachunkowe, a także własne poprawne metody;"
+  },
+  {
+   "code": "XIV.6",
+   "text": "weryfikuje wynik zadania tekstowego, oceniając sensowność rozwiązania, np. poprzez szacowanie, sprawdzanie wszystkich warunków zadania, ocenianie rzędu wielkości otrzymanego wyniku;"
+  },
+  {
+   "code": "XIV.7",
+   "text": "układa zadania i łamigłówki, rozwiązuje je; stawia nowe pytania związane z sytuacją w rozwiązanym zadaniu."
+  }
+ ]
+}

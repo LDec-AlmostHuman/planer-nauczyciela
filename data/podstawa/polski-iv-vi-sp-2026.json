@@ -1,0 +1,723 @@
+{
+ "subject": "polski.iv-vi",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - język polski, klasy IV–VI - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Komunikacja. Pytanie wiodące: Jak komunikować się w sposób skuteczny, etyczny i budujący dobre relacje z innymi ludźmi w różnych sytuacjach życiowych?"
+  },
+  {
+   "code": "2",
+   "title": "Odbiór tekstów kultury. Pytanie wiodące: Jak i za pomocą jakich zabiegów wypowiedzi i zjawiska kultury oddziałują na odbiorcę?"
+  },
+  {
+   "code": "3",
+   "title": "Świadomość języka. Pytanie wiodące: Jak porozumiewać się skutecznie, poprawnie i etycznie, świadomie wykorzystując wiedzę o języku oraz zasoby językowe?"
+  },
+  {
+   "code": "4",
+   "title": "Tworzenie wypowiedzi. Pytanie wiodące: Jak za pomocą różnych form wypowiedzi i środków wyrazu przekazywać myśli, emocje i opinie różnym odbiorcom w różnych sytuacjach?"
+  },
+  {
+   "code": "5",
+   "title": "Rozwijanie umiejętności autorefleksji i tworzenie tożsamości. Pytanie wiodące: Jak wyznawane wartości i role odgrywane w różnych wspólnotach kształtują tożsamość i odpowiedzialność za otaczający świat?"
+  },
+  {
+   "code": "6",
+   "title": "Elementy edukacji medialnej. Pytanie wiodące: Jak skutecznie, krytycznie i z dbałością o higienę psychiczną poruszać się w świecie przekazów medialnych i wzmacniać podmiotowość informacyjno-komunikacyjną?"
+  },
+  {
+   "code": "7",
+   "title": "Praktyki lekturowe. Pytanie wiodące: W jaki sposób teksty i nawyki lekturowe mogą pomóc zrozumieć siebie i świat?"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "tworzy wypowiedź w mowie i piśmie w sposób pozwalający wyrazić myśl zgodnie z własną intencją;"
+  },
+  {
+   "code": "1.2",
+   "text": "słucha rozmówcy w sposób uważny i zaangażowany;"
+  },
+  {
+   "code": "1.3",
+   "text": "dostosowuje wypowiedź do sytuacji i odbiorcy;"
+  },
+  {
+   "code": "1.4",
+   "text": "wyraża swoje potrzeby, emocje i uczucia w sposób zrozumiały, adekwatny do sytuacji i akceptowany społecznie;"
+  },
+  {
+   "code": "1.5",
+   "text": "stosuje zasady grzeczności językowej;"
+  },
+  {
+   "code": "1.6",
+   "text": "wyraża i uzasadnia swoje stanowisko w rozmowie – moduł filozoficzny;"
+  },
+  {
+   "code": "1.7",
+   "text": "rozpoznaje komunikaty niewerbalne;"
+  },
+  {
+   "code": "1.8",
+   "text": "przedstawia się, mówi o swoich doświadczeniach i zainteresowaniach;"
+  },
+  {
+   "code": "1.9",
+   "text": "wykorzystuje pojęcia: komunikacja, nadawca, odbiorca, intencja wypowiedzi, komunikat niewerbalny, grzeczność językowa."
+  },
+  {
+   "code": "2.1",
+   "text": "przedstawia uzasadnioną propozycję odczytania tekstów należących do różnych sztuk, w tym literatury, filmu, teatru, komiksu, muzyki, sztuk plastycznych, audialnych i audiowizualnych – moduł kultura;"
+  },
+  {
+   "code": "2.2",
+   "text": "określa i porównuje perspektywy oraz intencje nadawców, tematykę i problematykę wypowiedzi jako różnych sposobów wyrażania postaw, intencji, emocji oraz myśli;"
+  },
+  {
+   "code": "2.3",
+   "text": "określa i odnosi do rzeczywistych sytuacji wrażenia, jakie wywołują w nim wypowiedzi oraz zabiegi służące wywołaniu reakcji odbiorcy, w tym rozśmieszenia, wzruszenia, przestraszenia;"
+  },
+  {
+   "code": "2.4",
+   "text": "określa elementy świata przedstawionego i specyfikę fikcjonalnych tekstów literackich, w tym realistycznych oraz fantastycznych, jako różnych sposobów wyrażania myśli i emocji;"
+  },
+  {
+   "code": "2.5",
+   "text": "porównuje i ocenia postępowanie bohaterów, w tym w odniesieniu do własnych doświadczeń;"
+  },
+  {
+   "code": "2.6",
+   "text": "rozpoznaje różne środki językowe i zabiegi artystyczne oraz określa ich oddziaływanie na wyobraźnię, przekonania, emocje oraz zmysły;"
+  },
+  {
+   "code": "2.7",
+   "text": "interpretuje głosowo wybrane teksty;"
+  },
+  {
+   "code": "2.8",
+   "text": "wykorzystuje pojęcia: tekst, tekst kultury, argument, fikcja, utwór realistyczny, utwór fantastyczny, mit, baśń, legenda, przypowieść, powieść, opowiadanie, świat przedstawiony, narrator, bohater, fabuła, podmiot mówiący, epitet, porównanie, wyliczenie, powtórzenie, metafora lub przenośnia, wyraz dźwiękonaśladowczy, rymy."
+  },
+  {
+   "code": "3.1",
+   "text": "rozpoznaje w wypowiedziach odmienne i nieodmienne części mowy, przypisuje im właściwe kategorie gramatyczne, stosuje poprawne formy wyrazów odmiennych w wypowiedziach ustnych i pisemnych;"
+  },
+  {
+   "code": "3.2",
+   "text": "analizuje nacechowanie emocjonalne i stylistyczne wyrazów oraz związków wyrazowych w zdaniu;"
+  },
+  {
+   "code": "3.3",
+   "text": "bada różnice i zależności między częściami mowy a częściami zdania;"
+  },
+  {
+   "code": "3.4",
+   "text": "buduje zdania poprawne pod względem logicznym i gramatycznym w mowie oraz piśmie, określa zależności między wyrazami w zdaniu, identyfikuje funkcje głównych części zdania oraz ich określeń;"
+  },
+  {
+   "code": "3.5",
+   "text": "wyjaśnia znaczenie wyrazów w kontekście, korzystając ze słowników i innych źródeł informacji;"
+  },
+  {
+   "code": "3.6",
+   "text": "wzbogaca słownictwo, stosuje w swoich wypowiedziach różne elementy leksykalne (np. wyrazy neutralne i wartościujące, wyrazy bliskoznaczne i przeciwstawne, związki frazeologiczne);"
+  },
+  {
+   "code": "3.7",
+   "text": "wyjaśnia różnice między znaczeniem dosłownym a przenośnym wyrazów i związków wyrazowych;"
+  },
+  {
+   "code": "3.8",
+   "text": "stosuje zasady pisowni, także z wykorzystaniem wiedzy o odmianie i wymowie wyrazów;"
+  },
+  {
+   "code": "3.9",
+   "text": "stosuje znaki interpunkcyjne w różnych typach wypowiedzeń z wykorzystaniem wiedzy o składni;"
+  },
+  {
+   "code": "3.10",
+   "text": "wykorzystuje pojęcia: rzeczownik, czasownik, przymiotnik, przysłówek, liczebnik, zaimek, spójnik, przyimek, liczba, osoba, rodzaj, przypadek, czas, tryb, stopniowanie, podmiot, orzeczenie, wypowiedzenie (oznajmujące, pytające, rozkazujące, wykrzyknikowe), równoważnik zdania, zdanie, zdanie pojedyncze, zdanie złożone, synonim, antonim, związek frazeologiczny, głoska dźwięczna i bezdźwięczna, głoska ustna i nosowa, samogłoska, spółgłoska, sylaba, kropka, przecinek, znak zapytania, wykrzyknik, cudzysłów, nawias, dwukropek."
+  },
+  {
+   "code": "4.1",
+   "text": "tworzy notatki w różnych formach, syntetycznie ujmujące najważniejsze informacje z różnych źródeł, w tym z zajęć i podręcznika;"
+  },
+  {
+   "code": "4.2",
+   "text": "przekształca cudze teksty, w tym formułuje pytania do tekstu i sporządza jego plan odtwórczy;"
+  },
+  {
+   "code": "4.3",
+   "text": "komponuje krótsze i dłuższe wypowiedzi o charakterze użytkowym, takie jak sprawozdanie i inne wypowiedzi relacjonujące, korespondencja tradycyjna i elektroniczna, samodzielnie przygotowana prezentacja multimedialna;"
+  },
+  {
+   "code": "4.4",
+   "text": "tworzy różnorodne wypowiedzi argumentacyjne na tematy poruszane na zajęciach, formułuje i uzasadnia swoją opinię;"
+  },
+  {
+   "code": "4.5",
+   "text": "opisuje przedmiot, krajobraz, sytuację, przeżycia oraz charakteryzuje postać, także w dłuższych wypowiedziach o charakterze twórczym;"
+  },
+  {
+   "code": "4.6",
+   "text": "podejmuje różne działania o charakterze twórczym z wykorzystaniem języka i różnych form literackich, w tym lirycznych i narracyjnych, takich jak opowiadania o zróżnicowanej kompozycji, fabule, kreacji świata przedstawionego, oraz form dziennikarskich;"
+  },
+  {
+   "code": "4.7",
+   "text": "posługuje się kompozycją i układem graficznym adekwatnymi do formy i charakteru wypowiedzi;"
+  },
+  {
+   "code": "4.8",
+   "text": "wykorzystuje pojęcia: opinia, opis, charakterystyka, opowiadanie, list tradycyjny i elektroniczny, sprawozdanie, akapit, wstęp, rozwinięcie, zakończenie."
+  },
+  {
+   "code": "5.1",
+   "text": "opisuje istotne dla siebie wartości i prezentuje stanowisko wobec uniwersalnych wartości – moduł filozoficzny;"
+  },
+  {
+   "code": "5.2",
+   "text": "omawia różne aspekty doświadczenia wspólnotowego, w tym dotyczące ich wartości w odniesieniu do różnych wspólnot, takich jak rodzina, społeczność szkolna, lokalna, narodowa – moduł filozoficzny;"
+  },
+  {
+   "code": "5.3",
+   "text": "określa role, jakie odgrywa w różnych wspólnotach, w tym w rodzinie, szkole, grupie rówieśniczej, kraju itd. – moduł filozoficzny;"
+  },
+  {
+   "code": "5.4",
+   "text": "omawia i ocenia swoje zaangażowanie w procesie uczenia się;"
+  },
+  {
+   "code": "5.5",
+   "text": "rozpoznaje i nazywa emocje własne i innych."
+  },
+  {
+   "code": "6.1",
+   "text": "aktywnie wyszukuje potrzebne informacje w różnorodnych źródłach – moduł medialny;"
+  },
+  {
+   "code": "6.2",
+   "text": "odróżnia informacje o faktach od opinii – moduł medialny;"
+  },
+  {
+   "code": "6.3",
+   "text": "korzysta z różnorodnych źródeł informacji do poszerzania własnej wiedzy i rozwijania zainteresowań – moduł medialny;"
+  },
+  {
+   "code": "6.4",
+   "text": "rozpoznaje, w jaki sposób przekazy, w tym reklamy, wpływają na zachowania i kluczowe życiowe decyzje – moduł medialny;"
+  },
+  {
+   "code": "6.5",
+   "text": "stosuje zasady higieny cyfrowej i opisuje zagrożenia wynikające z korzystania z Internetu, w tym uzależnienia od ekranów, telefonów, gier, komputerów i konsekwencje przeładowania informacyjnego – moduł medialny."
+  },
+  {
+   "code": "7.1",
+   "text": "wybiera teksty zgodnie z preferencjami i zainteresowaniami oraz uzasadnia swój wybór;"
+  },
+  {
+   "code": "7.2",
+   "text": "planuje proces czytania;"
+  },
+  {
+   "code": "7.3",
+   "text": "dzieli się pierwszymi wrażeniami z przeczytanego tekstu;"
+  },
+  {
+   "code": "7.4",
+   "text": "czyta w każdym roku szkolnym niemniej niż 4 dłuższe teksty literackie dla dzieci i młodzieży: a) wybrane wspólnie przez nauczyciela i uczniów z listy przykładowych tekstów do omówienia w klasach IV–VIII lub spoza tej listy, b) wśród których znajdują się teksty poruszające zagadnienia bliskie doświadczeniom uczniów, takie jak: dom, rodzina, relacje rówieśnicze, przyjaźń, emocje, relacje człowieka i natury, różnorodność, wspólnotowość;"
+  },
+  {
+   "code": "7.5",
+   "text": "zapoznaje się z wybranymi fragmentami Biblii, w tym z opisem stworzenia świata oraz przypowieściami o miłosiernym Samarytaninie i o synu marnotrawnym, z wybranymi mitami greckimi, w tym o stworzeniu świata, o Syzyfie, o Dedalu i Ikarze, o Demeter i Korze, z baśniami i legendami ważnymi dla kultury światowej, europejskiej, narodowej i regionalnej;"
+  },
+  {
+   "code": "7.6",
+   "text": "czyta krótsze teksty literackie, w tym: a) utwory narracyjne, b) utwory liryczne, c) utwory o charakterze patriotycznym, w tym Mazurek Dąbrowskiego Józefa Wybickiego i Rotę Marii Konopnickiej;"
+  },
+  {
+   "code": "7.7",
+   "text": "zapoznaje się z tekstami kultury należącymi do różnych sztuk, w tym filmu, teatru, malarstwa, rzeźby, muzyki, komiksu."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z języka polskiego uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas IV–VI raz w roku szkolnym uczestniczy w spektaklu teatralnym (np. w teatrze tradycyjnym, muzycznym, w teatrze lalek) lub w innym wydarzeniu kulturalnym (np. koncercie, wystawie na żywo lub on-line);"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas IV–VI raz w trakcie nauki w klasach IV–VI: a) tworzy w grupie krótką formę artystyczną (np. przedstawienie teatralne, film, teledysk, słuchowisko lub podcast na podstawie wybranej baśni, legendy, mitu lub innego tekstu literackiego), a następnie prezentuje ją na forum klasy, b) realizuje indywidualnie lub w grupie projekt twórczy związany z przeczytaną lekturą (np. przygotowuje konkurs lub grę fabularną opartą na fabule dzieła, tworzy nowe okładki lub obwoluty korelujące z treścią, opracowuje komiks na podstawie tekstu, odgrywa scenki lub przygotowuje improwizacje na podstawie lektury), c) projektuje w grupie i realizuje projekt czytelniczy mający na celu rozwijanie zainteresowania literaturą oraz promujący kulturę czytelnictwa."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Przykładowe teksty do omówienia w klasach IV–VIII",
+   "title": "1. Teksty narracyjne i dramatyczne",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Adam Bahdaj, Do przerwy 0:1 lub inna powieść;"
+    },
+    {
+     "code": "L1.2",
+     "text": "Justyna Bednarek, Dom numer 5;"
+    },
+    {
+     "code": "L1.3",
+     "text": "Paweł Beręsewicz, Wszystkie lajki Marczuka, Szeptane lub inna powieść;"
+    },
+    {
+     "code": "L1.4",
+     "text": "Miron Białoszewski, Pamiętnik z powstania warszawskiego (fragmenty);"
+    },
+    {
+     "code": "L1.5",
+     "text": "Karol Olgierd Borchardt, Znaczy Kapitan;"
+    },
+    {
+     "code": "L1.6",
+     "text": "Frances Hodgson Burnett, Tajemniczy ogród lub inna powieść;"
+    },
+    {
+     "code": "L1.7",
+     "text": "Lewis Carroll, Alicja w Krainie Czarów;"
+    },
+    {
+     "code": "L1.8",
+     "text": "Marine Carteron, wybrana powieść z serii Podpalacze książek;"
+    },
+    {
+     "code": "L1.9",
+     "text": "Joanna Chmielewska, Nawiedzony dom, Zwyczajne życie;"
+    },
+    {
+     "code": "L1.10",
+     "text": "Agatha Christie, wybrana powieść kryminalna;"
+    },
+    {
+     "code": "L1.11",
+     "text": "Carlo Collodi, Pinokio;"
+    },
+    {
+     "code": "L1.12",
+     "text": "Sarah Crossan, Kasieńka, My dwie, my trzy, my cztery, Tippi i ja, Kończy się czas;"
+    },
+    {
+     "code": "L1.13",
+     "text": "Charles Dickens, Opowieść wigilijna;"
+    },
+    {
+     "code": "L1.14",
+     "text": "Lloyd Cassel Douglas, Wielki Rybak;"
+    },
+    {
+     "code": "L1.15",
+     "text": "Jacek Dukaj, Wroniec;"
+    },
+    {
+     "code": "L1.16",
+     "text": "Aleksander Dumas, Trzej muszkieterowie;"
+    },
+    {
+     "code": "L1.17",
+     "text": "Michael Ende, Momo, Niekończąca się historia;"
+    },
+    {
+     "code": "L1.18",
+     "text": "John Flanagan, wybrana powieść z cyklu Zwiadowcy;"
+    },
+    {
+     "code": "L1.19",
+     "text": "Aleksander Fredro, Zemsta, Śluby panieńskie;"
+    },
+    {
+     "code": "L1.20",
+     "text": "Olaf Fritsche, Skarb Troi;"
+    },
+    {
+     "code": "L1.21",
+     "text": "Ernest Hemingway, Stary człowiek i morze;"
+    },
+    {
+     "code": "L1.22",
+     "text": "Roksana Jędrzejewska-Wróbel, Stan splątania;"
+    },
+    {
+     "code": "L1.23",
+     "text": "Grzegorz Kasdepke, wybrana powieść;"
+    },
+    {
+     "code": "L1.24",
+     "text": "Jacqueline Kelly, Ewolucja według Calpurnii Tate;"
+    },
+    {
+     "code": "L1.25",
+     "text": "Emilia Kiereś, Rzeka;"
+    },
+    {
+     "code": "L1.26",
+     "text": "Joseph Rudyard Kipling, Księga dżungli;"
+    },
+    {
+     "code": "L1.27",
+     "text": "Nancy H. Kleinbaum, Stowarzyszenie umarłych poetów;"
+    },
+    {
+     "code": "L1.28",
+     "text": "Janusz Korczak, Król Maciuś Pierwszy, Bankructwo małego Dżeka;"
+    },
+    {
+     "code": "L1.29",
+     "text": "Rafał Kosik, Felix, Net i Nika oraz Gang Niewidzialnych Ludzi;"
+    },
+    {
+     "code": "L1.30",
+     "text": "Barbara Kosmowska, Pozłacana rybka;"
+    },
+    {
+     "code": "L1.31",
+     "text": "Zofia Kossak-Szczucka, Topsy i Lupus, wybrane opowiadanie z tomu Bursztyny;"
+    },
+    {
+     "code": "L1.32",
+     "text": "Marcin Kozioł, Skrzynia Władcy Piorunów;"
+    },
+    {
+     "code": "L1.33",
+     "text": "Alice Kuipers, Najgorsza rzecz, jaką zrobiła, Życie na drzwiach lodówki: powieść w notatkach;"
+    },
+    {
+     "code": "L1.34",
+     "text": "Selma Lagerlöf, Cudowna podróż;"
+    },
+    {
+     "code": "L1.35",
+     "text": "Ursula K. Le Guin, Czarnoksiężnik z Archipelagu;"
+    },
+    {
+     "code": "L1.36",
+     "text": "Stanisław Lem, Cyberiada, Bajki robotów;"
+    },
+    {
+     "code": "L1.37",
+     "text": "Bolesław Leśmian, Klechdy sezamowe;"
+    },
+    {
+     "code": "L1.38",
+     "text": "Clive Staples Lewis, wybrana powieść z cyklu Opowieści z Narnii;"
+    },
+    {
+     "code": "L1.39",
+     "text": "Astrid Lindgren, Bracia Lwie Serce, Ronja, córka zbójnika;"
+    },
+    {
+     "code": "L1.40",
+     "text": "Kornel Makuszyński, wybrana powieść;"
+    },
+    {
+     "code": "L1.41",
+     "text": "Andrzej Maleszka, wybrana powieść z cyklu Magiczne drzewo;"
+    },
+    {
+     "code": "L1.42",
+     "text": "Alan Aleksander Milne, Kubuś Puchatek;"
+    },
+    {
+     "code": "L1.43",
+     "text": "Ferenc Molnár, Chłopcy z Placu Broni (Chłopcy z ulicy Pawła);"
+    },
+    {
+     "code": "L1.44",
+     "text": "Lucy Maud Montgomery, Ania z Zielonego Wzgórza (Anne z Zielonych Szczytów);"
+    },
+    {
+     "code": "L1.45",
+     "text": "Brandon Mull, Wojna cukierkowa, Baśniobór;"
+    },
+    {
+     "code": "L1.46",
+     "text": "Małgorzata Musierowicz, wybrana powieść z cyklu Jeżycjada;"
+    },
+    {
+     "code": "L1.47",
+     "text": "Edmund Niziurski, Sposób na Alcybiadesa;"
+    },
+    {
+     "code": "L1.48",
+     "text": "Ewa Nowak, Pajączek na rowerze;"
+    },
+    {
+     "code": "L1.49",
+     "text": "Longin Jan Okoń, Tecumseh;"
+    },
+    {
+     "code": "L1.50",
+     "text": "George Orwell, Folwark zwierzęcy;"
+    },
+    {
+     "code": "L1.51",
+     "text": "Ferdynand Antoni Ossendowski, Słoń Birara;"
+    },
+    {
+     "code": "L1.52",
+     "text": "Raquel Jaramillo Palacio, Cudowny chłopak;"
+    },
+    {
+     "code": "L1.53",
+     "text": "Katherine Paterson, Most do Terabithii;"
+    },
+    {
+     "code": "L1.54",
+     "text": "Sara Pennypacker, Pax;"
+    },
+    {
+     "code": "L1.55",
+     "text": "Jacek Podsiadło, Czerwona kartka dla Sprężyny;"
+    },
+    {
+     "code": "L1.56",
+     "text": "Rick Riordan, wybrana powieść z cyklu Percy Jackson i bogowie olimpijscy;"
+    },
+    {
+     "code": "L1.57",
+     "text": "J.K. Rowling, wybrana powieść o Harrym Potterze;"
+    },
+    {
+     "code": "L1.58",
+     "text": "Katarzyna Ryrych, Król, Wyspa mojej siostry, Lato na Rodos;"
+    },
+    {
+     "code": "L1.59",
+     "text": "Antoine de Saint-Exupéry, Mały Książę;"
+    },
+    {
+     "code": "L1.60",
+     "text": "Éric-Emmanuel Schmitt, Oskar i pani Róża;"
+    },
+    {
+     "code": "L1.61",
+     "text": "William Shakespeare, Romeo i Julia, Sen nocy letniej;"
+    },
+    {
+     "code": "L1.62",
+     "text": "Henryk Sienkiewicz, Krzyżacy, W pustyni i w puszczy, Quo vadis;"
+    },
+    {
+     "code": "L1.63",
+     "text": "Linn Skåber, Młodość. Wyznania nastolatków;"
+    },
+    {
+     "code": "L1.64",
+     "text": "Nancy Springer, wybrana powieść z cyklu Enola Holmes;"
+    },
+    {
+     "code": "L1.65",
+     "text": "Erin Stewart, Blizny jak skrzydła;"
+    },
+    {
+     "code": "L1.66",
+     "text": "Marcin Szczygielski, Teatr Niewidzialnych Dzieci, Arka Czasu, czyli wielka ucieczka Rafała od kiedyś przez wtedy do teraz i wstecz;"
+    },
+    {
+     "code": "L1.67",
+     "text": "Alfred Szklarski, wybrana powieść o Tomku Wilmowskim;"
+    },
+    {
+     "code": "L1.68",
+     "text": "Dorota Terakowska, Tam, gdzie spadają anioły, Córka czarownic;"
+    },
+    {
+     "code": "L1.69",
+     "text": "John Ronald Reuel Tolkien, Hobbit, czyli tam i z powrotem;"
+    },
+    {
+     "code": "L1.70",
+     "text": "Mark Twain, Przygody Tomka Sawyera;"
+    },
+    {
+     "code": "L1.71",
+     "text": "Katarzyna Wasilkowska, Już, już!;"
+    },
+    {
+     "code": "L1.72",
+     "text": "Danuta Wawiłow, Natalia Usenko, Wierzbowa 13. Opowieści z Wierzbowej 13;"
+    },
+    {
+     "code": "L1.73",
+     "text": "Louis de Wohl, Posłaniec króla;"
+    },
+    {
+     "code": "L1.74",
+     "text": "Karol Wojtyła, wybrany utwór;"
+    },
+    {
+     "code": "L1.75",
+     "text": "Markus Zusak, Złodziejka książek;"
+    },
+    {
+     "code": "L1.76",
+     "text": "Stefan Żeromski, Syzyfowe prace, Siłaczka."
+    }
+   ]
+  },
+  {
+   "code": "L2",
+   "list": "Przykładowe teksty do omówienia w klasach IV–VIII",
+   "title": "2. Antologie i wybory tekstów",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L2.1",
+     "text": "Gorzka czekolada i inne opowiadania o ważnych sprawach, autorzy: Paweł Beręsewicz, Wojciech Cesarz, Barbara Kosmowska, Andrzej Maleszka, Katarzyna Ryrych, Katarzyna Terechowicz;"
+    },
+    {
+     "code": "L2.2",
+     "text": "Nazywam się… (np. Mikołaj Kopernik, Fryderyk Chopin, Maria Skłodowska-Curie, Jan Paweł II i inni);"
+    },
+    {
+     "code": "L2.3",
+     "text": "Wszystkie kolory świata, autorzy zebrani (Michał Rusinek i inni);"
+    },
+    {
+     "code": "L2.4",
+     "text": "wiersze poetów dawnych i współczesnych niewymienionych w podstawie programowej;"
+    },
+    {
+     "code": "L2.5",
+     "text": "zbiory mitologii światowej (np. słowiańskiej, skandynawskiej, staroegipskiej)."
+    }
+   ]
+  },
+  {
+   "code": "L3",
+   "list": "Przykładowe teksty do omówienia w klasach IV–VIII",
+   "title": "3. Teksty publicystyczne, popularnonaukowe, filozoficzne, biograficzne, literatura faktu",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L3.1",
+     "text": "Francesco D’Adamo, Iqbal;"
+    },
+    {
+     "code": "L3.2",
+     "text": "Jacek Dąbała, wybrany tekst ze zbioru Media ćwiczą rozum. Vademecum rozsądku dla obywateli, polityków i dziennikarzy;"
+    },
+    {
+     "code": "L3.3",
+     "text": "Anna Dziewit-Meller, Damy, dziewuchy, dziewczyny. Historia w spódnicy;"
+    },
+    {
+     "code": "L3.4",
+     "text": "Umberto Eco, wybrany felieton ze zbiorów Zapiski na pudełku od zapałek;"
+    },
+    {
+     "code": "L3.5",
+     "text": "Arkady Fiedler, Dywizjon 303;"
+    },
+    {
+     "code": "L3.6",
+     "text": "Rachel Firth, Minna Lacey, Jordan Akpojaro, Filozofia dla początkujących;"
+    },
+    {
+     "code": "L3.7",
+     "text": "André Frossard, Nie lękajcie się! Rozmowy z Janem Pawłem II;"
+    },
+    {
+     "code": "L3.8",
+     "text": "Natalia Gancarz, Mietek na wojnie;"
+    },
+    {
+     "code": "L3.9",
+     "text": "Magdalena Grzebałkowska, Wojenka. O dzieciach, które dorosły bez ostrzeżenia (wybrany reportaż);"
+    },
+    {
+     "code": "L3.10",
+     "text": "Boguś Janiszewski, wybrana pozycja z serii To, o czym dorośli ci nie mówią lub Wyzwania;"
+    },
+    {
+     "code": "L3.11",
+     "text": "Leszek Kołakowski, Mini-wykłady o maxi-sprawach, 13 bajek z królestwa Lailonii dla dużych i małych (wybrany fragment);"
+    },
+    {
+     "code": "L3.12",
+     "text": "Simona Kossak, Serce i pazur. Opowieści o uczuciach zwierząt;"
+    },
+    {
+     "code": "L3.13",
+     "text": "Anna Kowalczyk, Brakująca połowa dziejów. Krótka historia kobiet na ziemiach polskich;"
+    },
+    {
+     "code": "L3.14",
+     "text": "Karolina Lanckorońska, Wspomnienia wojenne 22 IX 1939–5 IV 1945 (fragmenty);"
+    },
+    {
+     "code": "L3.15",
+     "text": "Anna Mieszkowska, Dzieci Ireny Sendlerowej;"
+    },
+    {
+     "code": "L3.16",
+     "text": "Nela Mała Reporterka, wybrany utwór;"
+    },
+    {
+     "code": "L3.17",
+     "text": "Lidia Ostałowska, Bezprizorni;"
+    },
+    {
+     "code": "L3.18",
+     "text": "Marie Pavlenko, A kiedy zniknie pustynia;"
+    },
+    {
+     "code": "L3.19",
+     "text": "Łukasz Pilip, Podwórko bez trzepaka. Reportaże z dzieciństwa (wybrany reportaż);"
+    },
+    {
+     "code": "L3.20",
+     "text": "Michel Piquemal, Bajki filozoficzne;"
+    },
+    {
+     "code": "L3.21",
+     "text": "Magdalena Rigamonti, Niewygodni. Mówią prawdę o wojnie (wywiad z Adą Willenberg lub inny);"
+    },
+    {
+     "code": "L3.22",
+     "text": "Michał Rusinek, Szalik. O Wisławie Szymborskiej dla dzieci;"
+    },
+    {
+     "code": "L3.23",
+     "text": "Maria Strzelecka, Simona;"
+    },
+    {
+     "code": "L3.24",
+     "text": "Justyna Suchecka, Young power. 30 historii o tym, jak młodzi zmieniają świat;"
+    },
+    {
+     "code": "L3.25",
+     "text": "Zbigniew Urbanyi, Na szlaku kliprów i windjammerów (fragmenty);"
+    },
+    {
+     "code": "L3.26",
+     "text": "Melchior Wańkowicz, Bitwa o Monte Cassino, Ziele na kraterze;"
+    },
+    {
+     "code": "L3.27",
+     "text": "Urszula Zajączkowska, Patyki, badyle."
+    }
+   ]
+  }
+ ]
+}

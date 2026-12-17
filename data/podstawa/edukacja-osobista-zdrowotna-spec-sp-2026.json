@@ -1,0 +1,177 @@
+{
+ "subject": "edukacja_osobista_zdrowotna",
+ "school_type": "spec_sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla uczniów z niepełnosprawnością intelektualną w stopniu umiarkowanym lub znacznym w szkole podstawowej - edukacja osobista i zdrowotna - załącznik nr 3 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Porozumiewanie się"
+  },
+  {
+   "code": "4",
+   "title": "Edukacja osobista i zdrowotna"
+  },
+  {
+   "code": "4.1",
+   "title": "edukacja osobista"
+  },
+  {
+   "code": "4.2",
+   "title": "edukacja zdrowotna"
+  },
+  {
+   "code": "4.3",
+   "title": "pierwsza pomoc"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "reaguje na obecność drugiej osoby, na dotyk, mimikę, dźwięk, używa do komunikacji dźwięków, mowy ciała, mimiki, gestów;"
+  },
+  {
+   "code": "1.2",
+   "text": "zwraca na siebie uwagę, kieruje uwagą drugiej osoby, sygnalizuje, że czegoś potrzebuje lub chce więcej, protestuje, odmawia;"
+  },
+  {
+   "code": "1.3",
+   "text": "reaguje na komunikaty werbalne i niewerbalne kierowane do niego lub do grupy, w tym patrzy na mówiącego, odpowiada słowem lub gestem, wykonuje polecenia, stosuje wokalizacje, pojedyncze słowa, frazy, zdania;"
+  },
+  {
+   "code": "1.4",
+   "text": "rozmawia zgodnie z zasadami interakcji społecznej z drugą osobą lub w grupie, w tym zwraca się w kierunku rozmówcy, nawiązuje kontakt wzrokowy, inicjuje kontakt, zachowuje akceptowalny dystans, rozpoczyna rozmowę, dostosowuje się do rozmówcy i tematu rozmowy, podtrzymuje rozmowę, dopytuje, czeka na swoją kolej, kończy rozmowę;"
+  },
+  {
+   "code": "1.5",
+   "text": "rozmawia z różnymi osobami w różnych sytuacjach, w różnych miejscach w dostępny dla siebie sposób, w tym z pomocą komunikacji wspomagającej i alternatywnej (AAC) i polskiego języka migowego (PJM);"
+  },
+  {
+   "code": "1.6",
+   "text": "przedstawia się, mówi o sobie i swoich planach, wyraża potrzeby, emocje i opinie, uzasadnia swoje zdanie, wyjaśnia zachowania oraz motywacje, opowiada o wydarzeniach z przeszłości, teraźniejszości i przyszłości, stosując odpowiednie określenia czasu;"
+  },
+  {
+   "code": "1.7",
+   "text": "przekazuje informacje, formułuje instrukcje, komentuje, żartuje, mówi komplementy, prosi o pomoc, stosuje formy grzecznościowe, informuje o sytuacjach niebezpiecznych i przekraczających jego granice;"
+  },
+  {
+   "code": "1.8",
+   "text": "używa technologii asystującej w celu wsparcia komunikacji, programów notujących oraz narzędzi komunikacji wspomagającej i alternatywnej (AAC);"
+  },
+  {
+   "code": "1.9",
+   "text": "przepisuje i zapisuje litery, słowa, zdania oraz krótkie teksty – po śladzie, ze słuchu i z pamięci;"
+  },
+  {
+   "code": "1.10",
+   "text": "używa umiejętności pisania w codziennych sytuacjach, w tym podpisuje się, sporządza notatkę, opracowuje proste teksty użytkowe, posługuje się pismem jako narzędziem komunikacji;"
+  },
+  {
+   "code": "1.11",
+   "text": "odczytuje litery, pojedyncze wyrazy, zdania, odczytuje w różnych sytuacjach życiowych dane oraz proste teksty użytkowe, w tym teksty w języku prostym i teksty łatwe do czytania i rozumienia (ETR);"
+  },
+  {
+   "code": "1.12",
+   "text": "wypowiada się na temat wysłuchanego tekstu, w tym krótkich tekstów literackich, tekstów piosenek i tekstów użytkowych, rozpoznaje głównych bohaterów bajek, baśni i legend, wskazuje charakterystyczne elementy utworu oraz porządkuje wydarzenia według kolejności, odróżnia postacie pozytywne i negatywne."
+  },
+  {
+   "code": "4.1.a",
+   "text": "identyfikuje swoją płeć, nazywa cechy swojego wyglądu i charakteru oraz wskazuje swoje mocne strony i umiejętności,"
+  },
+  {
+   "code": "4.1.b",
+   "text": "rozpoznaje i nazywa swoje emocje oraz potrzeby, w tym sensoryczne, społeczne i emocjonalne,"
+  },
+  {
+   "code": "4.1.c",
+   "text": "rozpoznaje własne preferencje i potrzeby dotyczące odpoczynku oraz aktywności, w tym sposobów spędzania czasu wolnego, zainteresowań, oraz potrzeby osób, z którymi spędza czas,"
+  },
+  {
+   "code": "4.1.d",
+   "text": "dostrzega i akceptuje swoje potrzeby oraz ograniczenia, w tym wynikające z niepełnosprawności,"
+  },
+  {
+   "code": "4.1.e",
+   "text": "kończy zadania, akceptuje, że popełnianie błędów jest naturalne w procesie uczenia się,"
+  },
+  {
+   "code": "4.1.f",
+   "text": "wybiera sposób działania, potrafi wyjaśnić swój wybór i ulepszać wykonanie zadania na podstawie wcześniejszych doświadczeń,"
+  },
+  {
+   "code": "4.1.g",
+   "text": "reaguje na informacje zwrotne i współpracuje z innymi, wyraża swoje zdanie z szacunkiem dla innych,"
+  },
+  {
+   "code": "4.1.h",
+   "text": "rozumie znaczenie odpoczynku i relaksu dla zdrowia, planuje przerwy i dba o swoje samopoczucie,"
+  },
+  {
+   "code": "4.1.i",
+   "text": "wskazuje części intymne, uznaje, że każda część ciała zasługuje na ochronę, chroni własne granice cielesne i respektuje granice innych,"
+  },
+  {
+   "code": "4.1.j",
+   "text": "rozróżnia zmiany zachodzące w ciele w okresie dzieciństwa, dojrzewania i dorastania u kobiet i mężczyzn,"
+  },
+  {
+   "code": "4.1.k",
+   "text": "szanuje relacje międzyludzkie i wybory innych – wie, że bliskość wymaga zgody obu stron;"
+  },
+  {
+   "code": "4.2.a",
+   "text": "dba o higienę osobistą, w tym rozpoznaje potrzebę mycia, dobiera środki higieniczne, korzysta z toalety i wykonuje czynności pielęgnacyjne w odpowiedniej kolejności,"
+  },
+  {
+   "code": "4.2.b",
+   "text": "rozpoznaje sygnały z ciała, takie jak odczuwanie bólu, dyskomfortu fizycznego i psychicznego, oraz reaguje na nie, sygnalizuje potrzebę kontaktu z personelem medycznym,"
+  },
+  {
+   "code": "4.2.c",
+   "text": "rozpoznaje wybrane substancje szkodliwe dla zdrowia, wyjaśnia, dlaczego są niebezpieczne, wskazuje sposoby unikania kontaktu z nimi i odmawia ich przyjęcia w sytuacji symulowanej,"
+  },
+  {
+   "code": "4.2.d",
+   "text": "dba o zdrowie i bezpieczeństwo, przestrzega zasad zdrowego trybu życia, rozpoznaje objawy chorób, przestrzega zasad sanitarno-epidemiologicznych, przygotowuje się do wizyt u lekarzy i stosuje się do zaleceń medycznych,"
+  },
+  {
+   "code": "4.2.e",
+   "text": "dostrzega wpływ otoczenia na zdrowie, w tym hałasu, zanieczyszczeń, temperatury, dba o higienę swojego otoczenia,"
+  },
+  {
+   "code": "4.2.f",
+   "text": "rozpoznaje głód i pragnienie, komunikuje potrzeby oraz preferencje żywieniowe,"
+  },
+  {
+   "code": "4.2.g",
+   "text": "przygotowuje proste posiłki, rozpoznaje potrawy i składniki, utrzymuje porządek podczas gotowania i spożywania, przestrzega zasad kultury,"
+  },
+  {
+   "code": "4.2.h",
+   "text": "dobiera ubranie, w tym do sytuacji, preferencji, pogody, rozpoznaje swoje ubrania i buty, zauważa, kiedy odzież jest brudna lub nieodpowiednia pod względem rozmiaru,"
+  },
+  {
+   "code": "4.2.i",
+   "text": "dba o odzież, dobiera sposób prania i pielęgnacji ubrań odpowiednio do ich rodzaju oraz potrafi korzystać z informacji zawartych na metkach;"
+  },
+  {
+   "code": "4.3.a",
+   "text": "rozpoznaje sytuacje zagrożenia i podejmuje podstawowe działania, w tym powiadamia dorosłego, dzwoni pod numer alarmowy, ewakuuje się w bezpieczne miejsce,"
+  },
+  {
+   "code": "4.3.b",
+   "text": "wymienia składniki wyposażenia apteczki i korzysta z jej podstawowych elementów, w tym do opatrywania drobnych skaleczeń,"
+  },
+  {
+   "code": "4.3.c",
+   "text": "omawia podstawowe zasady udzielania pierwszej pomocy, jest gotów do sprawdzenia stanu poszkodowanego, ułożenia go w pozycji bezpiecznej,"
+  },
+  {
+   "code": "4.3.d",
+   "text": "rozpoznaje zagrożenia środowiskowe i wie, jak należy się w takiej sytuacji zachować."
+  }
+ ]
+}

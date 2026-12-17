@@ -1,0 +1,249 @@
+{
+ "subject": "wf.iv",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - wychowanie fizyczne, klasa IV - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Ćwiczenia ogólnorozwojowe. Pytanie wiodące: Jak prawidłowo wykonać ćwiczenia rozwijające różne zdolności motoryczne i wspomagające utrzymanie prawidłowej postawy ciała, aby wzmacniać nawyk dbania o własne zdrowie i kondycję fizyczną?"
+  },
+  {
+   "code": "2",
+   "title": "Gry zespołowe i rekreacyjne. Pytanie wiodące: Jakie gry zespołowe, minigry i zabawy ruchowe można realizować na lekcjach wychowania fizycznego oraz jak ich wybór może odpowiadać umiejętnościom i zainteresowaniom uczniów?"
+  },
+  {
+   "code": "3",
+   "title": "Lekkoatletyka. Pytanie wiodące: Jak przez podstawowe umiejętności lekkoatletyczne budować sprawność fizyczną potrzebną w codziennych aktywnościach?"
+  },
+  {
+   "code": "4",
+   "title": "Taniec. Pytanie wiodące: Jak można wykorzystać własną ekspresję ruchową do stworzenia układu tanecznego przy muzyce?"
+  },
+  {
+   "code": "5",
+   "title": "Relaksacja i odprężenie. Pytanie wiodące: W jaki sposób ćwiczenia oddechowe i rozciągające mogą wspierać regenerację organizmu i poprawiać samopoczucie po wysiłku fizycznym?"
+  },
+  {
+   "code": "6",
+   "title": "Monitorowanie aktywności i sprawności fizycznej. Pytanie wiodące: Czym charakteryzują się poszczególne zdolności motoryczne, jakie są cechy prawidłowej postawy ciała oraz dlaczego warto mierzyć tętno przed wysiłkiem fizycznym i po wysiłku oraz interpretować wyniki?"
+  },
+  {
+   "code": "7",
+   "title": "Bezpieczeństwo w aktywności fizycznej. Pytanie wiodące: W jaki sposób znajomość zasad bezpieczeństwa oraz umiejętne korzystanie z dostępnych urządzeń i przyborów pomagają nam chronić siebie i innych w trakcie aktywności fizycznej (np. w sali gimnastycznej, na boisku, nad wodą i w górach)?"
+  },
+  {
+   "code": "8",
+   "title": "Kompetencje społeczne. Pytanie wiodące: Jak aktywność fizyczna i sport pomagają budować relacje, rozwijać współpracę oraz kształtować szacunek, empatię i poczucie własnej wartości?"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "wykonuje co najmniej cztery wybrane ćwiczenia zwinnościowo-akrobatyczne;"
+  },
+  {
+   "code": "1.2",
+   "text": "wykonuje ćwiczenia wzmacniające mięśnie brzucha i poprawiające ruchomość kręgosłupa;"
+  },
+  {
+   "code": "1.3",
+   "text": "dobiera i wykonuje co najmniej jedno ćwiczenie kształtujące zdolność motoryczną;"
+  },
+  {
+   "code": "1.4",
+   "text": "wykonuje ćwiczenia wspomagające utrzymywanie prawidłowej postawy ciała;"
+  },
+  {
+   "code": "1.5",
+   "text": "wykonuje co najmniej dwa ćwiczenia poprawiające równowagę i koordynację wzrokowo-ruchową."
+  },
+  {
+   "code": "2.1",
+   "text": "potrafi wykonać oraz stosować w grach uproszczonych, minigrach i zabawach podstawowe elementy techniczne charakterystyczne dla gier zespołowych, tj. w przypadku: a) koszykówki – przyjmowanie postawy koszykarskiej, kozłowanie, podania i rzuty do kosza, b) piłki nożnej – prowadzenie piłki, podania i strzały do bramki, c) piłki ręcznej – kozłowanie, podania i rzuty, d) siatkówki – przyjmowanie postawy siatkarskiej, odbicia piłki i gra w rzucankę siatkarską;"
+  },
+  {
+   "code": "2.2",
+   "text": "uczestniczy w dwóch grach zespołowych i minigrach, innych niż wymienione w pkt 1, wybranych zgodnie z preferencjami uczniów, tradycją szkoły i środowiska lokalnego oraz warunkami organizacyjnymi szkoły;"
+  },
+  {
+   "code": "2.3",
+   "text": "uczestniczy w wybranej zabawie lub grze ruchowej."
+  },
+  {
+   "code": "3.1",
+   "text": "wykonuje bieg i chód z zachowaniem poprawnej techniki;"
+  },
+  {
+   "code": "3.2",
+   "text": "uczestniczy w grach i zabawach sztafetowych;"
+  },
+  {
+   "code": "3.3",
+   "text": "wykonuje pchnięcie i rzut lekkim przyborem z miejsca i wolnego biegu, uczestniczy w grach i zabawach rzutnych;"
+  },
+  {
+   "code": "3.4",
+   "text": "wykonuje bieg krótki ze startu wysokiego, uczestniczy w grach i zabawach szybkościowych;"
+  },
+  {
+   "code": "3.5",
+   "text": "wykonuje skok w dal z miejsca, uczestniczy w grach i zabawach skocznościowych;"
+  },
+  {
+   "code": "3.6",
+   "text": "wykonuje marszobiegi, uczestniczy w grach i zabawach wytrzymałościowych w sali i w terenie."
+  },
+  {
+   "code": "4",
+   "text": "wykonuje dowolny układ taneczny przy muzyce, wykorzystując własną ekspresję ruchową."
+  },
+  {
+   "code": "5",
+   "text": "wykonuje ćwiczenia oddechowe i rozciągające poprawiające samopoczucie oraz wspierające regenerację po wysiłku fizycznym."
+  },
+  {
+   "code": "6.1",
+   "text": "rozpoznaje i opisuje zdolności motoryczne człowieka;"
+  },
+  {
+   "code": "6.2",
+   "text": "wymienia cechy prawidłowej postawy ciała, wskazuje elementy wymagające korekty;"
+  },
+  {
+   "code": "6.3",
+   "text": "mierzy tętno przed wysiłkiem fizycznym i po wysiłku, przy użyciu narzędzi pomiarowych, z pomocą nauczyciela interpretuje wyniki – formułuje wnioski dotyczące wpływu wysiłku fizycznego na organizm."
+  },
+  {
+   "code": "7.1",
+   "text": "omawia regulamin sali gimnastycznej i boiska szkolnego;"
+  },
+  {
+   "code": "7.2",
+   "text": "opisuje zasady bezpiecznego poruszania się po boisku;"
+  },
+  {
+   "code": "7.3",
+   "text": "wymienia osoby, do których należy zwrócić się o pomoc w sytuacji wystąpienia urazu ciała – moduł bezpieczeństwo i obrona;"
+  },
+  {
+   "code": "7.4",
+   "text": "respektuje zasady bezpiecznego zachowania podczas zajęć ruchowych;"
+  },
+  {
+   "code": "7.5",
+   "text": "wybiera bezpieczne miejsce do zabaw i gier ruchowych;"
+  },
+  {
+   "code": "7.6",
+   "text": "dobiera odpowiedni strój sportowy i obuwie dostosowane do rodzaju aktywności fizycznej oraz warunków atmosferycznych;"
+  },
+  {
+   "code": "7.7",
+   "text": "posługuje się przyborami zgodnie z ich przeznaczeniem;"
+  },
+  {
+   "code": "7.8",
+   "text": "wykonuje elementy samoasekuracji umożliwiające bezpieczne upadanie;"
+  },
+  {
+   "code": "7.9",
+   "text": "omawia zasady bezpiecznego zachowania nad wodą i w górach w różnych porach roku oraz zasady zachowania na terenach zielonych tak, aby kształtować postawy szacunku wobec środowiska przyrodniczego – moduł bezpieczeństwo i obrona."
+  },
+  {
+   "code": "8.1",
+   "text": "rozumie znaczenie idei olimpizmu oraz wynikającej z niej zasady fair play;"
+  },
+  {
+   "code": "8.2",
+   "text": "uczestniczy w rywalizacji sportowej jako zawodnik, przestrzegając zasad fair play;"
+  },
+  {
+   "code": "8.3",
+   "text": "okazuje szacunek wobec przeciwnika, sędziego i współuczestników przez przestrzeganie zasad obowiązujących w grach i zabawach ruchowych;"
+  },
+  {
+   "code": "8.4",
+   "text": "współdziała w grupie, wiedząc, że sukces drużyny zależy od zaangażowania wszystkich uczestników;"
+  },
+  {
+   "code": "8.5",
+   "text": "komunikuje się efektywnie w grupie i buduje relacje przez gry zespołowe i ćwiczenia w parach;"
+  },
+  {
+   "code": "8.6",
+   "text": "pełni funkcję organizatora, sędziego i kibica w ramach szkolnych zawodów sportowych;"
+  },
+  {
+   "code": "8.7",
+   "text": "wyjaśnia zasady kulturalnego kibicowania;"
+  },
+  {
+   "code": "8.8",
+   "text": "wykazuje kreatywność w poszukiwaniu rozwiązań sytuacji problemowych;"
+  },
+  {
+   "code": "8.9",
+   "text": "traktuje problem jako motywację do działania, a nie barierę nie do pokonania;"
+  },
+  {
+   "code": "8.10",
+   "text": "przez doświadczenia, takie jak wygrana czy przegrana, nazywa i rozumie emocje towarzyszące rywalizacji sportowej, co przekłada się na codzienne funkcjonowanie społeczne;"
+  },
+  {
+   "code": "8.11",
+   "text": "współpracuje w grupie, szanując poglądy i wysiłki innych uczniów, wykazując asertywność i empatię;"
+  },
+  {
+   "code": "8.12",
+   "text": "motywuje innych uczniów do uczestniczenia w aktywności fizycznej, ze szczególnym uwzględnieniem osób o niższej sprawności fizycznej i zróżnicowanych potrzebach edukacyjnych;"
+  },
+  {
+   "code": "8.13",
+   "text": "przeciwdziała wykluczeniu uczniów mniej sprawnych fizycznie i promuje wzajemne wsparcie;"
+  },
+  {
+   "code": "8.14",
+   "text": "rozwiązuje nieporozumienia w sposób bezkonfliktowy zarówno w trakcie rywalizacji, jak i w sytuacjach pozasportowych;"
+  },
+  {
+   "code": "8.15",
+   "text": "wzmacnia poczucie własnej wartości;"
+  },
+  {
+   "code": "8.16",
+   "text": "buduje pozytywny obraz siebie przez współpracę i wsparcie grupy."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć wychowania fizycznego uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój psychiczny, społeczny i osobisty, oraz budują poczucie sprawczości i odpowiedzialności za własne zdrowie. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje przekrojowe oraz rozwijają umiejętności organizacyjne, komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego są realizowane w formie: projektów związanych z aktywnością fizyczną, tj. uczeń przynajmniej raz w każdym roku szkolnym współorganizuje wydarzenie, takie jak minidzień sportu, turniej międzyklasowy, spotkanie ze sportowcem, zawody szkolne, kampanię promującą ideę olimpizmu lub zdrowy styl życia; w ramach tego doświadczenia uczeń uczy się planowania, organizowania i realizowania wybranych elementów wydarzenia, uwzględniając potrzeby i zainteresowania grupy;"
+  },
+  {
+   "code": "D.2",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego są realizowane w formie: indywidualnego zaplanowania i przeprowadzenia ćwiczeń, tj. uczeń przynajmniej dwa razy w każdym roku szkolnym przygotowuje i prowadzi samodzielnie krótką rozgrzewkę, zestaw ćwiczeń lub dowolną grę dla swojej klasy lub grupy rówieśniczej; w ramach tego doświadczenia uczeń uczy się planowania aktywności fizycznej, dostosowywania ćwiczeń do potrzeb uczestników i udzielania informacji zwrotnej;"
+  },
+  {
+   "code": "D.3",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego są realizowane w formie: dokumentowania własnej aktywności fizycznej, tj. uczeń raz w półroczu przez tydzień dokumentuje w wybrany sposób swoje codzienne formy aktywności fizycznej, analizuje ich wpływ na zdrowie i samopoczucie oraz wyznacza cele dotyczące poprawy kondycji fizycznej; w ramach tego doświadczenia uczeń uczy się samodzielnego monitorowania swojego rozwoju oraz świadomego planowania aktywności fizycznej;"
+  },
+  {
+   "code": "D.4",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego są realizowane w formie: podejmowania działań na rzecz promocji aktywności fizycznej, tj. uczeń przynajmniej raz w każdym roku szkolnym współorganizuje działania promujące aktywność fizyczną w społeczności szkolnej lub lokalnej, takie jak wycieczki rowerowe, spacery integracyjne, akcje charytatywne związane z aktywnością fizyczną, kampanie informacyjne na temat zdrowego stylu życia czy spotkania z osobami lub instytucjami działającymi lokalnie na rzecz zdrowia, aktywności fizycznej lub sportu; w ramach tego doświadczenia uczeń rozwija kompetencje społeczne, organizacyjne i komunikacyjne;"
+  },
+  {
+   "code": "D.5",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego są realizowane w formie: uczestnictwa w wydarzeniu sportowym i rekreacyjnym, tj. uczeń przynajmniej raz w każdym roku szkolnym aktywnie bierze udział w wydarzeniu sportowym o charakterze lokalnym lub ogólnopolskim (np. w zawodach międzyszkolnych, biegach miejskich, innym wydarzeniu promującym aktywność fizyczną lub turnieju sportowym); w ramach tego doświadczenia uczeń uczy się współzawodnictwa w duchu zasad fair play, buduje poczucie przynależności do społeczności sportowej oraz rozwija umiejętność radzenia sobie z emocjami."
+  }
+ ]
+}

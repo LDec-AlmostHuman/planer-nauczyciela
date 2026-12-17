@@ -1,0 +1,16 @@
+node_modules/
+target/
+dist/
+build/
+!materials/build/
+.svelte-kit/
+*.log
+.env
+.env.*
+!deploy/.env.example
+.secrets/
+deploy/backups/
+frontend/static/ocr/
+materials/*.zip
+__pycache__/
+.DS_Store

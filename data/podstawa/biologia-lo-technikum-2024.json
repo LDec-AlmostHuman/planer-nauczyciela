@@ -1,0 +1,1737 @@
+{
+ "subject": "biologia",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - biologia (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Chemizm życia"
+  },
+  {
+   "code": "I.1",
+   "title": "Składniki nieorganiczne"
+  },
+  {
+   "code": "I.2",
+   "title": "Składniki organiczne"
+  },
+  {
+   "code": "II",
+   "title": "Komórka"
+  },
+  {
+   "code": "III",
+   "title": "Energia i metabolizm"
+  },
+  {
+   "code": "III.1",
+   "title": "Podstawowe zasady metabolizmu"
+  },
+  {
+   "code": "III.2",
+   "title": "Enzymy"
+  },
+  {
+   "code": "III.3",
+   "title": "Oddychanie komórkowe"
+  },
+  {
+   "code": "IV",
+   "title": "Podziały komórkowe"
+  },
+  {
+   "code": "V",
+   "title": "Budowa i fizjologia człowieka"
+  },
+  {
+   "code": "V.1",
+   "title": "Podstawowe zasady budowy i funkcjonowania organizmu człowieka"
+  },
+  {
+   "code": "V.2",
+   "title": "Odżywianie się"
+  },
+  {
+   "code": "V.3",
+   "title": "Odporność"
+  },
+  {
+   "code": "V.4",
+   "title": "Wymiana gazowa i krążenie"
+  },
+  {
+   "code": "V.5",
+   "title": "Wydalanie i osmoregulacja"
+  },
+  {
+   "code": "V.6",
+   "title": "Regulacja hormonalna"
+  },
+  {
+   "code": "V.7",
+   "title": "Regulacja nerwowa"
+  },
+  {
+   "code": "V.8",
+   "title": "Poruszanie się"
+  },
+  {
+   "code": "V.9",
+   "title": "Skóra i termoregulacja"
+  },
+  {
+   "code": "V.10",
+   "title": "Rozmnażanie i rozwój"
+  },
+  {
+   "code": "VI",
+   "title": "Ekspresja informacji genetycznej w komórkach człowieka"
+  },
+  {
+   "code": "VII",
+   "title": "Genetyka klasyczna"
+  },
+  {
+   "code": "VII.1",
+   "title": "Dziedziczenie cech"
+  },
+  {
+   "code": "VII.2",
+   "title": "Zmienność organizmów"
+  },
+  {
+   "code": "VIII",
+   "title": "Biotechnologia. Podstawy inżynierii genetycznej"
+  },
+  {
+   "code": "IX",
+   "title": "Ewolucja"
+  },
+  {
+   "code": "X",
+   "title": "Ekologia"
+  },
+  {
+   "code": "XI",
+   "title": "Różnorodność biologiczna, jej zagrożenia i ochrona"
+  },
+  {
+   "code": "ZR I",
+   "title": "Chemizm życia"
+  },
+  {
+   "code": "ZR I.1",
+   "title": "Składniki nieorganiczne"
+  },
+  {
+   "code": "ZR I.2",
+   "title": "Składniki organiczne"
+  },
+  {
+   "code": "ZR II",
+   "title": "Komórka"
+  },
+  {
+   "code": "ZR III",
+   "title": "Energia i metabolizm"
+  },
+  {
+   "code": "ZR III.1",
+   "title": "Podstawowe zasady metabolizmu"
+  },
+  {
+   "code": "ZR III.2",
+   "title": "Przenośniki energii oraz protonów i elektronów w komórce"
+  },
+  {
+   "code": "ZR III.3",
+   "title": "Enzymy"
+  },
+  {
+   "code": "ZR III.4",
+   "title": "Fotosynteza"
+  },
+  {
+   "code": "ZR III.5",
+   "title": "Pozyskiwanie energii użytecznej biologicznie"
+  },
+  {
+   "code": "ZR IV",
+   "title": "Podziały komórkowe"
+  },
+  {
+   "code": "ZR V",
+   "title": "Zasady klasyfikacji i sposoby identyfikacji organizmów"
+  },
+  {
+   "code": "ZR VI",
+   "title": "Bakterie i archeowce"
+  },
+  {
+   "code": "ZR VII",
+   "title": "Grzyby"
+  },
+  {
+   "code": "ZR VIII",
+   "title": "Protisty"
+  },
+  {
+   "code": "ZR IX",
+   "title": "Różnorodność roślin"
+  },
+  {
+   "code": "ZR IX.1",
+   "title": "Rośliny pierwotnie wodne"
+  },
+  {
+   "code": "ZR IX.2",
+   "title": "Rośliny lądowe i wtórnie wodne"
+  },
+  {
+   "code": "ZR IX.3",
+   "title": "Gospodarka wodna i odżywianie mineralne roślin"
+  },
+  {
+   "code": "ZR IX.4",
+   "title": "Odżywianie się roślin"
+  },
+  {
+   "code": "ZR IX.5",
+   "title": "Rozmnażanie i rozprzestrzenianie się roślin"
+  },
+  {
+   "code": "ZR IX.6",
+   "title": "Wzrost i rozwój roślin"
+  },
+  {
+   "code": "ZR IX.7",
+   "title": "Reakcja na bodźce"
+  },
+  {
+   "code": "ZR X",
+   "title": "Różnorodność zwierząt"
+  },
+  {
+   "code": "ZR XI",
+   "title": "Funkcjonowanie zwierząt"
+  },
+  {
+   "code": "ZR XI.1",
+   "title": "Podstawowe zasady budowy i funkcjonowania organizmu zwierzęcego"
+  },
+  {
+   "code": "ZR XI.2",
+   "title": "Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie"
+  },
+  {
+   "code": "ZR XII",
+   "title": "Wirusy"
+  },
+  {
+   "code": "ZR XIII",
+   "title": "Ekspresja informacji genetycznej"
+  },
+  {
+   "code": "ZR XIV",
+   "title": "Genetyka klasyczna"
+  },
+  {
+   "code": "ZR XIV.1",
+   "title": "Dziedziczenie cech"
+  },
+  {
+   "code": "ZR XIV.2",
+   "title": "Zmienność organizmów"
+  },
+  {
+   "code": "ZR XV",
+   "title": "Biotechnologia. Podstawy inżynierii genetycznej"
+  },
+  {
+   "code": "ZR XVI",
+   "title": "Ewolucja"
+  },
+  {
+   "code": "ZR XVII",
+   "title": "Ekologia"
+  },
+  {
+   "code": "ZR XVII.1",
+   "title": "Ekologia organizmów"
+  },
+  {
+   "code": "ZR XVII.2",
+   "title": "Ekologia populacji"
+  },
+  {
+   "code": "ZR XVII.3",
+   "title": "Ekologia ekosystemu. Ochrona i gospodarka ekosystemami"
+  },
+  {
+   "code": "ZR XVIII",
+   "title": "Różnorodność biologiczna, jej zagrożenia i ochrona"
+  }
+ ],
+ "extended_standalone": true,
+ "requirements": [
+  {
+   "code": "I.1.1",
+   "text": "przedstawia znaczenie biologiczne makroelementów, w tym pierwiastków biogennych;"
+  },
+  {
+   "code": "I.1.2",
+   "text": "przedstawia znaczenie biologiczne wybranych mikroelementów (Fe, I, F);"
+  },
+  {
+   "code": "I.1.3",
+   "text": "wyjaśnia rolę wody w życiu organizmów w oparciu o jej właściwości fizykochemiczne."
+  },
+  {
+   "code": "I.2.1",
+   "text": "rozróżnia monosacharydy (glukoza, fruktoza, galaktoza, ryboza, deoksyryboza), disacharydy (sacharoza, laktoza, maltoza), polisacharydy (skrobia, glikogen, celuloza); określa znaczenie biologiczne węglowodanów; planuje oraz przeprowadza doświadczenie wykazujące obecność skrobi w materiale biologicznym;"
+  },
+  {
+   "code": "I.2.2",
+   "text": "rozróżnia białka proste i złożone; określa biologiczne znaczenie białek (kolagen, keratyna, hemoglobina, mioglobina); przedstawia wpływ czynników fizykochemicznych na białko (zjawisko denaturacji); przeprowadza obserwacje wpływu wybranych czynników fizykochemicznych na białko;"
+  },
+  {
+   "code": "I.2.3",
+   "text": "rozróżnia lipidy proste i złożone; przedstawia właściwości lipidów oraz określa ich znaczenie biologiczne;"
+  },
+  {
+   "code": "I.2.4",
+   "text": "porównuje strukturę cząsteczek DNA i RNA; określa znaczenie biologiczne kwasów nukleinowych."
+  },
+  {
+   "code": "II.1",
+   "text": "rozpoznaje elementy budowy komórki eukariotycznej na preparacie mikroskopowym, na mikrofotografii, rysunku lub na schemacie;"
+  },
+  {
+   "code": "II.2",
+   "text": "wykazuje związek budowy błony biologicznej z pełnionymi przez nią funkcjami;"
+  },
+  {
+   "code": "II.3",
+   "text": "rozróżnia rodzaje transportu do i z komórki (dyfuzja prosta i wspomagana, transport aktywny, endocytoza i egzocytoza);"
+  },
+  {
+   "code": "II.4",
+   "text": "wyjaśnia rolę błony komórkowej w procesach osmotycznych; planuje i przeprowadza doświadczenie wykazujące wpływ roztworów o różnym stężeniu na zjawisko osmozy;"
+  },
+  {
+   "code": "II.5",
+   "text": "przedstawia budowę jądra komórkowego i jego rolę w funkcjonowaniu komórki; przedstawia funkcję rybosomów i mitochondriów."
+  },
+  {
+   "code": "III.1.1",
+   "text": "porównuje istotę procesów anabolicznych i katabolicznych oraz wykazuje, że są ze sobą powiązane;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "przedstawia biologiczną rolę ATP."
+  },
+  {
+   "code": "III.2.1",
+   "text": "przedstawia charakterystyczne cechy budowy enzymu;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "wyjaśnia istotę katalizy enzymatycznej;"
+  },
+  {
+   "code": "III.2.3",
+   "text": "wyjaśnia wpływ czynników fizykochemicznych (temperatury, pH) na przebieg katalizy enzymatycznej; planuje i przeprowadza doświadczenie badające wpływ czynników na aktywność wybranych enzymów (katalaza)."
+  },
+  {
+   "code": "III.3.1",
+   "text": "wyróżnia substraty i produkty oddychania komórkowego; przedstawia znaczenie oddychania komórkowego w pozyskiwaniu energii użytecznej biologicznie;"
+  },
+  {
+   "code": "III.3.2",
+   "text": "wyróżnia substraty i produkty fermentacji mleczanowej oraz określa warunki jej przebiegu;"
+  },
+  {
+   "code": "III.3.3",
+   "text": "porównuje zysk energetyczny oddychania tlenowego i fermentacji mleczanowej;"
+  },
+  {
+   "code": "III.3.4",
+   "text": "przedstawia na podstawie analizy schematu znaczenie glikogenolizy w przemianach energetycznych komórki."
+  },
+  {
+   "code": "IV.1",
+   "text": "przedstawia organizację materiału genetycznego w jądrze komórkowym;"
+  },
+  {
+   "code": "IV.2",
+   "text": "opisuje cykl komórkowy, z uwzględnieniem zmian ilości DNA w poszczególnych jego etapach;"
+  },
+  {
+   "code": "IV.3",
+   "text": "przedstawia istotę procesu replikacji DNA i uzasadnia jego konieczność przed podziałem komórki;"
+  },
+  {
+   "code": "IV.4",
+   "text": "przedstawia znaczenie mitozy i mejozy w rozwoju i rozmnażaniu człowieka;"
+  },
+  {
+   "code": "IV.5",
+   "text": "wyjaśnia znaczenie apoptozy dla prawidłowego rozwoju i funkcjonowania organizmu człowieka."
+  },
+  {
+   "code": "V.1.1",
+   "text": "rozpoznaje tkanki organizmu człowieka na preparacie mikroskopowym, na schemacie, mikrofotografii, na podstawie opisu i wykazuje związek ich budowy z pełnioną funkcją;"
+  },
+  {
+   "code": "V.1.2",
+   "text": "wykazuje związek budowy narządów z pełnioną przez nie funkcją;"
+  },
+  {
+   "code": "V.1.3",
+   "text": "przedstawia powiązania funkcjonalne między narządami w obrębie układu;"
+  },
+  {
+   "code": "V.1.4",
+   "text": "przedstawia powiązania funkcjonalne między układami narządów w obrębie organizmu;"
+  },
+  {
+   "code": "V.1.5",
+   "text": "przedstawia mechanizmy warunkujące homeostazę (termoregulacja, osmoregulacja, ciśnienie krwi)."
+  },
+  {
+   "code": "V.2.1",
+   "text": "przedstawia rolę nieorganicznych i organicznych składników pokarmowych w odżywianiu, w szczególności białek pełnowartościowych i niepełnowartościowych, NNKT, błonnika, witamin;"
+  },
+  {
+   "code": "V.2.2",
+   "text": "przedstawia związek budowy odcinków przewodu pokarmowego z pełnioną przez nie funkcją;"
+  },
+  {
+   "code": "V.2.3",
+   "text": "przedstawia rolę wydzielin gruczołów i komórek gruczołowych w obróbce pokarmu;"
+  },
+  {
+   "code": "V.2.4",
+   "text": "przedstawia proces trawienia poszczególnych składników pokarmowych w przewodzie pokarmowym człowieka; planuje i przeprowadza doświadczenie sprawdzające warunki trawienia skrobi;"
+  },
+  {
+   "code": "V.2.5",
+   "text": "przedstawia wpływ mikrobiomu na funkcjonowanie organizmu człowieka;"
+  },
+  {
+   "code": "V.2.6",
+   "text": "przedstawia proces wchłaniania poszczególnych produktów trawienia składników pokarmowych w przewodzie pokarmowym;"
+  },
+  {
+   "code": "V.2.7",
+   "text": "przedstawia rolę wątroby w przemianach substancji wchłoniętych w przewodzie pokarmowym;"
+  },
+  {
+   "code": "V.2.8",
+   "text": "przedstawia zasady racjonalnego żywienia;"
+  },
+  {
+   "code": "V.2.9",
+   "text": "przedstawia zaburzenia odżywiania (anoreksja, bulimia) i przewiduje ich skutki zdrowotne;"
+  },
+  {
+   "code": "V.2.10",
+   "text": "podaje przyczyny otyłości oraz sposoby jej profilaktyki;"
+  },
+  {
+   "code": "V.2.11",
+   "text": "przedstawia znaczenie badań diagnostycznych (gastroskopia, kolonoskopia, USG) w profilaktyce chorób układu pokarmowego, w tym raka żołądka, raka jelita grubego."
+  },
+  {
+   "code": "V.3.1",
+   "text": "rozróżnia odporność wrodzoną (nieswoistą) i nabytą (swoistą) oraz komórkową i humoralną;"
+  },
+  {
+   "code": "V.3.2",
+   "text": "opisuje sposoby nabywania odporności swoistej (czynny i bierny);"
+  },
+  {
+   "code": "V.3.3",
+   "text": "przedstawia narządy i komórki układu odpornościowego;"
+  },
+  {
+   "code": "V.3.4",
+   "text": "wyjaśnia, na czym polega zgodność tkankowa, i przedstawia jej znaczenie w transplantologii;"
+  },
+  {
+   "code": "V.3.5",
+   "text": "wyjaśnia istotę konfliktu serologicznego i przedstawia znaczenie podawania przeciwciał anty-Rh;"
+  },
+  {
+   "code": "V.3.6",
+   "text": "analizuje zaburzenia funkcjonowania układu odpornościowego (nadmierna i osłabiona odpowiedź immunologiczna) oraz podaje sytuacje wymagające immunosupresji (przeszczepy, alergie, choroby autoimmunologiczne)."
+  },
+  {
+   "code": "V.4.1",
+   "text": "wykazuje związek między budową a funkcją elementów układu oddechowego człowieka;"
+  },
+  {
+   "code": "V.4.2",
+   "text": "wyjaśnia mechanizm wentylacji płuc;"
+  },
+  {
+   "code": "V.4.3",
+   "text": "opisuje wymianę gazową w tkankach i płucach;"
+  },
+  {
+   "code": "V.4.4",
+   "text": "analizuje wpływ czynników zewnętrznych na funkcjonowanie układu oddechowego (tlenek węgla, pyłowe zanieczyszczenie powietrza, dym tytoniowy, smog);"
+  },
+  {
+   "code": "V.4.5",
+   "text": "przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu oddechowego (RTG klatki piersiowej, spirometria);"
+  },
+  {
+   "code": "V.4.6",
+   "text": "przedstawia rolę krwi w transporcie gazów oddechowych;"
+  },
+  {
+   "code": "V.4.7",
+   "text": "wykazuje związek między budową a funkcją naczyń krwionośnych;"
+  },
+  {
+   "code": "V.4.8",
+   "text": "przedstawia budowę serca oraz krążenie krwi w obiegu płucnym i ustrojowym;"
+  },
+  {
+   "code": "V.4.9",
+   "text": "przedstawia automatyzm pracy serca;"
+  },
+  {
+   "code": "V.4.10",
+   "text": "wykazuje związek między stylem życia i chorobami układu krążenia (miażdżyca, zawał mięśnia sercowego, choroba wieńcowa serca, nadciśnienie tętnicze, udar, żylaki); przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu krążenia (EKG, pomiar ciśnienia tętniczego, badania krwi);"
+  },
+  {
+   "code": "V.4.11",
+   "text": "przedstawia funkcje elementów układu limfatycznego i rolę limfy."
+  },
+  {
+   "code": "V.5.1",
+   "text": "przedstawia związek między budową a funkcją narządów układu moczowego;"
+  },
+  {
+   "code": "V.5.2",
+   "text": "przedstawia istotę procesu wydalania oraz wymienia substancje, które są wydalane z organizmu;"
+  },
+  {
+   "code": "V.5.3",
+   "text": "przedstawia proces tworzenia moczu oraz wyjaśnia znaczenie regulacji hormonalnej w tym procesie;"
+  },
+  {
+   "code": "V.5.4",
+   "text": "analizuje znaczenie badań diagnostycznych w profilaktyce chorób układu moczowego (badanie ogólne moczu);"
+  },
+  {
+   "code": "V.5.5",
+   "text": "przedstawia dializę jako metodę postępowania medycznego przy niewydolności nerek."
+  },
+  {
+   "code": "V.6.1",
+   "text": "podaje lokalizacje gruczołów dokrewnych i wymienia nazwy hormonów przez nie produkowanych;"
+  },
+  {
+   "code": "V.6.2",
+   "text": "wyjaśnia mechanizm sprzężenia zwrotnego ujemnego na osi podwzgórze – przysadka – gruczoł na przykładzie regulacji wydzielania hormonów tarczycy;"
+  },
+  {
+   "code": "V.6.3",
+   "text": "przedstawia antagonistyczne działanie hormonów na przykładzie regulacji poziomu glukozy we krwi;"
+  },
+  {
+   "code": "V.6.4",
+   "text": "wyjaśnia rolę hormonów w reakcji na stres;"
+  },
+  {
+   "code": "V.6.5",
+   "text": "przedstawia rolę hormonów w regulacji wzrostu i tempa metabolizmu;"
+  },
+  {
+   "code": "V.6.6",
+   "text": "określa skutki niedoczynności i nadczynności tarczycy."
+  },
+  {
+   "code": "V.7.1",
+   "text": "wyjaśnia istotę powstawania i przewodzenia impulsu nerwowego;"
+  },
+  {
+   "code": "V.7.2",
+   "text": "przedstawia działanie synapsy chemicznej, uwzględniając rolę przekaźników chemicznych; podaje przykłady tych neuroprzekaźników;"
+  },
+  {
+   "code": "V.7.3",
+   "text": "przedstawia drogę impulsu nerwowego w łuku odruchowym;"
+  },
+  {
+   "code": "V.7.4",
+   "text": "porównuje rodzaje odruchów i przedstawia rolę odruchów warunkowych w procesie uczenia się;"
+  },
+  {
+   "code": "V.7.5",
+   "text": "przedstawia budowę i funkcje mózgu, rdzenia kręgowego i nerwów;"
+  },
+  {
+   "code": "V.7.6",
+   "text": "przedstawia rolę autonomicznego układu nerwowego w utrzymaniu homeostazy;"
+  },
+  {
+   "code": "V.7.7",
+   "text": "wyróżnia rodzaje receptorów ze względu na rodzaj odbieranego bodźca; wykazuje związek między lokalizacją receptorów w organizmie a pełnioną funkcją;"
+  },
+  {
+   "code": "V.7.8",
+   "text": "przedstawia budowę oraz działanie oka i ucha; omawia podstawowe zasady higieny wzroku i słuchu;"
+  },
+  {
+   "code": "V.7.9",
+   "text": "przedstawia budowę i rolę zmysłu smaku i węchu;"
+  },
+  {
+   "code": "V.7.10",
+   "text": "wykazuje biologiczne znaczenie snu;"
+  },
+  {
+   "code": "V.7.11",
+   "text": "wyjaśnia wpływ substancji psychoaktywnych, w tym dopalaczy, na funkcjonowanie organizmu;"
+  },
+  {
+   "code": "V.7.12",
+   "text": "przedstawia wybrane choroby układu nerwowego (depresja, choroba Alzheimera, choroba Parkinsona) oraz znaczenie ich wczesnej diagnostyki dla ograniczenia społecznych skutków tych chorób."
+  },
+  {
+   "code": "V.8.1",
+   "text": "rozpoznaje (na modelu, schemacie, rysunku) rodzaje połączeń kości i określa ich funkcje;"
+  },
+  {
+   "code": "V.8.2",
+   "text": "rozpoznaje (na modelu, schemacie, rysunku) kości szkieletu osiowego, obręczy i kończyn;"
+  },
+  {
+   "code": "V.8.3",
+   "text": "opisuje współdziałanie mięśni, ścięgien, stawów i kości w ruchu;"
+  },
+  {
+   "code": "V.8.4",
+   "text": "przedstawia budowę mięśnia szkieletowego (włókno mięśniowe, brzusiec mięśnia);"
+  },
+  {
+   "code": "V.8.5",
+   "text": "przedstawia antagonizm i współdziałanie mięśni w wykonywaniu ruchów;"
+  },
+  {
+   "code": "V.8.6",
+   "text": "wyjaśnia wpływ odżywiania się (w tym suplementacji) i aktywności fizycznej na rozwój oraz stan kości i mięśni człowieka;"
+  },
+  {
+   "code": "V.8.7",
+   "text": "przedstawia wpływ substancji stosowanych w dopingu na organizm człowieka."
+  },
+  {
+   "code": "V.9.1",
+   "text": "wykazuje związek między budową a funkcją skóry;"
+  },
+  {
+   "code": "V.9.2",
+   "text": "przedstawia rolę skóry w syntezie prowitaminy D; wykazuje związek nadmiernej ekspozycji na promieniowanie UV z procesem starzenia się skóry oraz zwiększonym ryzykiem wystąpienia chorób i zmian skórnych."
+  },
+  {
+   "code": "V.10.1",
+   "text": "przedstawia budowę i funkcje narządów układu rozrodczego męskiego i żeńskiego;"
+  },
+  {
+   "code": "V.10.2",
+   "text": "analizuje na podstawie schematu przebieg cyklu menstruacyjnego, z uwzględnieniem działania hormonów przysadkowych i jajnikowych w jego regulacji;"
+  },
+  {
+   "code": "V.10.3",
+   "text": "przedstawia rolę syntetycznych hormonów (progesteronu i estrogenów) w regulacji cyklu menstruacyjnego;"
+  },
+  {
+   "code": "V.10.4",
+   "text": "przedstawia przebieg ciąży, z uwzględnieniem funkcji łożyska i owodni; analizuje wpływ czynników wewnętrznych i zewnętrznych na przebieg ciąży; wyjaśnia istotę i znaczenie badań prenatalnych;"
+  },
+  {
+   "code": "V.10.5",
+   "text": "przedstawia wybrane choroby układu rozrodczego (rak szyjki macicy, rak jądra, rak jajnika, przerost gruczołu krokowego) oraz znaczenie ich wczesnej diagnostyki;"
+  },
+  {
+   "code": "V.10.6",
+   "text": "przedstawia wybrane choroby przenoszone drogą płciową (kiła, rzeżączka, chlamydioza, rzęsistkowica, zakażenia HPV, grzybice narządów płciowych) oraz sposoby ich profilaktyki;"
+  },
+  {
+   "code": "V.10.7",
+   "text": "przedstawia etapy ontogenezy, uwzględniając skutki wydłużającego się okresu starości."
+  },
+  {
+   "code": "VI.1",
+   "text": "opisuje kariotyp człowieka oraz strukturę genu;"
+  },
+  {
+   "code": "VI.2",
+   "text": "opisuje proces transkrypcji, z uwzględnieniem roli polimerazy RNA;"
+  },
+  {
+   "code": "VI.3",
+   "text": "opisuje proces obróbki potranskrypcyjnej;"
+  },
+  {
+   "code": "VI.4",
+   "text": "przedstawia cechy kodu genetycznego;"
+  },
+  {
+   "code": "VI.5",
+   "text": "opisuje proces translacji;"
+  },
+  {
+   "code": "VI.6",
+   "text": "przedstawia istotę regulacji ekspresji genów."
+  },
+  {
+   "code": "VII.1.1",
+   "text": "zapisuje i analizuje krzyżówki (w tym krzyżówki testowe) oraz określa prawdopodobieństwo wystąpienia określonych genotypów i fenotypów oraz stosunek fenotypowy w pokoleniach potomnych, w tym cech warunkowanych przez allele wielokrotne;"
+  },
+  {
+   "code": "VII.1.2",
+   "text": "przedstawia dziedziczenie jednogenowe, dwugenowe i wielogenowe (dominacja pełna, dominacja niepełna, kodominacja);"
+  },
+  {
+   "code": "VII.1.3",
+   "text": "przedstawia determinację oraz dziedziczenie płci u człowieka;"
+  },
+  {
+   "code": "VII.1.4",
+   "text": "przedstawia dziedziczenie cech sprzężonych z płcią;"
+  },
+  {
+   "code": "VII.1.5",
+   "text": "analizuje rodowody i na ich podstawie ustala sposób dziedziczenia danej cechy."
+  },
+  {
+   "code": "VII.2.1",
+   "text": "opisuje zmienność jako różnorodność fenotypową osobników w populacji;"
+  },
+  {
+   "code": "VII.2.2",
+   "text": "przedstawia typy zmienności genetycznej (rekombinacyjna i mutacyjna);"
+  },
+  {
+   "code": "VII.2.3",
+   "text": "przedstawia źródła zmienności rekombinacyjnej;"
+  },
+  {
+   "code": "VII.2.4",
+   "text": "określa skutki mutacji genowych;"
+  },
+  {
+   "code": "VII.2.5",
+   "text": "rozróżnia rodzaje aberracji chromosomowych (strukturalnych i liczbowych) oraz określa ich skutki;"
+  },
+  {
+   "code": "VII.2.6",
+   "text": "określa, na podstawie analizy rodowodu lub kariotypu, podłoże genetyczne chorób człowieka (mukowiscydoza, pląsawica Huntingtona, hemofilia, daltonizm, zespół Downa);"
+  },
+  {
+   "code": "VII.2.7",
+   "text": "wykazuje związek między narażeniem organizmu na działanie czynników mutagennych (fizycznych, chemicznych, biologicznych) a zwiększonym ryzykiem wystąpienia chorób;"
+  },
+  {
+   "code": "VII.2.8",
+   "text": "przedstawia transformację nowotworową komórek jako następstwo mutacji w obrębie genów kodujących białka regulujące cykl komórkowy oraz odpowiedzialne za naprawę DNA."
+  },
+  {
+   "code": "VIII.1",
+   "text": "rozróżnia biotechnologię tradycyjną i molekularną;"
+  },
+  {
+   "code": "VIII.2",
+   "text": "przedstawia współczesne zastosowania metod biotechnologii tradycyjnej w przemyśle farmaceutycznym, spożywczym, rolnictwie, biodegradacji i oczyszczaniu ścieków;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "przedstawia istotę technik stosowanych w inżynierii genetycznej (elektroforeza DNA, metoda PCR);"
+  },
+  {
+   "code": "VIII.4",
+   "text": "przedstawia zastosowania wybranych technik inżynierii genetycznej w medycynie sądowej, kryminalistyce, diagnostyce chorób;"
+  },
+  {
+   "code": "VIII.5",
+   "text": "wyjaśnia, czym jest organizm transgeniczny i GMO;"
+  },
+  {
+   "code": "VIII.6",
+   "text": "przedstawia potencjalne korzyści i zagrożenia wynikające z zastosowania organizmów modyfikowanych genetycznie w rolnictwie, przemyśle, medycynie i badaniach naukowych; podaje przykłady produktów otrzymanych z wykorzystaniem modyfikowanych genetycznie organizmów;"
+  },
+  {
+   "code": "VIII.7",
+   "text": "przedstawia sytuacje, w których zasadne jest korzystanie z poradnictwa genetycznego;"
+  },
+  {
+   "code": "VIII.8",
+   "text": "przedstawia ogólną zasadę działania terapii genowej;"
+  },
+  {
+   "code": "VIII.9",
+   "text": "przedstawia szanse i zagrożenia wynikające z zastosowań biotechnologii molekularnej;"
+  },
+  {
+   "code": "VIII.10",
+   "text": "dyskutuje o problemach społecznych i etycznych związanych z rozwojem inżynierii genetycznej oraz formułuje własne opinie w tym zakresie."
+  },
+  {
+   "code": "IX.1",
+   "text": "przedstawia podstawowe źródła wiedzy o mechanizmach i przebiegu ewolucji;"
+  },
+  {
+   "code": "IX.2",
+   "text": "określa pokrewieństwo ewolucyjne gatunków na podstawie analizy drzewa filogenetycznego;"
+  },
+  {
+   "code": "IX.3",
+   "text": "wykazuje znaczenie zmienności genetycznej w procesie ewolucji;"
+  },
+  {
+   "code": "IX.4",
+   "text": "wyjaśnia mechanizm działania doboru naturalnego i przedstawia jego rodzaje (stabilizujący, kierunkowy i różnicujący);"
+  },
+  {
+   "code": "IX.5",
+   "text": "wykazuje, że dzięki doborowi naturalnemu organizmy zyskują nowe cechy adaptacyjne;"
+  },
+  {
+   "code": "IX.6",
+   "text": "przedstawia gatunek jako izolowaną pulę genową;"
+  },
+  {
+   "code": "IX.7",
+   "text": "przedstawia specjację jako mechanizm powstawania gatunków;"
+  },
+  {
+   "code": "IX.8",
+   "text": "rozpoznaje, na podstawie opisu, schematu, rysunku, konwergencję i dywergencję;"
+  },
+  {
+   "code": "IX.9",
+   "text": "określa pokrewieństwo człowieka z innymi zwierzętami, na podstawie analizy drzewa rodowego;"
+  },
+  {
+   "code": "IX.10",
+   "text": "przedstawia podobieństwa między człowiekiem a innymi naczelnymi; przedstawia cechy odróżniające człowieka od małp człekokształtnych."
+  },
+  {
+   "code": "X.1",
+   "text": "rozróżnia czynniki biotyczne i abiotyczne oddziałujące na organizmy;"
+  },
+  {
+   "code": "X.2",
+   "text": "przedstawia elementy niszy ekologicznej organizmu; rozróżnia niszę ekologiczną od siedliska;"
+  },
+  {
+   "code": "X.3",
+   "text": "wyjaśnia, czym jest tolerancja ekologiczna;"
+  },
+  {
+   "code": "X.4",
+   "text": "wykazuje znaczenie organizmów o wąskim zakresie tolerancji ekologicznej w bioindykacji;"
+  },
+  {
+   "code": "X.5",
+   "text": "charakteryzuje populację, określając jej cechy (liczebność, zagęszczenie, struktura przestrzenna, wiekowa i płciowa); dokonuje obserwacji cech populacji wybranego gatunku;"
+  },
+  {
+   "code": "X.6",
+   "text": "wyjaśnia znaczenie zależności nieantagonistycznych (mutualizm obligatoryjny i fakultatywny, komensalizm) w ekosystemie i podaje ich przykłady;"
+  },
+  {
+   "code": "X.7",
+   "text": "przedstawia skutki konkurencji wewnątrzgatunkowej i międzygatunkowej;"
+  },
+  {
+   "code": "X.8",
+   "text": "wyjaśnia zmiany liczebności populacji w układzie zjadający i zjadany;"
+  },
+  {
+   "code": "X.9",
+   "text": "przedstawia adaptacje drapieżników, pasożytów i roślinożerców do zdobywania pokarmu;"
+  },
+  {
+   "code": "X.10",
+   "text": "przedstawia obronne adaptacje ofiar drapieżników, żywicieli pasożytów oraz zjadanych roślin;"
+  },
+  {
+   "code": "X.11",
+   "text": "określa zależności pokarmowe w ekosystemie na podstawie analizy fragmentów sieci pokarmowych; przedstawia zależności pokarmowe w biocenozie w postaci łańcuchów pokarmowych;"
+  },
+  {
+   "code": "X.12",
+   "text": "wyjaśnia przepływ energii i obieg materii w ekosystemie."
+  },
+  {
+   "code": "XI.1",
+   "text": "przedstawia typy różnorodności biologicznej: genetyczną, gatunkową i ekosystemową;"
+  },
+  {
+   "code": "XI.2",
+   "text": "wymienia główne czynniki geograficzne kształtujące różnorodność gatunkową i ekosystemową Ziemi (klimat, ukształtowanie powierzchni); podaje przykłady miejsc charakteryzujących się szczególnym bogactwem gatunkowym; wykazuje związek między rozmieszczeniem biomów a warunkami klimatycznymi na kuli ziemskiej;"
+  },
+  {
+   "code": "XI.3",
+   "text": "wykazuje wpływ działalności człowieka (intensyfikacji rolnictwa, urbanizacji, industrializacji, rozwoju komunikacji i turystyki) na różnorodność biologiczną;"
+  },
+  {
+   "code": "XI.4",
+   "text": "wyjaśnia znaczenie restytucji i reintrodukcji gatunków dla zachowania różnorodności biologicznej; podaje przykłady restytuowanych gatunków;"
+  },
+  {
+   "code": "XI.5",
+   "text": "uzasadnia konieczność stosowania różnych form ochrony przyrody, w tym Natura 2000;"
+  },
+  {
+   "code": "XI.6",
+   "text": "uzasadnia konieczność współpracy międzynarodowej (CITES, Konwencja o Różnorodności Biologicznej, Agenda 21) dla ochrony różnorodności biologicznej;"
+  },
+  {
+   "code": "XI.7",
+   "text": "przedstawia istotę zrównoważonego rozwoju."
+  },
+  {
+   "code": "ZR I.1.1",
+   "text": "przedstawia znaczenie biologiczne makroelementów, w tym pierwiastków biogennych;"
+  },
+  {
+   "code": "ZR I.1.2",
+   "text": "przedstawia znaczenie biologiczne wybranych mikroelementów (Fe, I, F);"
+  },
+  {
+   "code": "ZR I.1.3",
+   "text": "wyjaśnia rolę wody w życiu organizmów, z uwzględnieniem jej właściwości fizycznych i chemicznych."
+  },
+  {
+   "code": "ZR I.2.1",
+   "text": "przedstawia budowę węglowodanów (uwzględniając wiązania glikozydowe α, β); rozróżnia monosacharydy (glukoza, fruktoza, galaktoza, ryboza, deoksyryboza), disacharydy (sacharoza, laktoza, maltoza), polisacharydy (skrobia, glikogen, celuloza, chityna) i określa znaczenie biologiczne węglowodanów, uwzględniając ich właściwości fizyczne i chemiczne; planuje oraz przeprowadza doświadczenie wykazujące obecność skrobi w materiale biologicznym;"
+  },
+  {
+   "code": "ZR I.2.2",
+   "text": "przedstawia budowę białek (uwzględniając wiązania peptydowe); rozróżnia białka proste i złożone; opisuje strukturę I-, II-, III- i IV-rzędową białek; przedstawia wpływ czynników fizycznych i chemicznych na białko (zjawisko koagulacji i denaturacji); określa biologiczne znaczenie białek (albuminy, globuliny, histony, kolagen, keratyna, hemoglobina, mioglobina); przeprowadza obserwacje wpływu wybranych czynników fizycznych i chemicznych na białko;"
+  },
+  {
+   "code": "ZR I.2.3",
+   "text": "przedstawia budowę lipidów (uwzględniając wiązania estrowe); rozróżnia lipidy proste i złożone, przedstawia właściwości lipidów oraz określa ich znaczenie biologiczne;"
+  },
+  {
+   "code": "ZR I.2.4",
+   "text": "porównuje skład chemiczny i strukturę cząsteczek DNA i RNA, z uwzględnieniem rodzajów wiązań występujących w tych cząsteczkach; określa znaczenie biologiczne kwasów nukleinowych."
+  },
+  {
+   "code": "ZR II.1",
+   "text": "rozpoznaje elementy budowy komórki eukariotycznej na preparacie mikroskopowym, na mikrofotografii, rysunku lub na schemacie;"
+  },
+  {
+   "code": "ZR II.2",
+   "text": "wykazuje związek budowy błony komórkowej z pełnionymi przez nią funkcjami;"
+  },
+  {
+   "code": "ZR II.3",
+   "text": "rozróżnia rodzaje transportu do i z komórki (dyfuzja prosta i wspomagana, transport aktywny, endocytoza i egzocytoza);"
+  },
+  {
+   "code": "ZR II.4",
+   "text": "wyjaśnia rolę błony komórkowej i tonoplastu w procesach osmotycznych; planuje i przeprowadza doświadczenie wykazujące zjawisko osmozy wywołane różnicą stężeń wewnątrz i na zewnątrz komórki; planuje i przeprowadza obserwację zjawiska plazmolizy;"
+  },
+  {
+   "code": "ZR II.5",
+   "text": "przedstawia budowę jądra komórkowego i jego rolę w funkcjonowaniu komórki;"
+  },
+  {
+   "code": "ZR II.6",
+   "text": "opisuje budowę rybosomów, ich powstawanie i pełnioną funkcję oraz określa ich lokalizację w komórce;"
+  },
+  {
+   "code": "ZR II.7",
+   "text": "przedstawia błony wewnątrzkomórkowe jako zintegrowany system strukturalno-funkcjonalny oraz określa jego rolę w kompartmentacji komórki;"
+  },
+  {
+   "code": "ZR II.8",
+   "text": "opisuje budowę mitochondriów i plastydów ze szczególnym uwzględnieniem chloroplastów; dokonuje obserwacji mikroskopowych plastydów w materiale biologicznym;"
+  },
+  {
+   "code": "ZR II.9",
+   "text": "przedstawia argumenty przemawiające za endosymbiotycznym pochodzeniem mitochondriów i chloroplastów;"
+  },
+  {
+   "code": "ZR II.10",
+   "text": "wykazuje związek budowy ściany komórkowej z pełnioną funkcją oraz wskazuje grupy organizmów, u których ona występuje;"
+  },
+  {
+   "code": "ZR II.11",
+   "text": "przedstawia znaczenie wakuoli w funkcjonowaniu komórki roślinnej;"
+  },
+  {
+   "code": "ZR II.12",
+   "text": "przedstawia znaczenie cytoszkieletu w ruchu komórek, transporcie wewnątrzkomórkowym, podziałach komórkowych oraz stabilizacji struktury komórki; dokonuje obserwacji mikroskopowych ruchów cytoplazmy w komórkach roślinnych;"
+  },
+  {
+   "code": "ZR II.13",
+   "text": "wykazuje różnice w budowie komórki prokariotycznej i eukariotycznej;"
+  },
+  {
+   "code": "ZR II.14",
+   "text": "wykazuje różnice w budowie komórki roślinnej, grzybowej i zwierzęcej."
+  },
+  {
+   "code": "ZR III.1.1",
+   "text": "wyjaśnia, na przykładach, pojęcia: szlaku i cyklu metabolicznego;"
+  },
+  {
+   "code": "ZR III.1.2",
+   "text": "porównuje istotę procesów anabolicznych i katabolicznych oraz wykazuje, że są ze sobą powiązane."
+  },
+  {
+   "code": "ZR III.2.1",
+   "text": "wykazuje związek budowy ATP z jego rolą biologiczną;"
+  },
+  {
+   "code": "ZR III.2.2",
+   "text": "przedstawia znaczenie NAD⁺, FAD, NADP⁺ w procesach utleniania i redukcji."
+  },
+  {
+   "code": "ZR III.3.1",
+   "text": "przedstawia charakterystyczne cechy budowy enzymu;"
+  },
+  {
+   "code": "ZR III.3.2",
+   "text": "wyjaśnia, na czym polega swoistość substratowa enzymu oraz opisuje katalizę enzymatyczną;"
+  },
+  {
+   "code": "ZR III.3.3",
+   "text": "przedstawia sposoby regulacji aktywności enzymów (aktywacja, inhibicja);"
+  },
+  {
+   "code": "ZR III.3.4",
+   "text": "wyjaśnia mechanizm sprzężenia zwrotnego ujemnego jako sposobu regulacji przebiegu szlaków metabolicznych;"
+  },
+  {
+   "code": "ZR III.3.5",
+   "text": "wyjaśnia wpływ czynników fizykochemicznych (temperatury, pH, stężenia substratu) na przebieg katalizy enzymatycznej; planuje i przeprowadza doświadczenie badające wpływ różnych czynników na aktywność enzymów (katalaza, proteinaza)."
+  },
+  {
+   "code": "ZR III.4.1",
+   "text": "wykazuje związek budowy chloroplastu z przebiegiem procesu fotosyntezy;"
+  },
+  {
+   "code": "ZR III.4.2",
+   "text": "przedstawia rolę barwników i fotosystemów w procesie fotosyntezy;"
+  },
+  {
+   "code": "ZR III.4.3",
+   "text": "analizuje na podstawie schematu przebieg fazy zależnej od światła oraz fazy niezależnej od światła; wyróżnia substraty i produkty obu faz; wykazuje rolę składników siły asymilacyjnej w fazie niezależnej od światła;"
+  },
+  {
+   "code": "ZR III.4.4",
+   "text": "wyjaśnia mechanizm powstawania ATP w procesie chemiosmozy w chloroplaście;"
+  },
+  {
+   "code": "ZR III.4.5",
+   "text": "opisuje na podstawie schematu fotofosforylację niecykliczną."
+  },
+  {
+   "code": "ZR III.5.1",
+   "text": "wykazuje związek budowy mitochondrium z przebiegiem procesu oddychania komórkowego;"
+  },
+  {
+   "code": "ZR III.5.2",
+   "text": "analizuje na podstawie schematu przebieg glikolizy, reakcji pomostowej i cyklu Krebsa, wyróżnia substraty i produkty tych procesów;"
+  },
+  {
+   "code": "ZR III.5.3",
+   "text": "przedstawia, na czym polega fosforylacja substratowa;"
+  },
+  {
+   "code": "ZR III.5.4",
+   "text": "wyjaśnia mechanizm powstawania ATP w procesie chemiosmozy w mitochondriach (fosforylacja oksydacyjna);"
+  },
+  {
+   "code": "ZR III.5.5",
+   "text": "porównuje drogi przemiany pirogronianu w fermentacji alkoholowej, mleczanowej i w oddychaniu tlenowym;"
+  },
+  {
+   "code": "ZR III.5.6",
+   "text": "wyjaśnia, dlaczego utlenianie substratu energetycznego w warunkach tlenowych dostarcza więcej energii niż w warunkach beztlenowych;"
+  },
+  {
+   "code": "ZR III.5.7",
+   "text": "analizuje na podstawie schematu przebieg glukoneogenezy i glikogenolizy oraz wykazuje związek tych procesów z pozyskiwaniem energii przez komórkę."
+  },
+  {
+   "code": "ZR IV.1",
+   "text": "przedstawia organizację materiału genetycznego w komórce;"
+  },
+  {
+   "code": "ZR IV.2",
+   "text": "wyjaśnia mechanizm replikacji DNA, z uwzględnieniem roli enzymów (helikaza, prymaza, polimeraza DNA, ligaza);"
+  },
+  {
+   "code": "ZR IV.3",
+   "text": "opisuje cykl komórkowy, z uwzględnieniem zmian ilości DNA w poszczególnych jego etapach; uzasadnia konieczność replikacji DNA przed podziałem komórki;"
+  },
+  {
+   "code": "ZR IV.4",
+   "text": "opisuje przebieg kariokinezy podczas mitozy i mejozy;"
+  },
+  {
+   "code": "ZR IV.5",
+   "text": "rozpoznaje (na preparacie mikroskopowym, na schemacie, rysunku, mikrofotografii) poszczególne etapy mitozy i mejozy;"
+  },
+  {
+   "code": "ZR IV.6",
+   "text": "przedstawia znaczenie mitozy i mejozy w zachowaniu ciągłości życia na Ziemi;"
+  },
+  {
+   "code": "ZR IV.7",
+   "text": "wyjaśnia znaczenie procesu crossing-over i niezależnej segregacji chromosomów jako źródeł zmienności rekombinacyjnej i różnorodności biologicznej;"
+  },
+  {
+   "code": "ZR IV.8",
+   "text": "przedstawia apoptozę jako proces warunkujący prawidłowy rozwój i funkcjonowanie organizmów wielokomórkowych."
+  },
+  {
+   "code": "ZR V.1",
+   "text": "wnioskuje na podstawie analizy kladogramów o pokrewieństwie ewolucyjnym organizmów;"
+  },
+  {
+   "code": "ZR V.2",
+   "text": "rozróżnia na drzewie filogenetycznym grupy monofiletyczne, parafiletyczne i polifiletyczne; wykazuje, że klasyfikacja organizmów oparta jest na ich filogenezie;"
+  },
+  {
+   "code": "ZR V.3",
+   "text": "porządkuje hierarchicznie podstawowe rangi taksonomiczne."
+  },
+  {
+   "code": "ZR VI.1",
+   "text": "przedstawia budowę komórki prokariotycznej, z uwzględnieniem różnic w budowie ściany komórkowej bakterii Gram-dodatnich i Gram-ujemnych;"
+  },
+  {
+   "code": "ZR VI.2",
+   "text": "wyjaśnia różnice między archeowcami i bakteriami; przedstawia znaczenie archeowców; przedstawia różnorodność form morfologicznych bakterii;"
+  },
+  {
+   "code": "ZR VI.3",
+   "text": "przedstawia czynności życiowe bakterii: odżywianie (chemoautotrofizm, fotoautotrofizm, heterotrofizm); oddychanie beztlenowe (denitryfikacja, fermentacja) i tlenowe; rozmnażanie;"
+  },
+  {
+   "code": "ZR VI.4",
+   "text": "wykazuje znaczenie procesów płciowych w zmienności genetycznej bakterii;"
+  },
+  {
+   "code": "ZR VI.5",
+   "text": "przedstawia znaczenie bakterii w przyrodzie i dla człowieka, w tym wywołujących choroby człowieka (gruźlica, tężec, borelioza, salmonelloza, kiła, rzeżączka)."
+  },
+  {
+   "code": "ZR VII.1",
+   "text": "przedstawia różnorodność morfologiczną grzybów;"
+  },
+  {
+   "code": "ZR VII.2",
+   "text": "przedstawia czynności życiowe grzybów: odżywianie, oddychanie i rozmnażanie; planuje i przeprowadza doświadczenie wykazujące, że drożdże przeprowadzają fermentację alkoholową;"
+  },
+  {
+   "code": "ZR VII.3",
+   "text": "przedstawia porosty jako organizmy symbiotyczne;"
+  },
+  {
+   "code": "ZR VII.4",
+   "text": "przedstawia drogi zarażenia się i zasady profilaktyki chorób wywołanych przez grzyby (grzybice skóry, narządów płciowych, płuc);"
+  },
+  {
+   "code": "ZR VII.5",
+   "text": "przedstawia znaczenie grzybów, w tym porostów, w przyrodzie i dla człowieka."
+  },
+  {
+   "code": "ZR VIII.1",
+   "text": "przedstawia formy morfologiczne protistów;"
+  },
+  {
+   "code": "ZR VIII.2",
+   "text": "przedstawia czynności życiowe protistów: odżywianie, poruszanie się, rozmnażanie, wydalanie i osmoregulację; zakłada hodowlę protistów słodkowodnych i obserwuje wybrane czynności życiowe tych protistów;"
+  },
+  {
+   "code": "ZR VIII.3",
+   "text": "wykazuje związek budowy protistów ze środowiskiem i trybem ich życia (obecność aparatu ruchu, budowa błony komórkowej, obecność chloroplastów i wodniczek tętniących);"
+  },
+  {
+   "code": "ZR VIII.4",
+   "text": "analizuje na podstawie schematów przebieg cykli rozwojowych protistów i rozróżnia poszczególne fazy jądrowe;"
+  },
+  {
+   "code": "ZR VIII.5",
+   "text": "przedstawia drogi zarażenia się i zasady profilaktyki chorób wywołanych przez protisty (malaria, toksoplazmoza, lamblioza, rzęsistkowica);"
+  },
+  {
+   "code": "ZR VIII.6",
+   "text": "przedstawia znaczenie protistów (w tym prostitów fotosyntetyzujących i symbiotycznych) w przyrodzie i dla człowieka."
+  },
+  {
+   "code": "ZR IX.1.1",
+   "text": "rozróżnia zielenice i krasnorosty;"
+  },
+  {
+   "code": "ZR IX.1.2",
+   "text": "przedstawia znaczenie krasnorostów i zielenic w przyrodzie i dla człowieka."
+  },
+  {
+   "code": "ZR IX.2.1",
+   "text": "określa różnice między warunkami życia w wodzie i na lądzie;"
+  },
+  {
+   "code": "ZR IX.2.2",
+   "text": "przedstawia na przykładzie rodzimych gatunków cechy charakterystyczne mchów, widłakowych, skrzypowych, paprociowych i nasiennych oraz na podstawie tych cech identyfikuje organizm jako przedstawiciela jednej z tych grup;"
+  },
+  {
+   "code": "ZR IX.2.3",
+   "text": "rozpoznaje tkanki roślinne na preparacie mikroskopowym, na schemacie, mikrofotografii, na podstawie opisu i wykazuje związek ich budowy z pełnioną funkcją;"
+  },
+  {
+   "code": "ZR IX.2.4",
+   "text": "przedstawia znaczenie połączeń międzykomórkowych w tkankach roślinnych;"
+  },
+  {
+   "code": "ZR IX.2.5",
+   "text": "wykazuje związek budowy morfologicznej i anatomicznej (pierwotnej i wtórnej) organów wegetatywnych roślin z pełnionymi przez nie funkcjami;"
+  },
+  {
+   "code": "ZR IX.2.6",
+   "text": "przedstawia cechy budowy roślin, które umożliwiły im zasiedlenie środowisk lądowych;"
+  },
+  {
+   "code": "ZR IX.2.7",
+   "text": "uzasadnia, że modyfikacje organów wegetatywnych roślin są adaptacją do różnych warunków środowiska i pełnionych funkcji;"
+  },
+  {
+   "code": "ZR IX.2.8",
+   "text": "przedstawia znaczenie roślin dla człowieka."
+  },
+  {
+   "code": "ZR IX.3.1",
+   "text": "wyjaśnia mechanizmy pobierania oraz transportu wody i soli mineralnych;"
+  },
+  {
+   "code": "ZR IX.3.2",
+   "text": "planuje i przeprowadza obserwację pozwalającą na identyfikację tkanki przewodzącej wodę w roślinie;"
+  },
+  {
+   "code": "ZR IX.3.3",
+   "text": "wykazuje związek zmian potencjału osmotycznego i potencjału wody z otwieraniem i zamykaniem szparek;"
+  },
+  {
+   "code": "ZR IX.3.4",
+   "text": "wykazuje wpływ czynników zewnętrznych (temperatura, światło, wilgotność, ruchy powietrza) na bilans wodny roślin; planuje i przeprowadza doświadczenie określające wpływ czynników zewnętrznych na intensywność transpiracji;"
+  },
+  {
+   "code": "ZR IX.3.5",
+   "text": "opisuje wpływ suszy fizjologicznej na bilans wodny rośliny;"
+  },
+  {
+   "code": "ZR IX.3.6",
+   "text": "podaje dostępne dla roślin formy wybranych makroelementów (N, S);"
+  },
+  {
+   "code": "ZR IX.3.7",
+   "text": "przedstawia znaczenie wybranych makro- i mikroelementów (N, S, Mg, K, P) dla roślin."
+  },
+  {
+   "code": "ZR IX.4.1",
+   "text": "określa drogi, jakimi do liści docierają substraty fotosyntezy;"
+  },
+  {
+   "code": "ZR IX.4.2",
+   "text": "określa drogi, jakimi transportowane są produkty fotosyntezy;"
+  },
+  {
+   "code": "ZR IX.4.3",
+   "text": "przedstawia adaptacje w budowie anatomicznej roślin do wymiany gazowej;"
+  },
+  {
+   "code": "ZR IX.4.4",
+   "text": "analizuje wpływ czynników zewnętrznych i wewnętrznych na przebieg procesu fotosyntezy; planuje i przeprowadza doświadczenie wykazujące wpływ temperatury i natężenia światła na intensywność fotosyntezy;"
+  },
+  {
+   "code": "ZR IX.4.5",
+   "text": "przedstawia udział innych organizmów (bakterie glebowe i symbiotyczne, grzyby) w pozyskiwaniu pokarmu przez rośliny."
+  },
+  {
+   "code": "ZR IX.5.1",
+   "text": "opisuje na podstawie schematów, przemianę pokoleń mchów, paprociowych, widłakowych, skrzypowych, nagonasiennych i okrytonasiennych;"
+  },
+  {
+   "code": "ZR IX.5.2",
+   "text": "przedstawia sposoby bezpłciowego rozmnażania się roślin;"
+  },
+  {
+   "code": "ZR IX.5.3",
+   "text": "przedstawia budowę kwiatów roślin nasiennych;"
+  },
+  {
+   "code": "ZR IX.5.4",
+   "text": "wykazuje związek budowy kwiatu roślin okrytonasiennych ze sposobem ich zapylania;"
+  },
+  {
+   "code": "ZR IX.5.5",
+   "text": "opisuje proces zapłodnienia i powstawania nasion u roślin nasiennych oraz owoców u okrytonasiennych;"
+  },
+  {
+   "code": "ZR IX.5.6",
+   "text": "wykazuje związek budowy owocu ze sposobem rozprzestrzeniania się roślin okrytonasiennych."
+  },
+  {
+   "code": "ZR IX.6.1",
+   "text": "przedstawia budowę nasienia bielmowego;"
+  },
+  {
+   "code": "ZR IX.6.2",
+   "text": "przedstawia wpływ czynników zewnętrznych i wewnętrznych na proces kiełkowania nasion; planuje i przeprowadza doświadczenie określające wpływ wybranych czynników (woda, temperatura, światło) na proces kiełkowania nasion;"
+  },
+  {
+   "code": "ZR IX.6.3",
+   "text": "planuje i przeprowadza doświadczenie wykazujące rolę liścieni we wzroście i rozwoju siewki rośliny;"
+  },
+  {
+   "code": "ZR IX.6.4",
+   "text": "określa rolę auksyn i etylenu w procesach wzrostu i rozwoju roślin."
+  },
+  {
+   "code": "ZR IX.7.1",
+   "text": "przedstawia nastie i tropizmy jako reakcje roślin na bodźce (światło, temperatura, grawitacja, bodźce mechaniczne i chemiczne); planuje i przeprowadza doświadczenie wykazujące różnice geotropizmu korzenia i pędu;"
+  },
+  {
+   "code": "ZR IX.7.2",
+   "text": "przedstawia rolę auksyn w ruchach wzrostowych roślin."
+  },
+  {
+   "code": "ZR X.1",
+   "text": "rozróżnia zwierzęta dwuwarstwowe i trójwarstwowe; owodniowce i bezowodniowce; łożyskowe i bezłożyskowe; skrzelodyszne i płucodyszne; zmiennocieplne i stałocieplne; na podstawie drzewa filogenetycznego wykazuje pokrewieństwo między grupami zwierząt;"
+  },
+  {
+   "code": "ZR X.2",
+   "text": "wykazuje związek trybu życia zwierząt z symetrią ich ciała (promienista i dwuboczna);"
+  },
+  {
+   "code": "ZR X.3",
+   "text": "wymienia cechy pozwalające na rozróżnienie parzydełkowców, płazińców, nicieni, pierścienic, mięczaków, stawonogów (skorupiaków, pajęczaków i owadów) i szkarłupni;"
+  },
+  {
+   "code": "ZR X.4",
+   "text": "wymienia cechy pozwalające na rozróżnienie ryb, płazów, gadów, ssaków i ptaków; na podstawie tych cech identyfikuje organizm jako przedstawiciela jednej z tych grup."
+  },
+  {
+   "code": "ZR XI.1.1",
+   "text": "rozpoznaje tkanki organizmu człowieka na preparacie mikroskopowym, na schemacie, mikrofotografii, na podstawie opisu i wykazuje związek ich budowy z pełnioną funkcją;"
+  },
+  {
+   "code": "ZR XI.1.2",
+   "text": "przedstawia znaczenie połączeń międzykomórkowych w tkankach zwierzęcych;"
+  },
+  {
+   "code": "ZR XI.1.3",
+   "text": "wykazuje związek budowy narządów z pełnioną przez nie funkcją;"
+  },
+  {
+   "code": "ZR XI.1.4",
+   "text": "przedstawia powiązania funkcjonalne między narządami w obrębie układu;"
+  },
+  {
+   "code": "ZR XI.1.5",
+   "text": "przedstawia powiązania funkcjonalne między układami narządów w obrębie organizmu;"
+  },
+  {
+   "code": "ZR XI.1.6",
+   "text": "przedstawia mechanizmy warunkujące homeostazę (termoregulacja, osmoregulacja, stałość składu płynów ustrojowych, ciśnienie krwi);"
+  },
+  {
+   "code": "ZR XI.1.7",
+   "text": "wykazuje związek między wielkością, aktywnością życiową, temperaturą ciała, a zapotrzebowaniem energetycznym organizmu."
+  },
+  {
+   "code": "ZR XI.2.1",
+   "text": "Odżywianie się. Uczeń: a) przedstawia adaptacje w budowie i funkcjonowaniu układów pokarmowych zwierząt do rodzaju pokarmu oraz sposobu jego pobierania, b) rozróżnia trawienie wewnątrzkomórkowe i zewnątrzkomórkowe u zwierząt, c) przedstawia rolę nieorganicznych i organicznych składników pokarmowych w odżywianiu człowieka, w szczególności białek pełnowartościowych i niepełnowartościowych, NNKT, błonnika, witamin, d) przedstawia związek budowy odcinków przewodu pokarmowego człowieka z pełnioną przez nie funkcją, e) przedstawia rolę wydzielin gruczołów i komórek gruczołowych w obróbce pokarmu, f) przedstawia proces trawienia poszczególnych składników pokarmowych w przewodzie pokarmowym człowieka; planuje i przeprowadza doświadczenie sprawdzające warunki trawienia skrobi, g) przedstawia wpływ mikrobiomu na funkcjonowanie organizmu człowieka, h) przedstawia proces wchłaniania poszczególnych produktów trawienia składników pokarmowych w przewodzie pokarmowym człowieka, i) przedstawia rolę wątroby w przemianach substancji wchłoniętych w przewodzie pokarmowym, j) przedstawia rolę ośrodka głodu i sytości w przyjmowaniu pokarmu przez człowieka, k) przedstawia zasady racjonalnego żywienia człowieka, l) przedstawia zaburzenia odżywiania (anoreksja, bulimia) i przewiduje ich skutki zdrowotne, m) podaje przyczyny otyłości u człowieka oraz sposoby jej profilaktyki, n) przedstawia znaczenie badań diagnostycznych (gastroskopia, kolonoskopia, USG) w profilaktyce chorób układu pokarmowego, w tym raka żołądka, raka jelita grubego."
+  },
+  {
+   "code": "ZR XI.2.2",
+   "text": "Odporność. Uczeń: a) rozróżnia odporność wrodzoną (nieswoistą) i nabytą (swoistą) oraz komórkową i humoralną, b) opisuje sposoby nabywania odporności swoistej (czynny i bierny), c) przedstawia narządy i komórki układu odpornościowego człowieka, d) przedstawia rolę mediatorów układu odpornościowego w reakcji odpornościowej (białka ostrej fazy, cytokiny), e) wyjaśnia, na czym polega zgodność tkankowa, i przedstawia jej znaczenie w transplantologii, f) wyjaśnia istotę konfliktu serologicznego i przedstawia znaczenie podawania przeciwciał anty-Rh, g) analizuje zaburzenia funkcjonowania układu odpornościowego (nadmierna i osłabiona odpowiedź immunologiczna) oraz podaje sytuacje wymagające immunosupresji (przeszczepy, alergie, choroby autoimmunologiczne)."
+  },
+  {
+   "code": "ZR XI.2.3",
+   "text": "Wymiana gazowa i krążenie. Uczeń: a) przedstawia warunki umożliwiające i ułatwiające dyfuzję gazów przez powierzchnie wymiany gazowej, b) wykazuje związek lokalizacji (wewnętrzna i zewnętrzna) i budowy powierzchni wymiany gazowej ze środowiskiem życia, c) podaje przykłady narządów wymiany gazowej, wskazując grupy zwierząt, u których występują, d) porównuje budowę płuc gromad kręgowców, e) wyjaśnia mechanizm wymiany gazowej w skrzelach, uwzględniając mechanizm przeciwprądowy, f) wyjaśnia mechanizm wentylacji płuc u płazów, gadów, ptaków i ssaków, g) wykazuje związek między budową a funkcją elementów układu oddechowego człowieka, h) opisuje wymianę gazową w tkankach i płucach, uwzględniając powinowactwo hemoglobiny do tlenu w różnych warunkach pH i temperatury krwi oraz w zależności od ciśnienia parcjalnego tlenu w środowisku zewnętrznym, i) analizuje wpływ czynników zewnętrznych na funkcjonowanie układu oddechowego (tlenek węgla, pyłowe zanieczyszczenie powietrza, dym tytoniowy, smog), j) przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu oddechowego (RTG klatki piersiowej, spirometria, bronchoskopia), k) przedstawia rolę krwi w transporcie gazów oddechowych, l) określa znaczenie krzepnięcia krwi dla zachowania homeostazy organizmu, m) przedstawia rodzaje układów krążenia u zwierząt (otwarte, zamknięte) oraz wykazuje związek między budową układu krążenia a jego funkcją u poznanych grup zwierząt, n) wykazuje związek między budową a funkcją naczyń krwionośnych, o) porównuje, określając tendencje ewolucyjne, budowę serc gromad kręgowców, p) przedstawia budowę serca człowieka oraz krążenie krwi w obiegu płucnym i ustrojowym, q) przedstawia automatyzm pracy serca, r) wykazuje związek między stylem życia i chorobami układu krążenia (miażdżyca, zawał mięśnia sercowego, choroba wieńcowa serca, nadciśnienie tętnicze, udar, żylaki); przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu krążenia (EKG, pomiar ciśnienia tętniczego, badania krwi), s) przedstawia funkcje elementów układu limfatycznego i przedstawia rolę limfy."
+  },
+  {
+   "code": "ZR XI.2.4",
+   "text": "Wydalanie i osmoregulacja. Uczeń: a) wykazuje konieczność regulacji osmotycznej u zwierząt żyjących w różnych środowiskach, b) przedstawia istotę procesu wydalania oraz wymienia substancje, które są wydalane z organizmu, c) wykazuje związek między środowiskiem życia zwierząt i rodzajem wydalanego azotowego produktu przemiany materii, d) przedstawia układy wydalnicze zwierząt, e) przedstawia związek między budową a funkcją narządów układu moczowego człowieka, f) przedstawia proces tworzenia moczu u człowieka oraz wyjaśnia znaczenie regulacji hormonalnej w tym procesie, g) analizuje znaczenie badań diagnostycznych w profilaktyce chorób układu moczowego (badanie ogólne moczu), h) przedstawia dializę jako metodę postępowania medycznego przy niewydolności nerek."
+  },
+  {
+   "code": "ZR XI.2.5",
+   "text": "Regulacja hormonalna. Uczeń: a) wyjaśnia, w jaki sposób hormony steroidowe i niesteroidowe (pochodne aminokwasów i peptydowe) regulują czynności komórek docelowych, b) podaje lokalizacje gruczołów dokrewnych człowieka i wymienia nazwy hormonów przez nie produkowanych, c) wyjaśnia, w jaki sposób koordynowana jest aktywność układów hormonalnego i nerwowego (nadrzędna rola podwzgórza i przysadki), d) wyjaśnia mechanizm sprzężenia zwrotnego ujemnego na osi podwzgórze – przysadka – gruczoł (hormony tarczycy, kory nadnerczy i gonad), e) przedstawia antagonistyczne działanie hormonów na przykładzie regulacji poziomu glukozy i wapnia we krwi, f) wyjaśnia rolę hormonów w reakcji na stres u człowieka, g) przedstawia rolę hormonów w regulacji wzrostu i tempa metabolizmu, h) przedstawia rolę hormonów tkankowych na przykładzie gastryny, erytropoetyny i histaminy, i) określa skutki niedoczynności i nadczynności tarczycy."
+  },
+  {
+   "code": "ZR XI.2.6",
+   "text": "Regulacja nerwowa. Uczeń: a) wyjaśnia istotę powstawania i przewodzenia impulsu nerwowego; wykazuje związek między budową neuronu a przewodzeniem impulsu nerwowego, b) przedstawia działanie synapsy chemicznej, uwzględniając rolę przekaźników chemicznych; podaje przykłady tych neuroprzekaźników, c) przedstawia drogę impulsu nerwowego w łuku odruchowym, d) porównuje rodzaje odruchów i przedstawia rolę odruchów warunkowych w procesie uczenia się, e) przedstawia budowę i funkcje mózgu, rdzenia kręgowego i nerwów człowieka, f) przedstawia rolę autonomicznego układu nerwowego w utrzymaniu homeostazy oraz podaje lokalizacje ośrodków tego układu, g) wyróżnia rodzaje receptorów u zwierząt ze względu na rodzaj odbieranego bodźca, h) wykazuje związek między lokalizacją receptorów w organizmie człowieka a pełnioną funkcją, i) przedstawia budowę oraz działanie oka i ucha człowieka; omawia podstawowe zasady higieny wzroku i słuchu, j) przedstawia budowę i rolę zmysłu smaku i węchu, k) wykazuje biologiczne znaczenie snu, l) wyjaśnia wpływ substancji psychoaktywnych, w tym dopalaczy, na funkcjonowanie organizmu, m) przedstawia wybrane choroby układu nerwowego (depresja, choroba Alzheimera, choroba Parkinsona) oraz znaczenie ich wczesnej diagnostyki dla ograniczenia społecznych skutków tych chorób."
+  },
+  {
+   "code": "ZR XI.2.7",
+   "text": "Poruszanie się. Uczeń: a) przedstawia związek między środowiskiem życia a sposobem poruszania się, b) rozróżnia rodzaje ruchu zwierząt (rzęskowy, mięśniowy), c) analizuje współdziałanie mięśni z różnymi typami szkieletu (hydrauliczny, zewnętrzny, wewnętrzny), d) analizuje budowę szkieletu wewnętrznego (na schemacie, modelu, fotografii) jako wyraz adaptacji do środowiska i trybu życia, e) opisuje współdziałanie mięśni, ścięgien, stawów i kości w ruchu człowieka; f) przedstawia budowę mięśnia szkieletowego (filamenty aktynowe i miozynowe, miofibrylla, włókno mięśniowe, brzusiec mięśnia), g) wyjaśnia, na podstawie schematu, molekularny mechanizm skurczu mięśnia, h) przedstawia sposoby pozyskiwania ATP niezbędnego do skurczu mięśnia, i) przedstawia antagonizm i współdziałanie mięśni w wykonywaniu ruchów, j) rozpoznaje (na modelu, schemacie, rysunku) rodzaje połączeń kości i określa ich funkcje, k) rozpoznaje (na modelu, schemacie, rysunku) kości szkieletu osiowego, obręczy i kończyn człowieka, l) wyjaśnia wpływ odżywiania się (w tym suplementacji) i aktywności fizycznej na rozwój oraz stan kości i mięśni człowieka, m) przedstawia wpływ substancji stosowanych w dopingu na organizm człowieka."
+  },
+  {
+   "code": "ZR XI.2.8",
+   "text": "Pokrycie ciała i termoregulacja. Uczeń: a) przedstawia różne rodzaje pokrycia ciała zwierząt i podaje ich funkcje, b) wykazuje związek między budową a funkcją skóry kręgowców, c) przedstawia przykłady sposobów regulacji temperatury ciała u zwierząt endotermicznych oraz ektotermicznych, d) przedstawia rolę skóry w syntezie prowitaminy D; wykazuje związek nadmiernej ekspozycji na promieniowanie UV z procesem starzenia się skóry oraz zwiększonym ryzykiem wystąpienia chorób i zmian skórnych."
+  },
+  {
+   "code": "ZR XI.2.9",
+   "text": "Rozmnażanie i rozwój. Uczeń: a) porównuje bezpłciowe i płciowe rozmnażanie zwierząt w aspekcie zmienności genetycznej, b) przedstawia na przykładzie wybranych grup zwierząt sposoby rozmnażania bezpłciowego, c) przedstawia istotę rozmnażania płciowego, d) rozróżnia zapłodnienie zewnętrzne i wewnętrzne oraz podaje przykłady grup zwierząt, u których występuje, e) wykazuje związek budowy jaja ze środowiskiem życia, f) analizuje na podstawie schematu cykle rozwojowe zwierząt pasożytniczych; rozróżnia żywicieli pośrednich i ostatecznych, g) rozróżnia rozwój prosty i złożony oraz podaje przykłady zwierząt, u których występuje, h) porównuje przeobrażenie zupełne i niezupełne u owadów, uwzględniając rolę poczwarki w cyklu rozwojowym, i) przedstawia rolę błon płodowych w rozwoju zarodkowym owodniowców, j) przedstawia budowę i funkcje narządów układu rozrodczego męskiego i żeńskiego człowieka, k) analizuje na podstawie schematu proces gametogenezy u człowieka i wskazuje podobieństwa oraz różnice w przebiegu powstawania gamet męskich i żeńskich, l) analizuje na podstawie schematu przebieg cyklu menstruacyjnego, z uwzględnieniem działania hormonów przysadkowych i jajnikowych w jego regulacji, m) przedstawia rolę syntetycznych hormonów (progesteronu i estrogenów) w regulacji cyklu menstruacyjnego, n) przedstawia przebieg ciąży, z uwzględnieniem funkcji łożyska; analizuje wpływ czynników wewnętrznych i zewnętrznych na przebieg ciąży; wyjaśnia istotę i znaczenie badań prenatalnych, o) przedstawia etapy ontogenezy człowieka, uwzględniając skutki wydłużającego się okresu starości."
+  },
+  {
+   "code": "ZR XII.1",
+   "text": "przedstawia budowę wirusów jako bezkomórkowych form infekcyjnych;"
+  },
+  {
+   "code": "ZR XII.2",
+   "text": "przedstawia różnorodność morfologiczną i genetyczną wirusów;"
+  },
+  {
+   "code": "ZR XII.3",
+   "text": "wykazuje związek budowy wirusów ze sposobem infekowania komórek;"
+  },
+  {
+   "code": "ZR XII.4",
+   "text": "porównuje cykle infekcyjne wirusów (lityczny i lizogeniczny);"
+  },
+  {
+   "code": "ZR XII.5",
+   "text": "wyjaśnia mechanizm odwrotnej transkrypcji i jego znaczenie w namnażaniu retrowirusów;"
+  },
+  {
+   "code": "ZR XII.6",
+   "text": "przedstawia drogi rozprzestrzeniania się i zasady profilaktyki chorób człowieka wywoływanych przez wirusy (wścieklizna, AIDS, schorzenia wywołane zakażeniem HPV, grypa, odra, ospa, różyczka, świnka, WZW typu A, B i C);"
+  },
+  {
+   "code": "ZR XII.7",
+   "text": "przedstawia znaczenie wirusów w przyrodzie i dla człowieka."
+  },
+  {
+   "code": "ZR XIII.1",
+   "text": "porównuje strukturę genu organizmu prokariotycznego i eukariotycznego;"
+  },
+  {
+   "code": "ZR XIII.2",
+   "text": "opisuje proces transkrypcji, z uwzględnieniem roli polimerazy RNA;"
+  },
+  {
+   "code": "ZR XIII.3",
+   "text": "opisuje proces obróbki potranskrypcyjnej u organizmów eukariotycznych;"
+  },
+  {
+   "code": "ZR XIII.4",
+   "text": "przedstawia cechy kodu genetycznego;"
+  },
+  {
+   "code": "ZR XIII.5",
+   "text": "opisuje proces translacji i przedstawia znaczenie modyfikacji potranslacyjnej białek;"
+  },
+  {
+   "code": "ZR XIII.6",
+   "text": "porównuje przebieg ekspresji informacji genetycznej w komórce prokariotycznej i eukariotycznej;"
+  },
+  {
+   "code": "ZR XIII.7",
+   "text": "przedstawia istotę regulacji ekspresji genów u organizmów eukariotycznych."
+  },
+  {
+   "code": "ZR XIV.1.1",
+   "text": "zapisuje i analizuje krzyżówki (w tym krzyżówki testowe) oraz określa prawdopodobieństwo wystąpienia określonych genotypów i fenotypów oraz stosunek fenotypowy w pokoleniach potomnych, w tym cech warunkowanych przez allele wielokrotne;"
+  },
+  {
+   "code": "ZR XIV.1.2",
+   "text": "przedstawia dziedziczenie jednogenowe, dwugenowe i wielogenowe (dominacja pełna, dominacja niepełna, kodominacja, współdziałanie dwóch lub większej liczby genów);"
+  },
+  {
+   "code": "ZR XIV.1.3",
+   "text": "przedstawia główne założenia chromosomowej teorii dziedziczności Morgana;"
+  },
+  {
+   "code": "ZR XIV.1.4",
+   "text": "analizuje dziedziczenie cech sprzężonych; oblicza odległość między genami; na podstawie odległości między genami określa kolejność ich ułożenia na chromosomie;"
+  },
+  {
+   "code": "ZR XIV.1.5",
+   "text": "wyjaśnia istotę dziedziczenia pozajądrowego;"
+  },
+  {
+   "code": "ZR XIV.1.6",
+   "text": "przedstawia determinację oraz dziedziczenie płci;"
+  },
+  {
+   "code": "ZR XIV.1.7",
+   "text": "przedstawia dziedziczenie cech sprzężonych z płcią;"
+  },
+  {
+   "code": "ZR XIV.1.8",
+   "text": "analizuje rodowody i na ich podstawie ustala sposób dziedziczenia danej cechy."
+  },
+  {
+   "code": "ZR XIV.2.1",
+   "text": "opisuje zmienność jako różnorodność fenotypową osobników w populacji;"
+  },
+  {
+   "code": "ZR XIV.2.2",
+   "text": "przedstawia typy zmienności genetycznej (rekombinacyjna i mutacyjna);"
+  },
+  {
+   "code": "ZR XIV.2.3",
+   "text": "rozróżnia ciągłą i nieciągłą zmienność cechy; wyjaśnia genetyczne podłoże tych zmienności;"
+  },
+  {
+   "code": "ZR XIV.2.4",
+   "text": "przedstawia źródła zmienności rekombinacyjnej;"
+  },
+  {
+   "code": "ZR XIV.2.5",
+   "text": "przedstawia rodzaje mutacji genowych oraz określa ich skutki;"
+  },
+  {
+   "code": "ZR XIV.2.6",
+   "text": "przedstawia rodzaje aberracji chromosomowych (strukturalnych i liczbowych) oraz określa ich skutki;"
+  },
+  {
+   "code": "ZR XIV.2.7",
+   "text": "określa na podstawie analizy rodowodu lub kariotypu podłoże genetyczne chorób człowieka (mukowiscydoza, fenyloketonuria, pląsawica Huntingtona, hemofilia, daltonizm, zespół Klinefeltera, zespół Turnera, zespół Downa);"
+  },
+  {
+   "code": "ZR XIV.2.8",
+   "text": "wykazuje związek między narażeniem organizmu na działanie czynników mutagennych (fizycznych, chemicznych, biologicznych) a zwiększonym ryzykiem wystąpienia chorób;"
+  },
+  {
+   "code": "ZR XIV.2.9",
+   "text": "przedstawia transformację nowotworową komórek jako następstwo mutacji w obrębie genów kodujących białka regulujące cykl komórkowy oraz odpowiedzialnych za naprawę DNA."
+  },
+  {
+   "code": "ZR XV.1",
+   "text": "rozróżnia biotechnologię tradycyjną i molekularną;"
+  },
+  {
+   "code": "ZR XV.2",
+   "text": "przedstawia współczesne zastosowania metod biotechnologii tradycyjnej w przemyśle farmaceutycznym, spożywczym, rolnictwie, biodegradacji i oczyszczaniu ścieków;"
+  },
+  {
+   "code": "ZR XV.3",
+   "text": "przedstawia narzędzia wykorzystywane w biotechnologii molekularnej (enzymy: polimerazy, ligazy i enzymy restrykcyjne) i określa ich zastosowania;"
+  },
+  {
+   "code": "ZR XV.4",
+   "text": "przedstawia istotę technik stosowanych w inżynierii genetycznej (hybrydyzacja DNA, analiza restrykcyjna i elektroforeza DNA, metoda PCR, sekwencjonowanie DNA metodą Sangera);"
+  },
+  {
+   "code": "ZR XV.5",
+   "text": "przedstawia zastosowania wybranych technik inżynierii genetycznej w medycynie sądowej, kryminalistyce, diagnostyce chorób;"
+  },
+  {
+   "code": "ZR XV.6",
+   "text": "wyjaśnia, czym jest organizm transgeniczny i GMO; przedstawia sposoby otrzymywania organizmów transgenicznych;"
+  },
+  {
+   "code": "ZR XV.7",
+   "text": "przedstawia potencjalne korzyści i zagrożenia wynikające z zastosowania organizmów modyfikowanych genetycznie w rolnictwie, przemyśle, medycynie i badaniach naukowych; podaje przykłady produktów otrzymanych z wykorzystaniem modyfikowanych genetycznie organizmów;"
+  },
+  {
+   "code": "ZR XV.8",
+   "text": "opisuje klonowanie organizmów metodą transferu jąder komórkowych i metodą rozdziału komórek zarodka na wczesnych etapach jego rozwoju oraz przedstawia zastosowania tych metod;"
+  },
+  {
+   "code": "ZR XV.9",
+   "text": "przedstawia sposoby otrzymywania i pozyskiwania komórek macierzystych oraz ich zastosowania w medycynie;"
+  },
+  {
+   "code": "ZR XV.10",
+   "text": "przedstawia sytuacje, w których zasadne jest korzystanie z poradnictwa genetycznego;"
+  },
+  {
+   "code": "ZR XV.11",
+   "text": "przedstawia ogólną zasadę działania terapii genowej;"
+  },
+  {
+   "code": "ZR XV.12",
+   "text": "przedstawia szanse i zagrożenia wynikające z zastosowań biotechnologii molekularnej;"
+  },
+  {
+   "code": "ZR XV.13",
+   "text": "dyskutuje o problemach społecznych i etycznych związanych z rozwojem inżynierii genetycznej oraz formułuje własne opinie w tym zakresie."
+  },
+  {
+   "code": "ZR XVI.1",
+   "text": "przedstawia podstawowe źródła wiedzy o mechanizmach i przebiegu ewolucji;"
+  },
+  {
+   "code": "ZR XVI.2",
+   "text": "określa pokrewieństwo ewolucyjne gatunków na podstawie analizy drzewa filogenetycznego;"
+  },
+  {
+   "code": "ZR XVI.3",
+   "text": "przedstawia rodzaje zmienności i wykazuje znaczenie zmienności genetycznej w procesie ewolucji;"
+  },
+  {
+   "code": "ZR XVI.4",
+   "text": "wyjaśnia mechanizm działania doboru naturalnego i przedstawia jego rodzaje (stabilizujący, kierunkowy i różnicujący);"
+  },
+  {
+   "code": "ZR XVI.5",
+   "text": "wykazuje, że dzięki doborowi naturalnemu organizmy zyskują nowe cechy adaptacyjne;"
+  },
+  {
+   "code": "ZR XVI.6",
+   "text": "określa warunki, w jakich zachodzi dryf genetyczny;"
+  },
+  {
+   "code": "ZR XVI.7",
+   "text": "przedstawia przyczyny zmian częstości alleli w populacji;"
+  },
+  {
+   "code": "ZR XVI.8",
+   "text": "przedstawia założenia prawa Hardy’ego – Weinberga;"
+  },
+  {
+   "code": "ZR XVI.9",
+   "text": "stosuje równanie Hardy’ego – Weinberga do obliczenia częstości alleli, genotypów i fenotypów w populacji;"
+  },
+  {
+   "code": "ZR XVI.10",
+   "text": "przedstawia gatunek jako izolowaną pulę genową;"
+  },
+  {
+   "code": "ZR XVI.11",
+   "text": "przedstawia mechanizm powstawania gatunków wskutek specjacji allopatrycznej i sympatrycznej;"
+  },
+  {
+   "code": "ZR XVI.12",
+   "text": "opisuje warunki, w jakich zachodzi radiacja adaptacyjna oraz ewolucja zbieżna;"
+  },
+  {
+   "code": "ZR XVI.13",
+   "text": "rozpoznaje, na podstawie opisu, schematu, rysunku, konwergencję i dywergencję;"
+  },
+  {
+   "code": "ZR XVI.14",
+   "text": "porządkuje chronologicznie formy kopalne człowiekowatych, wskazując na ich cechy charakterystyczne;"
+  },
+  {
+   "code": "ZR XVI.15",
+   "text": "określa pokrewieństwo człowieka z innymi zwierzętami na podstawie analizy drzewa rodowego;"
+  },
+  {
+   "code": "ZR XVI.16",
+   "text": "przedstawia podobieństwa między człowiekiem a innymi naczelnymi; przedstawia cechy odróżniające człowieka od małp człekokształtnych."
+  },
+  {
+   "code": "ZR XVII.1.1",
+   "text": "rozróżnia czynniki biotyczne i abiotyczne oddziałujące na organizmy;"
+  },
+  {
+   "code": "ZR XVII.1.2",
+   "text": "przedstawia elementy niszy ekologicznej organizmu; rozróżnia niszę ekologiczną od siedliska;"
+  },
+  {
+   "code": "ZR XVII.1.3",
+   "text": "wyjaśnia, czym jest tolerancja ekologiczna;"
+  },
+  {
+   "code": "ZR XVII.1.4",
+   "text": "wykazuje znaczenie organizmów o wąskim zakresie tolerancji ekologicznej w bioindykacji;"
+  },
+  {
+   "code": "ZR XVII.1.5",
+   "text": "określa środowisko życia organizmu na podstawie jego tolerancji ekologicznej na określony czynnik;"
+  },
+  {
+   "code": "ZR XVII.1.6",
+   "text": "przedstawia adaptacje form ekologicznych roślin do życia w różnych siedliskach."
+  },
+  {
+   "code": "ZR XVII.2.1",
+   "text": "przedstawia istotę teorii metapopulacji oraz określa znaczenie migracji w przepływie genów dla przetrwania gatunku w środowisku;"
+  },
+  {
+   "code": "ZR XVII.2.2",
+   "text": "charakteryzuje populację, określając jej cechy (liczebność, zagęszczenie, struktura przestrzenna, wiekowa i płciowa); dokonuje obserwacji cech populacji wybranego gatunku."
+  },
+  {
+   "code": "ZR XVII.3.1",
+   "text": "wyjaśnia znaczenie zależności nieantagonistycznych (mutualizm obligatoryjny i fakultatywny, komensalizm) w ekosystemie i podaje ich przykłady;"
+  },
+  {
+   "code": "ZR XVII.3.2",
+   "text": "przedstawia skutki konkurencji wewnątrzgatunkowej i międzygatunkowej;"
+  },
+  {
+   "code": "ZR XVII.3.3",
+   "text": "wyjaśnia zmiany liczebności populacji w układzie zjadający i zjadany;"
+  },
+  {
+   "code": "ZR XVII.3.4",
+   "text": "przedstawia adaptacje drapieżników, pasożytów i roślinożerców do zdobywania pokarmu;"
+  },
+  {
+   "code": "ZR XVII.3.5",
+   "text": "przedstawia adaptacje obronne ofiar drapieżników, żywicieli pasożytów oraz zjadanych roślin;"
+  },
+  {
+   "code": "ZR XVII.3.6",
+   "text": "określa zależności pokarmowe w ekosystemie na podstawie analizy fragmentów sieci pokarmowych; przedstawia zależności pokarmowe w biocenozie w postaci łańcuchów pokarmowych;"
+  },
+  {
+   "code": "ZR XVII.3.7",
+   "text": "wyjaśnia przepływ energii i obieg materii w ekosystemie;"
+  },
+  {
+   "code": "ZR XVII.3.8",
+   "text": "opisuje obieg węgla i azotu w przyrodzie, wykazując rolę różnych grup organizmów w tych obiegach;"
+  },
+  {
+   "code": "ZR XVII.3.9",
+   "text": "przedstawia sukcesję jako proces przemiany ekosystemu w czasie."
+  },
+  {
+   "code": "ZR XVIII.1",
+   "text": "przedstawia typy różnorodności biologicznej: genetyczną, gatunkową i ekosystemową;"
+  },
+  {
+   "code": "ZR XVIII.2",
+   "text": "wymienia główne czynniki geograficzne kształtujące różnorodność gatunkową i ekosystemową Ziemi (klimat, ukształtowanie powierzchni); podaje przykłady miejsc charakteryzujących się szczególnym bogactwem gatunkowym; podaje przykłady endemitów jako gatunków unikatowych dla danego miejsca regionu; wykazuje związek między rozmieszczeniem biomów a warunkami klimatycznymi na kuli ziemskiej;"
+  },
+  {
+   "code": "ZR XVIII.3",
+   "text": "wykazuje wpływ działalności człowieka (intensyfikacji rolnictwa, urbanizacji, industrializacji, rozwoju komunikacji i turystyki) na różnorodność biologiczną;"
+  },
+  {
+   "code": "ZR XVIII.4",
+   "text": "wyjaśnia znaczenie restytucji i reintrodukcji gatunków dla zachowania różnorodności biologicznej; podaje przykłady restytuowanych gatunków;"
+  },
+  {
+   "code": "ZR XVIII.5",
+   "text": "uzasadnia konieczność stosowania różnych form ochrony przyrody, w tym Natura 2000;"
+  },
+  {
+   "code": "ZR XVIII.6",
+   "text": "uzasadnia konieczność współpracy międzynarodowej (CITES, Konwencja o Różnorodności Biologicznej, Agenda 21) dla ochrony różnorodności biologicznej;"
+  },
+  {
+   "code": "ZR XVIII.7",
+   "text": "przedstawia istotę zrównoważonego rozwoju."
+  }
+ ]
+}

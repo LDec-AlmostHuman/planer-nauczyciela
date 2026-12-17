@@ -1,0 +1,412 @@
+{
+ "subject": "edukacja_obywatelska",
+ "school_type": "bs1",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły I stopnia - edukacja obywatelska - załącznik nr 1 do rozporządzenia Ministra Edukacji z 14 lipca 2026 r. (Dz.U. 2026 poz. 1012), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/1012",
+ "published": "2026-07-29",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Ja i społeczeństwo. Pytanie wiodące: Co to znaczy być dobrym obywatelem / dobrą obywatelką?"
+  },
+  {
+   "code": "I.F",
+   "title": "Wymagania fakultatywne (nauczyciel realizuje przynajmniej jedno z wymagań fakultatywnych)"
+  },
+  {
+   "code": "II",
+   "title": "Szkoła jako wspólnota. Pytanie wiodące: Jak wspólnie tworzymy szkołę?"
+  },
+  {
+   "code": "II.F",
+   "title": "Wymagania fakultatywne (nauczyciel realizuje przynajmniej jedno z wymagań fakultatywnych)"
+  },
+  {
+   "code": "III",
+   "title": "Społeczność lokalna i regionalna. Pytanie wiodące: Jak budujemy wspólnotę lokalną i regionalną?"
+  },
+  {
+   "code": "III.F",
+   "title": "Wymagania fakultatywne (nauczyciel realizuje przynajmniej jedno z wymagań fakultatywnych)"
+  },
+  {
+   "code": "IV",
+   "title": "Demokracja i prawo. Pytanie wiodące: Jak demokracja i Konstytucja Rzeczypospolitej Polskiej chronią nasze prawa?"
+  },
+  {
+   "code": "IV.F",
+   "title": "Wymagania fakultatywne (nauczyciel realizuje przynajmniej jedno z wymagań fakultatywnych)"
+  },
+  {
+   "code": "V",
+   "title": "Polska – władza, świat polityki i sfera publiczna. Pytanie wiodące: Jak działa państwo?"
+  },
+  {
+   "code": "V.F",
+   "title": "Wymagania fakultatywne (nauczyciel realizuje przynajmniej jedno z wymagań fakultatywnych)"
+  },
+  {
+   "code": "VI",
+   "title": "Polska w Europie. Pytanie wiodące: Jakiej Unii Europejskiej chcemy?"
+  },
+  {
+   "code": "VI.F",
+   "title": "Wymagania fakultatywne (nauczyciel realizuje przynajmniej jedno z wymagań fakultatywnych)"
+  },
+  {
+   "code": "VII",
+   "title": "Świat globalnych zależności. Pytanie wiodące: Jak my wpływamy na świat i jak świat wpływa na nas?"
+  },
+  {
+   "code": "VII.F",
+   "title": "Wymagania fakultatywne (nauczyciel realizuje przynajmniej jedno z wymagań fakultatywnych)"
+  },
+  {
+   "code": "D",
+   "title": "Wymagania szczegółowe dotyczące działań obywatelskich"
+  },
+  {
+   "code": "D.1",
+   "title": "Działania obywatelskie są sposobem nabywania praktycznych umiejętności obywatelskich oraz rozwijania postaw patriotycznych i sprawczości"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "wyjaśnia, czym jest patriotyzm, i wskazuje różne formy oraz sposoby wyrażania identyfikacji z ojczyzną i troski o ojczyznę; rozumie, co to znaczy być dobrym obywatelem (w przeszłości i obecnie);"
+  },
+  {
+   "code": "I.2",
+   "text": "rozpoznaje przykłady ksenofobii, stereotypów i uprzedzeń oraz dyskryminacji, w tym mowy nienawiści, a także reaguje na ich przejawy w swoim otoczeniu;"
+  },
+  {
+   "code": "I.3",
+   "text": "identyfikuje zachowania, które budują współpracę i zaufanie w grupie, oraz takie, które prowadzą do konfliktów i podziałów; stosuje wybrane metody rozwiązywania konfliktów w grupie."
+  },
+  {
+   "code": "I.F.1",
+   "text": "identyfikuje, co łączy, a co dzieli społeczeństwo polskie, z czego możemy być dumni jako państwo, oraz formułuje w tej sprawie opinię;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "I.F.2",
+   "text": "na wybranych przykładach analizuje wpływ swoich codziennych, indywidualnych wyborów na otoczenie, w tym na środowisko naturalne i innych ludzi;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "I.F.3",
+   "text": "identyfikuje na podstawie zebranych informacji wyzwania społeczne istotne dla młodego pokolenia oraz proponuje możliwe działania w danym obszarze;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "I.F.4",
+   "text": "na podstawie wiarygodnych źródeł informacji weryfikuje wybraną teorię spiskową i wskazuje jej wpływ na społeczeństwo;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "I.F.5",
+   "text": "wyjaśnia, na czym polega obywatelski obowiązek obrony ojczyzny, a także formułuje opinię w sprawie różnych obowiązków w tym zakresie.",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "II.1",
+   "text": "identyfikuje szkolne reguły określone w statucie oraz prawa i obowiązki uczniowskie oraz reaguje w sytuacjach naruszenia reguł;"
+  },
+  {
+   "code": "II.2",
+   "text": "wyjaśnia, czym jest samorządność uczniowska, w tym samorząd klasowy, szkolny i rada szkoły, oraz wymienia sposoby włączania uczniów w decydowanie o sprawach szkoły i wie, jak je zastosować w praktyce."
+  },
+  {
+   "code": "II.F.1",
+   "text": "rozpoznaje problemy i potrzeby społeczności szkolnej, w miarę możliwości (samodzielnie lub zespołowo) podejmuje działanie w tej sprawie;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "II.F.2",
+   "text": "analizuje różne aspekty funkcjonowania systemu oświaty, w tym szkolnictwa zawodowego; wyjaśnia znaczenie obowiązku nauki i korzyści z jego realizacji;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "II.F.3",
+   "text": "wyjaśnia, czym są mediacje i kiedy mogą być stosowane; wymienia korzyści wynikające z wykorzystania mediacji w konfliktach rówieśniczych i szkolnych; gdy jest to możliwe, w sytuacjach spornych odwołuje się do mediacji.",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "III.1",
+   "text": "porównuje zadania samorządu terytorialnego (w szczególności gminy i powiatu) oraz rozumie wpływ samorządu na własne życie; wie, jak może wpłynąć na decyzje organów władzy lokalnej;"
+  },
+  {
+   "code": "III.2",
+   "text": "opisuje znaczenie wolontariatu jako formy aktywności obywatelskiej; wie, na czym polega budżet obywatelski, inicjatywa lokalna, fundusz sołecki, oraz w miarę możliwości wykorzystuje wybraną formę w sprawie ważnej dla siebie lub społeczności;"
+  },
+  {
+   "code": "III.3",
+   "text": "jest przygotowany do załatwienia podstawowych spraw urzędowych ważnych dla młodych obywateli oraz wypełnia wybrany formularz lub wniosek; odnajduje informacje o nieodpłatnej pomocy prawnej."
+  },
+  {
+   "code": "III.F.1",
+   "text": "identyfikuje dziedzictwo budujące lokalną tożsamość; wyszukuje i poznaje sylwetki żyjących współcześnie lub historycznych patriotów lokalnych, osób ważnych dla społeczności lokalnej, formułuje opinię na ich temat;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "III.F.2",
+   "text": "wyjaśnia, na czym polega prawo dostępu do informacji publicznej i jego znaczenie jako mechanizmu kontroli obywatelskiej; w miarę możliwości wykorzystuje je;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "III.F.3",
+   "text": "wyszukuje aktualne informacje o pracach rady gminy lub miasta oraz samodzielnie lub w zespole wybiera i śledzi interesujące go zagadnienie, a także przedstawia efekty swojej pracy;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "III.F.4",
+   "text": "samodzielnie lub w zespole poznaje oraz prezentuje lokalnie działające organizacje pozarządowe, wymienia formy ich wspierania, w tym wolontariat; w miarę możliwości angażuje się w działalność organizacji;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "III.F.5",
+   "text": "opisuje wybrane potrzeby społeczności lokalnej dotykające młodych ludzi oraz proponowane rozwiązania; w miarę możliwości sygnalizuje je przedstawicielom władz lokalnych.",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "IV.1",
+   "text": "na przykładzie Polski po 1945 r. wymienia cechy ustrojów totalitarnego oraz autorytarnego i odróżnia je od demokracji;"
+  },
+  {
+   "code": "IV.2",
+   "text": "wskazuje kluczowe etapy procesu demokratyzacji Polski po 1989 r. oraz – wykorzystując doświadczenia świadków historii – przedstawia polityczne, gospodarcze i społeczne konsekwencje transformacji;"
+  },
+  {
+   "code": "IV.3",
+   "text": "korzystając z Konstytucji Rzeczypospolitej Polskiej, wymienia podstawowe zasady demokratycznego państwa prawa, a także wyjaśnia ich wpływ na życie codzienne obywateli;"
+  },
+  {
+   "code": "IV.4",
+   "text": "wyjaśnia znaczenie wyborów w systemie demokratycznym; opisuje bierne i czynne prawo wyborcze; argumentuje na rzecz świadomego udziału w głosowaniu;"
+  },
+  {
+   "code": "IV.5",
+   "text": "na przykładzie wybranych problemów prawnych wyjaśnia znaczenie najważniejszych dla młodzieży i młodych dorosłych instytucji prawa cywilnego i rodzinnego oraz potrafi wyszukać obowiązujące w tym zakresie akty normatywne;"
+  },
+  {
+   "code": "IV.6",
+   "text": "wymienia podstawowe prawa człowieka i obywatela oraz identyfikuje przykłady łamania tych praw, a także podejmuje o nich dyskusję;"
+  },
+  {
+   "code": "IV.7",
+   "text": "nazywa mechanizmy ochrony praw człowieka i obywatela, wie, jak zgłosić ich naruszenie, w tym przez kontakt z organami państwowymi i międzynarodowymi powołanymi w tym celu;"
+  },
+  {
+   "code": "IV.8",
+   "text": "rozróżnia pracę wykonywaną na podstawie stosunku pracy (umowa o pracę), pracę wykonywaną na podstawie innego stosunku prawnego stanowiącego podstawę świadczenia pracy lub usług (umowy cywilnoprawne), wolontariat, staż i praktyki, a także identyfikuje prawa i obowiązki osoby związanej takimi umowami oraz sposoby ochrony tych praw."
+  },
+  {
+   "code": "IV.F.1",
+   "text": "identyfikuje współczesne zagrożenia dla demokracji i inicjatywy, które im przeciwdziałają, formułuje opinię w tej sprawie;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "IV.F.2",
+   "text": "wymienia własne prawa i obowiązki w relacji z instytucjami publicznymi oraz funkcjonariuszami publicznymi, w tym z policją, prokuraturą, sądem, oraz wie, jak ich bronić w sytuacji naruszenia;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "IV.F.3",
+   "text": "na wybranych przykładach wyjaśnia najważniejsze instytucje prawa karnego oraz identyfikuje prawa przysługujące obywatelowi w sprawie karnej, potrafi wyszukać obowiązujące w tym zakresie akty normatywne;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "IV.F.4",
+   "text": "wskazuje podstawowe sposoby ochrony własnych danych osobowych oraz wyjaśnia formy naruszania dóbr osobistych, szczególnie w Internecie; potrafi zgłosić naruszenie dóbr osobistych.",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "V.1",
+   "text": "identyfikuje kompetencje i strukturę władzy ustawodawczej w Rzeczypospolitej Polskiej; wyszukuje informacje o wybranym parlamentarzyście ze swojego okręgu i jego aktywności politycznej;"
+  },
+  {
+   "code": "V.2",
+   "text": "identyfikuje kompetencje Prezydenta Rzeczypospolitej Polskiej oraz samodzielnie lub w zespole analizuje przykładowe działanie podjęte przez Prezydenta Rzeczypospolitej Polskiej w ramach wybranych uprawnień konstytucyjnych;"
+  },
+  {
+   "code": "V.3",
+   "text": "wskazuje kompetencje Rady Ministrów; wyszukuje informacje na temat bieżącego działania wybranego ministerstwa i dyskutuje o nich z innymi;"
+  },
+  {
+   "code": "V.4",
+   "text": "rozumie strukturę władzy sądowniczej (Sąd Najwyższy, sądy powszechne, sądy administracyjne i sądy wojskowe, Trybunał Konstytucyjny oraz Trybunał Stanu) i potrafi wskazać jej znaczenie dla obywatela;"
+  },
+  {
+   "code": "V.5",
+   "text": "wyszukuje informacje na temat partii politycznych, które znajdują się w parlamencie Rzeczypospolitej Polskiej, oraz na przykładzie wybranego zagadnienia wskazuje podobieństwa i główne różnice programowe;"
+  },
+  {
+   "code": "V.6",
+   "text": "rozumie, czym jest społeczeństwo obywatelskie i jakie ma znaczenie dla sprawnego funkcjonowania państwa; wyszukuje informacje na temat wybranych instytucji społeczeństwa obywatelskiego oraz sposobów ich wspierania;"
+  },
+  {
+   "code": "V.7",
+   "text": "wyjaśnia wpływ mediów tradycyjnych i społecznościowych na przekonania i postawy jednostek, funkcjonowanie społeczeństwa i państwa; rozumie konsekwencje i zagrożenia związane z upowszechnianiem niesprawdzonych informacji;"
+  },
+  {
+   "code": "V.8",
+   "text": "wyszukuje wiarygodne i rzetelne źródła informacji na wybrane tematy społeczno-polityczne oraz identyfikuje przykłady manipulacji i dezinformacji oraz fałszywe informacje, a także potrafi je weryfikować."
+  },
+  {
+   "code": "V.F.1",
+   "text": "samodzielnie lub w zespole wyszukuje informacje na temat kampanii wyborczej i programów partii oraz odróżnia fakty od opinii i weryfikuje informacje;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "V.F.2",
+   "text": "wyjaśnia wpływ Kościoła katolickiego na proces demokratyzacji życia publicznego w Polsce do 1989 r. i formułuje opinię w tej sprawie;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "V.F.3",
+   "text": "wyjaśnia wpływ ruchu społecznego „Solidarność” na przemiany polityczne i społeczne w Polsce w drugiej połowie XX w.;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "V.F.4",
+   "text": "wie, czym jest e-administracja, podaje przykłady spraw obywatelskich, które można załatwić zdalnie, i potrafi to zrobić.",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "VI.1",
+   "text": "opisuje genezę powstania Unii Europejskiej, rozróżnia jej główne instytucje (Rada Europejska, Rada Unii Europejskiej, Komisja Europejska, Parlament Europejski oraz Trybunał Sprawiedliwości Unii Europejskiej) i wyszukuje informacje na temat udziału Polski w instytucjach Unii Europejskiej;"
+  },
+  {
+   "code": "VI.2",
+   "text": "samodzielnie lub w zespole ocenia bilans członkostwa Polski w Unii Europejskiej oraz bierze udział w dyskusji na jego temat;"
+  },
+  {
+   "code": "VI.3",
+   "text": "wyszukuje informacje na temat możliwości własnego rozwoju (edukacja, praca, wolontariat) przy wsparciu programów Unii Europejskiej i wie, jak je wykorzystać."
+  },
+  {
+   "code": "VI.F.1",
+   "text": "formułuje opinię na temat pogłębiania i poszerzania integracji europejskiej oraz podejmuje dyskusję na temat tych procesów;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "VI.F.2",
+   "text": "wymienia podstawowe założenia wybranej polityki wspólnotowej oraz wyjaśnia jej wpływ na własną okolicę i Polskę, a także formułuje opinię na jej temat.",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "VII.1",
+   "text": "identyfikuje polityczne, gospodarcze, finansowe, społeczne i ekologiczne zależności między Polską a resztą świata oraz wskazuje ich przyczyny, w tym historyczne, i konsekwencje;"
+  },
+  {
+   "code": "VII.2",
+   "text": "wyjaśnia czynniki wpływające na bezpieczeństwo Polski, w tym rolę NATO i ONZ; formułuje opinię i dyskutuje na temat wybranych zagrożeń dla bezpieczeństwa;"
+  },
+  {
+   "code": "VII.3",
+   "text": "identyfikuje najważniejsze problemy globalne, w tym w zakresie zrównoważonego rozwoju, oraz na wybranym przykładzie wyjaśnia konieczność międzynarodowej współpracy w celu ich rozwiązania;"
+  },
+  {
+   "code": "VII.4",
+   "text": "wymienia przyczyny i konsekwencje kryzysu klimatycznego i wyszukuje informacje na temat działań na rzecz jego powstrzymania oraz w miarę możliwości angażuje się w wybrane działania."
+  },
+  {
+   "code": "VII.F.1",
+   "text": "wyjaśnia, na czym polegają zasady odpowiedzialnej konsumpcji i patriotyzmu gospodarczego, oraz w miarę możliwości je stosuje;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "VII.F.2",
+   "text": "rozróżnia przytaczane w debacie informacje od opinii na temat konsekwencji ruchów migracyjnych na świecie, a także formułuje i prezentuje swoje stanowisko w tym zakresie;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "VII.F.3",
+   "text": "podaje przyczyny wybranego konfliktu międzynarodowego oraz identyfikuje jego konsekwencje;",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "VII.F.4",
+   "text": "wymienia zadania przedstawicielstw dyplomatycznych Rzeczypospolitej Polskiej; potrafi korzystać z pomocy służb konsularnych podczas przygotowań do wyjazdu i w czasie pobytu za granicą.",
+   "optional": "fakultatywne"
+  },
+  {
+   "code": "D.1",
+   "text": "Uczeń może podjąć za zgodą nauczyciela inne praktyczne działania obywatelskie wymagające podobnego zaangażowania. Przed podjęciem każdego działania uczeń ustala jego temat z nauczycielem. Uczeń dokumentuje podejmowane działania w sposób pozwalający na ich późniejszą prezentację klasie lub nauczycielowi."
+  },
+  {
+   "code": "D.1.1",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: aktywnego uczestnictwa w debacie na wybrany temat społeczny, prezentowania własnego zdania, które uzasadnia i którego broni, oraz podejmowania dialogu z osobami o odmiennych poglądach;"
+  },
+  {
+   "code": "D.1.2",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: aktywnego udziału w spotkaniu z przedstawicielami organów władzy publicznej, w ramach którego zadaje pytania dotyczące kompetencji tych organów;"
+  },
+  {
+   "code": "D.1.3",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: aktywnego uczestnictwa w przygotowaniu obchodów rocznicy ważnego wydarzenia historycznego (nieorganizowanego w ramach działalności szkoły) lub w innych obchodach;"
+  },
+  {
+   "code": "D.1.4",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: sformułowania i opublikowania własnej opinii w ważnej dla siebie sprawie publicznej w lokalnych lub szkolnych mediach z poszanowaniem poglądów innych i z poszanowaniem demokratycznego porządku prawnego;"
+  },
+  {
+   "code": "D.1.5",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: zorganizowania kampanii społecznej lub zbiórki na wybrany przez siebie cel, w ramach której zachęca do udziału w niej innych ludzi lub instytucje;"
+  },
+  {
+   "code": "D.1.6",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: nawiązania współpracy jako wolontariusz z lokalną organizacją społeczną lub instytucją publiczną w celu wsparcia realizacji jej celów statutowych, po czym przedstawienia na forum klasy efektów swojego zaangażowania;"
+  },
+  {
+   "code": "D.1.7",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: napisania wniosku o dofinansowanie projektu w ramach szkolnego lub lokalnego budżetu partycypacyjnego lub innego wniosku o wsparcie finansowe;"
+  },
+  {
+   "code": "D.1.8",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: napisania i wysłania (opublikowania) petycji, listu lub listu otwartego do przedstawicieli władz publicznych w ważnej dla niego sprawie;"
+  },
+  {
+   "code": "D.1.9",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: kandydowania w klasowych lub szkolnych wyborach, w tym prowadzenia kampanii wyborczej;"
+  },
+  {
+   "code": "D.1.10",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: przygotowania dokumentów koniecznych do zgłoszenia zgromadzenia (protestu lub pikiety);"
+  },
+  {
+   "code": "D.1.11",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: wypełnienia wniosku o wydanie dowodu osobistego, paszportu lub innego dokumentu;"
+  },
+  {
+   "code": "D.1.12",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: dokonania analizy programu wyborczego oraz kampanii wybranej partii lub kandydata;"
+  },
+  {
+   "code": "D.1.13",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: uczestnictwa w konsultacjach społecznych na wybrany temat lub w wysłuchaniu publicznym, w ramach których formułuje własną opinię i przekazuje ją odpowiednim władzom;"
+  },
+  {
+   "code": "D.1.14",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: przeprowadzenia sondy szkolnej lub ulicznej na wybrany temat, a następnie zaprezentowania jej wyników;"
+  },
+  {
+   "code": "D.1.15",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: przeprowadzenia i udokumentowania wywiadu ze świadkiem historii najnowszej (np. kombatantem) lub inną ważną postacią lokalną;"
+  },
+  {
+   "code": "D.1.16",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: udziału w symulacji obrad organów władz publicznych lub organów organizacji międzynarodowej;"
+  },
+  {
+   "code": "D.1.17",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: zorganizowania udziału w rozprawie sądowej w charakterze publiczności;"
+  },
+  {
+   "code": "D.1.18",
+   "text": "w ramach przedmiotu edukacja obywatelska (samodzielnie lub zespołowo) podejmuje przynajmniej trzy działania obywatelskie w formie: przeprowadzenia analizy dostępności wybranej przestrzeni, usługi lub produktu dla osób z niepełnosprawnościami."
+  }
+ ]
+}

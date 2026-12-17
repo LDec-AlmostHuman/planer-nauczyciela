@@ -1,0 +1,541 @@
+{
+ "subject": "przyroda",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - przyroda - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Spotkania z przyrodą"
+  },
+  {
+   "code": "2",
+   "title": "W terenie i najbliższym otoczeniu"
+  },
+  {
+   "code": "3",
+   "title": "Materia i jej przemiany w przyrodzie"
+  },
+  {
+   "code": "4",
+   "title": "Organizmy i ekosystemy"
+  },
+  {
+   "code": "5",
+   "title": "Planeta Ziemia"
+  },
+  {
+   "code": "6",
+   "title": "Człowiek w środowisku"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  },
+  {
+   "code": "D.1",
+   "title": "Uczeń w cyklu kształcenia przyrody, indywidualnie lub w grupie, prowadzi obserwacje"
+  },
+  {
+   "code": "D.2",
+   "title": "Uczeń w cyklu kształcenia przyrody, indywidualnie lub w grupie, uczestniczy w zajęciach terenowych lub wykonuje działania w terenie, tj."
+  },
+  {
+   "code": "D.3",
+   "title": "Uczeń w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj."
+  },
+  {
+   "code": "D.4",
+   "title": "Uczeń w cyklu kształcenia przyrody, indywidualnie lub w grupie, wykonuje inne działania, tj."
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "organizuje miejsce pracy sprzyjające koncentracji i samodzielnemu uczeniu się, rozpoznaje czynniki wspierające lub zakłócające efektywną naukę (np. sen, stres, hałas, wielozadaniowość) oraz stosuje strategie poprawy koncentracji;"
+  },
+  {
+   "code": "1.2",
+   "text": "stosuje strategie skutecznego uczenia się (np. powtórki, mnemotechniki, testowanie, fiszki, notowanie), sporządza notatki, wykorzystując różne formy (np. linearną, graficzną, mapę myśli), oraz czyta ze zrozumieniem i interpretuje teksty przyrodnicze;"
+  },
+  {
+   "code": "1.3",
+   "text": "wykorzystuje narzędzia cyfrowe i analogowe do obserwacji i badań przyrodniczych (np. lornetkę, lupę, kompas, taśmę mierniczą, mikroskop, termometr, wagę, naczynia do odmierzania określonej objętości), korzysta z map i planów (w formie cyfrowej i analogowej);"
+  },
+  {
+   "code": "1.4",
+   "text": "zdobywa wiedzę przyrodniczą, opierając się na dociekaniach naukowych: formułuje pytania badawcze, stawia hipotezy, planuje i przeprowadza badania, prowadzi obserwacje, dokumentuje i prezentuje wyniki, wnioskuje i rozwija zagadnienia, podkreśla ważność badań naukowych oraz stosuje argumentację z nich wynikającą;"
+  },
+  {
+   "code": "1.5",
+   "text": "bada działanie zmysłów człowieka, uwzględniając ich ograniczenia, omawia ich znaczenie w poznawaniu przyrody oraz wyjaśnia rolę mózgu w przetwarzaniu i interpretacji bodźców, uczeniu się i podejmowaniu decyzji;"
+  },
+  {
+   "code": "1.6",
+   "text": "stosuje zasady bezpieczeństwa podczas pracy badawczej (w tym z substancjami i mieszaninami, sprzętem i urządzeniami cyfrowymi), wyszukuje informacje w kartach charakterystyk substancji i mieszanin oraz innych źródłach informacji przyrodniczych;"
+  },
+  {
+   "code": "1.7",
+   "text": "zdobywa wiedzę przyrodniczą przez udział w zajęciach terenowych – korzysta z odpowiednich narzędzi oraz instrukcji, prowadzi dokumentację terenową, określa swoje położenie w terenie, stosuje zasady bezpieczeństwa;"
+  },
+  {
+   "code": "1.8",
+   "text": "analizuje informacje przyrodnicze – odróżnia fakty od opinii, ocenia wiarygodność źródeł, rodzaj przedstawionych dowodów oraz charakter przekazu – moduł klimatyczny."
+  },
+  {
+   "code": "2.1",
+   "text": "opisuje krajobraz najbliższej okolicy, rozpoznaje składniki przyrody ożywionej i nieożywionej oraz elementy antropogeniczne i omawia zależności między nimi;"
+  },
+  {
+   "code": "2.2",
+   "text": "rozpoznaje rośliny w najbliższej okolicy na podstawie cech budowy zewnętrznej, przyporządkowuje je do roślin zarodnikowych lub nasiennych;"
+  },
+  {
+   "code": "2.3",
+   "text": "rozpoznaje zwierzęta lądowe najbliższej okolicy zgodnie z ich cechami zewnętrznymi oraz po śladach ich bytowania, przyporządkowuje je do bezkręgowców lub kręgowców;"
+  },
+  {
+   "code": "2.4",
+   "text": "rozpoznaje w terenie grzyby kapeluszowe, opisuje prawidłowy sposób zbierania grzybów, analizuje ich budowę, uwzględniając rolę grzybni, porównuje je z innymi formami grzybów oraz omawia znaczenie grzybów w przyrodzie;"
+  },
+  {
+   "code": "2.5",
+   "text": "rozpoznaje przykłady roślin trujących, grzybów trujących i jadowitych zwierząt występujących w Polsce, wyjaśnia, dlaczego należy zachować ostrożność w kontakcie z nieznanymi roślinami i grzybami oraz unikać ich spożywania;"
+  },
+  {
+   "code": "2.6",
+   "text": "rozpoznaje skały w najbliższej okolicy, bada ich właściwości (barwę, spójność, twardość, odporność na działanie wody) i opisuje ich cechy oraz porównuje je z innymi skałami występującymi w Polsce;"
+  },
+  {
+   "code": "2.7",
+   "text": "charakteryzuje glebę w najbliższej okolicy, porównuje jej właściwości z ziemią ogrodową oraz bada i ocenia jej przydatność do uprawy roślin;"
+  },
+  {
+   "code": "2.8",
+   "text": "rozpoznaje formy ochrony przyrody w swoim otoczeniu oraz analizuje i prezentuje walory przyrodnicze, które podlegają ochronie;"
+  },
+  {
+   "code": "2.9",
+   "text": "bada i porównuje właściwości (stan skupienia, barwę, rozpuszczalność w wodzie, zapach, palność) powietrza i jego wybranych składników: tlenu i dwutlenku węgla oraz wyszukuje, przetwarza, tworzy i prezentuje informacje o składzie powietrza;"
+  },
+  {
+   "code": "2.10",
+   "text": "bada i ocenia jakość powietrza w najbliższej okolicy, wyjaśnia jego wpływ na zdrowie człowieka oraz omawia zależność między zanieczyszczeniem powietrza a zmianą klimatu, korzystając z różnych źródeł informacji – moduł klimatyczny;"
+  },
+  {
+   "code": "2.11",
+   "text": "rozpoznaje organizmy żyjące w wodzie na podstawie obserwacji makroskopowej i mikroskopowej próbek wody z najbliższej okolicy;"
+  },
+  {
+   "code": "2.12",
+   "text": "wyjaśnia, do czego rośliny wykorzystują światło, dyskutuje o znaczeniu fotosyntezy dla życia na Ziemi, analizuje, w jakim celu w organizmach zachodzi proces oddychania komórkowego;"
+  },
+  {
+   "code": "2.13",
+   "text": "rozpoznaje w najbliższej okolicy elementy środowiska odczytane z mapy lub planu, omawia zmiany w krajobrazie powstałe w wyniku działalności człowieka."
+  },
+  {
+   "code": "3.1",
+   "text": "odczytuje z układu okresowego pierwiastków chemicznych symbole i nazwy, określa rodzaj pierwiastka (metal lub niemetal), odróżnia pierwiastek chemiczny (substancję prostą) od związku chemicznego (substancji złożonej);"
+  },
+  {
+   "code": "3.2",
+   "text": "bada i opisuje właściwości stanów skupienia materii (kształt i ściśliwość) i łączy je z drobinowym modelem budowy materii;"
+  },
+  {
+   "code": "3.3",
+   "text": "wymienia stany skupienia wody, przemiany między nimi, przeprowadza oraz omawia obserwacje i eksperymenty dotyczące tych przemian;"
+  },
+  {
+   "code": "3.4",
+   "text": "bada i określa właściwości wody (stan skupienia, barwę, mętność, zapach) oraz porównuje stan skupienia opadów i osadów atmosferycznych;"
+  },
+  {
+   "code": "3.5",
+   "text": "wyjaśnia wpływ zmian temperatury i stanu skupienia wody na organizmy i zwięzłość skał oraz omawia rolę pokrywy śnieżnej w ochronie gleby i organizmów przed mrozem;"
+  },
+  {
+   "code": "3.6",
+   "text": "bada rozpuszczanie się w wodzie substancji i produktów stosowanych na co dzień, dzieli je na rozpuszczalne i nierozpuszczalne oraz analizuje wpływ różnych czynników na szybkość rozpuszczania się substancji stałych w wodzie;"
+  },
+  {
+   "code": "3.7",
+   "text": "porównuje właściwości (stan skupienia, barwę, połysk, przewodnictwo elektryczne i cieplne) wybranych metali i niemetali na podstawie obserwacji, badań i innych źródeł informacji;"
+  },
+  {
+   "code": "3.8",
+   "text": "omawia różnice między metalem a stopem metalu, bada wpływ różnych czynników na korozję stali, proponuje sposoby zabezpieczenia metali i ich stopów przed korozją;"
+  },
+  {
+   "code": "3.9",
+   "text": "sporządza mieszaniny z substancji i produktów stosowanych na co dzień, odróżnia mieszaniny jednorodne od niejednorodnych, przeprowadza rozdzielanie mieszanin na składniki, stosując odpowiednie metody;"
+  },
+  {
+   "code": "3.10",
+   "text": "wyjaśnia pojęcie gęstości substancji na podstawie modelu, omawia zależność gęstości substancji od temperatury i stanu skupienia na podstawie drobinowego modelu budowy materii, ze szczególnym uwzględnieniem wody i jej znaczenia w przyrodzie;"
+  },
+  {
+   "code": "3.11",
+   "text": "bada i omawia przepływ ciepła między stykającymi się obiektami o różnej temperaturze, bada i klasyfikuje materiały pod kątem ich przewodnictwa cieplnego oraz omawia znaczenie izolacji cieplnej w przyrodzie i życiu codziennym;"
+  },
+  {
+   "code": "3.12",
+   "text": "bada rozszerzalność cieplną ciał stałych, cieczy i gazów oraz opisuje jej praktyczne zastosowania w życiu codziennym;"
+  },
+  {
+   "code": "3.13",
+   "text": "bada i porównuje zjawisko napięcia powierzchniowego różnych cieczy, wyjaśnia rolę detergentów w życiu codziennym i ich wpływ na środowisko – moduł klimatyczny."
+  },
+  {
+   "code": "4.1",
+   "text": "określa cechy żywego organizmu, porządkuje poziomy organizacji życia od komórki do zespołów organizmów oraz odróżnia organizmy samożywne od cudzożywnych i przyporządkowuje je do odpowiednich poziomów w sieciach troficznych;"
+  },
+  {
+   "code": "4.2",
+   "text": "analizuje cechy budowy organizmów umożliwiające im życie na lądzie oraz porównuje sposoby poruszania się zwierząt lądowych na podstawie obserwacji i innych źródeł informacji;"
+  },
+  {
+   "code": "4.3",
+   "text": "analizuje wspólne cechy organizmów zdolnych do lotu, bada i opisuje zależność oporu powietrza od różnych czynników, wymienia przykłady zwiększania i zmniejszania oporu powietrza w przyrodzie;"
+  },
+  {
+   "code": "4.4",
+   "text": "wyszukuje, przetwarza, tworzy i prezentuje informacje na temat przyczyn powstawania alergii wziewnych u człowieka oraz omawia sposoby przemieszczania się alergenów;"
+  },
+  {
+   "code": "4.5",
+   "text": "analizuje budowę zewnętrzną rośliny na podstawie obserwacji, wyróżnia liście, łodygę, korzenie, kwiat w podziale na okwiat, słupek, pręciki oraz nasiona i owoce, omawiając ich funkcje i znaczenie w życiu rośliny;"
+  },
+  {
+   "code": "4.6",
+   "text": "dzieli wody powierzchniowe na płynące i stojące, omawia cechy środowiska wodnego oraz walory przyrodnicze wybranej rzeki, wskazuje na mapie elementy systemu rzecznego (rzeka główna, dopływ, źródło, ujście);"
+  },
+  {
+   "code": "4.7",
+   "text": "bada tonięcie i pływanie ciał w wodzie, łącząc je z pojęciem gęstości, wiąże je z codziennymi zastosowaniami oraz przystosowaniem organizmów do życia w wodzie, demonstruje wpływ zmiany kształtu ciała na jego zdolność do pływania;"
+  },
+  {
+   "code": "4.8",
+   "text": "porównuje funkcjonowanie organizmów stałocieplnych i zmiennocieplnych w różnych temperaturach, rozpoznaje objawy udaru cieplnego i odwodnienia u człowieka, omawia sposoby przeciwdziałania tym stanom;"
+  },
+  {
+   "code": "4.9",
+   "text": "charakteryzuje strategie przetrwania zwierząt zimą (np. hibernację, migrację, gromadzenie zapasów) i zasady ich odpowiedzialnego dokarmiania, korzystając z różnych źródeł informacji;"
+  },
+  {
+   "code": "4.10",
+   "text": "analizuje cykle życiowe zwierząt, wymienia przykłady organizmów z przeobrażeniem i bez przeobrażenia, porównuje budowę jaj u wybranych zwierząt oraz wyjaśnia, czym różnią się jaja w zależności od środowisk, w których się rozwijają;"
+  },
+  {
+   "code": "4.11",
+   "text": "opisuje dobowy rytm życia organizmów, w tym człowieka, rozróżnia zwierzęta aktywne w dzień od aktywnych w nocy oraz wyjaśnia znaczenie regularnego snu dla zdrowia i dobrego samopoczucia człowieka;"
+  },
+  {
+   "code": "4.12",
+   "text": "rozpoznaje ekosystemy w swoim otoczeniu, dzieląc je na naturalne i sztuczne, analizuje miejsce człowieka w ekosystemie oraz omawia wpływ wybranych organizmów inwazyjnych na rodzime gatunki i równowagę w ekosystemie;"
+  },
+  {
+   "code": "4.13",
+   "text": "rozpoznaje gatunki roślin i zwierząt charakterystyczne dla ekosystemu łąki, omawia znaczenie łąk dla przyrody oraz wpływ człowieka na ich funkcjonowanie, porównuje kwiaty traw z kwiatami z okwiatem i wyjaśnia, dlaczego kwiaty traw nie wabią owadów – moduł klimatyczny;"
+  },
+  {
+   "code": "4.14",
+   "text": "rozpoznaje w lesie charakterystyczne gatunki roślin i zwierząt, określa typ lasu oraz omawia jego funkcje i wpływ działalności człowieka na jego funkcjonowanie na podstawie obserwacji, badań i innych źródeł informacji – moduł klimatyczny;"
+  },
+  {
+   "code": "4.15",
+   "text": "wyjaśnia, na podstawie badań, jak wybrane czynniki środowiska i zanieczyszczenia wpływają na wzrost i rozwój roślin – moduł klimatyczny;"
+  },
+  {
+   "code": "4.16",
+   "text": "charakteryzuje krajobraz górski (np. Sudety, Tatry), rozpoznaje rośliny i zwierzęta charakterystyczne dla polskich gór, omawia ich przystosowania do życia na dużych wysokościach oraz wymienia działania podejmowane na rzecz ich ochrony;"
+  },
+  {
+   "code": "4.17",
+   "text": "omawia funkcję rzeki i jej doliny, rozróżnia składniki krajobrazu stworzone przez rzekę;"
+  },
+  {
+   "code": "4.18",
+   "text": "charakteryzuje Morze Bałtyckie, rozpoznaje typowe dla niego organizmy, wyjaśnia przyczyny niskiego zasolenia i omawia źródła zanieczyszczeń, korzystając z różnych źródeł informacji – moduł klimatyczny;"
+  },
+  {
+   "code": "4.19",
+   "text": "rozróżnia spotykane w przyrodzie roztwory właściwe, koloidy i zawiesiny na podstawie przeprowadzonych eksperymentów oraz sporządza koloidy i zawiesiny;"
+  },
+  {
+   "code": "4.20",
+   "text": "sporządza roztwór wodny o określonym stężeniu procentowym (1 %, 10 %, 25 % lub 50 %) z użyciem substancji stałej;"
+  },
+  {
+   "code": "4.21",
+   "text": "analizuje pozytywne i negatywne znaczenie bakterii dla przyrody i organizmu człowieka oraz wyszukuje i prezentuje informacje na temat wykorzystania bakterii w przemyśle spożywczym."
+  },
+  {
+   "code": "5.1",
+   "text": "wyszukuje, przetwarza, tworzy i prezentuje informacje na temat planet oraz innych ciał niebieskich w Układzie Słonecznym, omawia budowę Układu Słonecznego na podstawie modelu;"
+  },
+  {
+   "code": "5.2",
+   "text": "rozpoznaje fazy Księżyca oraz demonstruje na modelu zjawisko zaćmienia Słońca i zaćmienia Księżyca;"
+  },
+  {
+   "code": "5.3",
+   "text": "demonstruje ruch obrotowy i obiegowy Ziemi oraz omawia ich konsekwencje, korzystając z różnych źródeł informacji;"
+  },
+  {
+   "code": "5.4",
+   "text": "bada i rozróżnia materiały magnetyczne, demonstruje oddziaływania magnetyczne, omawia zasadę działania kompasu i zjawisko ziemskiego magnetyzmu;"
+  },
+  {
+   "code": "5.5",
+   "text": "dokonuje pomiaru masy obiektów, demonstruje działanie siły grawitacji ziemskiej;"
+  },
+  {
+   "code": "5.6",
+   "text": "wskazuje kontynenty i oceany, bieguny, równik, południk zerowy i południk 180°, zwrotniki i koła podbiegunowe na globusie i mapie oraz określa położenie Polski względem nich za pomocą kierunków geograficznych;"
+  },
+  {
+   "code": "5.7",
+   "text": "wyszukuje i prezentuje informację o atmosferze ziemskiej, omawia rolę efektu cieplarnianego w utrzymaniu temperatury odpowiedniej dla rozwoju życia na Ziemi oraz proponuje zmiany stylu życia i codziennych nawyków, które pozwalają ograniczyć wielkość śladu węglowego – moduł klimatyczny;"
+  },
+  {
+   "code": "5.8",
+   "text": "bada i opisuje konwekcję w cieczach i gazach, wyjaśniając jej rolę w zjawiskach atmosferycznych oraz systemach grzewczych;"
+  },
+  {
+   "code": "5.9",
+   "text": "bada skutki działania siły nacisku wywieranej przez obiekty oraz opisuje pojęcie ciśnienia i jego wpływ na odkształcanie przedmiotów oraz wytrzymałość konstrukcji, omawia zmiany ciśnienia atmosferycznego wraz ze wzrostem wysokości nad poziomem morza oraz wpływ ciśnienia na temperaturę wrzenia wody;"
+  },
+  {
+   "code": "5.10",
+   "text": "dokonuje pomiaru wybranych składników pogody, wykorzystując odpowiednie przyrządy i stosując odpowiednie jednostki;"
+  },
+  {
+   "code": "5.11",
+   "text": "odczytuje z mapy aktualne dane pogodowe (temperaturę, ciśnienie, opady, prędkość i kierunek wiatru) i na ich podstawie omawia panujące warunki atmosferyczne;"
+  },
+  {
+   "code": "5.12",
+   "text": "demonstruje zjawisko elektryzowania obiektów, wyjaśnia je na podstawie wzajemnych oddziaływań ładunków elektrycznych, omawia powstawanie chmury burzowej i wyładowania atmosferycznego;"
+  },
+  {
+   "code": "5.13",
+   "text": "przewiduje możliwość wystąpienia burzy na podstawie obserwacji oraz omawia, korzystając z różnych źródeł informacji, zasady bezpiecznego zachowania się podczas jej trwania;"
+  },
+  {
+   "code": "5.14",
+   "text": "omawia przyczyny i czynniki sprzyjające powstawaniu smogu oraz proponuje działania ograniczające ryzyko jego wystąpienia – moduł klimatyczny;"
+  },
+  {
+   "code": "5.15",
+   "text": "lokalizuje na mapie granice płyt litosfery i kierunki ich przemieszczania się dla wybranych miejsc (Islandia, Wielkie Rowy Afrykańskie, Japonia, Himalaje), wyszukuje i prezentuje informacje o sposobach monitorowania aktywności wulkanicznej i sejsmicznej oraz omawia sposoby przystosowania mieszkańców do życia w takich warunkach;"
+  },
+  {
+   "code": "5.16",
+   "text": "wskazuje na mapie strefy krajobrazowe świata, charakteryzuje ich środowisko przyrodnicze, opisuje cechy przystosowawcze występujących w nich roślin i zwierząt oraz omawia zmiany spowodowane działalnością człowieka, korzystając z różnych źródeł informacji;"
+  },
+  {
+   "code": "5.17",
+   "text": "rozróżnia główne formy ukształtowania terenu i wskazuje na mapie wybrane przykłady nizin, wyżyn i gór w Polsce;"
+  },
+  {
+   "code": "5.18",
+   "text": "odczytuje wysokość bezwzględną różnych punktów na mapie, oblicza wysokość względną oraz odczytuje ze skali, ile razy rzeczywiste wymiary obiektów i odległości w terenie zostały zmniejszone na mapie lub planie;"
+  },
+  {
+   "code": "5.19",
+   "text": "odczytuje z mapy krainy geograficzne Polski, określa ich położenie i opisuje krajobraz, korzystając z różnych źródeł informacji;"
+  },
+  {
+   "code": "5.20",
+   "text": "wyjaśnia, dlaczego lądolód, który znajdował się na terenie Polski, jest nazywany skandynawskim, wskazuje na mapie jego zasięg maksymalny i zasięg ostatniego zlodowacenia oraz wnioskuje o jego wpływie na współczesną rzeźbę terenu;"
+  },
+  {
+   "code": "5.21",
+   "text": "bada i opisuje zależność siły tarcia od różnych czynników, wymienia przykłady zmniejszania i zwiększania siły tarcia w przyrodzie;"
+  },
+  {
+   "code": "5.22",
+   "text": "rozróżnia wybrane formy krasu powierzchniowego i podziemnego oraz wyjaśnia sposób ich powstawania, korzystając z różnych źródeł informacji;"
+  },
+  {
+   "code": "5.23",
+   "text": "omawia genezę powstania jeziora w okolicy lub regionie oraz ocenia rolę rzek i jezior w życiu lokalnej społeczności;"
+  },
+  {
+   "code": "5.24",
+   "text": "analizuje dane dotyczące zasobów wodnych, identyfikuje obszary nadwyżki i niedoboru wody w Polsce oraz dyskutuje o możliwych sposobach przeciwdziałania powodziom i suszom oraz działaniach ograniczających ich negatywne skutki – moduł klimatyczny;"
+  },
+  {
+   "code": "5.25",
+   "text": "opisuje główne formy rzeźby dna oceanicznego oraz omawia przystosowania organizmów do życia w głębinach, korzystając z różnych źródeł informacji;"
+  },
+  {
+   "code": "5.26",
+   "text": "omawia, w jaki sposób fale morskie kształtują wybrzeże niskie i wysokie, oraz rozpoznaje przykłady konstrukcji chroniących linię brzegową;"
+  },
+  {
+   "code": "5.27",
+   "text": "analizuje schemat obiegu wody w przyrodzie i wyjaśnia, jak zmiana klimatu oraz działalność człowieka wpływają na bilans wodny tego obiegu – moduł klimatyczny;"
+  },
+  {
+   "code": "5.28",
+   "text": "analizuje dane z wykresów klimatycznych różnych stref krajobrazowych świata, porównuje dane z klimatogramów strefy śródziemnomorskiej i pasa pobrzeży w Polsce oraz dyskutuje o wpływie klimatu na turystykę."
+  },
+  {
+   "code": "6.1",
+   "text": "analizuje organizm człowieka jako system współpracujących układów, opisuje fazy rozwoju człowieka w porządku chronologicznym oraz identyfikuje u siebie oznaki dojrzewania;"
+  },
+  {
+   "code": "6.2",
+   "text": "wymienia podstawowe składniki pokarmowe i omawia ich rolę w organizmie człowieka oraz analizuje informacje zawarte na etykietach żywności (wartość energetyczna, zawartość cukrów, tłuszczu, białka, soli), wykazując związek między składem produktów, nawykami żywieniowymi a zdrowiem człowieka;"
+  },
+  {
+   "code": "6.3",
+   "text": "porównuje i omawia różne diety pod kątem ich składu i wpływu na zdrowie, uwzględniając potrzebę dostosowania ich do indywidualnych uwarunkowań (nietolerancje pokarmowe, diety eliminacyjne);"
+  },
+  {
+   "code": "6.4",
+   "text": "analizuje czynniki wpływające na jakość żywności (stopień przetworzenia, sposób produkcji, zawartość substancji szkodliwych i innych dodatków) oraz związek między stanem środowiska a jakością żywności i zdrowiem człowieka;"
+  },
+  {
+   "code": "6.5",
+   "text": "analizuje uproszczoną budowę oka, omawia funkcje źrenicy, soczewki i siatkówki, wyjaśnia rolę okularów, w tym z filtrem UV, oraz soczewek kontaktowych, stosuje zasady dbania o wzrok;"
+  },
+  {
+   "code": "6.6",
+   "text": "demonstruje i omawia cechy obrazów powstających przy użyciu zwierciadeł płaskich, wklęsłych i wypukłych oraz soczewek skupiających i rozpraszających, omawia zastosowania zwierciadeł i soczewek w życiu codziennym;"
+  },
+  {
+   "code": "6.7",
+   "text": "omawia zagrożenia dla zdrowia człowieka wynikające z obecności w środowisku drobnoustrojów chorobotwórczych i pasożytów, wyjaśnia sposoby ich rozprzestrzeniania się oraz prezentuje zasady profilaktyki chorób wywoływanych przez drobnoustroje i pasożyty;"
+  },
+  {
+   "code": "6.8",
+   "text": "omawia działanie szczepionek i ich znaczenie w zapobieganiu chorobom zakaźnym;"
+  },
+  {
+   "code": "6.9",
+   "text": "omawia, czym jest uzależnienie, wymienia zachowania i substancje, od których można się uzależnić, oraz dyskutuje o ich skutkach zdrowotnych i wpływie na relacje z innymi ludźmi;"
+  },
+  {
+   "code": "6.10",
+   "text": "omawia sposoby wykorzystania ziemi pod uprawy roślin i chów zwierząt oraz rozpoznaje główne rośliny uprawiane w Polsce;"
+  },
+  {
+   "code": "6.11",
+   "text": "wskazuje i opisuje na mapie położenie kraju pochodzenia wybranych produktów spożywczych, wykorzystując informacje zawarte na opakowaniach;"
+  },
+  {
+   "code": "6.12",
+   "text": "opisuje krajobraz miasta i porównuje go z krajobrazem wsi, omawia warunki życia w mieście oraz działania sprzyjające polepszeniu jakości życia mieszkańców, z uwzględnieniem błękitno-zielonej infrastruktury – moduł klimatyczny;"
+  },
+  {
+   "code": "6.13",
+   "text": "rozpoznaje zmiany w krajobrazie, porównując zdjęcia satelitarne z różnych okresów, oraz dyskutuje o wpływie działalności człowieka na krajobraz i środowisko przyrodnicze – moduł klimatyczny;"
+  },
+  {
+   "code": "6.14",
+   "text": "omawia wpływ zmiany klimatu i działalności gospodarczej człowieka na funkcjonowanie ekosystemów oraz utratę różnorodności biologicznej – moduł klimatyczny;"
+  },
+  {
+   "code": "6.15",
+   "text": "porównuje cechy wybranych opakowań (celulozowych, szklanych, metalowych) i tworzyw sztucznych stosowanych w życiu codziennym oraz omawia ich wpływ na środowisko, korzystając z różnych źródeł informacji – moduł klimatyczny;"
+  },
+  {
+   "code": "6.16",
+   "text": "porównuje strukturę produkcji energii elektrycznej w Polsce i innych krajach europejskich, proponuje sposoby ograniczenia jej zużycia oraz dyskutuje o roli odnawialnych źródeł energii w realizacji zasad zrównoważonego rozwoju – moduł klimatyczny;"
+  },
+  {
+   "code": "6.17",
+   "text": "analizuje i prezentuje dane na temat głównych kierunków podróży wakacyjnych, omawia na ich podstawie wybrane przyrodnicze i pozaprzyrodnicze walory turystyczne."
+  },
+  {
+   "code": "D",
+   "text": "Na zajęciach przyrody uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój osobisty, psychiczny i społeczny oraz budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1.1",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, prowadzi obserwacje: elementów przyrody ożywionej i nieożywionej w każdym roku nauki, podsumowuje je i prezentuje wnioski;"
+  },
+  {
+   "code": "D.1.2",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, prowadzi obserwacje: wykonanych samodzielnie preparatów z wykorzystaniem mikroskopu optycznego w każdym roku nauki;"
+  },
+  {
+   "code": "D.1.3",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, prowadzi obserwacje: jednokomórkowego organizmu (np. pantofelka, eugleny, ameby, wirczyka, trąbika), formułuje wnioski na podstawie analizy zebranych obserwacji."
+  },
+  {
+   "code": "D.2.1",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, uczestniczy w zajęciach terenowych lub wykonuje działania w terenie, tj.: uczestniczy w wyprawie terenowej do wybranego obszaru przyrodniczego w swojej okolicy, podczas której dokonuje obserwacji i dokumentuje stan środowiska;"
+  },
+  {
+   "code": "D.2.2",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, uczestniczy w zajęciach terenowych lub wykonuje działania w terenie, tj.: posługuje się planem, mapą (w tym cyfrową) i kompasem w celu zaplanowania trasy i przejścia wyznaczonej drogi;"
+  },
+  {
+   "code": "D.2.3",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, uczestniczy w zajęciach terenowych lub wykonuje działania w terenie, tj.: korzysta z kluczy lub atlasów do rozpoznawania: chmur, skał, wybranych gatunków roślin, zwierząt i grzybów;"
+  },
+  {
+   "code": "D.2.4",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, uczestniczy w zajęciach terenowych lub wykonuje działania w terenie, tj.: pobiera próbkę gleby, określa jej barwę i zawartość próchnicy, bada uziarnienie, obecność organizmów żywych, podsumowuje badanie i prezentuje jego wyniki;"
+  },
+  {
+   "code": "D.2.5",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, uczestniczy w zajęciach terenowych lub wykonuje działania w terenie, tj.: uczestniczy w sadzeniu lub sianiu roślin."
+  },
+  {
+   "code": "D.3.1",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: demonstruje powstawanie wybranych zjawisk atmosferycznych (np. wiatru lub chmury);"
+  },
+  {
+   "code": "D.3.2",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: bada wpływ mieszania, stopnia rozdrobnienia i temperatury na szybkość rozpuszczania substancji stałych w wodzie;"
+  },
+  {
+   "code": "D.3.3",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: sporządza mieszaniny jednorodne i niejednorodne oraz rozdziela je na składniki przez: sączenie, odparowanie, krystalizację, dekantację i sedymentację, sposoby mechaniczne;"
+  },
+  {
+   "code": "D.3.4",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: bada zachowanie się wiązki światła skierowanej na roztwór właściwy, koloid i zawiesinę;"
+  },
+  {
+   "code": "D.3.5",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: przygotowuje roztwór do wykonania baniek mydlanych i porównuje cechy baniek otrzymanych z różnych roztworów;"
+  },
+  {
+   "code": "D.3.6",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: bada zależność oporu powietrza działającego na ciało (np. kartkę, balon) w zależności od rozmiaru i kształtu ciała;"
+  },
+  {
+   "code": "D.3.7",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: określa odczyn wybranych roztworów, w tym stosowanych na co dzień, z zastosowaniem wskaźników kwasowo-zasadowych (np. pochodzenia naturalnego);"
+  },
+  {
+   "code": "D.3.8",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: mierzy i porównuje temperaturę swojego ciała przed wysiłkiem fizycznym i po wysiłku fizycznym;"
+  },
+  {
+   "code": "D.3.9",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: bada wpływ światła na przebieg procesu fotosyntezy;"
+  },
+  {
+   "code": "D.3.10",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, przeprowadza eksperymenty lub badania, tj.: wykrywa obecność dwutlenku węgla w powietrzu wydychanym przez człowieka i dwutlenku węgla powstałego w wyniku rozkładu cukru przez drożdże."
+  },
+  {
+   "code": "D.4.1",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, wykonuje inne działania, tj.: wyszukuje, analizuje i prezentuje informacje o źródle i parametrach wody z kranu w miejscu zamieszkania, ocenia, czy woda z kranu jest zdatna do picia, i uzasadnia swoją ocenę;"
+  },
+  {
+   "code": "D.4.2",
+   "text": "w cyklu kształcenia przyrody, indywidualnie lub w grupie, wykonuje inne działania, tj.: korzysta ze źródeł internetowych w celu pozyskania aktualnych danych środowiskowych (np. meteorologicznych, stanu wody w rzece, stanu zanieczyszczenia powietrza, informacji o największych wybuchach wulkanów w przeszłości i współcześnie)."
+  }
+ ]
+}

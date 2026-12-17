@@ -1,0 +1,161 @@
+{
+ "subject": "informatyka.iv-vi",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - informatyka, klasy IV–VI - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Analizowanie, formułowanie i rozwiązywanie sytuacji problemowych z wykorzystaniem myślenia logicznego, abstrakcyjnego i komputacyjnego oraz z zastosowaniem różnych sposobów reprezentowania informacji"
+  },
+  {
+   "code": "2",
+   "title": "Programowanie rozwiązań sytuacji problemowych z różnych dziedzin w środowiskach programistycznych"
+  },
+  {
+   "code": "3",
+   "title": "Rozwiązywanie problemów oraz tworzenie, analizowanie, przetwarzanie i udostępnianie informacji w postaci tekstu, danych liczbowych, grafiki i multimediów z wykorzystaniem narzędzi cyfrowych, także wspomaganych sztuczną inteligencją"
+  },
+  {
+   "code": "4",
+   "title": "Rozwijanie umiejętności bezpiecznego i odpowiedzialnego korzystania z technologii cyfrowych, w tym także narzędzi opartych na sztucznej inteligencji, z uwzględnieniem ich ograniczeń oraz wpływu na człowieka i środowisko"
+  },
+  {
+   "code": "5",
+   "title": "Rozwijanie umiejętności krytycznej oceny informacji oraz kształtowanie kompetencji społecznych w środowisku cyfrowym, w tym komunikacji i współpracy, a także kształtowanie postaw związanych z ochroną danych osobowych oraz przestrzeganiem zasad etycznych i prawnych"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "ustawia w kolejności liniowej różne obiekty, takie jak: liczby, teksty, obrazki, z uwzględnieniem ich cech i relacji między nimi;"
+  },
+  {
+   "code": "1.2",
+   "text": "rozwiązuje sytuacje problemowe ze swojego otoczenia, stosując podejście komputacyjne;"
+  },
+  {
+   "code": "1.3",
+   "text": "znajduje w kolekcji obiektów lub w zbiorach informacji elementy o podanych własnościach;"
+  },
+  {
+   "code": "1.4",
+   "text": "planuje zachowanie robota fizycznego lub robota na ekranie, zmierzające do osiągnięcia przez niego określonego celu."
+  },
+  {
+   "code": "2.1",
+   "text": "projektuje, tworzy i zapisuje w wybranym środowisku programistycznym pomysły historyjek i rozwiązania problemów, w tym proste algorytmy z wykorzystaniem poleceń sekwencyjnych, warunkowych i iteracyjnych;"
+  },
+  {
+   "code": "2.2",
+   "text": "tworzy i uruchamia program w wybranym środowisku programistycznym i porównuje jego działanie z przyjętymi założeniami lub testuje na wybranych danych, poprawia zauważone błędy;"
+  },
+  {
+   "code": "2.3",
+   "text": "uzasadnia swój sposób rozwiązania problemu, objaśnia działanie wybranych instrukcji w programie;"
+  },
+  {
+   "code": "2.4",
+   "text": "programuje robota fizycznego lub robota na ekranie lub tylko nim steruje w celu wykonania określonego zadania."
+  },
+  {
+   "code": "3.1",
+   "text": "tworzy ilustracje w edytorze grafiki, łączy je w spójne kompozycje;"
+  },
+  {
+   "code": "3.2",
+   "text": "wykonuje w arkuszu kalkulacyjnym proste obliczenia i analizę danych dla zadań z różnych przedmiotów, w tym zadań osadzonych w kontekście rzeczywistym, i uzupełnia je odpowiednimi wykresami, a następnie formułuje wnioski;"
+  },
+  {
+   "code": "3.3",
+   "text": "opracowuje proste dokumenty tekstowe rozbudowane o ilustracje (np. opisy zrealizowanych projektów, kartki okolicznościowe czy plakaty) i stosuje w nich elementy formatowania odpowiednie do treści, w tym wyliczenia i tabele;"
+  },
+  {
+   "code": "3.4",
+   "text": "planuje i tworzy prezentacje na różne tematy i dla różnych odbiorców;"
+  },
+  {
+   "code": "3.5",
+   "text": "przygotowuje materiały multimedialne, łącząc tekst, obraz i proste animacje, także wspomagające naukę innych dziedzin i przedmiotów szkolnych – moduł medialny;"
+  },
+  {
+   "code": "3.6",
+   "text": "tworzy treści z wykorzystaniem prostych narzędzi sztucznej inteligencji, w tym obrazy, multimedia i teksty;"
+  },
+  {
+   "code": "3.7",
+   "text": "zapisuje efekty swojej pracy lokalnie oraz w środowisku chmurowym."
+  },
+  {
+   "code": "4.1",
+   "text": "korzysta w sposób celowy i bezpieczny z urządzeń cyfrowych, w tym z zestawu komputerowego;"
+  },
+  {
+   "code": "4.2",
+   "text": "wyjaśnia funkcjonowanie sieci komputerowej w kontekście komunikacji i dostępu do informacji;"
+  },
+  {
+   "code": "4.3",
+   "text": "rozpoznaje podejrzane treści on-line i podejmuje podstawowe działania obronne – moduł medialny;"
+  },
+  {
+   "code": "4.4",
+   "text": "trenuje prosty model sztucznej inteligencji i obserwuje, jak dane wpływają na jego wyniki;"
+  },
+  {
+   "code": "4.5",
+   "text": "omawia wpływ technologii na środowisko oraz stosuje zasady oszczędzania energii."
+  },
+  {
+   "code": "5.1",
+   "text": "korzysta z narzędzi cyfrowych do współpracy i tworzenia dokumentów;"
+  },
+  {
+   "code": "5.2",
+   "text": "komunikuje się w środowisku cyfrowym zgodnie z zasadami netykiety oraz regulaminami platform cyfrowych – moduł medialny;"
+  },
+  {
+   "code": "5.3",
+   "text": "przestrzega zasad bezpiecznego i higienicznego korzystania z technologii i mediów cyfrowych – moduł medialny;"
+  },
+  {
+   "code": "5.4",
+   "text": "ocenia konsekwencje różnych zagrożeń cyfrowych oraz wskazuje sposoby reagowania na nie i możliwości uzyskania wsparcia;"
+  },
+  {
+   "code": "5.5",
+   "text": "chroni dane osobowe, stosując hasła i podstawowe ustawienia prywatności;"
+  },
+  {
+   "code": "5.6",
+   "text": "respektuje prawa autorskie, podaje źródła wykorzystanych materiałów;"
+  },
+  {
+   "code": "5.7",
+   "text": "przestrzega zasad licencji na oprogramowanie, z którego korzysta."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z informatyki uczniowie zdobywają doświadczenia edukacyjne, które rozwijają ich myślenie krytyczne i analityczne oraz budują poczucie sprawczości. Mają one charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę. W każdym roku nauki uczeń realizuje jedno doświadczenie, przy czym w klasach VII i VIII obowiązkowe jest doświadczenie edukacyjne z algorytmiką i programowaniem, a spośród pozostałych dwóch nauczyciel wybiera jedno."
+  },
+  {
+   "code": "D.1",
+   "text": "W przypadku klas IV–VI pracując w grupie, wykorzystuje wybrane narzędzie programistyczne do stworzenia prostego programu komputerowego odpowiadającego na zauważoną potrzebę (np. quiz, grę); program może dotyczyć problemu wynikającego z tematyki zajęć szkolnych; w procesie tworzenia uczeń sprawdza poprawność działania programu, zbiera uwagi, dokonuje poprawek, a ostateczny projekt prezentuje w formie ustalonej z nauczycielem;"
+  },
+  {
+   "code": "D.2",
+   "text": "W przypadku klas IV–VI korzystając z prostych narzędzi cyfrowych, projektuje i realizuje w grupie minikampanię informacyjną na wybrany temat związany z bezpieczeństwem cyfrowym, wpływem technologii na środowisko lub dezinformacją w mediach cyfrowych, gotowy przekaz kieruje do wybranych odbiorców, wykorzystując dostępne kanały komunikacji;"
+  },
+  {
+   "code": "D.3",
+   "text": "W przypadku klas IV–VI pracując w grupie, tworzy klasowy kodeks bezpiecznego i etycznego użytkowania technologii, w tym urządzeń cyfrowych, formułuje zasady, uzgadnia je i wdraża, ustalając również sposób ich przestrzegania, po określonym czasie ocenia skuteczność kodeksu i wprowadza niezbędne poprawki."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "subject": "wf",
+ "school_type": "bs2",
+ "also_school_types": [],
+ "version": "2025-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla branżowej szkoły II stopnia - wychowanie fizyczne - załącznik nr 3 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 21 lipca 2025 r. (Dz.U. 2025 poz. 1035), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2025/pozycja/1035",
+ "published": "2025-07-30",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Rozwój fizyczny oraz sprawność i aktywność fizyczna. Pytanie wiodące: W jaki sposób rozwijanie sprawności fizycznej, świadome planowanie ćwiczeń i dbałość o regenerację mogą zmniejszyć napięcie po wysiłku fizycznym i pracy zawodowej?"
+  },
+  {
+   "code": "II",
+   "title": "Sprawność fizyczna w służbach mundurowych i innych zawodach. Pytanie wiodące: W jaki sposób samodzielne planowanie i realizacja treningu, wraz z regularnym pomiarem oraz interpretacją wyników testów sprawności fizycznej, mogą pomóc w przygotowaniu do rekrutacji do służb mundurowych i innych zawodów wymagających sprawności fizycznej?"
+  },
+  {
+   "code": "III",
+   "title": "Bezpieczeństwo w aktywności fizycznej. Pytanie wiodące: W jaki sposób świadome stosowanie zasad bezpieczeństwa i ergonomii w różnych formach aktywności fizycznej, od codziennego poruszania się po rekreację w terenie i rywalizację sportową, może wpływać na zdrowie, komfort i efektywność pracy zawodowej?"
+  },
+  {
+   "code": "IV",
+   "title": "Kompetencje społeczne. Pytanie wiodące: W jaki sposób zaangażowanie w promowanie aktywności fizycznej i budowanie atmosfery wzajemnego szacunku mogą wzmacniać relacje w grupie, motywować do ruchu oraz przygotowywać do funkcjonowania w zróżnicowanym środowisku zawodowym?"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  },
+  {
+   "code": "D.1",
+   "title": "Doświadczenia edukacyjne w ramach wychowania fizycznego mogą być realizowane w formie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "omawia technikę i taktykę gier zespołowych, w tym zasady ataku i obrony, które stosuje w grze;"
+  },
+  {
+   "code": "I.2",
+   "text": "wykonuje biegi średniodystansowe, dostosowując tempo do własnych możliwości;"
+  },
+  {
+   "code": "I.3",
+   "text": "wykonuje kroki w aerobiku, wykonuje wybrany taniec tradycyjny i nowoczesny;"
+  },
+  {
+   "code": "I.4",
+   "text": "rozpoznaje u siebie oznaki stresu i zmęczenia, a następnie stosuje krótkie, regularne techniki relaksacyjne w ciągu dnia, w celu regeneracji i utrzymania koncentracji;"
+  },
+  {
+   "code": "I.5",
+   "text": "wykonuje ćwiczenia kształtujące i utrzymujące prawidłową postawę ciała, zapobiegając problemom zdrowotnym związanym z wykonywaną pracą zawodową;"
+  },
+  {
+   "code": "I.6",
+   "text": "zna przykłady oraz możliwości wykorzystania nowoczesnych technologii i aplikacji mobilnych, które mogą wspierać samodzielne monitorowanie aktywności fizycznej."
+  },
+  {
+   "code": "II.1",
+   "text": "potrafi zaplanować i realizować trening przygotowujący do rekrutacji do służb mundurowych, rozwijający siłę, szybkość, wytrzymałość, i koordynację ruchową z uwzględnieniem właściwej rozgrzewki i regeneracji; wymienia inne zawody, w których wysoka sprawność fizyczna stanowi istotny warunek wykonywania pracy;"
+  },
+  {
+   "code": "II.2",
+   "text": "wykonuje próby sprawnościowe, stosowane w rekrutacji do służb mundurowych, mające na celu ocenę zdolności motorycznych (siły, szybkości, wytrzymałości, i koordynacji ruchowej), a także interpretuje uzyskane wyniki w kontekście poprawy sprawności fizycznej."
+  },
+  {
+   "code": "III.1",
+   "text": "dba o bezpieczeństwo swoje i innych uczestników podczas ćwiczeń oraz współzawodnictwa;"
+  },
+  {
+   "code": "III.2",
+   "text": "stosuje zasady bezpiecznego zachowania podczas aktywności fizycznej poza szkołą (np. podczas pływania, kąpieli, wypoczynku nad wodą, jazdy rowerem, hulajnogą i innymi środkami transportu osobistego);"
+  },
+  {
+   "code": "III.3",
+   "text": "omawia i stosuje zasady dotyczące aktywności fizycznej oraz poruszania się w terenie, w tym także w obszarach chronionych."
+  },
+  {
+   "code": "IV.1",
+   "text": "uczestniczy w działaniach promujących aktywność fizyczną (np. pomaga w organizacji dni sportu, turniejów lub innych wydarzeń związanych z aktywnością fizyczną);"
+  },
+  {
+   "code": "IV.2",
+   "text": "prezentuje postawy akceptacji, szacunku i wsparcia wobec innych uczniów niezależnie od ich umiejętności, osiągnięć czy stopnia sprawności fizycznej przez budowanie atmosfery równości, empatii i współpracy w grupie."
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć wychowania fizycznego uczniowie zdobywają unikalne doświadczenia edukacyjne, które wspierają ich rozwój fizyczny, psychiczny, społeczny i osobisty oraz budują poczucie sprawczości i odpowiedzialności za własne zdrowie. Doświadczenia te mają charakter praktyczny, wzmacniają kompetencje przekrojowe oraz rozwijają umiejętności organizacyjne, komunikacyjne i współpracy."
+  },
+  {
+   "code": "D.1.1",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego mogą być realizowane w formie: samodzielnego lub zespołowego zaplanowania i zorganizowania krótkich zajęć ruchowych, tj. uczeń przynajmniej raz w trakcie nauki w branżowej szkole II stopnia inicjuje lub współorganizuje proste zajęcia rekreacyjne (np. miniturniej, zajęcia rozgrzewkowe), oraz dostosowuje je do możliwości grupy i warunków lokalowych;"
+  },
+  {
+   "code": "D.1.2",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego mogą być realizowane w formie: uczestnictwa w wydarzeniu sportowym lub rekreacyjnym poza szkołą, tj. uczeń przynajmniej raz w trakcie nauki w branżowej szkole II stopnia bierze udział (jako zawodnik, organizator lub wolontariusz) w imprezie sportowej o charakterze lokalnym lub ogólnopolskim (np. w biegu masowym, turnieju charytatywnym, wydarzeniu promującym aktywny styl życia); celem jest zdobycie doświadczenia w realnych działaniach związanych z propagowaniem aktywności fizycznej i integracją społeczną;"
+  },
+  {
+   "code": "D.1.3",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego mogą być realizowane w formie: krótkiej prezentacji (np. plakat, portfolio, film) dotyczącej refleksji i oceny własnych postępów w rozwoju fizycznym, tj. uczeń w wybranym czasie w ciągu roku szkolnego (przynajmniej raz w trakcie nauki w branżowej szkole II stopnia) dokonuje refleksji nad własnymi postępami w aktywności fizycznej i dbałości o zdrowie, przy czym może do tego wykorzystać dzienniczek treningowy, aplikację mobilną, urządzenie do pomiaru aktywności lub inne narzędzia;"
+  },
+  {
+   "code": "D.1.4",
+   "text": "Doświadczenia edukacyjne w ramach wychowania fizycznego mogą być realizowane w formie: promowania bezpiecznych zachowań i profilaktyki zdrowotnej, tj. uczeń demonstruje w praktyce lub omawia zasady bezpieczeństwa (np. odpowiedni ubiór, rozgrzewkę, zabezpieczenie miejsca ćwiczeń) oraz sposoby zapobiegania nadmiernym obciążeniom organizmu (np. relaksację, rozciąganie, przerwy regeneracyjne) – również w kontekście przyszłej pracy zawodowej."
+  }
+ ]
+}

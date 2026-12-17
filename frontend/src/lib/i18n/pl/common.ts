@@ -1,0 +1,31 @@
+// Polish - common strings. Non-breaking spaces after single-letter words are real U+00A0.
+export const common = {
+	appName: 'Planer nauczyciela',
+	loading: 'Ładowanie…',
+	save: 'Zapisz',
+	cancel: 'Anuluj',
+	logout: 'Wyloguj',
+	dashboard: 'Dane do uzupełnienia',
+	admin: 'Administracja',
+	licence: 'Licencja',
+	users: 'Użytkownicy',
+	apiKeys: 'Klucze API',
+	studio: 'Studio lekcji',
+	errorGeneric: 'Coś poszło nie tak. Spróbuj ponownie za chwilę.',
+	// Phase 20: an unreadable request names the field (the pilot teacher's "Zapisz klasę").
+	errInvalidField: 'Nie udało się zapisać: pole „{field}” jest puste albo ma zły format.',
+	errInvalidInput: 'Nie udało się zapisać: któreś pole jest puste albo ma zły format. Sprawdź daty i\u00a0liczby.',
+	errorNetwork: 'Brak połączenia z\u00a0serwerem.',
+	featureDisabled: 'Ta funkcja jest obecnie wyłączona.',
+	notFound: 'Nie znaleziono.',
+	tooManyAttempts: 'Zbyt wiele prób logowania. Spróbuj ponownie za kilkanaście minut.',
+	demoBanner: 'Wersja demonstracyjna - tylko do podglądu. Możesz oglądać studio lekcji z\u00a0materiałami, klasę z\u00a0rozkładem materiału i\u00a0mapę wymagań.',
+	demoReadonly: 'W\u00a0wersji demonstracyjnej zmiany nie są zapisywane.',
+	demoContactTitle: 'Chcesz zobaczyć Planer nauczyciela w\u00a0swojej szkole?',
+	demoContactBody: 'Skontaktuj się z\u00a0nami - przygotujemy prawdziwą wersję demonstracyjną dla Twojej szkoły, z\u00a0asystentem AI i\u00a0Twoimi klasami.',
+	demoContactMail: 'Napisz do nas: {email}',
+	demoContactCopy: 'Kopiuj adres',
+	demoContactCopied: 'Skopiowano - wklej adres w\u00a0swojej poczcie.',
+	demoContactOpen: 'Otwórz program pocztowy',
+	demoContactHint: 'Jeśli program pocztowy się nie otwiera, skopiuj adres i\u00a0wklej go w\u00a0swojej skrzynce (np. Gmail, Outlook).'
+};

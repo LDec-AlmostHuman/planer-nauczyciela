@@ -1,0 +1,344 @@
+{
+ "subject": "jezyk_mniejszosci",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - język mniejszości narodowej lub etnicznej (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Świadomość własnego dziedzictwa narodowego lub etnicznego"
+  },
+  {
+   "code": "II",
+   "title": "Kształcenie językowe"
+  },
+  {
+   "code": "II.1",
+   "title": "Gramatyka"
+  },
+  {
+   "code": "II.2",
+   "title": "Zróżnicowanie języka"
+  },
+  {
+   "code": "II.3",
+   "title": "Komunikacja językowa i kultura języka"
+  },
+  {
+   "code": "II.4",
+   "title": "Odbiór przekazu językowego"
+  },
+  {
+   "code": "II.5",
+   "title": "Ortografia i interpunkcja"
+  },
+  {
+   "code": "III",
+   "title": "Kształcenie literackie i kulturowe"
+  },
+  {
+   "code": "III.1",
+   "title": "Analiza i interpretacja utworów literackich"
+  },
+  {
+   "code": "III.2",
+   "title": "Odbiór tekstów kultury"
+  },
+  {
+   "code": "IV",
+   "title": "Tworzenie wypowiedzi"
+  },
+  {
+   "code": "IV.1",
+   "title": "Mówienie"
+  },
+  {
+   "code": "IV.2",
+   "title": "Pisanie"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "analizuje różne wzorce postaw społecznych, narodowych, obywatelskich, obyczajowych, kulturowych, moralnych, religijnych i w ich kontekście kształtuje swoją tożsamość;"
+  },
+  {
+   "code": "ZR I.1",
+   "text": "rozpoznaje w tekstach kultury problemy religijne, społeczne, polityczne związane z życiem mniejszości narodowej lub etnicznej;"
+  },
+  {
+   "code": "I.2",
+   "text": "rozumie tematy, motywy, toposy charakterystyczne dla literatury narodowej;"
+  },
+  {
+   "code": "ZR I.2",
+   "text": "rozumie relacje międzykulturowe w Polsce."
+  },
+  {
+   "code": "I.3",
+   "text": "rozumie związek poznanych utworów z życiem narodu i różnych grup wspólnotowych;"
+  },
+  {
+   "code": "I.4",
+   "text": "wykazuje korzyści wynikające z wzajemnego przenikania się kultur."
+  },
+  {
+   "code": "II.1.1",
+   "text": "odmienia części mowy;"
+  },
+  {
+   "code": "II.1.2",
+   "text": "wskazuje różnice między nieodmiennymi częściami mowy;"
+  },
+  {
+   "code": "II.1.3",
+   "text": "wskazuje funkcje składniowe wyrazów użytych w zdaniu;"
+  },
+  {
+   "code": "II.1.4",
+   "text": "analizuje zdania złożone współrzędnie i podrzędnie, rozpoznaje równoważniki zdań;"
+  },
+  {
+   "code": "II.1.5",
+   "text": "rozpoznaje znaczenie akcentu wyrazowego."
+  },
+  {
+   "code": "II.2.1",
+   "text": "rozpoznaje wyrazy wieloznaczne i rozumie ich znaczenia w tekście;"
+  },
+  {
+   "code": "ZR II.2",
+   "text": "rozpoznaje i wskazuje wybrane cechy języka ojczystego/etnicznego; sytuuje język ojczysty/etniczny na tle innych języków używanych w Europie."
+  },
+  {
+   "code": "II.2.2",
+   "text": "rozumie pojęcie stylu, rozpoznaje styl potoczny, urzędowy, artystyczny, naukowy, publicystyczny;"
+  },
+  {
+   "code": "II.2.3",
+   "text": "rozpoznaje funkcję języka w tekście;"
+  },
+  {
+   "code": "II.2.4",
+   "text": "dostrzega zróżnicowanie słownictwa rozpoznaje słownictwo ogólnonarodowe i słownictwo o ograniczonym zasięgu (terminy naukowe, neologizmy, eufemizmy i wulgaryzmy);"
+  },
+  {
+   "code": "II.2.5",
+   "text": "rozpoznaje wyrazy rodzime i zapożyczone, rozumie ich funkcję w tekście;"
+  },
+  {
+   "code": "II.2.6",
+   "text": "rozpoznaje różne odmiany języka, np. potoczny, gwarowy, literacki, dialekt."
+  },
+  {
+   "code": "II.3.1",
+   "text": "sprawnie posługuje się oficjalną i nieoficjalną odmianą języka narodowego lub etnicznego;"
+  },
+  {
+   "code": "ZR II.3",
+   "text": "rozróżnia i omawia na wybranych przykładach funkcje języka – poznawczą (kategoryzowanie świata), komunikacyjną (tworzenie wypowiedzi i stosowanie języka w aktach komunikacji) oraz społeczną (jednoczenie grupy i budowanie tożsamości zbiorowej – regionalnej, środowiskowej, narodowej)."
+  },
+  {
+   "code": "II.3.2",
+   "text": "dostrzega i omawia współczesne zmiany modelu komunikacji językowej (np. różnice między tradycyjną komunikacją ustną lub pisaną a komunikacją przez Internet);"
+  },
+  {
+   "code": "II.3.3",
+   "text": "rozumie konsekwencje stosowania form charakterystycznych dla środków elektronicznych (takich, jak: SMS, e-mail, czat);"
+  },
+  {
+   "code": "II.3.4",
+   "text": "świadomie korzysta z zasobów Internetu, w tym multimedialnych, np. z: bibliotek, słowników on-line, wydawnictw e-book, autorskich stron internetowych twórców; dokonuje wyboru źródeł internetowych, uwzględniając kryterium poprawności rzeczowej oraz krytycznie ocenia ich wartość, przestrzega praw bezpieczeństwa w sieci;"
+  },
+  {
+   "code": "II.3.5",
+   "text": "stosuje uczciwe zabiegi perswazyjne, zdając sobie sprawę z ich wartości i funkcji;"
+  },
+  {
+   "code": "II.3.6",
+   "text": "rozróżnia pojęcia błędu językowego i innowacji językowej, poprawności i stosowności wypowiedzi; rozpoznaje i poprawia różne typy błędów językowych;"
+  },
+  {
+   "code": "II.3.7",
+   "text": "czerpie dodatkowe informacje z przypisu;"
+  },
+  {
+   "code": "II.3.8",
+   "text": "stosuje zasady etyki i etykiety językowej, wie, w jaki sposób zwracać się do rozmówcy w zależności od sytuacji i relacji z rozmówcą."
+  },
+  {
+   "code": "II.4.1",
+   "text": "wskazuje charakterystyczne cechy stylu danego tekstu, nazywa zastosowane w nim środki językowe i określa ich funkcje w tekście;"
+  },
+  {
+   "code": "II.4.2",
+   "text": "odczytuje sens tekstu (a w nim znaczenia wyrazów, związków frazeologicznych, zdań, grup zdań porządkowanych w akapicie), potrafi wydzielić jego fragmenty i objaśnić ich sens oraz funkcję na tle całości;"
+  },
+  {
+   "code": "II.4.3",
+   "text": "dokonuje logicznego streszczenia tekstu argumentacyjnego (wyróżniając kluczowe pojęcia, twierdzenia i sposób ich uzasadnienia);"
+  },
+  {
+   "code": "II.4.4",
+   "text": "odczytuje sens tekstów artystycznych, publicystycznych (artykuł), popularnonaukowych, prasowych (wiadomość, komentarz), również w sieci Internet, uwzględniając zawarte w nich informacje zarówno jawne, jak i ukryte;"
+  },
+  {
+   "code": "II.4.5",
+   "text": "nazywa swoje reakcje czytelnicze (np. wrażenia);"
+  },
+  {
+   "code": "II.4.6",
+   "text": "formułuje wnioski wynikające z przesłanek zawartych w tekście;"
+  },
+  {
+   "code": "II.4.7",
+   "text": "rozpoznaje wypowiedź argumentacyjną, wskazuje tezę, argumenty i wnioski;"
+  },
+  {
+   "code": "II.4.8",
+   "text": "rozpoznaje wypowiedź o charakterze informacyjnym, ekspresywnym i impresywnym;"
+  },
+  {
+   "code": "II.4.9",
+   "text": "rozpoznaje manipulację językową;"
+  },
+  {
+   "code": "II.4.10",
+   "text": "odróżnia opinię od faktu;"
+  },
+  {
+   "code": "II.4.11",
+   "text": "rozpoznaje gatunki publicystyczne, prasowe, radiowe i telewizyjne."
+  },
+  {
+   "code": "II.5.1",
+   "text": "pisze poprawnie pod względem ortograficznym i interpunkcyjnym;"
+  },
+  {
+   "code": "II.5.2",
+   "text": "wykorzystuje wiedzę o składni w stosowaniu reguł interpunkcyjnych."
+  },
+  {
+   "code": "III.1.1",
+   "text": "zna podstawy periodyzacji literatury mniejszości narodowej lub etnicznej;"
+  },
+  {
+   "code": "III.1.2",
+   "text": "zna prądy literackie i artystyczne w epokach literackich, określa ich cechy;"
+  },
+  {
+   "code": "ZR III.1.1",
+   "text": "dostrzega przemiany konwencji i praktykę ich łączenia (synkretyzm konwencji i gatunków);"
+  },
+  {
+   "code": "III.1.3",
+   "text": "rozpoznaje gatunki literackie, potrafi wymienić ich cechy;"
+  },
+  {
+   "code": "ZR III.1.2",
+   "text": "dostrzega i potrafi komentować estetyczne wartości utworu literackiego;"
+  },
+  {
+   "code": "III.1.4",
+   "text": "wskazuje zastosowane w utworze językowe środki wyrazu artystycznego oraz inne wyznaczniki poetyki danego utworu (z zakresu kompozycji) i określa ich funkcje;"
+  },
+  {
+   "code": "ZR III.1.3",
+   "text": "przeprowadza interpretację porównawczą utworów literackich;"
+  },
+  {
+   "code": "ZR III.1.4",
+   "text": "w interpretacji eseju i felietonu wykorzystuje wiedzę o ich cechach gatunkowych."
+  },
+  {
+   "code": "III.1.5",
+   "text": "korzysta z informacji zawartych w encyklopediach i słownikach w formie książkowej i elektronicznej;"
+  },
+  {
+   "code": "III.1.6",
+   "text": "rozpoznaje w utworze sposoby kreowania bohatera i świata przedstawionego (narracja, fabuła, sytuacja liryczna, akcja) oraz różne sposoby pokazywania świata przedstawionego: realizm, fantastyka;"
+  },
+  {
+   "code": "III.1.7",
+   "text": "rozpoznaje podstawowe motywy (np. ojczyzny, poety, matki, ziemi, inne) oraz ich funkcje w utworze;"
+  },
+  {
+   "code": "III.1.8",
+   "text": "wykorzystuje w interpretacji elementy znaczące dla odczytania sensu utworu (tytuł, podtytuł, puenta, kompozycja, słowa klucze, motto);"
+  },
+  {
+   "code": "III.1.9",
+   "text": "wykorzystuje w interpretacji utworu konteksty: literacki, kulturowy, biograficzny;"
+  },
+  {
+   "code": "III.1.10",
+   "text": "dostrzega obecne w utworach literackich oraz innych tekstach kultury wartości narodowe i uniwersalne."
+  },
+  {
+   "code": "III.2.1",
+   "text": "interpretuje dzieła sztuki;"
+  },
+  {
+   "code": "III.2.2",
+   "text": "określa wartości estetyczne poznawanych tekstów kultury."
+  },
+  {
+   "code": "IV.1.1",
+   "text": "tworzy samodzielną wypowiedź argumentacyjną według podstawowych zasad logiki i retoryki (stawia tezę lub hipotezę, dobiera argumenty, porządkuje je, hierarchizuje, dokonuje ich selekcji pod względem użyteczności wypowiedzi, podsumowuje, dobiera przykłady ilustrujące wywód myślowy, przeprowadza prawidłowe wnioskowanie);"
+  },
+  {
+   "code": "ZR IV.1",
+   "text": "rozróżnia normę językową wzorcową i użytkową."
+  },
+  {
+   "code": "IV.1.2",
+   "text": "przygotowuje wypowiedź (analizuje temat, dostosowuje do niego formę wypowiedzi, sporządza plan wypowiedzi);"
+  },
+  {
+   "code": "IV.1.3",
+   "text": "publicznie wygłasza przygotowaną przez siebie wypowiedź, dbając o dźwiękową wyrazistość przekazu (w tym także tempo mowy i donośność, poprawny akcent wyrazowy oraz poprawną intonację zdania);"
+  },
+  {
+   "code": "IV.1.4",
+   "text": "hierarchizuje informacje w zależności od ich funkcji w przekazie."
+  },
+  {
+   "code": "IV.2.1",
+   "text": "hierarchizuje informacje w zależności od ich funkcji w przekazie;"
+  },
+  {
+   "code": "ZR IV.2",
+   "text": "adjustuje na poziomie elementarnym tekst pisany i dokonuje jego korekty."
+  },
+  {
+   "code": "IV.2.2",
+   "text": "tworzy dłuższy tekst pisany (rozprawka, recenzja, referat, interpretacja utworu literackiego lub fragmentu) zgodnie z podstawowymi regułami jego organizacji, przestrzegając zasad spójności znaczeniowej i logicznej, w tym celu posługuje się też technologią informacyjno-technologiczną;"
+  },
+  {
+   "code": "IV.2.3",
+   "text": "tworzy samodzielną wypowiedź argumentacyjną według podstawowych zasad logiki i retoryki (stawia tezę lub hipotezę, dobiera argumenty, porządkuje je, hierarchizuje, dokonuje ich selekcji pod względem użyteczności wypowiedzi, podsumowuje, dobiera przykłady ilustrujące wywód myślowy, przeprowadza prawidłowe wnioskowanie);"
+  },
+  {
+   "code": "IV.2.4",
+   "text": "przygotowuje wypowiedź (analizuje temat, dostosowuje do niego formę wypowiedzi, sporządza plan wypowiedzi);"
+  },
+  {
+   "code": "IV.2.5",
+   "text": "opracowuje redakcyjnie własny tekst (dokonuje przeróbek, uzupełnień, transformacji, skrótów, eliminuje przypadkową niejednoznaczność wypowiedzi);"
+  },
+  {
+   "code": "IV.2.6",
+   "text": "wykonuje różne działania na tekście cudzym (np. streszcza, parafrazuje, sporządza konspekt, cytuje, sporządza przypisy);"
+  },
+  {
+   "code": "IV.2.7",
+   "text": "uwzględnia w interpretacji potrzebne konteksty, np. biograficzny, historyczny."
+  }
+ ]
+}

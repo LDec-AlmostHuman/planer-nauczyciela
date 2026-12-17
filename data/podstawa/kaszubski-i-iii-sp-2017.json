@@ -1,0 +1,338 @@
+{
+ "subject": "kaszubski.i-iii",
+ "school_type": "sp_2017",
+ "also_school_types": [],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - edukacja wczesnoszkolna, klasy I–III: edukacja językowa – język regionalny – język kaszubski - załącznik nr 2 do rozporządzenia MEN z 14 lutego 2017 r. (Dz.U. 2017 poz. 356 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/996",
+ "published": "2024-07-05",
+ "sections": [
+  {
+   "code": "XII",
+   "title": "Edukacja językowa. Język regionalny ‒ język kaszubski"
+  },
+  {
+   "code": "XII.1",
+   "title": "Znajomość środków językowych"
+  },
+  {
+   "code": "XII.2",
+   "title": "Osiągnięcia w zakresie rozumienia wypowiedzi ustnych"
+  },
+  {
+   "code": "XII.3",
+   "title": "Osiągnięcia w zakresie rozumienia wypowiedzi pisemnych"
+  },
+  {
+   "code": "XII.4",
+   "title": "Osiągnięcia w zakresie tworzenia wypowiedzi ustnych (mówienie)"
+  },
+  {
+   "code": "XII.5",
+   "title": "Osiągnięcia w zakresie tworzenia wypowiedzi pisemnych"
+  },
+  {
+   "code": "XII.6",
+   "title": "Osiągnięcia w zakresie reagowania na wypowiedzi"
+  },
+  {
+   "code": "XII.7",
+   "title": "Osiągnięcia w zakresie przetwarzania wypowiedzi"
+  },
+  {
+   "code": "XII.8",
+   "title": "Znajomość i rozumienie bardzo prostych elementów otaczającego świata przyrodniczo-geograficznego, bardzo prostych treści kultury materialnej, duchowej i tradycji kaszubskiej oraz umiejętność funkcjonowania we wspólnocie kaszubskiej (nabywane w czasie lekcji, wycieczek w środowisko lokalne i regionalne oraz warsztatów i projektów edukacyjnych)"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "XII.1.1",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: ja i moi bliscy: rodzina, przyjaciele;"
+  },
+  {
+   "code": "XII.1.2",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: mój dom, pomieszczenia, meble, sprzęty użytku codziennego;"
+  },
+  {
+   "code": "XII.1.3",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: jedzenie, artykuły spożywcze, owoce i warzywa, posiłki i potrawy;"
+  },
+  {
+   "code": "XII.1.4",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: moja szkoła: moja klasa, przybory szkolne;"
+  },
+  {
+   "code": "XII.1.5",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: przyroda wokół mnie;"
+  },
+  {
+   "code": "XII.1.6",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: czas: kalendarz, pory roku, miesiące, dni tygodnia;"
+  },
+  {
+   "code": "XII.1.7",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: Kaszuby, moje środowisko lokalne, moja miejscowość na mapie Kaszub i Polski;"
+  },
+  {
+   "code": "XII.1.8",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: popularne i tradycyjne zawody związane z życiem na Kaszubach;"
+  },
+  {
+   "code": "XII.1.9",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: zakupy, sklep, rynek, targowisko;"
+  },
+  {
+   "code": "XII.1.10",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: mój dzień (plan dnia), mój czas wolny, wakacje;"
+  },
+  {
+   "code": "XII.1.11",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: moje zainteresowania, zabawy i zabawki dziecięce;"
+  },
+  {
+   "code": "XII.1.12",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: święta i tradycje (Gòdë i Jastrë);"
+  },
+  {
+   "code": "XII.1.13",
+   "text": "posługuje się podstawowym zasobem środków językowych dotyczących jego samego, najbliższego otoczenia i przeżywanej codzienności, umożliwiającym realizację wymagań ogólnych w zakresie następujących obszarów tematycznych: świat baśni i wyobraźni, bohaterowie bajek i mitów kaszubskich."
+  },
+  {
+   "code": "XII.2.1",
+   "text": "rozumie proste wypowiedzi ustne artykułowane wyraźnie, powoli;"
+  },
+  {
+   "code": "XII.2.2",
+   "text": "reaguje ruchem, gestem i słownie na polecenia;"
+  },
+  {
+   "code": "XII.2.3",
+   "text": "rozumie sens krótkich wypowiedzi, opowiadań, bajek i historyjek oraz prostych piosenek i wierszyków i innych tekstów, szczególnie gdy są wspierane, np. obrazkami, rekwizytami, ruchem, mimiką, gestami, dodatkowymi dźwiękami;"
+  },
+  {
+   "code": "XII.2.4",
+   "text": "rozumie sens tekstu, szczególnie gdy jest wspierany obrazem lub dźwiękiem;"
+  },
+  {
+   "code": "XII.2.5",
+   "text": "znajduje określone informacje w usłyszanym tekście;"
+  },
+  {
+   "code": "XII.2.6",
+   "text": "potrafi odróżniać ważne i mniej ważne informacje w usłyszanym tekście."
+  },
+  {
+   "code": "XII.3.1",
+   "text": "rozumie sens tekstu, szczególnie gdy jest wspierany obrazem lub dźwiękiem;"
+  },
+  {
+   "code": "XII.3.2",
+   "text": "znajduje określone informacje w tekście pisanym;"
+  },
+  {
+   "code": "XII.3.3",
+   "text": "poprawnie czyta bardzo krótkie teksty literackie;"
+  },
+  {
+   "code": "XII.3.4",
+   "text": "czyta proste nieliterackie teksty;"
+  },
+  {
+   "code": "XII.3.5",
+   "text": "podczas czytania uwzględnia dykcję, pauzy i akcent."
+  },
+  {
+   "code": "XII.4.1",
+   "text": "powtarza wyrazy i proste zdania w języku kaszubskim;"
+  },
+  {
+   "code": "XII.4.2",
+   "text": "wygłasza z pamięci bardzo proste i krótkie teksty w języku kaszubskim: wiersze, rymowanki, piosenki z repertuaru dziecięcego – samodzielnie lub w grupie (np. podczas miniprzedstawienia teatralnego);"
+  },
+  {
+   "code": "XII.4.3",
+   "text": "tworzy bardzo proste i krótkie wypowiedzi według wzoru, np. nazywa obiekty z otoczenia i opisuje je, nazywa czynności;"
+  },
+  {
+   "code": "XII.4.4",
+   "text": "używa poznanych wyrazów i zwrotów podczas zabawy."
+  },
+  {
+   "code": "XII.5.1",
+   "text": "przepisuje pojedyncze wyrazy i zwroty;"
+  },
+  {
+   "code": "XII.5.2",
+   "text": "pisze proste i krótkie zdania według wcześniej poznanych schematów;"
+  },
+  {
+   "code": "XII.5.3",
+   "text": "pisze, stosując w tekstach elementarne zasady ortografii kaszubskiej i interpunkcji."
+  },
+  {
+   "code": "XII.6.1",
+   "text": "reaguje werbalnie i niewerbalnie na polecenia;"
+  },
+  {
+   "code": "XII.6.2",
+   "text": "przedstawia siebie i inne osoby – mówi np. jak się nazywa, ile ma lat, skąd pochodzi;"
+  },
+  {
+   "code": "XII.6.3",
+   "text": "zadaje pytania i udziela odpowiedzi w ramach wyuczonych zwrotów;"
+  },
+  {
+   "code": "XII.6.4",
+   "text": "stosuje podstawowe zwroty grzecznościowe typowe dla kultury kaszubskiej (np. wita się i żegna, dziękuje, prosi, przeprasza)."
+  },
+  {
+   "code": "XII.7.1",
+   "text": "nazywa w języku kaszubskim przedstawione w materiałach wizualnych i audiowizualnych obiekty (np. osoby, zwierzęta, przedmioty) i czynności;"
+  },
+  {
+   "code": "XII.7.2",
+   "text": "podaje w języku polskim znaczenie prostych słów lub zwrotów sformułowanych w języku kaszubskim;"
+  },
+  {
+   "code": "XII.7.3",
+   "text": "podaje w języku kaszubskim znaczenie prostych słów lub zwrotów sformułowanych w języku polskim;"
+  },
+  {
+   "code": "XII.7.4",
+   "text": "przekazuje w języku polskim ogólny sens tekstu słuchanego w języku kaszubskim."
+  },
+  {
+   "code": "XII.8.1",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: perspektywa świata: moja miejscowość, moja gmina i mój powiat na Kaszubach, mój region (geografia i przyroda regionu);"
+  },
+  {
+   "code": "XII.8.2",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: przestrzeń regionu: architektura lokalna i obiekty zabytkowe typowe dla kultury lokalnej;"
+  },
+  {
+   "code": "XII.8.3",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: geografia literacka: moja wieś, miasto, gmina, powiat w legendach i innych tekstach literackich;"
+  },
+  {
+   "code": "XII.8.4",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: symbole Kaszub: godło;"
+  },
+  {
+   "code": "XII.8.5",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: stworzenie świata i świat ludzi w kaszubskojęzycznej biblii dla dzieci i legendach;"
+  },
+  {
+   "code": "XII.8.6",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: rok obrzędowy na Kaszubach: Gòdë, Jastrë, obchodzenie świąt w mojej rodzinie;"
+  },
+  {
+   "code": "XII.8.7",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: obrzędowość rodzinna: ślub, wesele, narodziny, urodziny; tradycja chleba;"
+  },
+  {
+   "code": "XII.8.8",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: wartości w kaszubskich bajkach: mądrość, przyjaźń;"
+  },
+  {
+   "code": "XII.8.9",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: kaszubskie gry i zabawy dziecięce;"
+  },
+  {
+   "code": "XII.8.10",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: skarby Kaszub w bajkach (np. bursztyn);"
+  },
+  {
+   "code": "XII.8.11",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: morze i ziemia w legendach i przysłowiach;"
+  },
+  {
+   "code": "XII.8.12",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: praca związana z morzem i z uprawą ziemi;"
+  },
+  {
+   "code": "XII.8.13",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: sztuka ludowa i rzemiosło użytkowe: zabawki ludowe, tradycyjne malarstwo na szkle, tkactwo na ramkach, kwiaty papierowe, rzeźba w glinie;"
+  },
+  {
+   "code": "XII.8.14",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: haft kaszubski (kolorystyka, wzornictwo na odzież);"
+  },
+  {
+   "code": "XII.8.15",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: edukacja międzykulturowa: różnice między polskimi a kaszubskimi tradycjami Bożego Narodzenia, dialog międzywyznaniowy (świątynie chrześcijańskie na Pomorzu, Boże Narodzenie w tradycjach chrześcijańskich);"
+  },
+  {
+   "code": "XII.8.16",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: kuchnia i tradycyjne przetwórstwo kaszubskie;"
+  },
+  {
+   "code": "XII.8.17",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: wycieczki edukacyjne w miejsca lokalne i do muzeów lokalnych;"
+  },
+  {
+   "code": "XII.8.18",
+   "text": "posiada podstawowe informacje w zakresie następujących treści kształcenia: warsztaty i projekty edukacyjne, spotkania z ciekawymi ludźmi."
+  }
+ ],
+ "readings": [
+  {
+   "code": "L1",
+   "list": "Lektury",
+   "obligatory": false,
+   "items": [
+    {
+     "code": "L1.1",
+     "text": "Jan Brzechwa, Brzechwa dzecoma (tłumaczenie na kaszubski: T. Fopke);"
+    },
+    {
+     "code": "L1.2",
+     "text": "Marzena Dembek, Mój słowôrz;"
+    },
+    {
+     "code": "L1.3",
+     "text": "Tomasz Fopke, wybór wierszy i piosenek;"
+    },
+    {
+     "code": "L1.4",
+     "text": "Stanisław Janke, Krôjczi pôjczi (wybrane utwory), Żużónka jak mrzónka. Kołysanka z marzeń (wybrane utwory);"
+    },
+    {
+     "code": "L1.5",
+     "text": "Janusz Mamelski, Żëcé dzecy. Życie dzieci. Kaszubskie wierszyki dla dzieci (wybrane utwory);"
+    },
+    {
+     "code": "L1.6",
+     "text": "Elżbieta Marczak, Piotr Marczak, Pomorskie ABC przestrzeni. Ilustrowany słownik dla dzieci (wybrane hasła);"
+    },
+    {
+     "code": "L1.7",
+     "text": "Alojzy Nagel, Bajki i bajeczki. Bôjczi i bôjeczci, wybór opowiadań;"
+    },
+    {
+     "code": "L1.8",
+     "text": "Jan Piepka, Moja kotka, mój kot (wybrane utwory);"
+    },
+    {
+     "code": "L1.9",
+     "text": "Jerzy Samp, Zaklęta stegna. Bajki kaszubskie (wybrane utwory);"
+    },
+    {
+     "code": "L1.10",
+     "text": "Jan Trepczyk, Ukłôdk dlô dzôtk (wybrane utwory);"
+    },
+    {
+     "code": "L1.11",
+     "text": "Ewa Warmowska, wybór wierszy i opowiadań;"
+    },
+    {
+     "code": "L1.12",
+     "text": "inne legendy, bajki i podania ludowe lub autorskie (np. z: Janusz Mamelski, Legendy kaszubskie. Kaszëbsczé legeńdë);"
+    },
+    {
+     "code": "L1.13",
+     "text": "utwory literackie podkreślające identyfikację wspólnotową (np. B. Sychta, Kaszëba béł mój tatk, A. Labuda, Chto..., J. Trepczyk, Stark, E. Warmowska, Môłi ricérz."
+    }
+   ]
+  }
+ ]
+}

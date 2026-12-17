@@ -1,0 +1,704 @@
+{
+ "subject": "biznes_zarzadzanie",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2024-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - biznes i zarządzanie (zakres podstawowy i rozszerzony) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2024/pozycja/1019",
+ "published": "2024-07-10",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Osoba przedsiębiorcza we współczesnym świecie: przedsiębiorczość w gospodarce rynkowej, kompetencje przedsiębiorcze i metody ich doskonalenia, umiejętności interpersonalne, praca zespołowa, kreatywne myślenie, rola innowacji w przedsiębiorczości"
+  },
+  {
+   "code": "II",
+   "title": "Zarządzanie projektami: specyfika projektu, zakres, etapy i cele projektu, planowanie zadań projektowych, budżet i harmonogram działań, role w projekcie i podział zadań, podsumowywanie zadań projektowych"
+  },
+  {
+   "code": "III",
+   "title": "Gospodarka rynkowa: przedsiębiorczość w gospodarce rynkowej, cechy gospodarki rynkowej, rodzaje rynków, mechanizm rynkowy, podmioty gospodarki rynkowej, podmioty ekonomii społecznej, parametry charakteryzujące gospodarkę, budżet państwa i budżety jednostek samorządu terytorialnego, rola państwa w gospodarce, konsument na rynku, patriotyzm gospodarczy"
+  },
+  {
+   "code": "IV",
+   "title": "Finanse osobiste: pieniądz, obieg pieniądza, postawy wobec pieniędzy, dojrzałość finansowa, instytucje rynku finansowego, budżet gospodarstwa domowego, spirala zadłużenia, podatki, formy oszczędzania i inwestowania, ryzyko inwestycyjne, usługi bankowe, bezpieczeństwo elektronicznych usług finansowych, finansowe zabezpieczenie przyszłości, ubezpieczenia społeczne, ubezpieczenia majątkowe i na życie, inwestowanie na Giełdzie Papierów Wartościowych, etyka w finansach"
+  },
+  {
+   "code": "V",
+   "title": "Osoba przedsiębiorcza na rynku pracy: kariera zawodowa, poszukiwanie pracy, rozmowa kwalifikacyjna, autoprezentacja, formułowanie opinii zwrotnej, etyka w pracy"
+  },
+  {
+   "code": "VI",
+   "title": "Przedsiębiorstwo: zarządzanie przedsiębiorstwem, własny biznes i jego otoczenie, finanse przedsiębiorstwa, etyka w biznesie, społeczna odpowiedzialność przedsiębiorstw"
+  },
+  {
+   "code": "ZR I",
+   "title": "Zarządzanie projektami: projekt a proces, podejścia do zarządzania projektami, techniki zarządzania projektami, typy projektów, zespół projektowy, kierownik projektu, interesariusze projektu, inicjowanie i definiowanie projektu, planowanie projektu, realizacja projektu, komunikacja w projekcie, zakończenie projektu"
+  },
+  {
+   "code": "ZR II",
+   "title": "Gospodarka rynkowa: rzadkość, czynniki produkcji, struktury rynkowe, krzywe popytu i podaży, równowaga rynkowa, wzrost a rozwój gospodarczy, fazy cyklu koniunkturalnego, rola państwa w gospodarce, narzędzia polityki gospodarczej, polityka fiskalna, polityka monetarna, wspólny rynek Unii Europejskiej, procesy globalizacji, współpraca międzynarodowa przedsiębiorstw, znaczenie konsumenta w gospodarce"
+  },
+  {
+   "code": "ZR III",
+   "title": "Finanse osobiste i rynek finansowy: ryzyko inwestycyjne, skłonność do ryzyka, strategie inwestycyjne, fundusze inwestycyjne, instrumenty rynku pieniężnego, instrumenty rynku kapitałowego, instrumenty alternatywne, wybór instrumentu inwestycyjnego, pułapki w decyzjach finansowych, ubezpieczenia, funkcje i formy pieniądza, instytucje rynku finansowego, podatki, ochrona konsumenta na rynku finansowym"
+  },
+  {
+   "code": "ZR IV",
+   "title": "Rynek pracy i zatrudnienie: mierniki i wskaźniki rynku pracy, popyt i podaż na rynku pracy, aktywizacja zasobów pracy, przeciwdziałanie bezrobociu, planowanie kariery zawodowej, dobór pracowników, rozmowa kwalifikacyjna, formy zatrudnienia, systemy płac, prawa i obowiązki pracownika i pracodawcy, kodeks etyki, mobbing"
+  },
+  {
+   "code": "ZR V",
+   "title": "Przedsiębiorstwo: typy przedsiębiorstw, modele biznesu, startupy, biznesplan, makrootoczenie, badania rynkowe, profil klienta, koncepcja produktu, zasoby przedsiębiorstwa, analiza SWOT, przewagi konkurencyjne, funkcje zarządzania, struktura organizacyjna, rekrutacja, motywowanie, ocena pracowników, wynagrodzenie, przywództwo, zarządzanie operacyjne, instrumenty marketingowe, rentowność przedsięwzięcia biznesowego, źródła finansowania, czynniki ryzyka w biznesie, społeczna odpowiedzialność biznesu"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "na wybranych przykładach identyfikuje cechy człowieka przedsiębiorczego, rozpoznaje je u siebie i określa związek zachowania się osoby przedsiębiorczej z szansami, jakie stwarza gospodarka rynkowa;"
+  },
+  {
+   "code": "I.2",
+   "text": "dostrzega znaczenie przedsiębiorczości, w tym innowacyjności i kreatywności, w życiu osobistym, społecznym i gospodarczym;"
+  },
+  {
+   "code": "I.3",
+   "text": "identyfikuje składowe kompetencji osoby przedsiębiorczej (w zakresie wiedzy, umiejętności, postaw) i zależności zachodzące między nimi, a także dokonuje analizy własnych kompetencji i przygotowuje plan rozwoju kompetencji przedsiębiorczych;"
+  },
+  {
+   "code": "I.4",
+   "text": "wyjaśnia rolę umiejętności w zakresie komunikacji interpersonalnej jako składową kompetencji przedsiębiorczych oraz stosuje różne formy komunikacji werbalnej i niewerbalnej we współdziałaniu z innymi;"
+  },
+  {
+   "code": "I.5",
+   "text": "rozpoznaje techniki wywierania wpływu na ludzi i stosuje sposoby obrony przed manipulacją;"
+  },
+  {
+   "code": "I.6",
+   "text": "stosuje techniki zarządzania czasem w pracy indywidualnej i zespołowej;"
+  },
+  {
+   "code": "I.7",
+   "text": "charakteryzuje etapy podejmowania decyzji i stosuje metody wspomagające ten proces;"
+  },
+  {
+   "code": "I.8",
+   "text": "wyjaśnia znaczenie pracy zespołowej, charakteryzuje główne bariery w budowaniu zespołu i organizuje jego pracę w celu realizacji określonego zadania;"
+  },
+  {
+   "code": "I.9",
+   "text": "wyjaśnia, na czym polega kreatywne myślenie i jego znaczenie w procesie identyfikacji szans rynkowych na nowe przedsięwzięcie biznesowe lub społeczne;"
+  },
+  {
+   "code": "I.10",
+   "text": "charakteryzuje najważniejsze bariery oraz stosuje techniki pobudzające kreatywne myślenie w pracy indywidualnej i zespołowej;"
+  },
+  {
+   "code": "I.11",
+   "text": "rozróżnia rodzaje i źródła innowacji, a także wyjaśnia na wybranych przykładach ich wpływ na zdolności konkurencyjne przedsiębiorstw na rynku."
+  },
+  {
+   "code": "II.1",
+   "text": "rozumie istotę projektu, identyfikuje i omawia poszczególne etapy projektu oraz charakteryzuje je na wybranym przykładzie;"
+  },
+  {
+   "code": "II.2",
+   "text": "definiuje cele projektu, wykorzystując technikę SMART;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyróżnia zadania w projekcie i określa role w projekcie poszczególnych członków zespołu (na wybranym przykładzie);"
+  },
+  {
+   "code": "II.4",
+   "text": "przygotowuje harmonogram i prosty budżet projektowy na podstawie zebranych danych;"
+  },
+  {
+   "code": "II.5",
+   "text": "w czasie realizacji przykładowych zadań projektowych wprowadza zmiany do wcześniej zaplanowanych prac;"
+  },
+  {
+   "code": "II.6",
+   "text": "sporządza zwięzłe sprawozdania z przeprowadzonych zadań projektowych, analizując powstałe problemy i zidentyfikowane ryzyka."
+  },
+  {
+   "code": "III.1",
+   "text": "dostrzega znaczenie przedsiębiorczości w rozwoju społeczno-gospodarczym – w skali lokalnej, regionalnej, krajowej i globalnej;"
+  },
+  {
+   "code": "III.2",
+   "text": "wykazuje zalety gospodarki opartej na mechanizmie rynkowym, doceniając fundamentalne wartości, na jakich się ona opiera (wolność gospodarcza, prywatna własność);"
+  },
+  {
+   "code": "III.3",
+   "text": "analizuje funkcje rynku i rozróżnia rodzaje rynków;"
+  },
+  {
+   "code": "III.4",
+   "text": "wyjaśnia prawo popytu i podaży oraz charakteryzuje czynniki wpływające na wielkość popytu i podaży;"
+  },
+  {
+   "code": "III.5",
+   "text": "określa zależności między podmiotami gospodarki rynkowej, w tym państwem, gospodarstwem domowym i przedsiębiorstwem;"
+  },
+  {
+   "code": "III.6",
+   "text": "identyfikuje podstawowe parametry charakteryzujące gospodarkę (w tym produkt krajowy brutto (PKB), inflację, zatrudnienie, bezrobocie);"
+  },
+  {
+   "code": "III.7",
+   "text": "analizuje źródła wpływów i kierunki wydatków budżetu państwa oraz przykładowej jednostki samorządu terytorialnego, wyjaśnia wpływ deficytu budżetowego i długu publicznego na funkcjonowanie państwa i gospodarki;"
+  },
+  {
+   "code": "III.8",
+   "text": "charakteryzuje organizacje i instytucje prokonsumenckie oraz potrafi korzystać z praw przysługujących konsumentom, w tym składać reklamację;"
+  },
+  {
+   "code": "III.9",
+   "text": "rozumie, na czym polega współczesny patriotyzm gospodarczy, i dostrzega jego przejawy m.in. w uczciwym prowadzeniu i rozwijaniu działalności gospodarczej w Polsce, płaceniu podatków w Polsce, wykorzystywaniu rodzimych technologii, kupowaniu polskich produktów."
+  },
+  {
+   "code": "IV.1",
+   "text": "omawia funkcje i formy pieniądza oraz jego obieg w gospodarce;"
+  },
+  {
+   "code": "IV.2",
+   "text": "identyfikuje swoją postawę wobec pieniędzy oraz rozróżnia podstawowe postawy ludzi wobec pieniędzy, wymienia wady i zalety każdej z nich oraz omawia poziomy dojrzałości finansowej;"
+  },
+  {
+   "code": "IV.3",
+   "text": "charakteryzuje najważniejsze instytucje rynku finansowego w Polsce oraz objaśnia ich znaczenie w funkcjonowaniu gospodarki, przedsiębiorstw i konsumentów;"
+  },
+  {
+   "code": "IV.4",
+   "text": "wyjaśnia podstawowe zasady tworzenia budżetu gospodarstwa domowego, formułuje praktyczne rady pozwalające poprawić jakość zarządzania budżetem oraz uniknąć spirali zadłużenia i wyjść z niej;"
+  },
+  {
+   "code": "IV.5",
+   "text": "wymienia podstawowe rodzaje podatków w Polsce, ze szczególnym uwzględnieniem podatków, których podatnikami są członkowie gospodarstwa domowego;"
+  },
+  {
+   "code": "IV.6",
+   "text": "wyjaśnia, z czego wynikają różnice między wynagrodzeniem brutto i netto;"
+  },
+  {
+   "code": "IV.7",
+   "text": "dobiera odpowiednie sposoby rozliczeń i możliwe do zastosowania ulgi w podatku dochodowym od osób fizycznych (PIT);"
+  },
+  {
+   "code": "IV.8",
+   "text": "rozróżnia formy oszczędzania i podstawowe formy inwestowania, ocenia je pod względem ryzyka, przewidywanych zysków i płynności;"
+  },
+  {
+   "code": "IV.9",
+   "text": "ma świadomość pułapek związanych z wyborem podstawowych form oszczędzania i inwestowania, w tym inwestowania spekulacyjnego (z uwzględnieniem inwestycji alternatywnych), wykazuje różnice między inwestowaniem i hazardem oraz przeprowadza symulowaną alokację środków finansowych w wybrane formy oszczędzania i inwestowania;"
+  },
+  {
+   "code": "IV.10",
+   "text": "analizuje oferty usług banków oraz spółdzielczych kas oszczędnościowo-kredytowych w zakresie kont osobistych, kart płatniczych, lokat terminowych, kredytów i pożyczek oraz oferty pozabankowych instytucji pożyczkowych, uwzględniając realną stopę procentową, a także gwarancje depozytów;"
+  },
+  {
+   "code": "IV.11",
+   "text": "rozumie zasady bezpieczeństwa i dostrzega zagrożenia przy korzystaniu z systemów elektronicznych związanych z finansami osobistymi, w tym bankowości elektronicznej;"
+  },
+  {
+   "code": "IV.12",
+   "text": "dostrzega konieczność wczesnego rozpoczęcia systematycznego oszczędzania i inwestowania środków finansowych na emeryturę i jest świadomy efektów finansowych związanych z procentem składanym w przypadku długiego okresu lokowania środków;"
+  },
+  {
+   "code": "IV.13",
+   "text": "charakteryzuje system zabezpieczenia społecznego (ubezpieczenia społeczne i zdrowotne) oraz rodzaje ubezpieczeń (osobowych i majątkowych) według różnych kryteriów i porównuje oferty zakładów ubezpieczeń na przykładzie ubezpieczenia nieruchomości lub pojazdów mechanicznych, ze szczególnym uwzględnieniem relacji zakresów ochrony i sum ubezpieczeń do wysokości składki;"
+  },
+  {
+   "code": "IV.14",
+   "text": "charakteryzuje rodzaje papierów wartościowych i objaśnia mechanizm inwestowania w akcje na giełdzie papierów wartościowych na przykładzie Giełdy Papierów Wartościowych w Warszawie;"
+  },
+  {
+   "code": "IV.15",
+   "text": "krytycznie analizuje przykładowe umowy produktów finansowych (np. umowy kredytu lub pożyczki, ogólne warunki ubezpieczenia);"
+  },
+  {
+   "code": "IV.16",
+   "text": "jest świadomy, że należy korzystać z różnorodnych i wiarygodnych źródeł informacji przed podjęciem decyzji finansowych;"
+  },
+  {
+   "code": "IV.17",
+   "text": "ocenia przykłady praktyk i zachowań etycznych oraz nieetycznych na rynku finansowym i formułuje rekomendacje, co zrobić, żeby nie paść ofiarą nieuczciwych praktyk."
+  },
+  {
+   "code": "V.1",
+   "text": "na podstawie analizy ścieżek kariery znanych ludzi oraz własnych oczekiwań planuje swoją karierę zawodową i wymienia jej etapy w czasie;"
+  },
+  {
+   "code": "V.2",
+   "text": "formułuje własne cele zawodowe zgodnie z zasadą SMART, z zachowaniem równowagi z planami w życiu prywatnym, i opisuje możliwości ich realizacji;"
+  },
+  {
+   "code": "V.3",
+   "text": "opracowuje plan swojej ścieżki edukacyjnej;"
+  },
+  {
+   "code": "V.4",
+   "text": "analizuje swoje kompetencje i zestawia je z zapotrzebowaniem na rynku pracy;"
+  },
+  {
+   "code": "V.5",
+   "text": "analizuje oferty pracy, wskazuje najbardziej i najmniej poszukiwane zawody oraz identyfikuje potencjalne trudności w znalezieniu pracy przez osoby bezrobotne;"
+  },
+  {
+   "code": "V.6",
+   "text": "przygotowuje dokumenty aplikacyjne związane z ubieganiem się o pracę;"
+  },
+  {
+   "code": "V.7",
+   "text": "dokonuje autoprezentacji jako kandydat do pracy i na podstawie konstruktywnej informacji zwrotnej koryguje swoje wystąpienie;"
+  },
+  {
+   "code": "V.8",
+   "text": "rozumie zasady prowadzenia rozmowy kwalifikacyjnej;"
+  },
+  {
+   "code": "V.9",
+   "text": "wymienia podstawowe prawa i obowiązki pracownika (w tym młodocianego) i pracodawcy;"
+  },
+  {
+   "code": "V.10",
+   "text": "na wybranych przykładach wymienia różnice między zatrudnieniem a samozatrudnieniem oraz analizuje ich zalety i wady;"
+  },
+  {
+   "code": "V.11",
+   "text": "identyfikuje konsekwencje nieetycznych zachowań w relacjach pracownik – pracodawca."
+  },
+  {
+   "code": "VI.1",
+   "text": "rozumie istotę procesu zarządzania przedsiębiorstwem i dostrzega znaczenie zarządzania w osiąganiu celów przedsiębiorstwa;"
+  },
+  {
+   "code": "VI.2",
+   "text": "dyskutuje na tematy związane z prowadzeniem biznesu podczas spotkania z przedsiębiorcą;"
+  },
+  {
+   "code": "VI.3",
+   "text": "inspirując się doświadczeniami własnymi i znanych przedsiębiorców oraz bazując na zebranych informacjach z rynku (zachowania klientów i konkurentów), znajduje pomysły na własną działalność gospodarczą i ocenia je pod względem innowacyjności;"
+  },
+  {
+   "code": "VI.4",
+   "text": "w ramach pracy projektowej przygotowuje w zespole wstępną koncepcję własnego biznesu;"
+  },
+  {
+   "code": "VI.5",
+   "text": "ma świadomość znaczenia ochrony własności intelektualnej w prowadzonej działalności;"
+  },
+  {
+   "code": "VI.6",
+   "text": "analizuje mikro- i makrootoczenie przedsiębiorstwa, identyfikuje mocne i słabe strony oraz szanse i zagrożenia projektowanego przedsiębiorstwa;"
+  },
+  {
+   "code": "VI.7",
+   "text": "identyfikuje możliwe źródła finansowania działalności przedsiębiorstw;"
+  },
+  {
+   "code": "VI.8",
+   "text": "prognozuje efekty finansowe projektowanego przedsiębiorstwa na podstawie zestawienia planowanych przychodów i kosztów;"
+  },
+  {
+   "code": "VI.9",
+   "text": "rozróżnia zachowania etyczne i nieetyczne w biznesie, w tym przejawy korupcji w życiu gospodarczym, oraz rozumie istotę i cele społecznej odpowiedzialności przedsiębiorstw;"
+  },
+  {
+   "code": "VI.10",
+   "text": "dokonuje prezentacji koncepcji własnego biznesu i na podstawie komunikatów zwrotnych modyfikuje jej elementy."
+  },
+  {
+   "code": "ZR I.1",
+   "text": "odróżnia projekt od procesu i rozumie rolę projektów w zarządzaniu;"
+  },
+  {
+   "code": "ZR I.2",
+   "text": "rozróżnia podejścia do zarządzania projektami i dopasowuje je do specyfiki projektu i jego celów;"
+  },
+  {
+   "code": "ZR I.3",
+   "text": "wykorzystując techniki kreatywnego myślenia, definiuje i prezentuje problem oraz formułuje i uzasadnia cele przygotowywanego projektu;"
+  },
+  {
+   "code": "ZR I.4",
+   "text": "określa role w projekcie (wewnętrzne i zewnętrzne);"
+  },
+  {
+   "code": "ZR I.5",
+   "text": "dobiera członków zespołu projektowego;"
+  },
+  {
+   "code": "ZR I.6",
+   "text": "identyfikuje cechy kierownika projektu pod kątem specyfiki danego projektu;"
+  },
+  {
+   "code": "ZR I.7",
+   "text": "analizuje otoczenie projektu, w tym poszczególne grupy interesariuszy, i na tej podstawie doprecyzowuje cele projektu oraz określa wskaźniki realizacji zadań projektowych (kamienie milowe);"
+  },
+  {
+   "code": "ZR I.8",
+   "text": "tworzy strukturę podziału prac dla zadań realizowanego projektu;"
+  },
+  {
+   "code": "ZR I.9",
+   "text": "określa budżet projektu i identyfikuje źródła jego finansowania;"
+  },
+  {
+   "code": "ZR I.10",
+   "text": "zarządza czasem w projekcie i organizuje prace zespołu projektowego;"
+  },
+  {
+   "code": "ZR I.11",
+   "text": "wykorzystuje wybrane techniki zarządzania projektami na różnych etapach cyklu życia projektu oraz narzędzia informatyczne wspomagające pracę projektową;"
+  },
+  {
+   "code": "ZR I.12",
+   "text": "stosuje proste techniki motywowania członków zespołu w czasie realizacji zadań;"
+  },
+  {
+   "code": "ZR I.13",
+   "text": "dostrzega ryzyka związane z zakresem, czasem i budżetem projektu i na ich podstawie wprowadza zmiany do wcześniejszego planu;"
+  },
+  {
+   "code": "ZR I.14",
+   "text": "krytycznie analizuje przebieg projektu, sporządza sprawozdania z przeprowadzonych prac projektowych, prezentuje ich wyniki i wyciąga wnioski co do modyfikacji obecnego projektu i realizacji przyszłych projektów;"
+  },
+  {
+   "code": "ZR I.15",
+   "text": "skutecznie komunikuje się w ramach pracy projektowej;"
+  },
+  {
+   "code": "ZR I.16",
+   "text": "stosuje narzędzia myślenia projektowego (design thinking) w tworzeniu innowacyjnych rozwiązań;"
+  },
+  {
+   "code": "ZR I.17",
+   "text": "określa kluczowe czynniki sukcesu realizacji projektu na podstawie doświadczeń ze zrealizowanego projektu."
+  },
+  {
+   "code": "ZR II.1",
+   "text": "wyjaśnia pojęcie rzadkości i jej roli w rozważaniach ekonomicznych;"
+  },
+  {
+   "code": "ZR II.2",
+   "text": "charakteryzuje czynniki produkcji, wyjaśniając szczególne znaczenie przedsiębiorczości i przedsiębiorcy w procesie produkcji;"
+  },
+  {
+   "code": "ZR II.3",
+   "text": "rozróżnia struktury rynkowe: monopol, oligopol, konkurencję monopolistyczną, konkurencję doskonałą oraz dyskutuje na temat ich wad i zalet z punktu widzenia przedsiębiorcy i konsumenta;"
+  },
+  {
+   "code": "ZR II.4",
+   "text": "dostrzega negatywne skutki ograniczonej konkurencji na rynku;"
+  },
+  {
+   "code": "ZR II.5",
+   "text": "wskazuje rodzaje niedozwolonych praktyk, które prowadzą do ograniczenia konkurencji między przedsiębiorcami, i potrafi wyjaśnić ich negatywny wpływ na gospodarkę rynkową;"
+  },
+  {
+   "code": "ZR II.6",
+   "text": "analizuje wykresy z krzywymi popytu i podaży, uwzględniające zmiany jednego z parametrów i przesunięcie punktu równowagi cenowej, oraz wyjaśnia pojęcia nadwyżki i niedoboru na rynku;"
+  },
+  {
+   "code": "ZR II.7",
+   "text": "analizuje wpływ ceny minimalnej i maksymalnej na sytuację rynkową;"
+  },
+  {
+   "code": "ZR II.8",
+   "text": "wyjaśnia mechanizmy wpływu konsumentów na ceny;"
+  },
+  {
+   "code": "ZR II.9",
+   "text": "samodzielnie wyszukuje dane i dokonuje analizy podstawowych mierników i wskaźników ekonomicznych, w tym odnoszących się do funkcjonowania biznesu;"
+  },
+  {
+   "code": "ZR II.10",
+   "text": "rozróżnia wzrost i rozwój gospodarczy oraz wyjaśnia na przykładach zachowania gospodarki w kolejnych fazach cyklu koniunkturalnego;"
+  },
+  {
+   "code": "ZR II.11",
+   "text": "wyszukuje i analizuje prognozy gospodarcze oraz dyskutuje nad ich trafnością;"
+  },
+  {
+   "code": "ZR II.12",
+   "text": "charakteryzuje narzędzia oddziaływania państwa na gospodarkę oraz dyskutuje na temat metod przeciwdziałania zjawiskom kryzysowym w gospodarce krajowej i światowej;"
+  },
+  {
+   "code": "ZR II.13",
+   "text": "rozróżnia podejście etatystyczne i liberalne w rozpatrywaniu roli państwa w gospodarce i ich wpływ na funkcjonowanie biznesu;"
+  },
+  {
+   "code": "ZR II.14",
+   "text": "na przykładach wyjaśnia, na czym polega interwencjonizm i protekcjonizm państwowy, oraz analizuje skutki społeczno-gospodarcze stosowania tych narzędzi polityki gospodarczej, w tym skutki dla biznesu i handlu międzynarodowego;"
+  },
+  {
+   "code": "ZR II.15",
+   "text": "charakteryzuje różne formy opodatkowania działalności gospodarczej w Polsce;"
+  },
+  {
+   "code": "ZR II.16",
+   "text": "rozróżnia progresję i liniowość opodatkowania oraz wyjaśnia wpływ różnych podejść w polityce fiskalnej państwa na aktywność gospodarczą;"
+  },
+  {
+   "code": "ZR II.17",
+   "text": "charakteryzuje narzędzia polityki monetarnej (pieniężnej) banków centralnych i ich wpływ na funkcjonowanie gospodarki jako całości, przedsiębiorstwa oraz gospodarstwa domowe (na przykładzie Narodowego Banku Polskiego i Rady Polityki Pieniężnej);"
+  },
+  {
+   "code": "ZR II.18",
+   "text": "wyjaśnia wpływ kursu walut na handel międzynarodowy i funkcjonowanie przedsiębiorstw eksportujących oraz importujących dobra i usługi (na przykładzie złotego, euro lub dolara);"
+  },
+  {
+   "code": "ZR II.19",
+   "text": "wyjaśnia, na czym polega europejska swoboda działalności gospodarczej, i charakteryzuje gospodarcze konsekwencje funkcjonowania wspólnego rynku Unii Europejskiej, w tym integracji walutowej w ramach strefy euro;"
+  },
+  {
+   "code": "ZR II.20",
+   "text": "charakteryzuje formy współpracy międzynarodowej przedsiębiorstw i wyjaśnia, na czym polega proces ich internacjonalizacji;"
+  },
+  {
+   "code": "ZR II.21",
+   "text": "rozumie konsekwencje procesów globalizacyjnych dla funkcjonowania biznesu;"
+  },
+  {
+   "code": "ZR II.22",
+   "text": "wyjaśnia znaczenie konsumenta w funkcjonowaniu gospodarki rynkowej, charakteryzuje zadania rzecznika konsumentów i Urzędu Ochrony Konkurencji i Konsumentów oraz ich rolę w gospodarce;"
+  },
+  {
+   "code": "ZR II.23",
+   "text": "poprawnie posługuje się terminami ekonomicznymi oraz korzysta z tradycyjnych i elektronicznych źródeł informacji gospodarczych."
+  },
+  {
+   "code": "ZR III.1",
+   "text": "ma świadomość różnego podejścia do ryzyka przez poszczególne grupy inwestorów i jest w stanie ocenić własny poziom skłonności do ryzyka inwestycyjnego;"
+  },
+  {
+   "code": "ZR III.2",
+   "text": "dobiera sposoby ograniczania ryzyka do konkretnej sytuacji inwestora;"
+  },
+  {
+   "code": "ZR III.3",
+   "text": "wymienia podstawowe zasady optymalnej strategii inwestycyjnej na rynku kapitałowym i przygotowuje plan oszczędzania lub inwestowania na podstawie zasady dywersyfikacji ryzyka;"
+  },
+  {
+   "code": "ZR III.4",
+   "text": "dyskutuje nad wyborem rodzaju funduszu inwestycyjnego, uwzględniając potencjalne zyski i ryzyko wystąpienia strat;"
+  },
+  {
+   "code": "ZR III.5",
+   "text": "rozróżnia formy inwestowania w instrumenty na rynku pieniężnym, kapitałowym i instrumenty alternatywne oraz ocenia możliwą rentowność, ryzyko i płynność każdego instrumentu inwestycyjnego;"
+  },
+  {
+   "code": "ZR III.6",
+   "text": "dyskutuje na temat wad i zalet samodzielnego inwestowania na giełdzie oraz inwestowania w fundusz inwestycyjny;"
+  },
+  {
+   "code": "ZR III.7",
+   "text": "wyjaśnia zasady nabycia wybranych instrumentów inwestycyjnych (zakup akcji spółek notowanych na Giełdzie Papierów Wartościowych, obligacji skarbowych i korporacyjnych, jednostek uczestnictwa funduszy inwestycyjnych);"
+  },
+  {
+   "code": "ZR III.8",
+   "text": "wyjaśnia metody wyboru akcji przez inwestorów giełdowych, wskazując wady i zalety każdej z nich, oraz przeprowadza symulowaną alokację środków finansowych w wybrane instrumenty notowane na Giełdzie Papierów Wartościowych;"
+  },
+  {
+   "code": "ZR III.9",
+   "text": "charakteryzuje błędy i pułapki w podejmowaniu decyzji finansowych, w tym związane z ograniczeniami psychologicznymi inwestorów;"
+  },
+  {
+   "code": "ZR III.10",
+   "text": "dobiera rodzaje ubezpieczenia do swoich potrzeb, analizuje kartę produktu i informacje zawarte w ogólnych warunkach ubezpieczenia (OWU) na przykładzie ubezpieczenia na życie, ubezpieczenia od następstw nieszczęśliwych wypadków lub ubezpieczenia turystycznego, identyfikuje wyłączenia odpowiedzialności zakładu ubezpieczeń w umowach ubezpieczenia i przedstawia ograniczenia odpowiedzialności zakładu ubezpieczeń;"
+  },
+  {
+   "code": "ZR III.11",
+   "text": "omawia funkcje i formy pieniądza oraz jego obieg w gospodarce;"
+  },
+  {
+   "code": "ZR III.12",
+   "text": "identyfikuje najważniejsze funkcje i zadania Narodowego Banku Polskiego;"
+  },
+  {
+   "code": "ZR III.13",
+   "text": "wyjaśnia wpływ podatków na gospodarkę kraju, przedsiębiorstwa i gospodarstwa domowego;"
+  },
+  {
+   "code": "ZR III.14",
+   "text": "wskazuje przykłady stosowania zasad zrównoważonych finansów i rozumie ich znaczenie;"
+  },
+  {
+   "code": "ZR III.15",
+   "text": "wyjaśnia sposoby ochrony konsumenta na rynku finansowym i potrafi dobrać działanie adekwatne do sytuacji, w której doszło do naruszenia interesu konsumenta."
+  },
+  {
+   "code": "ZR IV.1",
+   "text": "analizuje podstawowe mierniki i wskaźniki rynku pracy, w tym współczynnik aktywności zawodowej, wskaźnik zatrudnienia i stopę bezrobocia;"
+  },
+  {
+   "code": "ZR IV.2",
+   "text": "wyjaśnia mechanizm popytu i podaży na rynku pracy oraz identyfikuje czynniki wpływające na równowagę na rynku pracy;"
+  },
+  {
+   "code": "ZR IV.3",
+   "text": "analizuje rolę państwa w zakresie aktywizacji zasobów pracy (w tym osób z niepełnosprawnościami) i przeciwdziałania bezrobociu;"
+  },
+  {
+   "code": "ZR IV.4",
+   "text": "rozpoznaje motywy aktywności zawodowej człowieka;"
+  },
+  {
+   "code": "ZR IV.5",
+   "text": "analizuje swoje mocne i słabe strony oraz szanse i możliwości rozwoju swojej kariery zawodowej, dostrzegając rolę procesu uczenia się przez całe życie;"
+  },
+  {
+   "code": "ZR IV.6",
+   "text": "analizuje swoje kompetencje pod kątem możliwości zdobycia doświadczenia zawodowego w formie wolontariatu, praktyki lub stażu oraz znalezienia pracy na rynku lokalnym, regionalnym, krajowym i międzynarodowym;"
+  },
+  {
+   "code": "ZR IV.7",
+   "text": "rozróżnia metody poszukiwania pracy oraz ocenia ich przydatność i efektywność z punktu widzenia własnej ścieżki rozwoju zawodowego;"
+  },
+  {
+   "code": "ZR IV.8",
+   "text": "doskonali dokumenty aplikacyjne pod kątem konkretnej oferty pracy i oczekiwań pracodawcy;"
+  },
+  {
+   "code": "ZR IV.9",
+   "text": "rozpoznaje różne metody doboru pracowników i wskazuje możliwości zastosowania tych metod;"
+  },
+  {
+   "code": "ZR IV.10",
+   "text": "po analizie ofert pracy wybiera potencjalną ofertę dla siebie, bierze udział (jako pracodawca i jako pracownik) w rozmowie kwalifikacyjnej w warunkach symulowanych i dostrzega podstawowe błędy popełniane podczas rozmowy;"
+  },
+  {
+   "code": "ZR IV.11",
+   "text": "znajduje pracę w formie wolontariatu zgodną ze swoimi zainteresowaniami i kompetencjami lub odbywa wizytę u potencjalnego pracodawcy w celu uzyskania informacji na temat oczekiwań pracodawców wobec pracowników i na temat potrzeb rynku pracy;"
+  },
+  {
+   "code": "ZR IV.12",
+   "text": "przygotowuje sprawozdanie z pracy w formie wolontariatu lub raport na temat oczekiwań pracodawcy wobec pracowników – po wizycie u pracodawcy;"
+  },
+  {
+   "code": "ZR IV.13",
+   "text": "rozróżnia formy zatrudnienia (stosunek pracy, umowy cywilnoprawne) oraz określa korzyści z wyboru konkretnej formy i rodzaju umowy i konsekwencje tego wyboru;"
+  },
+  {
+   "code": "ZR IV.14",
+   "text": "omawia podstawowe prawa i obowiązki pracownika i pracodawcy oraz wymienia sposoby rozwiązania stosunku pracy;"
+  },
+  {
+   "code": "ZR IV.15",
+   "text": "wykazuje różnice w systemach płac, rodzajach i formach wynagradzania oraz identyfikuje składowe kosztów pracy i oblicza wynagrodzenie netto;"
+  },
+  {
+   "code": "ZR IV.16",
+   "text": "analizuje kodeks etyki wybranego przedsiębiorstwa;"
+  },
+  {
+   "code": "ZR IV.17",
+   "text": "identyfikuje przejawy mobbingu oraz sposoby przeciwdziałania mobbingowi i zgłaszania nadużyć."
+  },
+  {
+   "code": "ZR V.1",
+   "text": "klasyfikuje przedsiębiorstwa według kryteriów rodzaju prowadzonej działalności, celów działalności, wielkości i formy własności oraz charakteryzuje innowacyjne modele biznesu, w tym startupy, oraz przedsiębiorstwa społeczne, w tym spółdzielnie;"
+  },
+  {
+   "code": "ZR V.2",
+   "text": "znajduje pomysł na własne przedsięwzięcie biznesowe lub społeczne, wykorzystując zebrane dane rynkowe (w tym: wielkość rynku, strukturę konkurencji i klientów lub beneficjentów) i wskazując sposoby wyróżnienia się na rynku;"
+  },
+  {
+   "code": "ZR V.3",
+   "text": "udoskonala pomysł na przedsięwzięcie biznesowe lub społeczne na podstawie konstruktywnych informacji zwrotnych (uzyskiwanych od potencjalnych klientów, beneficjentów lub interesariuszy projektu) i opracowuje model biznesowy planowanego przedsięwzięcia;"
+  },
+  {
+   "code": "ZR V.4",
+   "text": "opracowuje w zespole biznesplan przedsięwzięcia, zachowując jego właściwą strukturę;"
+  },
+  {
+   "code": "ZR V.5",
+   "text": "zbiera, analizuje i prezentuje informacje o makrootoczeniu (w tym czynniki polityczno-prawne, ekonomiczne, społeczne, technologiczne, środowiskowe) planowanego przedsięwzięcia biznesowego lub społecznego, a następnie formułuje plany działań mających na celu wykorzystanie przyszłych szans i osłabienie nadchodzących zagrożeń;"
+  },
+  {
+   "code": "ZR V.6",
+   "text": "przeprowadza proste badania rynkowe w celu poznania potrzeb klientów lub beneficjentów (w tym z wykorzystaniem ankiet i wywiadów), a także słabych i mocnych stron potencjalnych konkurentów (z wykorzystaniem benchmarkingu i metody tajemniczego klienta), analizuje zgromadzone informacje oraz wykorzystuje je w dalszych decyzjach biznesowych;"
+  },
+  {
+   "code": "ZR V.7",
+   "text": "na podstawie zgromadzonych informacji opracowuje profil klienta lub beneficjenta docelowego i podaje ich podstawowe charakterystyki;"
+  },
+  {
+   "code": "ZR V.8",
+   "text": "wykorzystując zebrane informacje o potrzebach klientów lub beneficjentów, formułuje dla planowanego przedsięwzięcia biznesowego lub społecznego propozycję wartości (zestaw korzyści zaspokajający potrzeby klientów lub beneficjentów) oraz tworzy wstępną koncepcję produktu np. zgodnie z podejściem minimalnej wersji produktu – Minimum Viable Product (MVP);"
+  },
+  {
+   "code": "ZR V.9",
+   "text": "na podstawie analizy otoczenia i specyfiki działalności określa zasoby (materialne i niematerialne) niezbędne do osiągnięcia celów planowanego przedsięwzięcia biznesowego lub społecznego;"
+  },
+  {
+   "code": "ZR V.10",
+   "text": "przygotowuje analizę SWOT dla planowanego przedsięwzięcia biznesowego lub społecznego, formułuje wnioski na temat sposobów realizacji szans z wykorzystaniem mocnych stron, minimalizacji zagrożeń i wzmocnienia słabych stron;"
+  },
+  {
+   "code": "ZR V.11",
+   "text": "określa źródła przewagi konkurencyjnej planowanego przedsięwzięcia biznesowego lub społecznego, z uwzględnieniem potencjału w zakresie ochrony własności intelektualnej;"
+  },
+  {
+   "code": "ZR V.12",
+   "text": "przedstawia koncepcję planowanego przedsięwzięcia biznesowego lub społecznego w postaci modelu biznesu (Business Model Canvas);"
+  },
+  {
+   "code": "ZR V.13",
+   "text": "wyjaśnia cele i funkcje zarządzania, opracowuje projekt struktury organizacyjnej (w tym schemat organizacyjny) planowanego przedsięwzięcia biznesowego lub społecznego, określa podział zadań i przepływ informacji między pracownikami;"
+  },
+  {
+   "code": "ZR V.14",
+   "text": "tworzy opis stanowisk pracy w ramach planowanego przedsięwzięcia biznesowego lub społecznego, określa wymagane kwalifikacje i kompetencje pracowników, planuje proces rekrutacji, analizuje dokumenty aplikacyjne oraz przeprowadza selekcję;"
+  },
+  {
+   "code": "ZR V.15",
+   "text": "rozumie rolę zarządzania zasobami ludzkimi i określa zasady wynagradzania, sposoby motywowania oraz oceny pracowników;"
+  },
+  {
+   "code": "ZR V.16",
+   "text": "dla przykładowego wynagrodzenia wylicza wysokość składek na poszczególne rodzaje obowiązkowych ubezpieczeń społecznych i ubezpieczenie zdrowotne oraz wyjaśnia ich przeznaczenie;"
+  },
+  {
+   "code": "ZR V.17",
+   "text": "wyjaśnia cechy i funkcje skutecznego przywódcy (lidera);"
+  },
+  {
+   "code": "ZR V.18",
+   "text": "omawia zasady zarządzania operacyjnego i projektuje procesy wytwórcze lub usługowe, uwzględniając zasady dobrej organizacji oraz bezpieczeństwa i higieny pracy;"
+  },
+  {
+   "code": "ZR V.19",
+   "text": "charakteryzuje główne instrumenty marketingowe, wyjaśnia ich rolę i projektuje działania marketingowe w planowanym przedsięwzięciu biznesowym lub społecznym;"
+  },
+  {
+   "code": "ZR V.20",
+   "text": "szacując planowane przychody i ponoszone koszty, oblicza rentowność produktu i próg rentowności oraz interpretuje te wskaźniki;"
+  },
+  {
+   "code": "ZR V.21",
+   "text": "charakteryzuje źródła finansowania przedsięwzięcia biznesowego lub społecznego, w tym ze środków instytucji finansowych, urzędów pracy, funduszy unijnych, kapitału podwyższonego ryzyka (venture capital), „aniołów biznesu”, i określa funkcje inkubatorów przedsiębiorczości w powstawaniu oraz rozwoju małych firm;"
+  },
+  {
+   "code": "ZR V.22",
+   "text": "dostrzega możliwości rozwoju przedsiębiorstwa i osiągnięcia sukcesu rynkowego przy pełnym poszanowaniu zasad etycznych w biznesie, w tym społecznej odpowiedzialności biznesu;"
+  },
+  {
+   "code": "ZR V.23",
+   "text": "charakteryzuje czynniki ryzyka dla planowanego przedsięwzięcia biznesowego lub społecznego, wskazując prawdopodobieństwo ich wystąpienia i siłę wpływu;"
+  },
+  {
+   "code": "ZR V.24",
+   "text": "prezentuje biznesplan planowanego przedsięwzięcia, uwypuklając jego walory i używając rzeczowych oraz logicznych argumentów;"
+  },
+  {
+   "code": "ZR V.25",
+   "text": "wykorzystuje konstruktywną informację zwrotną uzyskaną podczas prezentacji biznesplanu i broni swojej koncepcji lub odpowiednio modyfikuje elementy biznesplanu."
+  }
+ ]
+}

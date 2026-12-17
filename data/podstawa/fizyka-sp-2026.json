@@ -1,0 +1,292 @@
+{
+ "subject": "fizyka",
+ "school_type": "sp",
+ "also_school_types": [],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla szkoły podstawowej - fizyka - załącznik nr 2 do rozporządzenia Ministra Edukacji z 11 marca 2026 r. (Dz.U. 2026 poz. 378), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/378",
+ "published": "2026-03-20",
+ "sections": [
+  {
+   "code": "1",
+   "title": "Dociekanie naukowe – jak badamy świat?"
+  },
+  {
+   "code": "2",
+   "title": "Fale, dźwięk i światło"
+  },
+  {
+   "code": "2.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "3",
+   "title": "Siły, ruch i energia"
+  },
+  {
+   "code": "3.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "4",
+   "title": "Prąd elektryczny"
+  },
+  {
+   "code": "4.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "5",
+   "title": "Ziemia i Wszechświat"
+  },
+  {
+   "code": "5.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "1.1",
+   "text": "formułuje hipotezy i pytania badawcze na podstawie obserwacji zjawisk;"
+  },
+  {
+   "code": "1.2",
+   "text": "planuje i przeprowadza, indywidualnie i w grupie, wybrane przez nauczyciela doświadczenia i obserwacje, używając podstawowych przyrządów pomiarowych (np. linijki, stopera, siłomierza, termometru, miernika uniwersalnego);"
+  },
+  {
+   "code": "1.3",
+   "text": "przedstawia dane, pochodzące z własnych badań oraz innych źródeł, w formie tabel, wykresów lub schematów;"
+  },
+  {
+   "code": "1.4",
+   "text": "analizuje dane przedstawione w formie tabel, wykresów lub schematów, wyznacza na ich podstawie zmianę wielkości fizycznej i tempo jej zmiany;"
+  },
+  {
+   "code": "1.5",
+   "text": "wskazuje potencjalne źródła niedokładności pomiarów;"
+  },
+  {
+   "code": "1.6",
+   "text": "sporządza notatkę z przebiegu doświadczenia i obserwacji;"
+  },
+  {
+   "code": "1.7",
+   "text": "wyciąga wnioski z przeprowadzonych badań, dyskutuje z innymi uczniami i nauczycielem o wynikach doświadczeń i obserwacji;"
+  },
+  {
+   "code": "1.8",
+   "text": "omawia wybrane przez siebie zjawisko, przedstawia hipotezy dotyczące jego przyczyn i przebiegu."
+  },
+  {
+   "code": "2.1",
+   "text": "demonstruje i opisuje powstawanie oraz rozchodzenie się fali mechanicznej, analogicznie opisuje dźwięk jako rozchodzące się drgania ośrodka;"
+  },
+  {
+   "code": "2.2",
+   "text": "analizuje i stosuje w obliczeniach związek między okresem i częstotliwością;"
+  },
+  {
+   "code": "2.3",
+   "text": "demonstruje i wyjaśnia związek między wysokością dźwięku i częstotliwością fali dźwiękowej;"
+  },
+  {
+   "code": "2.4",
+   "text": "opisuje i demonstruje prostoliniowe rozchodzenie się światła oraz powstawanie cienia i półcienia, na podstawie obserwacji części oświetlonej i cienia wnioskuje, gdzie znajduje się źródło światła, wyjaśnia, że przedmioty są widoczne dzięki światłu docierającemu do oka;"
+  },
+  {
+   "code": "2.5",
+   "text": "odkrywa doświadczalnie prawo odbicia i stosuje je do rozwiązywania problemów;"
+  },
+  {
+   "code": "2.6",
+   "text": "bada doświadczalnie różnicę między odbiciem od powierzchni gładkiej i chropowatej;"
+  },
+  {
+   "code": "2.7",
+   "text": "demonstruje oraz wyjaśnia, rysując bieg promieni, działanie lustra oraz camery obscury."
+  },
+  {
+   "code": "2.F.1",
+   "text": "wyjaśnia jakościowo związek między barwą światła a częstotliwością fali świetlnej;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.2",
+   "text": "analizuje i stosuje w obliczeniach związki między długością fali, jej prędkością, okresem i częstotliwością;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.3",
+   "text": "wyjaśnia, że światło widzialne jest jednym z rodzajów fal elektromagnetycznych, podaje przykłady zastosowania fal elektromagnetycznych i zjawisk, w których one występują;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.4",
+   "text": "bada doświadczalnie załamanie światła i jakościowo stosuje prawo załamania do rozwiązywania problemów;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.5",
+   "text": "bada doświadczalnie skupianie i rozpraszanie promieni oraz tworzenie obrazu przez soczewki;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "2.F.6",
+   "text": "opisuje zjawiska związane z dźwiękiem i światłem występujące w narządach zmysłów różnych organizmów.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.1",
+   "text": "obserwuje i opisuje skutki działania sił: ciężkości, nacisku, oporu, tarcia, wyporu, elektrycznych i magnetycznych, nazywa te siły;"
+  },
+  {
+   "code": "3.2",
+   "text": "wyznacza dla sił o tym samym kierunku siłę wypadkową oraz stosuje warunek równowagi sił;"
+  },
+  {
+   "code": "3.3",
+   "text": "mierzy wartość siły za pomocą siłomierza;"
+  },
+  {
+   "code": "3.4",
+   "text": "stosuje w obliczeniach związek między wartością siły ciężkości (ciężarem), masą i przyspieszeniem grawitacyjnym (w N/kg);"
+  },
+  {
+   "code": "3.5",
+   "text": "demonstruje I i III zasadę dynamiki i stosuje je do opisu zjawisk;"
+  },
+  {
+   "code": "3.6",
+   "text": "analizuje i stosuje do rozwiązywania problemów związki: między prędkością, drogą i czasem dla ruchu jednostajnego oraz między przyspieszeniem, zmianą prędkości i czasem dla ruchu jednostajnie zmiennego prostoliniowego;"
+  },
+  {
+   "code": "3.7",
+   "text": "demonstruje II zasadę dynamiki, formułuje ją ilościowo i stosuje w obliczeniach dla ruchu jednostajnie zmiennego prostoliniowego;"
+  },
+  {
+   "code": "3.8",
+   "text": "demonstruje wykonanie pracy przez siłę oraz wykorzystuje w prostych obliczeniach związek między pracą, wartością stałej siły i drogą, gdy siła działa w tę samą stronę, w którą porusza się ciało;"
+  },
+  {
+   "code": "3.9",
+   "text": "podaje przykłady różnych form energii (kinetycznej, potencjalnej grawitacji, potencjalnej sprężystości, cieplnej, fal, elektrycznej) i opisuje jakościowo ich przemiany w codziennych zjawiskach i urządzeniach technicznych;"
+  },
+  {
+   "code": "3.10",
+   "text": "opisuje jakościowo zasadę zachowania energii na przykładach."
+  },
+  {
+   "code": "3.F.1",
+   "text": "odkrywa doświadczalnie prawo Archimedesa i stosuje je do rozwiązywania problemów;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.2",
+   "text": "analizuje spadek swobodny jako przykład ruchu jednostajnie zmiennego;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.3",
+   "text": "stosuje w obliczeniach związek między ciśnieniem, wartością siły nacisku i polem powierzchni;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.4",
+   "text": "stosuje pojęcie ciśnienia do opisu zjawisk w przyrodzie i technice;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.5",
+   "text": "demonstruje istnienie ciśnienia atmosferycznego;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.6",
+   "text": "oblicza energię kinetyczną ciała i zmianę jego energii potencjalnej grawitacji;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.7",
+   "text": "opisuje moc jako tempo wykonywania pracy lub przekazywania energii, stosuje w obliczeniach związek między mocą, pracą (energią) i czasem;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "3.F.8",
+   "text": "demonstruje, analizuje oraz stosuje w obliczeniach zasadę dźwigni.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.1",
+   "text": "opisuje przepływ prądu elektrycznego w przewodzie elektrycznym;"
+  },
+  {
+   "code": "4.2",
+   "text": "buduje obwody elektryczne, obserwuje i omawia skutki przepływu prądu w tych obwodach;"
+  },
+  {
+   "code": "4.3",
+   "text": "mierzy napięcie elektryczne i natężenie prądu miernikiem uniwersalnym, rysuje schematy obwodów elektrycznych, uwzględniając mierniki;"
+  },
+  {
+   "code": "4.4",
+   "text": "omawia zasady bezpiecznego i efektywnego korzystania z domowej sieci elektrycznej."
+  },
+  {
+   "code": "4.F.1",
+   "text": "bada doświadczalnie zależność natężenia prądu od napięcia dla co najmniej dwóch odbiorników spośród trzech następujących: opornik, żarówka, dioda;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "4.F.2",
+   "text": "posługuje się próbnikiem napięcia.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.1",
+   "text": "opisuje wybrane metody poznawania Kosmosu;"
+  },
+  {
+   "code": "5.2",
+   "text": "wymienia podstawowe cechy układu planetarnego i galaktyki, wskazuje, że Układ Słoneczny jest jednym z wielu układów planetarnych, a Galaktyka – jedną z wielu galaktyk;"
+  },
+  {
+   "code": "5.3",
+   "text": "demonstruje na modelu i wyjaśnia metodę tranzytu;"
+  },
+  {
+   "code": "5.4",
+   "text": "opisuje jakościowo bilans energetyczny planety w Układzie Słonecznym oraz skutki jego niezrównoważenia, posługując się pojęciami: promieniowanie słoneczne, promieniowanie planety, średnia temperatura planety – moduł klimatyczny."
+  },
+  {
+   "code": "5.F.1",
+   "text": "wyjaśnia możliwość ruchu po orbicie kołowej pod wpływem siły grawitacji, odwołując się do demonstracji z ciałem poruszającym się po okręgu oraz omawiając doświadczenie myślowe – działo Newtona;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.F.2",
+   "text": "wyjaśnia, na czym polega stan nieważkości;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "5.F.3",
+   "text": "demonstruje na modelu i opisuje, na czym polega rozszerzanie się Wszechświata.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć z fizyki uczniowie zdobywają doświadczenia edukacyjne, które rozwijają ich myślenie krytyczne i analityczne, a także budują poczucie sprawczości. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje fundamentalne i przekrojowe oraz rozwijają umiejętności komunikacyjne i współpracę."
+  },
+  {
+   "code": "D.1",
+   "text": "w cyklu kształcenia fizyki: indywidualnie lub w grupie przeprowadza badanie, w którego ramach wybiera problem badawczy, stawia pytania i hipotezy, dobiera narzędzia, realizuje badanie, analizuje wyniki i formułuje wnioski;"
+  },
+  {
+   "code": "D.2",
+   "text": "w cyklu kształcenia fizyki: wykonuje co najmniej jedno z poniższych doświadczeń edukacyjnych, tj.: a) indywidualnie lub w grupie przygotowuje i prezentuje w formie ustalonej z nauczycielem doświadczenie pokazowe, b) indywidualnie lub w grupie rozwiązuje w formie projektu interdyscyplinarny problem związany z zastosowaniem fizyki w codziennym życiu, c) indywidualnie lub w grupie przygotowuje model fizyczny urządzenia lub zjawiska i prezentuje go w formie ustalonej z nauczycielem, d) prowadzi proste obserwacje astronomiczne nocnego nieba (np. identyfikuje gwiazdozbiory, planety) z użyciem tradycyjnych lub cyfrowych map nieba i prezentuje wyniki obserwacji w formie ustalonej z nauczycielem, e) bierze aktywny udział w debacie na temat związany z fizyką, nauką, techniką i technologią oraz ich wpływem na społeczeństwo i środowisko (przykładowe tezy: fizyka nie przydaje się w życiu, ludzie skolonizują Marsa), f) podczas spaceru z nauczycielem i pod jego nadzorem zapoznaje się z elementami rzeczywistej instalacji elektrycznej, dyskutuje o ich roli, sposobie działania oraz zasadach bezpieczeństwa z nauczycielem i innymi uczniami, a następnie poszukuje informacji i zapoznaje się z nimi, aby zweryfikować swoje obserwacje i odpowiedzieć na pytania pojawiające się w trakcie dyskusji."
+  }
+ ]
+}

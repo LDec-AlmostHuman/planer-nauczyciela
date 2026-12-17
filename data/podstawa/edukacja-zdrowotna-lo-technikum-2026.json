@@ -1,0 +1,445 @@
+{
+ "subject": "edukacja_zdrowotna",
+ "school_type": "lo",
+ "also_school_types": [
+  "lo_dor",
+  "technikum"
+ ],
+ "version": "2026-09",
+ "title": "Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum - edukacja zdrowotna (zakres podstawowy) - załącznik nr 1 do rozporządzenia MEN z 30 stycznia 2018 r. (Dz.U. 2018 poz. 467 ze zm.) w brzmieniu nadanym rozporządzeniem Ministra Edukacji z 8 lipca 2026 r. (Dz.U. 2026 poz. 947), wymagania szczegółowe",
+ "source_url": "https://dziennikustaw.gov.pl/DU/rok/2026/pozycja/947",
+ "published": "2026-07-15",
+ "sections": [
+  {
+   "code": "I",
+   "title": "Wartości i postawy. Pytanie wiodące: Jak kształtować postawę wolną od uprzedzeń w relacjach międzyludzkich oraz promować kulturę wolontariatu?"
+  },
+  {
+   "code": "II",
+   "title": "Zdrowie fizyczne. Pytanie wiodące: W jaki sposób przygotować się do dorosłego życia w zdrowiu?"
+  },
+  {
+   "code": "II.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "III",
+   "title": "Aktywność fizyczna. Pytanie wiodące: Jak podejmować aktywność fizyczną w trakcie całego życia oraz świadomie przeciwdziałać sedentarnemu stylowi życia (bezczynności ruchowej), z uwzględnieniem zróżnicowanych potrzeb biologicznych i psychospołecznych pojawiających się na różnych etapach życia?"
+  },
+  {
+   "code": "IV",
+   "title": "Odżywianie. Pytanie wiodące: Jak stosować racjonalnie zbilansowaną dietę przez całe życie i świadomie dokonywać zdrowych wyborów żywieniowych?"
+  },
+  {
+   "code": "V",
+   "title": "Zdrowie psychiczne. Pytanie wiodące: Jak rozwijać przez całe życie umiejętności dbania o dobrostan psychiczny i emocjonalny?"
+  },
+  {
+   "code": "V.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "VI",
+   "title": "Zdrowie społeczne. Pytanie wiodące: Jak przygotować się do wyzwań związanych z dorosłością i podejmowaniem decyzji dotyczących życia rodzinnego, zawodowego i społecznego?"
+  },
+  {
+   "code": "VI.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "VII",
+   "title": "Zdrowie środowiskowe. Pytanie wiodące: Jakie są powiązania między zdrowiem środowiskowym a zdrowiem publicznym i indywidualnym?"
+  },
+  {
+   "code": "VII.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "VIII",
+   "title": "Internet i profilaktyka uzależnień. Pytanie wiodące: Jak bezpiecznie korzystać z Internetu oraz reagować na objawy uzależnienia fizycznego i behawioralnego?"
+  },
+  {
+   "code": "VIII.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "IX",
+   "title": "System ochrony zdrowia. Pytanie wiodące: Jak świadomie korzystać z systemu ochrony zdrowia w Polsce?"
+  },
+  {
+   "code": "IX.F",
+   "title": "Wymagania do wyboru"
+  },
+  {
+   "code": "D",
+   "title": "Doświadczenia edukacyjne"
+  }
+ ],
+ "requirements": [
+  {
+   "code": "I.1",
+   "text": "rozumie, że godność człowieka i szacunek wobec niego wykluczają wszelkie formy dyskryminacji ze względu na ludzką różnorodność;"
+  },
+  {
+   "code": "I.2",
+   "text": "promuje postawy prospołeczne w odniesieniu do zdrowia własnego i innych osób oraz wspiera działania na rzecz zrównoważonego rozwoju; wykazuje gotowość do wspierania badań naukowych w obszarze zdrowia;"
+  },
+  {
+   "code": "I.3",
+   "text": "wie, na czym polega postawa altruizmu w odniesieniu do zdrowia innych osób, w szczególności rozumie znaczenie i wartość dawstwa komórek, tkanek i narządów zarówno za życia, jak i po śmierci oraz honorowego oddawania krwi;"
+  },
+  {
+   "code": "I.4",
+   "text": "inicjuje działania związane z wolontariatem na rzecz zdrowia, w tym wobec osób w wieku senioralnym, z niepełnosprawnościami i osób niesamodzielnych, i uczestniczy w tych działaniach."
+  },
+  {
+   "code": "II.1",
+   "text": "omawia znaczenie edukacji zdrowotnej oraz dostępu do wiarygodnych i rzetelnych źródeł informacji o zdrowiu na różnych etapach życia;"
+  },
+  {
+   "code": "II.2",
+   "text": "wyjaśnia skutki zdrowego i niezdrowego stylu życia dla jakości zdrowia w trakcie całego życia; opisuje zmiany we wskaźnikach zdrowia fizycznego na różnych etapach życia oraz przy występowaniu chorób przewlekłych;"
+  },
+  {
+   "code": "II.3",
+   "text": "wyjaśnia, czym są badania diagnostyczne, i omawia ich rodzaje; wymienia badania mające zastosowanie w profilaktyce na różnych etapach życia;"
+  },
+  {
+   "code": "II.4",
+   "text": "wyjaśnia, na czym polega profilaktyka stomatologiczna oraz jakie jest znaczenie stanu jamy ustnej dla zdrowia całego organizmu;"
+  },
+  {
+   "code": "II.5",
+   "text": "wyjaśnia, na czym polega profilaktyka kardiologiczna, w tym zdrowe odżywianie się i aktywność fizyczna oraz badania przesiewowe w kierunku chorób sercowo-naczyniowych; uzasadnia, dlaczego wczesne wykrycie choroby jest ważne; mierzy ciśnienie tętnicze krwi aparatem automatycznym i interpretuje wynik;"
+  },
+  {
+   "code": "II.6",
+   "text": "wyjaśnia, na czym polega profilaktyka onkologiczna; wymienia programy profilaktyczne w onkologii realizowane w Polsce; wymienia najczęstsze nowotwory; uzasadnia, dlaczego wczesne wykrycie choroby jest ważne;"
+  },
+  {
+   "code": "II.7",
+   "text": "uzasadnia, dlaczego trzeba badać skórę i oceniać znamiona; regularnie wykonuje ocenę skóry;"
+  },
+  {
+   "code": "II.8",
+   "text": "opisuje, jak przebiega samobadanie piersi i jąder; regularnie wykonuje samobadanie piersi lub jąder;"
+  },
+  {
+   "code": "II.9",
+   "text": "wyjaśnia, czym zajmuje się transplantologia, na czym polega dawstwo narządów, szpiku oraz krwiodawstwo; wyjaśnia, na czym polega zgoda świadoma, zgoda domniemana oraz sprzeciw wyrażony za życia i jaka jest rola osób bliskich dawcy w tym zakresie;"
+  },
+  {
+   "code": "II.10",
+   "text": "wyjaśnia, na czym polega profilaktyka nadwagi i otyłości oraz zespołu metabolicznego na różnych etapach życia; omawia znaczenie nadwagi i otyłości dla ogólnego stanu zdrowia; omawia wpływ otyłości na występowanie innych chorób i na jakość życia;"
+  },
+  {
+   "code": "II.11",
+   "text": "omawia normy wskaźnika masy ciała (BMI) i obwodu talii; oblicza wskaźnik masy ciała (BMI) i mierzy obwód talii oraz interpretuje wynik;"
+  },
+  {
+   "code": "II.12",
+   "text": "wyjaśnia i uzasadnia, w jakich sytuacjach lekarz może przepisać antybiotyki, a kiedy są one niewskazane; rozumie pojęcie antybiotykooporności oraz zagrożenia wynikające z tego zjawiska."
+  },
+  {
+   "code": "II.F.1",
+   "text": "omawia profilaktykę chorób zakaźnych na różnych etapach życia oraz w aspekcie podróży w rejony endemiczne;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "II.F.2",
+   "text": "wyjaśnia, na czym polega opieka paliatywna i czym jest terapia uporczywa.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "III.1",
+   "text": "regularnie podejmuje aktywność fizyczną, dostosowaną do indywidualnych potrzeb zdrowotnych oraz upodobań; ocenia wiarygodność i rzetelność źródeł informacji na temat aktywności fizycznej;"
+  },
+  {
+   "code": "III.2",
+   "text": "dobiera proste programy aktywności fizycznej dla siebie i innych, bazując na rekomendacjach oraz wiarygodnych i rzetelnych źródłach informacji;"
+  },
+  {
+   "code": "III.3",
+   "text": "promuje aktywność fizyczną w najbliższym otoczeniu i wśród osób z różnymi potrzebami i możliwościami psychofizycznymi oraz o różnym stanie zdrowia;"
+  },
+  {
+   "code": "III.4",
+   "text": "formułuje argumenty na temat aktywności fizycznej dla różnych grup wiekowych (np. dzieci i młodzieży, osób dorosłych, seniorów), grup ze zróżnicowanymi potrzebami (np. kobiet planujących ciążę, kobiet w okresie ciąży i po porodzie, osób w okresie menopauzy i andropauzy, osób z niepełnosprawnościami, chorujących na cukrzycę typu 1 i 2, nadciśnienie, choroby serca, depresję i stany lękowe, chorobę nowotworową), odnosząc się do wiarygodnych i rzetelnych źródeł informacji;"
+  },
+  {
+   "code": "III.5",
+   "text": "wyjaśnia wpływ sedentarnego stylu życia (bezczynności ruchowej) na zdrowie fizyczne i psychiczne ludzi w różnym wieku; opisuje sposoby przeciwdziałania sedentarnemu stylowi życia dostosowane do wieku i ograniczeń zdrowotnych;"
+  },
+  {
+   "code": "III.6",
+   "text": "rozpoznaje zagrożenia związane z nadmierną aktywnością fizyczną (np. przemęczenie fizyczne i psychiczne, zaburzenia snu, skłonność do urazów, zmniejszenie odporności organizmu), zagrożenia związane z kompulsywnym wykonywaniem ćwiczeń fizycznych oraz zagrożenia związane z aktywnością fizyczną na powietrzu w czasie epizodów smogowych i w miejscach ze zwiększoną emisją zanieczyszczeń powietrza (np. przy drogach); wyjaśnia, jak unikać tych zagrożeń przez planowanie wysiłku fizycznego;"
+  },
+  {
+   "code": "III.7",
+   "text": "planuje wycieczkę turystyczną (np. pieszą, rowerową, górską, wodną), organizuje ją i w niej uczestniczy; wyjaśnia znaczenie turystyki dla zdrowia fizycznego, psychicznego i społecznego; w planowaniu i realizacji wycieczki turystycznej uwzględnia podstawowe zasady zrównoważonej turystyki."
+  },
+  {
+   "code": "IV.1",
+   "text": "planuje posiłki na podstawie różnych zbilansowanych diet, korzystając z wiarygodnych i rzetelnych źródeł informacji, a także uzasadnia wpływ tych diet na zdrowie człowieka i środowisko naturalne;"
+  },
+  {
+   "code": "IV.2",
+   "text": "wyjaśnia wybrane założenia strategii „od pola do stołu”; omawia zrównoważone praktyki żywieniowe; wyjaśnia, jaki wpływ ma przetwarzanie żywności na jej wartość odżywczą;"
+  },
+  {
+   "code": "IV.3",
+   "text": "formułuje argumenty na temat wpływu reklam i trendów żywieniowych na osobiste wybory dietetyczne oraz na temat konsekwencji tych wyborów dla zdrowia i środowiska naturalnego."
+  },
+  {
+   "code": "V.1",
+   "text": "utrzymuje swój dobrostan psychiczny przez prowadzenie zdrowego stylu życia, w tym znajomość swoich emocji i potrzeb, troskę o relacje społeczne, równowagę między obowiązkami a czasem wolnym, działanie na rzecz społeczności lokalnej, kontakt ze środowiskiem naturalnym;"
+  },
+  {
+   "code": "V.2",
+   "text": "wyraża i komunikuje swoje uczucia i buduje prawidłowe relacje w rodzinie oraz innych grupach społecznych; nawiązuje bezpieczne relacje interpersonalne, zachowując uważność na siebie i drugiego człowieka; wyraża wdzięczność;"
+  },
+  {
+   "code": "V.3",
+   "text": "analizuje presję otoczenia, przekazy z Internetu i mediów społecznościowych oraz oczekiwania społeczne i podejmuje świadome decyzje dotyczące swojego życia;"
+  },
+  {
+   "code": "V.4",
+   "text": "omawia potrzeby osób z zaburzeniami psychicznymi występującymi na różnych etapach życia, w szczególności z zaburzeniami odżywiania, zaburzeniami depresyjnymi (np. depresją w ciąży, depresją poporodową), zaburzeniami lękowymi, zaburzeniami afektywnymi dwubiegunowymi, zaburzeniami psychotycznymi i zaburzeniami neurodegeneracyjnymi."
+  },
+  {
+   "code": "V.F.1",
+   "text": "omawia różnice między adekwatną i nieadekwatną samooceną; przekształca nieracjonalne przekonania na swój temat, na temat innych ludzi i świata w racjonalne odpowiedniki;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "V.F.2",
+   "text": "rozpoznaje i zaznacza swoje granice i przestrzeń psychiczną; omawia pojęcie nadodpowiedzialności; szanuje granice innych osób przez adekwatne reagowanie na potrzeby i komunikaty od innych; rozpoznaje zachowania biernoagresywne;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "V.F.3",
+   "text": "dobiera odpowiednią pomoc specjalistyczną adekwatnie do sytuacji; omawia różnice między psychologiem, psychoterapeutą, psychiatrą, specjalistą psychoterapii uzależnień, trenerem, coachem; opisuje podstawowe nurty psychoterapeutyczne (np. poznawczo-behawioralny, psychodynamiczny, systemowy, humanistyczny, integracyjny);",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "V.F.4",
+   "text": "wyszukuje przepisy prawne dotyczące ochrony zdrowia psychicznego.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VI.1",
+   "text": "omawia, w jaki sposób jest odpowiedzialny za własny rozwój; wymienia kompetencje, które pomagają w prowadzeniu świadomego i szczęśliwego dorosłego życia;"
+  },
+  {
+   "code": "VI.2",
+   "text": "omawia aspekty organizacyjne, psychospołeczne i zdrowotne dotyczące ciąży, macierzyństwa i ojcostwa, rodziny, w tym rodziny wielodzietnej; omawia zagrożenia związane ze spożywaniem alkoholu w ciąży, m.in. syndrom alkoholowego zespołu płodowego (FAS, FAE), oraz związane ze stosowaniem innych substancji psychoaktywnych w ciąży;"
+  },
+  {
+   "code": "VI.3",
+   "text": "omawia etapy bliskiej, długotrwałej relacji, w tym koleżeńskiej, przyjacielskiej, romantycznej, małżeńskiej, rodzinnej, partnerskiej, i sposoby dbania o nią; odróżnia zachowania prawidłowe od przemocowych w relacjach, w tym wymienia cechy przemocy fizycznej, psychicznej i ekonomicznej;"
+  },
+  {
+   "code": "VI.4",
+   "text": "omawia rolę relacji z seniorami w swoim otoczeniu; potrafi omówić szczególne potrzeby osób w wieku senioralnym; zna znaczenie odpowiedzialności w opiece nad rodzicami i dziadkami."
+  },
+  {
+   "code": "VI.F.1",
+   "text": "z szacunkiem formułuje komunikaty dotyczące decyzji innych osób związane z życiem rodzinnym, partnerskim i rodzicielskim, w tym dotyczące decyzji o związku formalnym, nieformalnym, niepozostawaniu w związku, separacji, rozwodzie, rozstaniu, rodzicielstwie, rodzicielstwie adopcyjnym i zastępczym, wielodzietności, bezdzietności, a także rozumie potencjalne skutki wymienionych sytuacji życiowych;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VI.F.2",
+   "text": "wyszukuje przepisy prawne dotyczące uprawnień i obowiązków związanych z zawarciem związku małżeńskiego oraz z prawnymi aspektami funkcjonowania związków nieformalnych w Polsce;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VI.F.3",
+   "text": "wyszukuje przepisy prawne dotyczące urlopów i świadczeń związanych z macierzyństwem i rodzicielstwem (urlop macierzyński, rodzicielski, wychowawczy i ojcowski) oraz przepisy prawne dotyczące rodzicielstwa nieletnich (matka małoletnia lub ojciec małoletni).",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VII.1",
+   "text": "identyfikuje mechanizmy powstawania dezinformacji klimatycznej, środowiskowej i zdrowotnej oraz stosuje podstawowe metody weryfikacji informacji;"
+  },
+  {
+   "code": "VII.2",
+   "text": "rozpoznaje wiarygodne i rzetelne źródła informacji na temat zmian klimatu oraz ich wpływu na zdrowie."
+  },
+  {
+   "code": "VII.F.1",
+   "text": "opracowuje plan działań na rzecz poprawy zdrowia środowiskowego w swojej lokalnej społeczności (np. działań związanych z ochroną powietrza, wody i gleby oraz redukcją hałasu);",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VII.F.2",
+   "text": "organizuje działanie promujące zdrowie środowiskowe, współpracując z rówieśnikami, rodziną, społecznością szkolną i lokalną.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VIII.1",
+   "text": "omawia sposoby ochrony prywatności swojej i swoich bliskich, w tym zagrożenia związane z udostępnianiem wizerunku dzieci w Internecie (sharenting);"
+  },
+  {
+   "code": "VIII.2",
+   "text": "wymienia rodzaje dezinformacji; charakteryzuje pojęcie fake news, omawia korzyści i zagrożenia związane z rozwojem sztucznej inteligencji; omawia wpływ reklam na postawy i decyzje w zakresie używania substancji psychoaktywnych, w tym w szczególności alkoholu i nowatorskich wyrobów tytoniowych;"
+  },
+  {
+   "code": "VIII.3",
+   "text": "podaje przykłady uzależnienia fizycznego i behawioralnego, w tym hazard; omawia mechanizm uzależnienia; ocenia własne zachowania pod względem potencjalnego ryzyka uzależnień fizycznych i behawioralnych;"
+  },
+  {
+   "code": "VIII.4",
+   "text": "wymienia objawy uzależnień; omawia sytuacje, w których należy podjąć leczenie uzależnień w trybie ambulatoryjnym, dziennym, stacjonarnym albo w trybie leczenia przymusowego."
+  },
+  {
+   "code": "VIII.F.1",
+   "text": "wyjaśnia koncepcję redukcji szkód;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VIII.F.2",
+   "text": "wyszukuje przepisy prawne dotyczące zakazu posiadania, nakłaniania do używania, udzielania substancji psychoaktywnych oraz handlu nimi;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "VIII.F.3",
+   "text": "omawia zjawisko przeciążenia informacyjnego, lęku przed niedoinformowaniem (FOMO) oraz radości z pomijania informacji z Internetu (JOMO).",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "IX.1",
+   "text": "wymienia prawa pacjenta, osoby i instytucje, które są odpowiedzialne za ich przestrzeganie, oraz omawia sposób reagowania na ich naruszanie; opisuje rolę Rzecznika Praw Pacjenta;"
+  },
+  {
+   "code": "IX.2",
+   "text": "omawia rolę dowodów naukowych i badań klinicznych w profilaktyce oraz terapii chorób; omawia ogólne zasady badań klinicznych i zasady udziału w nich;"
+  },
+  {
+   "code": "IX.3",
+   "text": "wyjaśnia, jak korzystać ze świadczeń zdrowotnych w podstawowej opiece zdrowotnej (POZ), nocnej i świątecznej opiece zdrowotnej (NiŚOZ), ambulatoryjnej opiece specjalistycznej (AOS), szpitalu, w tym szpitalnym oddziale ratunkowym (SOR); wyszukuje podmioty lecznicze świadczące usługi w zależności od potrzeb zdrowotnych;"
+  },
+  {
+   "code": "IX.4",
+   "text": "wyjaśnia, jak postępować w stanach nagłego zagrożenia zdrowotnego, oraz opisuje sytuacje, w których należy wezwać zespół ratownictwa medycznego; symuluje przeprowadzenie rozmowy z dyspozytorem medycznym i przedstawia, na czym polega problem zdrowotny; omawia przykłady nieuzasadnionego wezwania zespołu ratownictwa medycznego oraz przykłady nieuzasadnionego zgłoszenia się na szpitalny oddział ratunkowy (SOR);"
+  },
+  {
+   "code": "IX.5",
+   "text": "wyjaśnia, czym jest samoleczenie, i podaje jego przykłady, w tym omawia, jak postępować w przypadku podwyższonej temperatury ciała i jak prawidłowo stosować leki bez recepty;"
+  },
+  {
+   "code": "IX.6",
+   "text": "wyjaśnia, czym jest telemedycyna oraz co to jest e-zdrowie;"
+  },
+  {
+   "code": "IX.7",
+   "text": "wyjaśnia różnice między lekiem a suplementem diety; czyta ze zrozumieniem ulotki leków; omawia zasady dostępu do leków na receptę i bez recepty; omawia podstawowe zasady refundacji leków w Polsce;"
+  },
+  {
+   "code": "IX.8",
+   "text": "wyjaśnia, jak przygotować się do badań diagnostycznych, jak przedstawić swoje dolegliwości w gabinecie lekarskim oraz jak opisać dotychczas stosowane leczenie;"
+  },
+  {
+   "code": "IX.9",
+   "text": "omawia znaczenie i rolę Internetowego Konta Pacjenta (IKP), wyjaśnia, jak z niego korzystać, omawia jego funkcje;"
+  },
+  {
+   "code": "IX.10",
+   "text": "omawia podstawowe założenia standardów opieki okołoporodowej."
+  },
+  {
+   "code": "IX.F.1",
+   "text": "opisuje podstawy funkcjonowania i finansowania systemu ochrony zdrowia w Polsce oraz wyjaśnia, jaka jest rola Narodowego Funduszu Zdrowia (NFZ);",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "IX.F.2",
+   "text": "wyjaśnia, czym jest opieka farmaceutyczna oraz kiedy i jak można z niej skorzystać;",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "IX.F.3",
+   "text": "omawia działania niepożądane najczęściej stosowanych leków dostępnych bez recepty.",
+   "optional": "do wyboru"
+  },
+  {
+   "code": "D",
+   "text": "W ramach zajęć edukacji zdrowotnej uczniowie zdobywają doświadczenia edukacyjne, które wspierają ich rozwój fizyczny, psychiczny, społeczny i osobisty oraz budują poczucie sprawczości i odpowiedzialności za własne zdrowie. Doświadczenia edukacyjne mają charakter praktyczny, wzmacniają kompetencje przekrojowe oraz rozwijają umiejętności organizacyjne, komunikacyjne i współpracę. Uczeń realizuje w każdym roku szkolnym przynajmniej jedno doświadczenie edukacyjne wybrane samodzielnie lub z nauczycielem."
+  },
+  {
+   "code": "D.1",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: zorganizowania międzypokoleniowego pikniku rekreacyjnego;"
+  },
+  {
+   "code": "D.2",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wyjścia edukacyjnego do pobliskiego ekologicznego gospodarstwa rolnego i wspólnego przygotowania posiłku z uprawianej tam żywności;"
+  },
+  {
+   "code": "D.3",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wizyty w domu seniora i uczestnictwa w zajęciach integracyjnych;"
+  },
+  {
+   "code": "D.4",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wizyty w gabinecie lekarskim, stacji sanitarno-epidemiologicznej lub spotkania z przedstawicielem zawodu związanego ze zdrowiem człowieka;"
+  },
+  {
+   "code": "D.5",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: zorganizowania szkolnego dnia sportu;"
+  },
+  {
+   "code": "D.6",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: przygotowania i przeprowadzenia zajęć na temat wybranego zagadnienia zdrowotnego przez uczniów starszych klas dla uczniów młodszych klas;"
+  },
+  {
+   "code": "D.7",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: zorganizowania klasowej wycieczki rowerowej lub uczestnictwa w programach popularyzujących rower jako środek transportu do szkoły;"
+  },
+  {
+   "code": "D.8",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: nakręcenia filmiku edukacyjnego na temat wybranego zagadnienia dotyczącego zdrowia;"
+  },
+  {
+   "code": "D.9",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wizyty w klubie gospodyń wiejskich i udziału we wspólnych aktywnościach;"
+  },
+  {
+   "code": "D.10",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wyjścia do sklepu spożywczego, w tym analizowania etykiet wybranych rodzajów produktów spożywczych, a następnie przeprowadzenia dyskusji w klasie na temat świadomych wyborów konsumenckich;"
+  },
+  {
+   "code": "D.11",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: przeprowadzenia przez uczniów ankiety wśród członków ich rodzin i lokalnego środowiska na temat wybranego zagadnienia zdrowotnego, a następnie analizy i prezentacji wyników zebranych przez wszystkich uczniów;"
+  },
+  {
+   "code": "D.12",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: zorganizowania wydarzeń z cyklu „Lepiej zapobiegać niż leczyć” oraz „Z chorobą da się żyć” – spotkań z udziałem krajowych autorytetów i lokalnych celebrytów lub „ludzi sukcesu”, którzy promują zdrowy styl życia, a także tych żyjących z chorobą przewlekłą;"
+  },
+  {
+   "code": "D.13",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wizyty w lokalnej instytucji zajmującej się wspieraniem ludzi chorych;"
+  },
+  {
+   "code": "D.14",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wizyty w instytucji organizującej wolontariat promujący zachowania prozdrowotne i związany z szeroko pojętym zdrowiem;"
+  },
+  {
+   "code": "D.15",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wizyty w podmiotach systemu szkolnictwa wyższego i nauki, o których mowa w art. 7 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), prowadzących badania naukowe i prace rozwojowe związane z profilaktyką zdrowotną i leczeniem;"
+  },
+  {
+   "code": "D.16",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: projektów związanych z rewitalizacją terenów zielonych, takich jak sadzenie roślin na terenie szkoły;"
+  },
+  {
+   "code": "D.17",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: wizyty w medycznym laboratorium diagnostycznym;"
+  },
+  {
+   "code": "D.18",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: zorganizowania rozmowy z prawnikiem na temat jednego z wybranych zagadnień prawnych ujętych w podstawie programowej w zakresie przedmiotu edukacja zdrowotna;"
+  },
+  {
+   "code": "D.19",
+   "text": "Doświadczenia edukacyjne mogą dotyczyć: innego działania ustalonego z nauczycielem."
+  }
+ ]
+}
