@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { animationInRange, newScene, SCENES_MAX, SCENES_MIN, totalSeconds } from '$lib/studio-media';
-	import type { AnimationContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { animationInRange, newScene, SCENES_MAX, SCENES_MIN, totalSeconds } from '#lib/studio-media.ts';
+	import type { AnimationContent } from '#lib/studio-types.ts';
 	import NumberField from './NumberField.svelte';
 	import TextField from './TextField.svelte';
 

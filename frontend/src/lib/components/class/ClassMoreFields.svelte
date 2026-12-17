@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { cat, yearLabel } from '$lib/catalog';
-	import { autoName, classVariants, keptVariant, VOCATIONAL } from '$lib/classes';
-	import { t } from '$lib/i18n/translations';
-	import type { ClassInput, Reference } from '$lib/types';
+	import { cat, yearLabel } from '#lib/catalog.ts';
+	import { autoName, classVariants, keptVariant, VOCATIONAL } from '#lib/classes.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ClassInput, Reference } from '#lib/types.ts';
 	import CodeOrOwn from '../CodeOrOwn.svelte';
 
 	/** The class data beyond the pilot teacher's five fields (Phase 21, under "Więcej o klasie"): the name

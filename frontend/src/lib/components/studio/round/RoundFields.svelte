@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { DAYS_MAX, DAYS_MIN, MAX_OPTIONS, OPTION_MAX, QUESTION_MAX, type RoundDraft } from '$lib/student-round';
+	import { t } from '#lib/i18n/translations.ts';
+	import { DAYS_MAX, DAYS_MIN, MAX_OPTIONS, OPTION_MAX, QUESTION_MAX, type RoundDraft } from '#lib/student-round.ts';
 
 	/**
 	 * Round settings (Phase 11, CR-04): the question, up to 8 agreed options, the "what helps you

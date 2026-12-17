@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { cat, subjectOf, yearLabel } from '$lib/catalog';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import type { ClassData } from '$lib/types';
+	import { cat, subjectOf, yearLabel } from '#lib/catalog.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import type { ClassData } from '#lib/types.ts';
 
 	let { data }: { data: ClassData } = $props();
 

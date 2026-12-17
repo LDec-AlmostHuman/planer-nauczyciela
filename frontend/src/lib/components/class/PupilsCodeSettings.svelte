@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { dayOf, endOfDay } from '$lib/pupil-class';
-	import type { ClassCodeView } from '$lib/pupil-class-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { dayOf, endOfDay } from '#lib/pupil-class.ts';
+	import type { ClassCodeView } from '#lib/pupil-class-types.ts';
 
 	/**
 	 * Phase 23 Stage 1: the class code's settings - an optional "Ważny do" (the end of that day in

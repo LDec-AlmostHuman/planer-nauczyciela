@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label, type WizardDraft } from '$lib/studio';
-	import { packLacks } from '$lib/studio-asks';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label, type WizardDraft } from '#lib/studio.ts';
+	import { packLacks } from '#lib/studio-asks.ts';
 
 	/**
 	 * Phase 27 (the pilot teacher's test 3: "zaznaczyłem zadania, a nie ma ich w materiałach"): the exercise

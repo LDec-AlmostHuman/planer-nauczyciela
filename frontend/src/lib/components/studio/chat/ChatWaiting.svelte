@@ -2,9 +2,9 @@
 	// Phase 22: what waits for the teacher's own chat. A material whose pasted answer did not pass
 	// the checks shows the reason, worded for the chat (the check's own words), and a request to
 	// fix it that the teacher copies into the same conversation.
-	import { t } from '$lib/i18n/translations';
-	import { jobName } from '$lib/studio';
-	import type { StudioJob } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { jobName } from '#lib/studio.ts';
+	import type { StudioJob } from '#lib/studio-types.ts';
 
 	let { waiting, onfix }: { waiting: StudioJob[]; onfix: (j: StudioJob) => void } = $props();
 </script>

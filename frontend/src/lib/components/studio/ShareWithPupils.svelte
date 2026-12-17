@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import VersionsLink from '$lib/components/versions/VersionsLink.svelte';
-	import VersionsOffer from '$lib/components/versions/VersionsOffer.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { errorText } from '$lib/errors';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import type { ShareView } from '$lib/pupil-class-types';
-	import type { Design } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import VersionsLink from '#lib/components/versions/VersionsLink.svelte';
+	import VersionsOffer from '#lib/components/versions/VersionsOffer.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import type { ShareView } from '#lib/pupil-class-types.ts';
+	import type { Design } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 23 Stage 1 (the pilot teacher's prototype: "Udostępnij uczniom", the status "W module ucznia"): a

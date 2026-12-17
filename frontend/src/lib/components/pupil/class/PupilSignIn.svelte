@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { ApiError } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { signInPupil } from '$lib/pupil-session.svelte';
+	import { ApiError } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { signInPupil } from '#lib/pupil-session.svelte.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H2: the pupil's sign-in - the register number and the PIN from the

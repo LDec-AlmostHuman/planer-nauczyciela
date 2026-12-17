@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { MaterialsItem, Unit } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { MaterialsItem, Unit } from '#lib/types.ts';
 	import MaterialsEditor from './MaterialsEditor.svelte';
 	import RequirementsView from './RequirementsView.svelte';
 	import StudentPartView from './StudentPartView.svelte';

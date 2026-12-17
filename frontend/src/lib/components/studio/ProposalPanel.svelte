@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import type { Changes } from '$lib/studio-changes';
-	import type { Proposal, StudentInput, TweakKind, VersionEntry } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Changes } from '#lib/studio-changes.ts';
+	import type { Proposal, StudentInput, TweakKind, VersionEntry } from '#lib/studio-types.ts';
 	import ProposalChanges from './ProposalChanges.svelte';
 	import ProposalEditor from './ProposalEditor.svelte';
 	import ProposalView from './ProposalView.svelte';

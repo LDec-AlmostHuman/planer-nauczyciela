@@ -3,11 +3,11 @@
 	// teacher or the school enters an API key, no lesson can be written. Said on every page (except
 	// "Asystent AI" itself), with the way there, instead of a job failing later.
 	import { page } from '$app/state';
-	import { getAi } from '$lib/ai';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import { routePath, to } from '$lib/paths';
-	import { session } from '$lib/session.svelte';
+	import { getAi } from '#lib/ai.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { routePath, to } from '#lib/paths.ts';
+	import { session } from '#lib/session.svelte.ts';
 
 	let missing = $state(false);
 	const here = $derived(routePath(page.url.pathname));

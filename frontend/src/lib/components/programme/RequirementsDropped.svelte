@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { CostGate } from '$lib/cost.svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
+	import { t } from '#lib/i18n/translations.ts';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
 
 	/**
 	 * Phase 25 B6 (2026-12-12; the user: "Drop, offer the map" - "the class page offers 'Przypisz

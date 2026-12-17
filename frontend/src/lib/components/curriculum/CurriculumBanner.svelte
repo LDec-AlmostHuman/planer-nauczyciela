@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { loadUpdates } from '$lib/curriculum.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
+	import { loadUpdates } from '#lib/curriculum.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
 
 	/** Phase 10: dashboard notice when a newer podstawa programowa waits for the teacher's review. */
 	let count = $state(0);

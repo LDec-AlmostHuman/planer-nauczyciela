@@ -2,13 +2,13 @@
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
-	import { api } from '$lib/api';
-	import HomeworkReview from '$lib/components/homework/HomeworkReview.svelte';
-	import HomeworkSettings from '$lib/components/homework/HomeworkSettings.svelte';
-	import HomeworkVersions from '$lib/components/homework/HomeworkVersions.svelte';
-	import TaskEditor from '$lib/components/homework/TaskEditor.svelte';
-	import { errorText } from '$lib/errors';
-	import { features } from '$lib/features.svelte';
+	import { api } from '#lib/api.ts';
+	import HomeworkReview from '#lib/components/homework/HomeworkReview.svelte';
+	import HomeworkSettings from '#lib/components/homework/HomeworkSettings.svelte';
+	import HomeworkVersions from '#lib/components/homework/HomeworkVersions.svelte';
+	import TaskEditor from '#lib/components/homework/TaskEditor.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { features } from '#lib/features.svelte.ts';
 	import {
 		addTask,
 		defaultWindow,
@@ -23,9 +23,9 @@
 		type HwKeyVariant,
 		type HwTask,
 		type HwVariant
-	} from '$lib/homework';
-	import { fmtStamp, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
+	} from '#lib/homework.ts';
+	import { fmtStamp, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H3: one homework of a class - the teacher checks and corrects the

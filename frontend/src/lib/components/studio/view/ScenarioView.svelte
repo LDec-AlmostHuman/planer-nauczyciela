@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { plainEquipment } from '$lib/studio';
-	import { itemAnchor } from '$lib/studio-items';
-	import type { ScenarioContent, ScenarioStep } from '$lib/studio-types';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { plainEquipment } from '#lib/studio.ts';
+	import { itemAnchor } from '#lib/studio-items.ts';
+	import type { ScenarioContent, ScenarioStep } from '#lib/studio-types.ts';
 	import ItemTools from '../item/ItemTools.svelte';
 	import TextList from './TextList.svelte';
 

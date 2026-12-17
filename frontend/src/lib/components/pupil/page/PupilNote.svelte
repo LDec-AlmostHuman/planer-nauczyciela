@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { NoteSection } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { NoteSection } from '#lib/studio-types.ts';
 	import PupilText from './PupilText.svelte';
 
 	/** Phase 22 (D2): the full note - sections with their explanation and points, "Słowniczek" and

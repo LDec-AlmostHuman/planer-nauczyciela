@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { cat } from '$lib/catalog';
-	import { t } from '$lib/i18n/translations';
+	import { cat } from '#lib/catalog.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/** Lessons per weekday, Mon..Sun. Sunday stays hidden (kept at 0). */
 	let { days = $bindable() }: { days: number[] } = $props();

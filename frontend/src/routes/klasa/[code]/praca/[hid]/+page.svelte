@@ -2,13 +2,13 @@
 	import { onDestroy, onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
-	import { api, ApiError } from '$lib/api';
-	import WorkTask from '$lib/components/pupil/work/WorkTask.svelte';
-	import { errorText } from '$lib/errors';
-	import { fmtLeft, showClock, unanswered, type WorkView } from '$lib/homework';
-	import { fmtStamp, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { normalizeCode } from '$lib/pupil-class';
+	import { api, ApiError } from '#lib/api.ts';
+	import WorkTask from '#lib/components/pupil/work/WorkTask.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtLeft, showClock, unanswered, type WorkView } from '#lib/homework.ts';
+	import { fmtStamp, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { normalizeCode } from '#lib/pupil-class.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H4: one homework on the pupil's side - "Rozpocznij" fixes the start on

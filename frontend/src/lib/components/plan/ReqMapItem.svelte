@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { focusLesson, lessonAnchor } from '$lib/plan.svelte';
-	import { REQ_STAGES, type RequirementMapItem, type ReqStage } from '$lib/types';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { focusLesson, lessonAnchor } from '#lib/plan.svelte.ts';
+	import { REQ_STAGES, type RequirementMapItem, type ReqStage } from '#lib/types.ts';
 
 	/** One requirement of the map: its three stages with lesson links, done marks and gaps. */
 	let { item, missing }: { item: RequirementMapItem; missing: ReqStage[] } = $props();

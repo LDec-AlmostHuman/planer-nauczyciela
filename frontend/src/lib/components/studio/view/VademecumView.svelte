@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { itemAnchor } from '$lib/studio-items';
-	import type { VademecumContent } from '$lib/studio-types';
+	import { itemAnchor } from '#lib/studio-items.ts';
+	import type { VademecumContent } from '#lib/studio-types.ts';
 	import ItemTools from '../item/ItemTools.svelte';
 
 	/** Short notes for students: sections of terms with explanations and examples.

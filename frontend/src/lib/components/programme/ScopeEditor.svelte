@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { fmtDate, t } from '$lib/i18n/translations';
-	import type { Programme, ScopeRequest, Semester, SemesterInfo } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { fmtDate, t } from '#lib/i18n/translations.ts';
+	import type { Programme, ScopeRequest, Semester, SemesterInfo } from '#lib/types.ts';
 
 	/**
 	 * Phase 21 (plan I, the pilot teacher: "Na start: Utwórz nowy rozkład - ... Semestr, Łączna liczba godzin,

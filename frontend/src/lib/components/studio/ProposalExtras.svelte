@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { readingText } from '$lib/podstawa-readings';
-	import { label } from '$lib/studio';
-	import type { Proposal } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { readingText } from '#lib/podstawa-readings.ts';
+	import { label } from '#lib/studio.ts';
+	import type { Proposal } from '#lib/studio-types.ts';
 
 	/** Second half of the proposal: adaptations, exercises, animation script, pack scope, provenance. */
 	let { proposal }: { proposal: Proposal } = $props();

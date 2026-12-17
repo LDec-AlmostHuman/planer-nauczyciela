@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/** Phase 24 B (Phase 20 revision 2, item 16 - "inna (wpisz)"): a select of catalog codes with
 	 * "inna (wpisz)" at the end. Choosing it shows a text field, and the teacher's text is stored

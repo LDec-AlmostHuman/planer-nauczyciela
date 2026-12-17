@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
 
 	/** The four steps of "Nowa lekcja"; steps 3 and 4 happen on the design page. */
 	let { current }: { current: 1 | 2 | 3 | 4 } = $props();

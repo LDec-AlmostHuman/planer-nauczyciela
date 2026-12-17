@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { pupilCells } from '$lib/pupil-page';
-	import type { SpreadsheetContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { pupilCells } from '#lib/pupil-page.ts';
+	import type { SpreadsheetContent } from '#lib/studio-types.ts';
 
 	/** Phase 22 (D2): the spreadsheet as the pupils' XLSX - the formulas left for them to write. */
 	let { content }: { content: SpreadsheetContent } = $props();

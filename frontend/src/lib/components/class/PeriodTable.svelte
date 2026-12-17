@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { dateRange, periodLabel } from '$lib/catalog';
-	import { t } from '$lib/i18n/translations';
-	import type { Schedule } from '$lib/types';
+	import { dateRange, periodLabel } from '#lib/catalog.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Schedule } from '#lib/types.ts';
 	import ScheduleTotals from './ScheduleTotals.svelte';
 
 	let { schedule, zjazd }: { schedule: Schedule; zjazd: boolean } = $props();

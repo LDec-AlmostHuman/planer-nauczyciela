@@ -5,15 +5,15 @@
 	// right after a click). Several waiting materials go in one prompt ("Wczytaj pakiet"), or one at
 	// a time; the answer is checked like a model's, and what was missing or refused stays here.
 	import { onMount, untrack } from 'svelte';
-	import { getAi } from '$lib/ai';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { copyText } from '$lib/copy';
-	import { CostGate } from '$lib/cost.svelte';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { jobName } from '$lib/studio';
-	import { CHATS, chatPaste, chatPrompt, waitingJobs, type ChatPrompt } from '$lib/studio-chat';
-	import type { Design, StudioJob } from '$lib/studio-types';
+	import { getAi } from '#lib/ai.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { copyText } from '#lib/copy.ts';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { jobName } from '#lib/studio.ts';
+	import { CHATS, chatPaste, chatPrompt, waitingJobs, type ChatPrompt } from '#lib/studio-chat.ts';
+	import type { Design, StudioJob } from '#lib/studio-types.ts';
 	import ChatWaiting from './ChatWaiting.svelte';
 
 	let {

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { fmtDate, t } from '$lib/i18n/translations';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtDate, t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H6 (the user, 2026-12-11: "teacher should approve deleting it"): what

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Column } from '$lib/report';
+	import type { Column } from '#lib/report.ts';
 
 	/**
 	 * Step A4: a small column chart of one thing over time (one colour, one axis). The value stands

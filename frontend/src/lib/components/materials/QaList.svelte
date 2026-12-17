@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { MaterialsQa } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { MaterialsQa } from '#lib/types.ts';
 
 	/** Numbered questions; each answer stays hidden until the teacher expands it. */
 	let { items }: { items: MaterialsQa[] } = $props();

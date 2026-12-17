@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { ExitTicketContent } from '$lib/studio-types';
-	import { correctOption } from '$lib/studio-full-pack-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ExitTicketContent } from '#lib/studio-types.ts';
+	import { correctOption } from '#lib/studio-full-pack-types.ts';
 
 	/** Phase 22 (the pilot teacher's "Powtórka"): the self-check list and the check question after the exit
 	 * ticket; the correct option is marked here for the teacher (the pupils' page will ask). */

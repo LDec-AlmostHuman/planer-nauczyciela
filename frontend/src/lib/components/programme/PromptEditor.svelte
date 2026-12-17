@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	let {
 		busy,

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { WorksheetContent } from '$lib/studio-types';
+	import type { WorksheetContent } from '#lib/studio-types.ts';
 	import TaskList from './TaskList.svelte';
 
 	/** The worksheet: its tasks by part (Phase 22) or by kind (older worksheets). */

@@ -3,8 +3,8 @@
 	// Phase 16 (the pilot teacher: "kontakt nie działa, jakaś reklama się włącza"): the address is shown and
 	// copied - a mailto link alone opens a mail-app promotion on Windows without a mail program,
 	// and the site's own form cannot be opened directly (it lands on the AlmostCyb home page).
-	import { DEMO_CONTACT, DEMO_CONTACT_EMAIL } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
+	import { DEMO_CONTACT, DEMO_CONTACT_EMAIL } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	let copied = $state(false);
 

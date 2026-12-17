@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { currentJob, latestJobs } from '$lib/programme';
-	import type { Job, Unit } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { currentJob, latestJobs } from '#lib/programme.ts';
+	import type { Job, Unit } from '#lib/types.ts';
 	import LiveProgress from '../LiveProgress.svelte';
 
 	/** `units`: the outline (lesson counts of the units still queued, for the time left). */

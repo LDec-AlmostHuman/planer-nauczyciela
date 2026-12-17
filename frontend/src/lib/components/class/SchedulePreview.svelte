@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { cleanCalendar } from '$lib/classes';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import type { CalendarInput, Schedule } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { cleanCalendar } from '#lib/classes.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { CalendarInput, Schedule } from '#lib/types.ts';
 	import PeriodTable from './PeriodTable.svelte';
 
 	let { calendar }: { calendar: CalendarInput } = $props();

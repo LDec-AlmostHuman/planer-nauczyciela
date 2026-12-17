@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { HwTask } from '$lib/homework';
-	import { t } from '$lib/i18n/translations';
+	import type { HwTask } from '#lib/homework.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H4: one task of a homework as the pupil answers it - an open answer,

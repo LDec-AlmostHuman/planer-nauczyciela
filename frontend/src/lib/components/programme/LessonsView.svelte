@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { periodLabel } from '$lib/catalog';
-	import { features } from '$lib/features.svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { joinable, shareTopic, topicsByPeriod, topicsOf } from '$lib/plan-topics';
-	import ReadingCover from '$lib/components/readings/ReadingCover.svelte';
-	import { curriculumStore } from '$lib/curriculum.svelte';
-	import { unitListReadings } from '$lib/podstawa-readings';
-	import { findReading, loadReadings, readingsOf } from '$lib/readings.svelte';
-	import { focusLesson, hashLesson, loadPlan, planStore, replaceLesson } from '$lib/plan.svelte';
-	import { loadStudio } from '$lib/plan-studio.svelte';
-	import type { Lesson, Programme, Unit } from '$lib/types';
+	import { periodLabel } from '#lib/catalog.ts';
+	import { features } from '#lib/features.svelte.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { joinable, shareTopic, topicsByPeriod, topicsOf } from '#lib/plan-topics.ts';
+	import ReadingCover from '#lib/components/readings/ReadingCover.svelte';
+	import { curriculumStore } from '#lib/curriculum.svelte.ts';
+	import { unitListReadings } from '#lib/podstawa-readings.ts';
+	import { findReading, loadReadings, readingsOf } from '#lib/readings.svelte.ts';
+	import { focusLesson, hashLesson, loadPlan, planStore, replaceLesson } from '#lib/plan.svelte.ts';
+	import { loadStudio } from '#lib/plan-studio.svelte.ts';
+	import type { Lesson, Programme, Unit } from '#lib/types.ts';
 	import PlanHeader from '../plan/PlanHeader.svelte';
 	import TopicCard from './TopicCard.svelte';
 

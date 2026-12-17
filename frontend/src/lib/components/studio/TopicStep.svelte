@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { cat, subjectOf } from '$lib/catalog';
-	import { t } from '$lib/i18n/translations';
-	import { className } from '$lib/studio-home';
-	import type { WizardDraft } from '$lib/studio';
-	import { atLeast } from '$lib/studio-level';
-	import type { ClassSummary, Reference } from '$lib/types';
-	import { uiLevel } from '$lib/ui-level';
+	import { cat, subjectOf } from '#lib/catalog.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { className } from '#lib/studio-home.ts';
+	import type { WizardDraft } from '#lib/studio.ts';
+	import { atLeast } from '#lib/studio-level.ts';
+	import type { ClassSummary, Reference } from '#lib/types.ts';
+	import { uiLevel } from '#lib/ui-level.ts';
 	import PlanTopicPicker from './PlanTopicPicker.svelte';
 	import StartModeCards from './StartModeCards.svelte';
 

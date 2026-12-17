@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { subjectOf } from '$lib/catalog';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { label } from '$lib/studio';
-	import type { ClassGroup, HomeDesign } from '$lib/studio-home';
+	import { subjectOf } from '#lib/catalog.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { label } from '#lib/studio.ts';
+	import type { ClassGroup, HomeDesign } from '#lib/studio-home.ts';
 
 	/**
 	 * One class on the studio home (Phase 16, the pilot teacher): its latest topic on the first page, all

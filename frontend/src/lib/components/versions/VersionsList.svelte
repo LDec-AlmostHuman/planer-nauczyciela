@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { untrack, type Snippet } from 'svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { inState, type PupilVersion, type VersionsView } from '$lib/versions';
-	import { approveVersions, getVersions, prepareVersions } from '$lib/versions-api';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { inState, type PupilVersion, type VersionsView } from '#lib/versions.ts';
+	import { approveVersions, getVersions, prepareVersions } from '#lib/versions-api.ts';
 	import VersionRow from './VersionRow.svelte';
 	import VersionsChat from './VersionsChat.svelte';
 

@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import { isGenerated } from '$lib/studio-kinds';
-	import { packChoices } from '$lib/studio-media';
-	import type { MaterialKind } from '$lib/studio-types';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import { isGenerated } from '#lib/studio-kinds.ts';
+	import { packChoices } from '#lib/studio-media.ts';
+	import type { MaterialKind } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 27 (the pilot teacher's test 3): a material that was not in the pack can join it after the proposal

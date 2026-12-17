@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 10: reserve target of an outline waiting for approval. Saving rescales the outline on

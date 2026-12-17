@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import TasksPreview from '$lib/components/versions/TasksPreview.svelte';
-	import VersionsList from '$lib/components/versions/VersionsList.svelte';
-	import { errorText } from '$lib/errors';
-	import type { HomeworkView } from '$lib/homework';
-	import { t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { rowState, type HomeworkVersionsView, type VersionsView } from '$lib/versions';
-	import { getVersions, homeworkVersions } from '$lib/versions-api';
+	import TasksPreview from '#lib/components/versions/TasksPreview.svelte';
+	import VersionsList from '#lib/components/versions/VersionsList.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import type { HomeworkView } from '#lib/homework.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { rowState, type HomeworkVersionsView, type VersionsView } from '#lib/versions.ts';
+	import { getVersions, homeworkVersions } from '#lib/versions-api.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A5 (the user, 2026-12-12: "the teacher checks each version before

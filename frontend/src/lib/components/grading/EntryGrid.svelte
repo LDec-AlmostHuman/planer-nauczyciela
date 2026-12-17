@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { entryDrafts, toEntries, valueMissing, type EntryDraft } from '$lib/grading-drafts';
-	import type { Assessment, Scale } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
-	import type { Student } from '$lib/roster-types';
+	import { api } from '#lib/api.ts';
+	import { entryDrafts, toEntries, valueMissing, type EntryDraft } from '#lib/grading-drafts.ts';
+	import type { Assessment, Scale } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Student } from '#lib/roster-types.ts';
 	import EntryRow from './EntryRow.svelte';
 
 	/**

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 25 B4 (2026-12-12, the user: "Yes, a 'Działy w tym roku' choice"): the działy of the

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { to } from '$lib/paths';
-	import { api } from '$lib/api';
-	import { yearLabel } from '$lib/catalog';
-	import { t } from '$lib/i18n/translations';
-	import type { ClassData } from '$lib/types';
+	import { to } from '#lib/paths.ts';
+	import { api } from '#lib/api.ts';
+	import { yearLabel } from '#lib/catalog.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ClassData } from '#lib/types.ts';
 
 	/** Phase 24 D (Phase 20 revision 2, item 15): on a class moved to the next school year, the
 	 * notice about its new version with "Archiwizuj" / "Usuń" / "Zostaw" (the user: the old class

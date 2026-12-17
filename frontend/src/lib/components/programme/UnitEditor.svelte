@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { MILESTONE_KINDS, type UnitDraft } from '$lib/programme';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { MILESTONE_KINDS, type UnitDraft } from '#lib/programme.ts';
 
 	let { draft = $bindable() }: { draft: UnitDraft } = $props();
 

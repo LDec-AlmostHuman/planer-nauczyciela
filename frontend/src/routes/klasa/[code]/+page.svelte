@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import { api, ApiError } from '$lib/api';
-	import { subjectOf } from '$lib/catalog';
-	import ClassCodeForm from '$lib/components/pupil/class/ClassCodeForm.svelte';
-	import LearnChoice from '$lib/components/pupil/class/LearnChoice.svelte';
-	import PupilHomework from '$lib/components/pupil/class/PupilHomework.svelte';
-	import { errorText } from '$lib/errors';
-	import { fmtDate, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { normalizeCode } from '$lib/pupil-class';
-	import type { PublicClass } from '$lib/pupil-class-types';
-	import { pupilKinds } from '$lib/pupil-page';
+	import { api, ApiError } from '#lib/api.ts';
+	import { subjectOf } from '#lib/catalog.ts';
+	import ClassCodeForm from '#lib/components/pupil/class/ClassCodeForm.svelte';
+	import LearnChoice from '#lib/components/pupil/class/LearnChoice.svelte';
+	import PupilHomework from '#lib/components/pupil/class/PupilHomework.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtDate, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { normalizeCode } from '#lib/pupil-class.ts';
+	import type { PublicClass } from '#lib/pupil-class-types.ts';
+	import { pupilKinds } from '#lib/pupil-page.ts';
 
 	/**
 	 * Phase 23 Stage 1 (the pilot teacher's prototype, the pupils' side): "Witaj w swojej klasie" - the class,

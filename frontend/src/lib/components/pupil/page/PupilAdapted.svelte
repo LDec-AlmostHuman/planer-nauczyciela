@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { AdaptedContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { AdaptedContent } from '#lib/studio-types.ts';
 	import PupilNote from './PupilNote.svelte';
 	import PupilTasks from './PupilTasks.svelte';
 

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { WorksheetContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { WorksheetContent } from '#lib/studio-types.ts';
 	import TasksEditor from './TasksEditor.svelte';
 	import TextField from './TextField.svelte';
 

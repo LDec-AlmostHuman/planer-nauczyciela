@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { apiHref } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import type { HomeworkView, Review, ReviewRow } from '$lib/homework';
-	import { fmtStamp, t } from '$lib/i18n/translations';
+	import { api } from '#lib/api.ts';
+	import { apiHref } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import type { HomeworkView, Review, ReviewRow } from '#lib/homework.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
 	import WorkGrade from './WorkGrade.svelte';
 
 	/**

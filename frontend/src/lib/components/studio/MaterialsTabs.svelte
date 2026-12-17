@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { tick } from 'svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { failedKinds, label } from '$lib/studio';
-	import { isGenerated, KEY_SOURCES } from '$lib/studio-kinds';
-	import { ALL_KINDS } from '$lib/studio-media';
-	import { studioFocus } from '$lib/studio-focus.svelte';
-	import { itemAnchor } from '$lib/studio-items';
-	import type { Design, Material, MaterialKind } from '$lib/studio-types';
-	import { STATIC_DEMO } from '$lib/demo';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { failedKinds, label } from '#lib/studio.ts';
+	import { isGenerated, KEY_SOURCES } from '#lib/studio-kinds.ts';
+	import { ALL_KINDS } from '#lib/studio-media.ts';
+	import { studioFocus } from '#lib/studio-focus.svelte.ts';
+	import { itemAnchor } from '#lib/studio-items.ts';
+	import type { Design, Material, MaterialKind } from '#lib/studio-types.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
 	import AddMaterial from './AddMaterial.svelte';
 	import AnswerKeyCard from './AnswerKeyCard.svelte';
 	import MaterialCard from './MaterialCard.svelte';

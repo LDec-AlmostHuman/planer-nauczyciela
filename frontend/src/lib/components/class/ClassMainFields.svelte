@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { cat } from '$lib/catalog';
-	import { guessSubject, roman } from '$lib/classes';
-	import { t } from '$lib/i18n/translations';
-	import type { ClassInput, ClassSummary, Reference } from '$lib/types';
+	import { cat } from '#lib/catalog.ts';
+	import { guessSubject, roman } from '#lib/classes.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ClassInput, ClassSummary, Reference } from '#lib/types.ts';
 
 	/** Phase 21 (the pilot teacher, "Tworzenie klas i przedmiotów"): the five fields a class needs - school
 	 * type, profile typed in, grade I-VIII, lesson length, subject typed in. Earlier profiles and

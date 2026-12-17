@@ -1,7 +1,7 @@
 <script lang="ts">
 	// Phase 22 (2026-12-10), B7: the tick next to generate buttons when a paid API key is used.
-	import { t } from '$lib/i18n/translations';
-	import type { CostGate } from '$lib/cost.svelte';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { CostGate } from '#lib/cost.svelte.ts';
 
 	let { gate, disabled = false }: { gate: CostGate; disabled?: boolean } = $props();
 </script>

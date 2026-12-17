@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { STATIC_DEMO } from '$lib/demo';
-	import { features } from '$lib/features.svelte';
-	import type { Programme } from '$lib/types';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { features } from '#lib/features.svelte.ts';
+	import type { Programme } from '#lib/types.ts';
 	import RozkladCard from '../rozklad/RozkladCard.svelte';
 	import ExportPanel from './ExportPanel.svelte';
 	import YearGantt from './YearGantt.svelte';

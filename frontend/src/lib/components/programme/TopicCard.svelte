@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { studioStore } from '$lib/plan-studio.svelte';
-	import { seqRange, topicDesign } from '$lib/plan-topics';
-	import type { Lesson } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { studioStore } from '#lib/plan-studio.svelte.ts';
+	import { seqRange, topicDesign } from '#lib/plan-topics.ts';
+	import type { Lesson } from '#lib/types.ts';
 	import LessonCard from './LessonCard.svelte';
 
 	/**

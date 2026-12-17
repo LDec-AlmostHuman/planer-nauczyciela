@@ -1,11 +1,11 @@
 <script lang="ts">
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import { focusItem } from '$lib/studio-focus.svelte';
-	import { labelIn } from '$lib/studio-items';
-	import { severityLabel } from '$lib/studio-pack';
-	import type { Design } from '$lib/studio-types';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { focusItem } from '#lib/studio-focus.svelte.ts';
+	import { labelIn } from '#lib/studio-items.ts';
+	import { severityLabel } from '#lib/studio-pack.ts';
+	import type { Design } from '#lib/studio-types.ts';
 
 	/** "Poproś AI o przegląd": queues the review job; its issues are shown with severity badges. */
 	let {

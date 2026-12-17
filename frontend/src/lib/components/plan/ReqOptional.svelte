@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { CurriculumRequirement } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { CurriculumRequirement } from '#lib/types.ts';
 
 	/**
 	 * Phase 25 B2 (2026-12-12, the user: "Mark as optional"): a requirement the act leaves to the

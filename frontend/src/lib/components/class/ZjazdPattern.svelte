@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/** Zjazd days with their number of hours; consecutive days form one zjazd. */
 	let { sessions = $bindable() }: { sessions: { date: string; hours: number }[] } = $props();

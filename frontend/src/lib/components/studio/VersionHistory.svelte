@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import { sourceLabel } from '$lib/studio-pack';
-	import type { VersionEntry } from '$lib/studio-types';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { sourceLabel } from '#lib/studio-pack.ts';
+	import type { VersionEntry } from '#lib/studio-types.ts';
 
 	/** Saved earlier versions (newest first), loaded when opened; each one can be restored. */
 	let {

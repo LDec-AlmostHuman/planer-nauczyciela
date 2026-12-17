@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { COMMENT_MAX, fmtNum, gLabel, STATES } from '$lib/grading';
-	import { valueMissing, type EntryDraft } from '$lib/grading-drafts';
-	import type { Assessment, Scale } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
+	import { COMMENT_MAX, fmtNum, gLabel, STATES } from '#lib/grading.ts';
+	import { valueMissing, type EntryDraft } from '#lib/grading-drafts.ts';
+	import type { Assessment, Scale } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * One student in the entry grid: state, the value input of the assessment's kind (only in the

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import './table.css';
-	import { fmtDate, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { lessonSeconds, minutes, type PupilReport, type ReportLesson } from '$lib/report';
+	import { fmtDate, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { lessonSeconds, minutes, type PupilReport, type ReportLesson } from '#lib/report.ts';
 
 	/** Step A4: the lessons the pupil was in (newest first) - the parts, the time, the check. */
 	let { report }: { report: PupilReport } = $props();

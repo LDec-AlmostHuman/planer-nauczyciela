@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { periodLabel } from '$lib/catalog';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import type { Outline, Unit } from '$lib/types';
+	import { periodLabel } from '#lib/catalog.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import type { Outline, Unit } from '#lib/types.ts';
 
 	/**
 	 * Read-only year plan: one row per unit, a bar over its teaching periods and a diamond

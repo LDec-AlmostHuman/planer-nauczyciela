@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { SpreadsheetContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { SpreadsheetContent } from '#lib/studio-types.ts';
 
 	/** Phase 21 (the pilot teacher: "Arkusz kalkulacyjny"): the tasks and each sheet as a grid with column
 	 * letters and row numbers; formula cells are marked (empty and yellow in the pupils' file). */

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import { needsNote } from '$lib/roster';
-	import type { RosterCounts } from '$lib/roster-types';
-	import type { ClassProfile } from '$lib/studio-types';
-	import type { ClassData } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { needsNote } from '#lib/roster.ts';
+	import type { RosterCounts } from '#lib/roster-types.ts';
+	import type { ClassProfile } from '#lib/studio-types.ts';
+	import type { ClassData } from '#lib/types.ts';
 
 	/**
 	 * Phase 12 (CR-01) "Uzupełnij profil klasy": shows the anonymous counts (never names) and, after

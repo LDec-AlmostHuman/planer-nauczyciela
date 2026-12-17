@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { to } from '$lib/paths';
-	import { t } from '$lib/i18n/translations';
-	import type { LicenceView } from '$lib/types';
+	import { to } from '#lib/paths.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { LicenceView } from '#lib/types.ts';
 
 	let { licence, isAdmin }: { licence: LicenceView; isAdmin: boolean } = $props();
 </script>

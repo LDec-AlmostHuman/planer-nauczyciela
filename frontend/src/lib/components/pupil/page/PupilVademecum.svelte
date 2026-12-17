@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { VademecumContent } from '$lib/studio-types';
+	import type { VademecumContent } from '#lib/studio-types.ts';
 
 	/** Phase 22 (D2): an older lesson's vademecum - terms by section. */
 	let { content }: { content: VademecumContent } = $props();

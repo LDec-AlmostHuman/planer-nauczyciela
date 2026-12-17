@@ -1,9 +1,9 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import LiveProgress from '$lib/components/LiveProgress.svelte';
-	import { jobErrorText } from '$lib/errors';
-	import { fmtStamp, t, type TKey } from '$lib/i18n/translations';
-	import { rowState, type PupilVersion } from '$lib/versions';
+	import LiveProgress from '#lib/components/LiveProgress.svelte';
+	import { jobErrorText } from '#lib/errors.ts';
+	import { fmtStamp, t, type TKey } from '#lib/i18n/translations.ts';
+	import { rowState, type PupilVersion } from '#lib/versions.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A3: one register number of "Wersje dla uczniów" - what helps the pupil,

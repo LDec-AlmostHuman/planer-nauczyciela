@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import { videoDraft, videoFromDraft } from '$lib/studio-media';
-	import type { TeacherSource, Video } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { videoDraft, videoFromDraft } from '#lib/studio-media.ts';
+	import type { TeacherSource, Video } from '#lib/studio-types.ts';
 	import VideoFields from './VideoFields.svelte';
 
 	/**

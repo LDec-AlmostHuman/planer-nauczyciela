@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { gLabel, ROUNDINGS, scaleProblems } from '$lib/grading';
-	import type { ScaleInput } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
+	import { gLabel, ROUNDINGS, scaleProblems } from '#lib/grading.ts';
+	import type { ScaleInput } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
 	import ScalePreview from './ScalePreview.svelte';
 	import TemplatePicker from './TemplatePicker.svelte';
 	import ThresholdRows from './ThresholdRows.svelte';

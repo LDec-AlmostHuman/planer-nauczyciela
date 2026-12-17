@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import type { Proposal, StudentInput } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import type { Proposal, StudentInput } from '#lib/studio-types.ts';
 	import PhaseTimeline from './PhaseTimeline.svelte';
 	import ProposalExtras from './ProposalExtras.svelte';
 	import StudentVoice from './round/StudentVoice.svelte';

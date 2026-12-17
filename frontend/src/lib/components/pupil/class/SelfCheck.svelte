@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { correctOption, type CheckQuestion } from '$lib/studio-full-pack-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { correctOption, type CheckQuestion } from '#lib/studio-full-pack-types.ts';
 
 	/**
 	 * Phase 23 Stage 1 (the pilot teacher's prototype: "Sprawdź, co potrafisz"): the review's "Czy

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
 	import {
 		answerText,
 		formFrom,
@@ -14,9 +14,9 @@
 		type GradeStep,
 		type HomeworkView,
 		type ReviewRow
-	} from '$lib/homework';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import AiDraft from '$lib/components/ai/AiDraft.svelte';
+	} from '#lib/homework.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import AiDraft from '#lib/components/ai/AiDraft.svelte';
 
 	/**
 	 * Phase 23 Stage 2, step H5: one handed-in work - each task with the pupil's answer beside the

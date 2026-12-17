@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import { PROFILE_KINDS } from '$lib/class-profile';
-	import { EQUIPMENT, label } from '$lib/studio';
-	import type { ClassProfile, Equipment } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { PROFILE_KINDS } from '#lib/class-profile.ts';
+	import { EQUIPMENT, label } from '#lib/studio.ts';
+	import type { ClassProfile, Equipment } from '#lib/studio-types.ts';
 	import CodeOrOwn from '../CodeOrOwn.svelte';
 
 	/** Anonymous class profile used by the lesson studio: no names, only numbers, equipment and needs. */

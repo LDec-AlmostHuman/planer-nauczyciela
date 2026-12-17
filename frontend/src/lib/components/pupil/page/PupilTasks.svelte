@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { taskLayout } from '$lib/pupil-page';
-	import type { WorksheetTask } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { taskLayout } from '#lib/pupil-page.ts';
+	import type { WorksheetTask } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 22 (D2): worksheet tasks as the pupils' sheet prints them (`docx_sheets::tasks`): in

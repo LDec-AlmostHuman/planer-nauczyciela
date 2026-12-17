@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api, ApiError } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import { videoSummary, videoWarning } from '$lib/studio-media';
-	import type { TeacherSource } from '$lib/studio-types';
+	import { api, ApiError } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import { videoSummary, videoWarning } from '#lib/studio-media.ts';
+	import type { TeacherSource } from '#lib/studio-types.ts';
 	import SourceAdd from './SourceAdd.svelte';
 	import VideoEdit from './VideoEdit.svelte';
 

@@ -2,10 +2,10 @@
 	// 2026-11-10 (user: "show that it is working / doing something as progress, not a pizza
 	// spinning, and the estimated time"): the running task as the model writes it - reading or
 	// writing, the lesson being written, speed and the time left (also for the lessons queued after it).
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { currentLocale, t } from '$lib/i18n/translations';
-	import { etaWithQueue, share, split, type LiveSnapshot } from '$lib/live-progress';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { currentLocale, t } from '#lib/i18n/translations.ts';
+	import { etaWithQueue, share, split, type LiveSnapshot } from '#lib/live-progress.ts';
 
 	/** `id`: the running job (or suggestion) id; `queued`: lessons waiting after this task. */
 	let { id, queued = 0 }: { id: string; queued?: number } = $props();

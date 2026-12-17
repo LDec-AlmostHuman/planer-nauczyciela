@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { t } from '$lib/i18n/translations';
-	import { lines } from '$lib/programme';
-	import type { Phase, Proposal } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { lines } from '#lib/programme.ts';
+	import type { Phase, Proposal } from '#lib/studio-types.ts';
 
 	/** Teacher's own edits of the proposal: title, goal, success criteria and the phases. */
 	let {

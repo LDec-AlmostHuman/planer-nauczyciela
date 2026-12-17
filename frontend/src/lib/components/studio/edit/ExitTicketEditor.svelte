@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import type { ExitTicketContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import type { ExitTicketContent } from '#lib/studio-types.ts';
 	import LinesField from './LinesField.svelte';
 	import TextField from './TextField.svelte';
 

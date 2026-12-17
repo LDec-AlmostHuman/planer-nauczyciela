@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { base } from '$app/paths';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { pupilBase } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { classLink } from '$lib/pupil-class';
-	import type { PupilsView, SeatsView } from '$lib/pupil-class-types';
+	import { base } from '#lib/paths.ts';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { pupilBase } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { classLink } from '#lib/pupil-class.ts';
+	import type { PupilsView, SeatsView } from '#lib/pupil-class-types.ts';
 	import LocalLinkNotice from './LocalLinkNotice.svelte';
 	import PinSlips from './PinSlips.svelte';
 

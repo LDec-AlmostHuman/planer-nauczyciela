@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { normalizeCode } from '$lib/pupil-class';
+	import { t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { normalizeCode } from '#lib/pupil-class.ts';
 
 	/** Phase 23 Stage 1 ("Wejdź do swojej klasy"): the class code, typed in any case, with or
 	 * without the dash; only a well-formed code goes to the server. */

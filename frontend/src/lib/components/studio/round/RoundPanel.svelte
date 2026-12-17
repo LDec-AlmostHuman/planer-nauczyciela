@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { STATIC_DEMO } from '$lib/demo';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import type { Round, RoundInput, RoundQuestion } from '$lib/studio-types';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import type { Round, RoundInput, RoundQuestion } from '#lib/studio-types.ts';
 	import RoundEditor from './RoundEditor.svelte';
 	import RoundPropose from './RoundPropose.svelte';
 	import RoundShare from './RoundShare.svelte';

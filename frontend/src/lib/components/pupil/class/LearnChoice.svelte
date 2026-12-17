@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { PREF_KEYS } from '$lib/pupil-class';
-	import { kept, learn, saveLearn } from '$lib/pupil-prefs.svelte';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { PREF_KEYS } from '#lib/pupil-class.ts';
+	import { kept, learn, saveLearn } from '#lib/pupil-prefs.svelte.ts';
 
 	/**
 	 * Phase 23 Stage 1 (the pilot teacher's prototype: "Jak chcesz się uczyć?"): the four adaptations of the

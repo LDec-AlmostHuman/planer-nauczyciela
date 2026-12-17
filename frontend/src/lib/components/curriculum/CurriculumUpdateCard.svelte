@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { fmtDate, fmtStamp, t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { lessonAnchor } from '$lib/plan.svelte';
-	import type { CurriculumUpdate } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { fmtDate, fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { lessonAnchor } from '#lib/plan.svelte.ts';
+	import type { CurriculumUpdate } from '#lib/types.ts';
 	import CurriculumDiff from './CurriculumDiff.svelte';
 
 	/** Phase 10: one pending podstawa update of a class - document, diff, affected lessons, decision. */

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { Schedule } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Schedule } from '#lib/types.ts';
 
 	let { schedule, zjazd }: { schedule: Schedule; zjazd: boolean } = $props();
 </script>

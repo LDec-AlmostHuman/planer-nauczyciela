@@ -13,7 +13,7 @@
 		TestContent,
 		VademecumContent,
 		WorksheetContent
-	} from '$lib/studio-types';
+	} from '#lib/studio-types.ts';
 	import AdaptedView from './view/AdaptedView.svelte';
 	import AnimationView from './view/AnimationView.svelte';
 	import ExamplesView from './view/ExamplesView.svelte';

@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { session } from '$lib/session.svelte';
-	import { UI_LEVELS } from '$lib/studio-level';
-	import type { UiLevel } from '$lib/types';
-	import { setUiLevel } from '$lib/ui-level';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import { UI_LEVELS } from '#lib/studio-level.ts';
+	import type { UiLevel } from '#lib/types.ts';
+	import { setUiLevel } from '#lib/ui-level.ts';
 
 	/** Phase 21 (the pilot teacher: "Prostota - tylko niezbędne funkcje"): how much of the studio this user sees.
 	 * Applies at once; a failed save puts the previous level back and says why. */

@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import CurriculumUpdateCard from '$lib/components/curriculum/CurriculumUpdateCard.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { session } from '$lib/session.svelte';
-	import type { CurriculumUpdate } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import CurriculumUpdateCard from '#lib/components/curriculum/CurriculumUpdateCard.svelte';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import type { CurriculumUpdate } from '#lib/types.ts';
 
 	// Phase 10: pending podstawa programowa updates of the user's classes (admin: whole school).
 	let updates = $state<CurriculumUpdate[] | null>(null);

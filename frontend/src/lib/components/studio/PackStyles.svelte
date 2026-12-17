@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label, type WizardDraft } from '$lib/studio';
-	import { isGenerated, STYLE_NOTE_MAX, STYLE_PRESETS } from '$lib/studio-kinds';
-	import type { MaterialKind } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label, type WizardDraft } from '#lib/studio.ts';
+	import { isGenerated, STYLE_NOTE_MAX, STYLE_PRESETS } from '#lib/studio-kinds.ts';
+	import type { MaterialKind } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 21 (plan H7, the pilot teacher: "Scenariusz dla nauczyciela (wybierz wzór)"; "Jak chcesz żeby

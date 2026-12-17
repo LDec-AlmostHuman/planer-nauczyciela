@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { to } from '$lib/paths';
+	import { to } from '#lib/paths.ts';
 	import { goto } from '$app/navigation';
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { loadFeatures } from '$lib/features.svelte';
-	import { session } from '$lib/session.svelte';
-	import { t } from '$lib/i18n/translations';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { loadFeatures } from '#lib/features.svelte.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
 	import KitStatus from './KitStatus.svelte';
-	import { dropDraft } from '$lib/studio-draft';
+	import { dropDraft } from '#lib/studio-draft.ts';
 	import UiLevelSwitch from './UiLevelSwitch.svelte';
 	import VersionBadge from './VersionBadge.svelte';
 

@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { to } from '$lib/paths';
+	import { to } from '#lib/paths.ts';
 	import { goto } from '$app/navigation';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { loadMe } from '$lib/session.svelte';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { loadMe } from '#lib/session.svelte.ts';
 
 	let current = $state('');
 	let next = $state('');

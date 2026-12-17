@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { STATIC_DEMO } from '$lib/demo';
-	import { fmtDate, t } from '$lib/i18n/translations';
-	import { planAction, planStore } from '$lib/plan.svelte';
-	import type { LostSlot } from '$lib/types';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { fmtDate, t } from '#lib/i18n/translations.ts';
+	import { planAction, planStore } from '#lib/plan.svelte.ts';
+	import type { LostSlot } from '#lib/types.ts';
 
 	/** Phase 10 plan header: calendar slots, planned lessons, reserve left and the lost slots. */
 	let { programmeId, onfail }: { programmeId: string; onfail: (e: unknown) => void } = $props();

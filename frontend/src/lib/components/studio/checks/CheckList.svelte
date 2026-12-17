@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { focusItem } from '$lib/studio-focus.svelte';
-	import { checkMessage, checkTarget } from '$lib/studio-pack';
-	import type { Check, Material } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { focusItem } from '#lib/studio-focus.svelte.ts';
+	import { checkMessage, checkTarget } from '#lib/studio-pack.ts';
+	import type { Check, Material } from '#lib/studio-types.ts';
 
 	/** Pre-share checks of one level (errors or warnings), each with "Pokaż" when it has a place. */
 	let { title, checks, materials }: { title: string; checks: Check[]; materials: Material[] } = $props();

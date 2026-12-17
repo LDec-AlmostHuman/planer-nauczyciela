@@ -1,13 +1,13 @@
 <script lang="ts">
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { features } from '$lib/features.svelte';
-	import { fmtDate, t } from '$lib/i18n/translations';
-	import { planStore, todayIso } from '$lib/plan.svelte';
-	import { openLessonStudio, studioStore } from '$lib/plan-studio.svelte';
-	import { nextTopic, planCounts, seqRange, topicsOf } from '$lib/plan-topics';
-	import type { Programme } from '$lib/types';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { features } from '#lib/features.svelte.ts';
+	import { fmtDate, t } from '#lib/i18n/translations.ts';
+	import { planStore, todayIso } from '#lib/plan.svelte.ts';
+	import { openLessonStudio, studioStore } from '#lib/plan-studio.svelte.ts';
+	import { nextTopic, planCounts, seqRange, topicsOf } from '#lib/plan-topics.ts';
+	import type { Programme } from '#lib/types.ts';
 
 	/**
 	 * Phase 22 (C5, the pilot teacher's prototype: the class home's "Następny krok"): the next topic to prepare

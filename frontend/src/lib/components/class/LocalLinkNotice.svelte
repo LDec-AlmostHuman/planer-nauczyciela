@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { loadFeatures, pupilBase, features } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { opensOnlyHere } from '$lib/pupil-class';
+	import { loadFeatures, pupilBase, features } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { opensOnlyHere } from '#lib/pupil-class.ts';
 
 	/**
 	 * Phase 27 (the pilot teacher's test 3: "Link nie działa"): on a kit started the usual way the portal is

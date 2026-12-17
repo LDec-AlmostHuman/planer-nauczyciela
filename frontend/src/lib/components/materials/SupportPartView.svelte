@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { MaterialsSupport } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { MaterialsSupport } from '#lib/types.ts';
 	import QaList from './QaList.svelte';
 
 	/** Support ("korepetycje") part of one unit. */

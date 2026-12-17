@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { planAction, planStore } from '$lib/plan.svelte';
-	import type { Lesson } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { planAction, planStore } from '#lib/plan.svelte.ts';
+	import type { Lesson } from '#lib/types.ts';
 
 	/**
 	 * Phase 10 "Zmiany w planie": postpone the lesson (its slot is lost, later lessons move one slot

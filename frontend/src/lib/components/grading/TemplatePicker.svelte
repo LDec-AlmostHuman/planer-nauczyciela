@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ScaleInput } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
+	import type { ScaleInput } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/** Templates from GET /api/grading/templates - only a starting point, nothing applies until saved. */
 	let { templates, onload }: { templates: ScaleInput[]; onload: (s: ScaleInput) => void } = $props();

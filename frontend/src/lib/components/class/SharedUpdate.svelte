@@ -1,7 +1,7 @@
 <script lang="ts">
-	import VersionsOffer from '$lib/components/versions/VersionsOffer.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
+	import VersionsOffer from '#lib/components/versions/VersionsOffer.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * "Zaktualizuj" of a lesson shared with the class. Phase 23 Stage 3 (A3): it makes the versions

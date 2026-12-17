@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { SUPPORT_LEVELS } from '$lib/materials';
-	import type { SupportExercise } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { SUPPORT_LEVELS } from '#lib/materials.ts';
+	import type { SupportExercise } from '#lib/types.ts';
 
 	/** Repeatable rows of graded support exercises: level, question, hint and answer. */
 	let { rows = $bindable(), id }: { rows: SupportExercise[]; id: string } = $props();

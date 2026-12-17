@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import { asLines } from '$lib/plan-topics';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { asLines } from '#lib/plan-topics.ts';
 	import RozkladCheck from './RozkladCheck.svelte';
 
 	/**

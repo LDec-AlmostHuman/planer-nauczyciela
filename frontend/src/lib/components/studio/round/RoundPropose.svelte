@@ -1,8 +1,8 @@
 <script lang="ts">
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
-	import type { Round } from '$lib/studio-types';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Round } from '#lib/studio-types.ts';
 
 	/**
 	 * Last step of the round (Phase 11): stop collecting, or ask for the proposal - one lesson or

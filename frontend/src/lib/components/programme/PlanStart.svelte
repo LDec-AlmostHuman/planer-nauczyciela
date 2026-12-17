@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { Programme, ScopeRequest } from '$lib/types';
-	import { atLeast } from '$lib/studio-level';
-	import { uiLevel } from '$lib/ui-level';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Programme, ScopeRequest } from '#lib/types.ts';
+	import { atLeast } from '#lib/studio-level.ts';
+	import { uiLevel } from '#lib/ui-level.ts';
 	import PromptEditor from './PromptEditor.svelte';
 	import ScopeEditor from './ScopeEditor.svelte';
 

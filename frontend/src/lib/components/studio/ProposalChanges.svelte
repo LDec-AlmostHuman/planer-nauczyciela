@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import { hasChanges, type Changes } from '$lib/studio-changes';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import { hasChanges, type Changes } from '#lib/studio-changes.ts';
 
 	/** Phase 27: what "Popraw" changed - or plainly that it changed nothing. */
 	let { changes, note }: { changes: Changes; note: string } = $props();

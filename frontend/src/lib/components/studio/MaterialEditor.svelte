@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import { cleanContent } from '$lib/studio';
-	import { withPackDefaults } from '$lib/studio-pack';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { cleanContent } from '#lib/studio.ts';
+	import { withPackDefaults } from '#lib/studio-pack.ts';
 	import type {
 		AdaptedContent,
 		AnimationContent,
@@ -20,7 +20,7 @@
 		TestContent,
 		VademecumContent,
 		WorksheetContent
-	} from '$lib/studio-types';
+	} from '#lib/studio-types.ts';
 	import AdaptedEditor from './edit/AdaptedEditor.svelte';
 	import AnimationEditor from './edit/AnimationEditor.svelte';
 	import ExamplesEditor from './edit/ExamplesEditor.svelte';

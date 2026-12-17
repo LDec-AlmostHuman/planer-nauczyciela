@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { CalendarInput } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { CalendarInput } from '#lib/types.ts';
 	import WeeklyPattern from './WeeklyPattern.svelte';
 	import ZjazdPattern from './ZjazdPattern.svelte';
 

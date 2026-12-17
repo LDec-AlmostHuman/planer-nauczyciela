@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { jobErrorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { currentStudioJob, jobName, label } from '$lib/studio';
-	import type { StudioJob } from '$lib/studio-types';
+	import { jobErrorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { currentStudioJob, jobName, label } from '#lib/studio.ts';
+	import type { StudioJob } from '#lib/studio-types.ts';
 	import LiveProgress from '../LiveProgress.svelte';
 
 	let {

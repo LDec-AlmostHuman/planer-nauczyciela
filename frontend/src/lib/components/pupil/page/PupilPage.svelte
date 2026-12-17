@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import type { Material } from '$lib/studio-types';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import type { Material } from '#lib/studio-types.ts';
 	import PupilMaterial from './PupilMaterial.svelte';
 
 	/**

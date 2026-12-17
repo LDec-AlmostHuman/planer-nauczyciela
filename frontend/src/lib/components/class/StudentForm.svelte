@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { t } from '$lib/i18n/translations';
-	import { NAME_MAX, NEED_CODES, needLabel, NOTE_MAX, SUPPORT_LEVELS, supportLabel } from '$lib/roster';
-	import type { StudentInput } from '$lib/roster-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { NAME_MAX, NEED_CODES, needLabel, NOTE_MAX, SUPPORT_LEVELS, supportLabel } from '#lib/roster.ts';
+	import type { StudentInput } from '#lib/roster-types.ts';
 
 	/** Phase 12 (CR-01): add or edit one student - name, needs, support level, IPET, short note. */
 	let {

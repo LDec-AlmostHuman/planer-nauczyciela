@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { roundBody, roundReady, roundToDraft } from '$lib/student-round';
-	import type { Round, RoundInput } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { roundBody, roundReady, roundToDraft } from '#lib/student-round.ts';
+	import type { Round, RoundInput } from '#lib/studio-types.ts';
 	import RoundFields from './RoundFields.svelte';
 
 	/**

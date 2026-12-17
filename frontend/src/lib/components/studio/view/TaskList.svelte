@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import { itemAnchor } from '$lib/studio-items';
-	import type { TaskKind, WorksheetTask } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import { itemAnchor } from '#lib/studio-items.ts';
+	import type { TaskKind, WorksheetTask } from '#lib/studio-types.ts';
 	import ItemTools from '../item/ItemTools.svelte';
 	import TextList from './TextList.svelte';
 

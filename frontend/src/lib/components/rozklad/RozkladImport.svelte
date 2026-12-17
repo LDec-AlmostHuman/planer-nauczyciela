@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { apiHref } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import { ocrImage, ocrPdf, pdfText } from '$lib/rozklad-read';
-	import { asLines } from '$lib/plan-topics';
+	import { api } from '#lib/api.ts';
+	import { apiHref } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { ocrImage, ocrPdf, pdfText } from '#lib/rozklad-read.ts';
+	import { asLines } from '#lib/plan-topics.ts';
 	import RozkladCheck from './RozkladCheck.svelte';
 
 	/**

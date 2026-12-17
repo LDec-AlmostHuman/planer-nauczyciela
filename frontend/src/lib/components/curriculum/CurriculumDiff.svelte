@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { CurriculumUpdate } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { CurriculumUpdate } from '#lib/types.ts';
 
 	/** Phase 10: what changed between podstawa versions - added, removed, changed (old vs new). */
 	let { diff }: { diff: CurriculumUpdate['diff'] } = $props();

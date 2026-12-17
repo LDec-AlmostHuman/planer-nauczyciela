@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { api, apiUpload } from '$lib/api';
-	import { features } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import { videoDraft, videoFromDraft } from '$lib/studio-media';
-	import type { TeacherSource } from '$lib/studio-types';
+	import { api, apiUpload } from '#lib/api.ts';
+	import { features } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import { videoDraft, videoFromDraft } from '#lib/studio-media.ts';
+	import type { TeacherSource } from '#lib/studio-types.ts';
 	import VideoFields from './VideoFields.svelte';
 
 	/** New source: pasted text, an uploaded file (.txt/.docx/.pdf) or a link kept as a reference. */

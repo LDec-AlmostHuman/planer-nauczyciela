@@ -1,8 +1,8 @@
 <script lang="ts">
 	// Daily reminder from 14 days before expiry (dismissible until tomorrow); big friendly
 	// warning from 3 days before (not dismissible). Shown to admins and all teachers.
-	import { fmtDate, t } from '$lib/i18n/translations';
-	import type { LicenceView } from '$lib/types';
+	import { fmtDate, t } from '#lib/i18n/translations.ts';
+	import type { LicenceView } from '#lib/types.ts';
 
 	let { licence }: { licence: LicenceView } = $props();
 

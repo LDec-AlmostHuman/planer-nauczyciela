@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import { api, ApiError } from '$lib/api';
-	import { subjectOf } from '$lib/catalog';
-	import PupilForm from '$lib/components/pupil/PupilForm.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import type { PublicRound } from '$lib/studio-types';
+	import { api, ApiError } from '#lib/api.ts';
+	import { subjectOf } from '#lib/catalog.ts';
+	import PupilForm from '#lib/components/pupil/PupilForm.svelte';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { PublicRound } from '#lib/studio-types.ts';
 
 	/**
 	 * Public students' page (Phase 11, CR-04): no login, no app header, anonymous answers.

@@ -1,14 +1,14 @@
 <script lang="ts">
 	// School admin: API keys for school systems (create, list, revoke) and how to connect them.
 	import { onMount } from 'svelte';
-	import { api, ApiError } from '$lib/api';
-	import ApiKeyHowTo from '$lib/components/apikeys/ApiKeyHowTo.svelte';
-	import ApiKeySecret from '$lib/components/apikeys/ApiKeySecret.svelte';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import { errorText } from '$lib/errors';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import { session } from '$lib/session.svelte';
-	import type { ApiKey } from '$lib/types';
+	import { api, ApiError } from '#lib/api.ts';
+	import ApiKeyHowTo from '#lib/components/apikeys/ApiKeyHowTo.svelte';
+	import ApiKeySecret from '#lib/components/apikeys/ApiKeySecret.svelte';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import type { ApiKey } from '#lib/types.ts';
 
 	let keys = $state<ApiKey[]>([]);
 	let loaded = $state(false);

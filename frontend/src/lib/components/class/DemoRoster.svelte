@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	// Demo only: the showcase class carries fictional student names; real classes never do.
 	let { names }: { names: string[] } = $props();

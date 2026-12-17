@@ -4,11 +4,11 @@
 	// this page says it in one line each. Only the school administrator gets here; teachers never
 	// see this part. "Klucze API" is left out of the offline kit (nothing can connect to it there).
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { features } from '$lib/features.svelte';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { session } from '$lib/session.svelte';
+	import { api } from '#lib/api.ts';
+	import { features } from '#lib/features.svelte.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { session } from '#lib/session.svelte.ts';
 
 	const isAdmin = $derived(session.me?.user.role === 'school_admin');
 	let kit = $state(true);

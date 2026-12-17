@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import type { Phase } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import type { Phase } from '#lib/studio-types.ts';
 
 	/** Lesson phases on a timeline with their minutes; the total is compared with the lesson length. */
 	let { phases, duration }: { phases: Phase[]; duration: number } = $props();

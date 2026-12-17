@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import LocalLinkNotice from '$lib/components/class/LocalLinkNotice.svelte';
-	import { apiHref } from '$lib/demo';
-	import { loadFeatures, pupilBase } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { opensOnlyHere } from '$lib/pupil-class';
-	import { roundUrl } from '$lib/student-round';
-	import type { Round } from '$lib/studio-types';
+	import LocalLinkNotice from '#lib/components/class/LocalLinkNotice.svelte';
+	import { apiHref } from '#lib/demo.ts';
+	import { loadFeatures, pupilBase } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { opensOnlyHere } from '#lib/pupil-class.ts';
+	import { roundUrl } from '#lib/student-round.ts';
+	import type { Round } from '#lib/studio-types.ts';
 
 	/** The anonymous link for students with a copy button, and its QR code (Phase 11, CR-04). */
 	let { designId, round }: { designId: string; round: Round } = $props();

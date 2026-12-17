@@ -1,7 +1,7 @@
 <script lang="ts">
 	// Discreet build badge, top right. Version comes from the runtime environment via the API.
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
+	import { api } from '#lib/api.ts';
 
 	let version = $state('');
 	let build = $state('');

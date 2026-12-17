@@ -5,7 +5,7 @@
  * bordered table in tests on the pilot teacher's scan). Everything runs on the teacher's computer, offline
  * (assets in /ocr, see scripts/copy-ocr-assets.mjs). The server only parses the resulting text.
  */
-import { base } from '$app/paths';
+import { base } from '#lib/paths.ts';
 
 export type Progress = (stage: 'pdf' | 'ocr', done: number, total: number) => void;
 

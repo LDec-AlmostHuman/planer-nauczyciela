@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { assessmentDraft, newAssessmentDraft, toAssessmentInput, type AssessmentDraft } from '$lib/grading-drafts';
-	import type { Assessment, Scale } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
-	import type { Student } from '$lib/roster-types';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { assessmentDraft, newAssessmentDraft, toAssessmentInput, type AssessmentDraft } from '#lib/grading-drafts.ts';
+	import type { Assessment, Scale } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Student } from '#lib/roster-types.ts';
 	import AssessmentForm from './AssessmentForm.svelte';
 	import AssessmentList from './AssessmentList.svelte';
 	import DesignPicker from './DesignPicker.svelte';

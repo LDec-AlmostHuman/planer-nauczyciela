@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import AiDraft from '$lib/components/ai/AiDraft.svelte';
-	import { errorText } from '$lib/errors';
-	import { fmtStamp, t, type TKey } from '$lib/i18n/translations';
-	import type { PupilReport, Suggestion } from '$lib/report';
+	import { api } from '#lib/api.ts';
+	import AiDraft from '#lib/components/ai/AiDraft.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtStamp, t, type TKey } from '#lib/i18n/translations.ts';
+	import type { PupilReport, Suggestion } from '#lib/report.ts';
 
 	/**
 	 * Step A4 (the user, 2026-12-12: "the assistant suggests profile changes; the teacher

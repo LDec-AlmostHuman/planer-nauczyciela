@@ -1,10 +1,10 @@
 <script lang="ts">
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import { getItemContext } from '$lib/studio-item-context';
-	import { materialCall } from '$lib/studio-pack';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { getItemContext } from '#lib/studio-item-context.ts';
+	import { materialCall } from '#lib/studio-pack.ts';
 	import ItemLinks from './ItemLinks.svelte';
 
 	/**

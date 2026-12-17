@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import { planStore } from '$lib/plan.svelte';
-	import type { RequirementMap, ReqStage } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { planStore } from '#lib/plan.svelte.ts';
+	import type { RequirementMap, ReqStage } from '#lib/types.ts';
 	import ReqMapItem from './ReqMapItem.svelte';
 
 	/**

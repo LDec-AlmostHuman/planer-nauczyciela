@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import type { WorkItem } from '$lib/homework';
-	import { fmtStamp, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { loadPupil, pupil, signOutPupil } from '$lib/pupil-session.svelte';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import type { WorkItem } from '#lib/homework.ts';
+	import { fmtStamp, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { loadPupil, pupil, signOutPupil } from '#lib/pupil-session.svelte.ts';
 	import PupilSignIn from './PupilSignIn.svelte';
 
 	/**

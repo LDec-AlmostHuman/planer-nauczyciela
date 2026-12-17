@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { REPORT_MS, PartClock } from '$lib/pupil-activity';
-	import { pupil, reportActivity } from '$lib/pupil-session.svelte';
+	import { REPORT_MS, PartClock } from '#lib/pupil-activity.ts';
+	import { pupil, reportActivity } from '#lib/pupil-session.svelte.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A2 (the user, 2026-12-12: "Planer records what they do"): while a

@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { errorText } from '$lib/errors';
-	import { keyText, type HwTask } from '$lib/homework';
-	import { t } from '$lib/i18n/translations';
-	import type { TasksPage } from '$lib/versions';
-	import { correctTask, getTasks } from '$lib/versions-api';
+	import { errorText } from '#lib/errors.ts';
+	import { keyText, type HwTask } from '#lib/homework.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { TasksPage } from '#lib/versions.ts';
+	import { correctTask, getTasks } from '#lib/versions-api.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A5: a pupil's version of a homework to look at before approving - each

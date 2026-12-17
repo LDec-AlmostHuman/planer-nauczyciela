@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
-	import type { Clarification } from '$lib/studio-types';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Clarification } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 21 (the user: "loop of questions before the first prompt"; the pilot teacher: the assistant asks

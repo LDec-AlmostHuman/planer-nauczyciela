@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import type { ScenarioContent } from '$lib/studio-types';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import type { ScenarioContent } from '#lib/studio-types.ts';
 	import LinesField from './LinesField.svelte';
 	import NumberField from './NumberField.svelte';
 	import TextField from './TextField.svelte';

@@ -1,6 +1,6 @@
 <script lang="ts">
 	// "How to connect the school system": base URL, auth header, the read-only v1 endpoints, iCal feed.
-	import { t, type TKey } from '$lib/i18n/translations';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
 
 	// Technical paths, not UI copy (public API v1, Phase 06). SSR is off, so window is available.
 	const base = `${window.location.origin}/api/v1`;

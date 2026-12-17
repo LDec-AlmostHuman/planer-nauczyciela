@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { AnimationContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { AnimationContent } from '#lib/studio-types.ts';
 
 	/** Phase 22 (D2): the animation's scenes as text - what is on screen and what is said. */
 	let { content }: { content: AnimationContent } = $props();

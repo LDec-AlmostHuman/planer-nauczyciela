@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { ExamplesContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ExamplesContent } from '#lib/studio-types.ts';
 	import TableField from './TableField.svelte';
 	import TextField from './TextField.svelte';
 

@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { lights, ready, type KitStatus, type LightRow } from '$lib/kit-status';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { lights, ready, type KitStatus, type LightRow } from '#lib/kit-status.ts';
 
 	/**
 	 * Laptop kit status lights (Phase 15): portal, database, AI gateway, Bielik, offline-ready.

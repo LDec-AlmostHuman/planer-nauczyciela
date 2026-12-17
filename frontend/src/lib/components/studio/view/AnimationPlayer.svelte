@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
 	import { fade } from 'svelte/transition';
-	import { t } from '$lib/i18n/translations';
-	import { speak, speechAvailable, stopSpeech } from '$lib/speech';
-	import { sceneSeconds } from '$lib/studio-media';
-	import type { AnimationContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { speak, speechAvailable, stopSpeech } from '#lib/speech.ts';
+	import { sceneSeconds } from '#lib/studio-media.ts';
+	import type { AnimationContent } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 12 (CR-03) player of the start animation: one scene at a time with a fade, automatic

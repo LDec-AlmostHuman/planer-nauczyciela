@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import { focusItem } from '$lib/studio-focus.svelte';
-	import { labelIn } from '$lib/studio-items';
-	import { impactReason } from '$lib/studio-pack';
-	import type { Impact, Material } from '$lib/studio-types';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { focusItem } from '#lib/studio-focus.svelte.ts';
+	import { labelIn } from '#lib/studio-items.ts';
+	import { impactReason } from '#lib/studio-pack.ts';
+	import type { Impact, Material } from '#lib/studio-types.ts';
 
 	/**
 	 * Places an edit may affect: target item (click to go there) and why - the linked item or the

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { CHECKS, EXERCISES, label, type WizardDraft } from '$lib/studio';
-	import { atLeast } from '$lib/studio-level';
-	import { packChoices } from '$lib/studio-media';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { CHECKS, EXERCISES, label, type WizardDraft } from '#lib/studio.ts';
+	import { atLeast } from '#lib/studio-level.ts';
+	import { packChoices } from '#lib/studio-media.ts';
 	import PackStyles from './PackStyles.svelte';
-	import type { UiLevel } from '$lib/types';
+	import type { UiLevel } from '#lib/types.ts';
 
 	/** Collapsed "Dostosuj": knowledge check, exercise types and pack scope.
 	 * Phase 21: the knowledge check from the standard level on, the exercise types only in

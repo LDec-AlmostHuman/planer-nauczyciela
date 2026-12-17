@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { fmtNum, lookup, parseNum } from '$lib/grading';
-	import type { Rounding, Threshold } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
+	import { fmtNum, lookup, parseNum } from '#lib/grading.ts';
+	import type { Rounding, Threshold } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/** Live preview of the scale: a percentage, rounded by the rule, looked up in the thresholds. */
 	let { thresholds, rounding, valid }: { thresholds: Threshold[]; rounding: Rounding; valid: boolean } = $props();

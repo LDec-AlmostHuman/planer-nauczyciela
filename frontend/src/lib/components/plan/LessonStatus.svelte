@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { replaceLesson } from '$lib/plan.svelte';
-	import { LESSON_STATUSES, type Lesson, type LessonStatus } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { replaceLesson } from '#lib/plan.svelte.ts';
+	import { LESSON_STATUSES, type Lesson, type LessonStatus } from '#lib/types.ts';
 
 	/** Phase 10: planned / taught / needs revisiting, with an optional note. Read-only in the demo. */
 	let { lesson, onfail }: { lesson: Lesson; onfail: (e: unknown) => void } = $props();

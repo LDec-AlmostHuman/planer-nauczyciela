@@ -1,16 +1,16 @@
 <script lang="ts">
-	import { to } from '$lib/paths';
+	import { to } from '#lib/paths.ts';
 	import { onMount, untrack } from 'svelte';
 	import { goto } from '$app/navigation';
-	import { api, ApiError } from '$lib/api';
-	import { cat } from '$lib/catalog';
-	import { cleanClass, emptyWeekly, missingFields } from '$lib/classes';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { session } from '$lib/session.svelte';
-	import type { ClassProfile } from '$lib/studio-types';
-	import type { CalendarDefaults, ClassData, ClassInput, ClassSummary, Reference } from '$lib/types';
+	import { api, ApiError } from '#lib/api.ts';
+	import { cat } from '#lib/catalog.ts';
+	import { cleanClass, emptyWeekly, missingFields } from '#lib/classes.ts';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import type { ClassProfile } from '#lib/studio-types.ts';
+	import type { CalendarDefaults, ClassData, ClassInput, ClassSummary, Reference } from '#lib/types.ts';
 	import BreaksEditor from './BreaksEditor.svelte';
 	import CalendarForm from './CalendarForm.svelte';
 	import ClassMainFields from './ClassMainFields.svelte';

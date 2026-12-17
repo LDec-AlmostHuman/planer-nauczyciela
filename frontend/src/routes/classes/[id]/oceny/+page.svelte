@@ -1,19 +1,19 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import { api, ApiError } from '$lib/api';
-	import AssessmentsTab from '$lib/components/grading/AssessmentsTab.svelte';
-	import GradesSummary from '$lib/components/grading/GradesSummary.svelte';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import { subjectOf } from '$lib/catalog';
-	import { errorText } from '$lib/errors';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import type { Assessment, Scale } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import type { Student } from '$lib/roster-types';
-	import { session } from '$lib/session.svelte';
-	import type { ClassData } from '$lib/types';
+	import { api, ApiError } from '#lib/api.ts';
+	import AssessmentsTab from '#lib/components/grading/AssessmentsTab.svelte';
+	import GradesSummary from '#lib/components/grading/GradesSummary.svelte';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import { subjectOf } from '#lib/catalog.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import type { Assessment, Scale } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import type { Student } from '#lib/roster-types.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import type { ClassData } from '#lib/types.ts';
 
 	// Phase 12 (CR-02): grades of one class - assessments, entries, summary, CSV.
 	// COMPLIANCE-REVIEW: CR-02 - no AI; missing data is a state, never 0; knowledge and

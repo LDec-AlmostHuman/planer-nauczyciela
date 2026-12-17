@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import { planTopics, type TopicGroup } from '$lib/plan-topics';
-	import type { Lesson, Programme } from '$lib/programme-types';
-	import type { WizardDraft } from '$lib/studio';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { planTopics, type TopicGroup } from '#lib/plan-topics.ts';
+	import type { Lesson, Programme } from '#lib/programme-types.ts';
+	import type { WizardDraft } from '#lib/studio.ts';
 
 	/** Phase 21 (the pilot teacher: "Temat lekcji: wpisuje nauczyciel lub z rozwijanego menu zaciąganego
 	 * automatycznie z rozkładu materiału w danym semestrze"): the class's planned topics of this

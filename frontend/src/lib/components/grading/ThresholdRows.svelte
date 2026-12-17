@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { Threshold } from '$lib/grading-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Threshold } from '#lib/grading-types.ts';
 
 	/** Editable threshold rows of the school scale: from %, grade label, numeric value. */
 	let { thresholds = $bindable(), disabled = false }: { thresholds: Threshold[]; disabled?: boolean } = $props();

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import type { ChecksResult, Design } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ChecksResult, Design } from '#lib/studio-types.ts';
 	import CheckList from './CheckList.svelte';
 	import ReviewSection from './ReviewSection.svelte';
 

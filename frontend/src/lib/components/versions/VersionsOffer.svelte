@@ -1,7 +1,7 @@
 <script lang="ts">
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import type { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import type { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A3: said next to "Udostępnij uczniom" and "Zaktualizuj" - sharing also

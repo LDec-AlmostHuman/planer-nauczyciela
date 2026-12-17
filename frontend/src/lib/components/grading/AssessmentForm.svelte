@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { AREAS, CATEGORIES, gLabel, KINDS } from '$lib/grading';
-	import { cleanLevels, draftReady, type AssessmentDraft } from '$lib/grading-drafts';
-	import { t } from '$lib/i18n/translations';
+	import { AREAS, CATEGORIES, gLabel, KINDS } from '#lib/grading.ts';
+	import { cleanLevels, draftReady, type AssessmentDraft } from '#lib/grading-drafts.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Create or edit an assessment: title, date, category, area, kind with its max points or

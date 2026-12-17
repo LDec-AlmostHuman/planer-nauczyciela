@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Counted answers as labelled bars (Phase 11): student choices or "what helps you learn".

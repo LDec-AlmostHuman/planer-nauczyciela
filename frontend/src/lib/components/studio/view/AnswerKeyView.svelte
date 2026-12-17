@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import { KEY_SOURCES } from '$lib/studio-kinds';
-	import { correctOption } from '$lib/studio-full-pack-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import { KEY_SOURCES } from '#lib/studio-kinds.ts';
+	import { correctOption } from '#lib/studio-full-pack-types.ts';
 	import type {
 		AdaptedContent,
 		ExamplesContent,
@@ -13,7 +13,7 @@
 		TestContent,
 		WorksheetContent,
 		WorksheetTask
-	} from '$lib/studio-types';
+	} from '#lib/studio-types.ts';
 	import TestScale from './TestScale.svelte';
 
 	/**

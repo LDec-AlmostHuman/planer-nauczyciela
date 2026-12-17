@@ -1,6 +1,6 @@
 <script lang="ts">
-	import ClassCodeForm from '$lib/components/pupil/class/ClassCodeForm.svelte';
-	import { t } from '$lib/i18n/translations';
+	import ClassCodeForm from '#lib/components/pupil/class/ClassCodeForm.svelte';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 1 (the pilot teacher's prototype: "Wejdź do swojej klasy i ucz się w swoim tempie"):

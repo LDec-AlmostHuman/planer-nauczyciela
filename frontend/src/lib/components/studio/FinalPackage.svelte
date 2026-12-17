@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { apiHref } from '$lib/demo';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import { label, MATERIAL_KINDS } from '$lib/studio';
-	import { isGenerated } from '$lib/studio-kinds';
-	import type { Design } from '$lib/studio-types';
+	import { apiHref } from '#lib/demo.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { label, MATERIAL_KINDS } from '#lib/studio.ts';
+	import { isGenerated } from '#lib/studio-kinds.ts';
+	import type { Design } from '#lib/studio-types.ts';
 	import PupilDownloads from './PupilDownloads.svelte';
 	import ShareWithPupils from './ShareWithPupils.svelte';
 

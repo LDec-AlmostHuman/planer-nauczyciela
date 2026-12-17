@@ -1,14 +1,14 @@
 <script lang="ts" generics="D">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import LiveProgress from '$lib/components/LiveProgress.svelte';
-	import { copyText } from '$lib/copy';
-	import { CostGate } from '$lib/cost.svelte';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { CHATS } from '$lib/studio-chat';
-	import { newId } from '$lib/uuid';
+	import { api } from '#lib/api.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import LiveProgress from '#lib/components/LiveProgress.svelte';
+	import { copyText } from '#lib/copy.ts';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { CHATS } from '#lib/studio-chat.ts';
+	import { newId } from '#lib/uuid.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H5 (the user's decision 2026-12-11: "AI drafts, teacher decides"): the

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { prefLabel } from '$lib/student-round';
-	import type { StudentInput } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { prefLabel } from '#lib/student-round.ts';
+	import type { StudentInput } from '#lib/studio-types.ts';
 	import CountList from './CountList.svelte';
 
 	/**

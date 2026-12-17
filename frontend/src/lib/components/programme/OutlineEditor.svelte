@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { fromDraft, toDraft, type UnitDraft } from '$lib/programme';
-	import type { Programme } from '$lib/types';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { fromDraft, toDraft, type UnitDraft } from '#lib/programme.ts';
+	import type { Programme } from '#lib/types.ts';
 	import ReserveField from '../plan/ReserveField.svelte';
 	import UnitEditor from './UnitEditor.svelte';
 

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { PresentationContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { PresentationContent } from '#lib/studio-types.ts';
 
 	/** Phase 22 (D2): the presentation, one card per slide - without the teacher's notes. */
 	let { content }: { content: PresentationContent } = $props();

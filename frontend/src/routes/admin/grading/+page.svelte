@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api, ApiError } from '$lib/api';
-	import ScaleEditor from '$lib/components/grading/ScaleEditor.svelte';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import type { Scale, ScaleInput } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
-	import { session } from '$lib/session.svelte';
+	import { api, ApiError } from '#lib/api.ts';
+	import ScaleEditor from '#lib/components/grading/ScaleEditor.svelte';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import type { Scale, ScaleInput } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { session } from '#lib/session.svelte.ts';
 
 	// Phase 12 (CR-02): the school's grading rules (WZO), set by the school admin only.
 	// COMPLIANCE-REVIEW: CR-02 - no AI; templates are only a starting point until saved.

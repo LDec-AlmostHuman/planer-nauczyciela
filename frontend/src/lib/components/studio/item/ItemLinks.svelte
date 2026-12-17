@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { focusItem } from '$lib/studio-focus.svelte';
-	import { labelIn, usedBy, usesOf } from '$lib/studio-items';
-	import type { ItemRef, Material } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { focusItem } from '#lib/studio-focus.svelte.ts';
+	import { labelIn, usedBy, usesOf } from '#lib/studio-items.ts';
+	import type { ItemRef, Material } from '#lib/studio-types.ts';
 
 	/** Links of one item: steps and slides that use it, and (for a step or slide) what it uses. */
 	let { material, materials, path }: { material: Material; materials: Material[]; path: string } = $props();

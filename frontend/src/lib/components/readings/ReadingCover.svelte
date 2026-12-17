@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { coverScheme, titleLayout } from '$lib/cover';
-	import { t } from '$lib/i18n/translations';
-	import type { Reading } from '$lib/types';
+	import { coverScheme, titleLayout } from '#lib/cover.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Reading } from '#lib/types.ts';
 
 	// `photo`: URL of a real book photo (e.g. /covers/<code>.jpg). When given it replaces the drawn
 	// typographic cover, so real covers can be added later without touching the views.

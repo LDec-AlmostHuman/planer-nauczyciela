@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { t, fmtStamp } from '$lib/i18n/translations';
-	import type { DesignSummary } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import { t, fmtStamp } from '#lib/i18n/translations.ts';
+	import type { DesignSummary } from '#lib/studio-types.ts';
 
 	/**
 	 * "Z kartkówki ze studia": the teacher's finished studio lessons of this class whose pack has a

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { byName, emptyStudent, studentBody } from '$lib/roster';
-	import type { Student, StudentInput } from '$lib/roster-types';
-	import type { ClassProfile } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { byName, emptyStudent, studentBody } from '#lib/roster.ts';
+	import type { Student, StudentInput } from '#lib/roster-types.ts';
+	import type { ClassProfile } from '#lib/studio-types.ts';
 	import RosterProfile from './RosterProfile.svelte';
 	import StudentForm from './StudentForm.svelte';
 	import StudentRow from './StudentRow.svelte';

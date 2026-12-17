@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { base } from '$app/paths';
-	import { api } from '$lib/api';
-	import { apiHref } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { pupilBase } from '$lib/features.svelte';
-	import { fmtStamp, t } from '$lib/i18n/translations';
-	import { classLink, opensOnlyHere } from '$lib/pupil-class';
-	import type { PupilsView } from '$lib/pupil-class-types';
+	import { base } from '#lib/paths.ts';
+	import { api } from '#lib/api.ts';
+	import { apiHref } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { pupilBase } from '#lib/features.svelte.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
+	import { classLink, opensOnlyHere } from '#lib/pupil-class.ts';
+	import type { PupilsView } from '#lib/pupil-class-types.ts';
 	import LocalLinkNotice from './LocalLinkNotice.svelte';
 	import PupilsCodeSettings from './PupilsCodeSettings.svelte';
 	import SharedLessons from './SharedLessons.svelte';

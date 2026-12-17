@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { ExamplesContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ExamplesContent } from '#lib/studio-types.ts';
 	import PupilText from './PupilText.svelte';
 
 	/** Phase 22 (D2): "Przykłady i studium przypadku" - the case study's questions without their

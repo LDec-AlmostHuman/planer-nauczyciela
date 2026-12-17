@@ -2,10 +2,10 @@
 	// Phase 21 (2026-12-10): choose the assistant and give an API key - the teacher's own setting
 	// or the school's default (same form, `scope`). The key is checked with the provider before it
 	// is kept, then stored encrypted; only its last four characters are shown again.
-	import { checkKey, clearAi, DEFAULT_MODEL, KEYS_URL, saveAi, type AiSettings, type AiShown, type ProviderId, type Scope } from '$lib/ai';
-	import { ApiError } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
+	import { checkKey, clearAi, DEFAULT_MODEL, KEYS_URL, saveAi, type AiSettings, type AiShown, type ProviderId, type Scope } from '#lib/ai.ts';
+	import { ApiError } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
 
 	let {
 		scope,

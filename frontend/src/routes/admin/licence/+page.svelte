@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { fmtDate, t, type TKey } from '$lib/i18n/translations';
-	import { loadMe } from '$lib/session.svelte';
-	import type { LicenceSummary, LicenceView } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtDate, t, type TKey } from '#lib/i18n/translations.ts';
+	import { loadMe } from '#lib/session.svelte.ts';
+	import type { LicenceSummary, LicenceView } from '#lib/types.ts';
 
 	type Resp = { status: LicenceView; licences: LicenceSummary[] };
 

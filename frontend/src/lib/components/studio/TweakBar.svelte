@@ -1,9 +1,9 @@
 <script lang="ts">
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { label, TWEAKS } from '$lib/studio';
-	import type { TweakKind } from '$lib/studio-types';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label, TWEAKS } from '#lib/studio.ts';
+	import type { TweakKind } from '#lib/studio-types.ts';
 
 	/** Quick tweaks of the proposal; each one asks the assistant for a new version. */
 	let {

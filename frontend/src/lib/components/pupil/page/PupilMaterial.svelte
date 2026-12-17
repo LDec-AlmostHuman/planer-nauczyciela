@@ -10,7 +10,7 @@
 		SpreadsheetContent,
 		VademecumContent,
 		WorksheetContent
-	} from '$lib/studio-types';
+	} from '#lib/studio-types.ts';
 	import PupilAdapted from './PupilAdapted.svelte';
 	import PupilAnimation from './PupilAnimation.svelte';
 	import PupilExamples from './PupilExamples.svelte';

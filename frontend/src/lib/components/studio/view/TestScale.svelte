@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { TestContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { TestContent } from '#lib/studio-types.ts';
 
 	/** Phase 21 (the pilot teacher: "Sprawdzian"): the grading scale and the points each grade needs in each
 	 * group (rounded up, the same rule as the teacher's key). */

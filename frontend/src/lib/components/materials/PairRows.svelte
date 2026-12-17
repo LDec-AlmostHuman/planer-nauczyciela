@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import type { Pair } from '$lib/materials';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import type { Pair } from '#lib/materials.ts';
 
 	/** Repeatable two-input rows (term + definition, question + answer) with add and remove. */
 	let {

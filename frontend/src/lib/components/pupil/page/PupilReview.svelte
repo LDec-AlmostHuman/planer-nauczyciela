@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { ExitTicketContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ExitTicketContent } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 22 (D2, the pilot teacher's "Powtórka"): the exit ticket, the self-check list and the check

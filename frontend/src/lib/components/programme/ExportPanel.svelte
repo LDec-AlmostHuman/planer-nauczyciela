@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { apiHref } from '$lib/demo';
-	import { t, type TKey } from '$lib/i18n/translations';
+	import { apiHref } from '#lib/demo.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
 
 	/** Teacher pack downloads; the backend sends each file as an attachment. */
 	let { programmeId, hasMaterials }: { programmeId: string; hasMaterials: boolean } = $props();

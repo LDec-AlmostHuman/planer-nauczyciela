@@ -4,11 +4,11 @@
 	// for the message about the API to say very clearly that an API key is not a subscription and
 	// that it is paid extra - it stands above the forms, always visible.
 	import { onMount } from 'svelte';
-	import { getAi, type AiSettings, type ProviderId } from '$lib/ai';
-	import AiForm from '$lib/components/ai/AiForm.svelte';
-	import { costSettings } from '$lib/cost.svelte';
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
+	import { getAi, type AiSettings, type ProviderId } from '#lib/ai.ts';
+	import AiForm from '#lib/components/ai/AiForm.svelte';
+	import { costSettings } from '#lib/cost.svelte.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
 
 	let settings = $state<AiSettings | null>(null);
 	let error = $state('');

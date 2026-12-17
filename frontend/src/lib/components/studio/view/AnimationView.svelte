@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { itemAnchor } from '$lib/studio-items';
-	import { totalSeconds } from '$lib/studio-media';
-	import type { AnimationContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { itemAnchor } from '#lib/studio-items.ts';
+	import { totalSeconds } from '#lib/studio-media.ts';
+	import type { AnimationContent } from '#lib/studio-types.ts';
 	import ItemTools from '../item/ItemTools.svelte';
 	import AnimationPlayer from './AnimationPlayer.svelte';
 

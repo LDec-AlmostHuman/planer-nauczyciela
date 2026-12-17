@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { curriculumStore } from '$lib/curriculum.svelte';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { REQ_STAGES, type CurriculumRequirement, type Req } from '$lib/types';
+	import { curriculumStore } from '#lib/curriculum.svelte.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { REQ_STAGES, type CurriculumRequirement, type Req } from '#lib/types.ts';
 	import ReqOptional from './ReqOptional.svelte';
 	import ReqPicker from './ReqPicker.svelte';
 

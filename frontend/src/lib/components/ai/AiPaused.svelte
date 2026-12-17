@@ -4,11 +4,11 @@
 	// provider) and "Odśwież" (try now). Jobs wait on the server (`not_before`), so nothing is lost
 	// when the page is closed.
 	import { onDestroy, onMount } from 'svelte';
-	import { BILLING_URL, getAi, pausedJobs, resumeJobs, type Paused, type ProviderId } from '$lib/ai';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { session } from '$lib/session.svelte';
+	import { BILLING_URL, getAi, pausedJobs, resumeJobs, type Paused, type ProviderId } from '#lib/ai.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { session } from '#lib/session.svelte.ts';
 
 	const POLL_MS = 30_000;
 	let paused = $state<Paused[]>([]);

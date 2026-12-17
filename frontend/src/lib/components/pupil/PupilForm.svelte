@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { api, ApiError } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { ANSWER_MAX, PREFERENCES, prefLabel } from '$lib/student-round';
-	import type { PublicAnswer, PublicRound } from '$lib/studio-types';
+	import { api, ApiError } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { ANSWER_MAX, PREFERENCES, prefLabel } from '#lib/student-round.ts';
+	import type { PublicAnswer, PublicRound } from '#lib/studio-types.ts';
 
 	/**
 	 * The student's anonymous answer (Phase 11, CR-04): an optional question or example (no names -

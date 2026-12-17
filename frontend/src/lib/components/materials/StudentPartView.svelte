@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { UnitMaterials } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { UnitMaterials } from '#lib/types.ts';
 	import QaList from './QaList.svelte';
 
 	/** Student pack part of one unit: summary, key terms and practice exercises. */

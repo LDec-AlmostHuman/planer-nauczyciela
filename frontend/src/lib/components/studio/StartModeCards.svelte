@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import LocalLinkNotice from '$lib/components/class/LocalLinkNotice.svelte';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import { t } from '$lib/i18n/translations';
-	import { label, START_MODES, type WizardDraft } from '$lib/studio';
+	import LocalLinkNotice from '#lib/components/class/LocalLinkNotice.svelte';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label, START_MODES, type WizardDraft } from '#lib/studio.ts';
 
 	/** How the lesson starts: own idea, several options to choose from, or with the students. */
 	let { draft = $bindable() }: { draft: WizardDraft } = $props();

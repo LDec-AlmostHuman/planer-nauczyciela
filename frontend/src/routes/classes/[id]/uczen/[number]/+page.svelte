@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import { api, ApiError } from '$lib/api';
-	import { subjectOf } from '$lib/catalog';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import Columns from '$lib/components/report/Columns.svelte';
-	import ReportLessons from '$lib/components/report/ReportLessons.svelte';
-	import ReportSummary from '$lib/components/report/ReportSummary.svelte';
-	import ReportWorks from '$lib/components/report/ReportWorks.svelte';
-	import { errorText } from '$lib/errors';
-	import { features, loadFeatures } from '$lib/features.svelte';
-	import { fmtDate, fmtDay, fmtStamp, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { PREF_KEYS } from '$lib/pupil-class';
-	import { minutes, scored, weeks, type Column, type PupilReport } from '$lib/report';
-	import { session } from '$lib/session.svelte';
-	import type { ClassData } from '$lib/types';
+	import { api, ApiError } from '#lib/api.ts';
+	import { subjectOf } from '#lib/catalog.ts';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import Columns from '#lib/components/report/Columns.svelte';
+	import ReportLessons from '#lib/components/report/ReportLessons.svelte';
+	import ReportSummary from '#lib/components/report/ReportSummary.svelte';
+	import ReportWorks from '#lib/components/report/ReportWorks.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { features, loadFeatures } from '#lib/features.svelte.ts';
+	import { fmtDate, fmtDay, fmtStamp, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { PREF_KEYS } from '#lib/pupil-class.ts';
+	import { minutes, scored, weeks, type Column, type PupilReport } from '#lib/report.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import type { ClassData } from '#lib/types.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A4 (the user, 2026-12-12): a page per pupil - the summary "jak się

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import { lineHours } from '$lib/plan-topics';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { lineHours } from '#lib/plan-topics.ts';
 	import type { Snippet } from 'svelte';
 
 	/**

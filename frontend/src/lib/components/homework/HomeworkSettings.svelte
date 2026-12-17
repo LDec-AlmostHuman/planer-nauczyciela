@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { features } from '$lib/features.svelte';
-	import { suggestedExtra } from '$lib/homework';
-	import { t } from '$lib/i18n/translations';
+	import { features } from '#lib/features.svelte.ts';
+	import { suggestedExtra } from '#lib/homework.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H3: a homework's window (from - until, the browser's local time), the

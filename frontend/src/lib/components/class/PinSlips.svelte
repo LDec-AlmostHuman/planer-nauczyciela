@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H2: the slips with the new PINs - one per register number, to cut out

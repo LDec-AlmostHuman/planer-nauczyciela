@@ -1,22 +1,22 @@
 <script lang="ts">
-	import '$lib/pupil-page.css';
+	import '#lib/pupil-page.css';
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import { api, ApiError } from '$lib/api';
-	import LearnChoice from '$lib/components/pupil/class/LearnChoice.svelte';
-	import LessonActivity from '$lib/components/pupil/class/LessonActivity.svelte';
-	import LessonPupil from '$lib/components/pupil/class/LessonPupil.svelte';
-	import SelfCheck from '$lib/components/pupil/class/SelfCheck.svelte';
-	import PupilMaterial from '$lib/components/pupil/page/PupilMaterial.svelte';
-	import { errorText } from '$lib/errors';
-	import { fmtDate, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { CHECK_TAB, lessonTabs, normalizeCode } from '$lib/pupil-class';
-	import type { PublicLesson } from '$lib/pupil-class-types';
-	import { pupilKinds } from '$lib/pupil-page';
-	import { learn, saveLearn } from '$lib/pupil-prefs.svelte';
-	import { pupil, reportActivity } from '$lib/pupil-session.svelte';
-	import type { ExitTicketContent, Material } from '$lib/studio-types';
+	import { api, ApiError } from '#lib/api.ts';
+	import LearnChoice from '#lib/components/pupil/class/LearnChoice.svelte';
+	import LessonActivity from '#lib/components/pupil/class/LessonActivity.svelte';
+	import LessonPupil from '#lib/components/pupil/class/LessonPupil.svelte';
+	import SelfCheck from '#lib/components/pupil/class/SelfCheck.svelte';
+	import PupilMaterial from '#lib/components/pupil/page/PupilMaterial.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtDate, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { CHECK_TAB, lessonTabs, normalizeCode } from '#lib/pupil-class.ts';
+	import type { PublicLesson } from '#lib/pupil-class-types.ts';
+	import { pupilKinds } from '#lib/pupil-page.ts';
+	import { learn, saveLearn } from '#lib/pupil-prefs.svelte.ts';
+	import { pupil, reportActivity } from '#lib/pupil-session.svelte.ts';
+	import type { ExitTicketContent, Material } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 23 Stage 1 (the pilot teacher's prototype, the pupils' side): one shared lesson - tabs as the

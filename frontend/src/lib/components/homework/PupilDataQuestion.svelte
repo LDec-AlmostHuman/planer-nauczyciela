@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { api } from '$lib/api';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { fmtDate, t } from '$lib/i18n/translations';
-	import { routePath } from '$lib/paths';
-	import { session } from '$lib/session.svelte';
+	import { api } from '#lib/api.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { fmtDate, t } from '#lib/i18n/translations.ts';
+	import { routePath } from '#lib/paths.ts';
+	import { session } from '#lib/session.svelte.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H6 (the user, 2026-12-11: "teacher should approve deleting it, so

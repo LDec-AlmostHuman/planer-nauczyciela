@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { to } from '$lib/paths';
+	import { to } from '#lib/paths.ts';
 	import { goto } from '$app/navigation';
-	import { api } from '$lib/api';
-	import { cat, yearLabel } from '$lib/catalog';
-	import { nextSchoolYear } from '$lib/class-year';
-	import { newTextMove, roman } from '$lib/classes';
-	import { t } from '$lib/i18n/translations';
-	import type { ClassData, Reference } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { cat, yearLabel } from '#lib/catalog.ts';
+	import { nextSchoolYear } from '#lib/class-year.ts';
+	import { newTextMove, roman } from '#lib/classes.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { ClassData, Reference } from '#lib/types.ts';
 
 	/** Phase 24 D (Phase 20 revision 2, item 15): "Przenieś na nowy rok szkolny" - what the new
 	 * class gets and what stays behind, then the copy; the teacher lands on the new class. The

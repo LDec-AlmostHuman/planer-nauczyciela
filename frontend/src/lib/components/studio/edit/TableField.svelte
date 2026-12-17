@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/** Phase 22: a small table edited as lines with cells separated by a tab (the case study's
 	 * data), so a range copied from Excel or LibreOffice pastes straight in. Tab types a cell

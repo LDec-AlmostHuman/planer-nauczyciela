@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { t } from '$lib/i18n/translations';
-	import { loadPupil, pupil, signOutPupil } from '$lib/pupil-session.svelte';
+	import { t } from '#lib/i18n/translations.ts';
+	import { loadPupil, pupil, signOutPupil } from '#lib/pupil-session.svelte.ts';
 	import PupilSignIn from './PupilSignIn.svelte';
 
 	/**

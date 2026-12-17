@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { downloadPupilPage, pupilMaterials } from '$lib/pupil-download';
-	import type { Design } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { downloadPupilPage, pupilMaterials } from '#lib/pupil-download.ts';
+	import type { Design } from '#lib/studio-types.ts';
 
 	/**
 	 * Phase 22 (D1, the link to the pupils' module of Phase 23): the pupils' materials of a ready

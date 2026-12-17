@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { homeworkStatus, type HomeworkItem, type HomeworkList } from '$lib/homework';
-	import { fmtStamp, t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { homeworkStatus, type HomeworkItem, type HomeworkList } from '#lib/homework.ts';
+	import { fmtStamp, t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
 	import NewHomework from './NewHomework.svelte';
 
 	/**

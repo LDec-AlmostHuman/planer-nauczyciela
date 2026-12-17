@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { needLabel, supportLabel } from '$lib/roster';
-	import type { Student } from '$lib/roster-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { needLabel, supportLabel } from '#lib/roster.ts';
+	import type { Student } from '#lib/roster-types.ts';
 
 	/** Phase 12 (CR-01): one student on the list - name, need chips, support level, IPET, note. */
 	let {

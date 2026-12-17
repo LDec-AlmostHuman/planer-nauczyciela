@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { apiHref } from '$lib/demo';
-	import { t } from '$lib/i18n/translations';
-	import { exportFiles } from '$lib/studio';
-	import type { Design, MaterialKind } from '$lib/studio-types';
+	import { apiHref } from '#lib/demo.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { exportFiles } from '#lib/studio.ts';
+	import type { Design, MaterialKind } from '#lib/studio-types.ts';
 	import AnswerKeyView from './view/AnswerKeyView.svelte';
 
 	/** Phase 21: the answer key's tab - built from the other materials, so only the view and the

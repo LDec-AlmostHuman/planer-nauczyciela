@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api, ApiError } from '$lib/api';
-	import CurriculumBanner from '$lib/components/curriculum/CurriculumBanner.svelte';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import StudioClassCard from '$lib/components/studio/StudioClassCard.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { session } from '$lib/session.svelte';
-	import { groupByClass, type ClassGroup } from '$lib/studio-home';
-	import type { DesignSummary } from '$lib/studio-types';
-	import { hasAccess, type ClassSummary } from '$lib/types';
+	import { api, ApiError } from '#lib/api.ts';
+	import CurriculumBanner from '#lib/components/curriculum/CurriculumBanner.svelte';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import StudioClassCard from '#lib/components/studio/StudioClassCard.svelte';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import { groupByClass, type ClassGroup } from '#lib/studio-home.ts';
+	import type { DesignSummary } from '#lib/studio-types.ts';
+	import { hasAccess, type ClassSummary } from '#lib/types.ts';
 
 	/** Phase 16 (the pilot teacher): the first page - every class with its latest topic, topics and archive. */
 	let groups = $state<ClassGroup[] | null>(null);

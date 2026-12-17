@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { searchRequirements } from '$lib/curriculum.svelte';
-	import { t } from '$lib/i18n/translations';
-	import type { CurriculumDocument, CurriculumRequirement } from '$lib/types';
+	import { searchRequirements } from '#lib/curriculum.svelte.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { CurriculumDocument, CurriculumRequirement } from '#lib/types.ts';
 	import ReqOptional from './ReqOptional.svelte';
 
 	/** Phase 10: search the loaded podstawa programowa by code or text; a pick fills code and text. */

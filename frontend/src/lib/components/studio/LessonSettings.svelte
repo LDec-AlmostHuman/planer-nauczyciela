@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { DIFFICULTIES, label, METHODS, type WizardDraft } from '$lib/studio';
-	import { atLeast } from '$lib/studio-level';
-	import { uiLevel } from '$lib/ui-level';
+	import { t } from '#lib/i18n/translations.ts';
+	import { DIFFICULTIES, label, METHODS, type WizardDraft } from '#lib/studio.ts';
+	import { atLeast } from '#lib/studio-level.ts';
+	import { uiLevel } from '#lib/ui-level.ts';
 
 	/** Phase 21 (the pilot teacher's lesson fields, shown at every level): difficulty in his three levels, and
 	 * the teaching method from his list or the teacher's own ("nie możemy zamykać takiego katalogu").

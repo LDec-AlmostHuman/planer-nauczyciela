@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api, ApiError } from '$lib/api';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { session } from '$lib/session.svelte';
-	import type { Role, User } from '$lib/types';
+	import { api, ApiError } from '#lib/api.ts';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import type { Role, User } from '#lib/types.ts';
 
 	let users = $state<User[]>([]);
 	let locked = $state(false);

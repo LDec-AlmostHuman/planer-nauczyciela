@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
-	import type { Impact, Material, MaterialContent, MaterialKind } from '$lib/studio-types';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Impact, Material, MaterialContent, MaterialKind } from '#lib/studio-types.ts';
 	import ImpactList from './ImpactList.svelte';
 
 	/** "Pokaż skutki zmiany" in the material editor: impacts of the unsaved content (nothing saved). */

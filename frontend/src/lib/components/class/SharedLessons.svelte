@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { fmtDate, fmtStamp, t } from '$lib/i18n/translations';
-	import VersionsLink from '$lib/components/versions/VersionsLink.svelte';
-	import { to } from '$lib/paths';
-	import type { SharedLessonView } from '$lib/pupil-class-types';
+	import { fmtDate, fmtStamp, t } from '#lib/i18n/translations.ts';
+	import VersionsLink from '#lib/components/versions/VersionsLink.svelte';
+	import { to } from '#lib/paths.ts';
+	import type { SharedLessonView } from '#lib/pupil-class-types.ts';
 	import SharedUpdate from './SharedUpdate.svelte';
 
 	/**

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label } from '$lib/studio';
-	import type { Proposal } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label } from '#lib/studio.ts';
+	import type { Proposal } from '#lib/studio-types.ts';
 
 	/** "Pokaż różne możliwości": alternative designs side by side, the teacher picks one. */
 	let { variants, busy, onchoose }: { variants: Proposal[]; busy: boolean; onchoose: (index: number) => void } = $props();

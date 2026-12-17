@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { fmtNum, gLabel } from '$lib/grading';
-	import type { Assessment } from '$lib/grading-types';
-	import { fmtDate, t } from '$lib/i18n/translations';
+	import { fmtNum, gLabel } from '#lib/grading.ts';
+	import type { Assessment } from '#lib/grading-types.ts';
+	import { fmtDate, t } from '#lib/i18n/translations.ts';
 
 	/** Assessments of the class, newest first, with "Wpisz oceny", edit and delete (not in the demo). */
 	let {

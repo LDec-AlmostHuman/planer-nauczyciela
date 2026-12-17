@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { countParts, type VersionCounts } from '$lib/versions';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { countParts, type VersionCounts } from '#lib/versions.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A3: how the pupils' versions of a shared lesson stand, with the way to

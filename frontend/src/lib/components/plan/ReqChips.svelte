@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import type { Req } from '$lib/types';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import type { Req } from '#lib/types.ts';
 
 	/** Phase 10: a lesson's requirement tags, read-only, each with its stage. */
 	let { reqs }: { reqs: Req[] } = $props();

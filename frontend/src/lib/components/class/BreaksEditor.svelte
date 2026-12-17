@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { breakLabel, dateRange } from '$lib/catalog';
-	import { t } from '$lib/i18n/translations';
-	import type { Break } from '$lib/types';
+	import { breakLabel, dateRange } from '#lib/catalog.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { Break } from '#lib/types.ts';
 
 	let { breaks = $bindable() }: { breaks: Break[] } = $props();
 

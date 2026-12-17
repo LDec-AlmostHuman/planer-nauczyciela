@@ -7,16 +7,16 @@
 	// prompt ("Wczytaj działy"), or one at a time; the answer is checked like a model's, and a
 	// dział that was missing or refused stays here with the reason.
 	import { onMount, untrack } from 'svelte';
-	import { getAi } from '$lib/ai';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { copyText } from '$lib/copy';
-	import { CostGate } from '$lib/cost.svelte';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { pastedName, planChatPaste, planChatPrompt, planJobName, planWaiting, type PlanChatPrompt } from '$lib/plan-chat';
-	import { packable as canPack } from '$lib/plan-chat-kinds';
-	import { CHATS } from '$lib/studio-chat';
-	import type { Job, Programme } from '$lib/types';
+	import { getAi } from '#lib/ai.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { copyText } from '#lib/copy.ts';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { pastedName, planChatPaste, planChatPrompt, planJobName, planWaiting, type PlanChatPrompt } from '#lib/plan-chat.ts';
+	import { packable as canPack } from '#lib/plan-chat-kinds.ts';
+	import { CHATS } from '#lib/studio-chat.ts';
+	import type { Job, Programme } from '#lib/types.ts';
 
 	let {
 		programme,

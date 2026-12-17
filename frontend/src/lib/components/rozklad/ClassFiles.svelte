@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api, apiUpload } from '$lib/api';
-	import { apiHref, STATIC_DEMO } from '$lib/demo';
-	import { fmtStamp, t } from '$lib/i18n/translations';
+	import { api, apiUpload } from '#lib/api.ts';
+	import { apiHref, STATIC_DEMO } from '#lib/demo.ts';
+	import { fmtStamp, t } from '#lib/i18n/translations.ts';
 	import RozkladImport from './RozkladImport.svelte';
 	import RozkladPaste from './RozkladPaste.svelte';
 

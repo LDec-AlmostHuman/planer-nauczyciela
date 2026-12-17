@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import type { VademecumContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import type { VademecumContent } from '#lib/studio-types.ts';
 	import TextField from './TextField.svelte';
 
 	let { content = $bindable() }: { content: VademecumContent } = $props();

@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { fromMaterialsDraft, REQ_LEVELS, toMaterialsDraft } from '$lib/materials';
-	import type { MaterialsItem } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { fromMaterialsDraft, REQ_LEVELS, toMaterialsDraft } from '#lib/materials.ts';
+	import type { MaterialsItem } from '#lib/types.ts';
 	import GradedRows from './GradedRows.svelte';
 	import PairRows from './PairRows.svelte';
 

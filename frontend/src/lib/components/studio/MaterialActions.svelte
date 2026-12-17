@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { materialCall, materialVersions } from '$lib/studio-pack';
-	import type { Material } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { materialCall, materialVersions } from '#lib/studio-pack.ts';
+	import type { Material } from '#lib/studio-types.ts';
 	import VersionHistory from './VersionHistory.svelte';
 
 	/**

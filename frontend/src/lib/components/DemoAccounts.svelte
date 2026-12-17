@@ -2,8 +2,8 @@
 	// Demo logins for testing. The list is empty (and nothing renders) unless the server has
 	// PORTAL_DEMO_ACCOUNTS set - never in production.
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { t } from '$lib/i18n/translations';
+	import { api } from '#lib/api.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	type Account = { label: string; email: string; password: string };
 	let { onpick }: { onpick: (email: string, password: string) => void } = $props();

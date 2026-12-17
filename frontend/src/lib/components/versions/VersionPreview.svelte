@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import MaterialView from '$lib/components/studio/MaterialView.svelte';
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import type { Material } from '$lib/studio-types';
-	import type { VersionPage } from '$lib/versions';
-	import { getVersion } from '$lib/versions-api';
+	import MaterialView from '#lib/components/studio/MaterialView.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import type { Material } from '#lib/studio-types.ts';
+	import type { VersionPage } from '#lib/versions.ts';
+	import { getVersion } from '#lib/versions-api.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A3: one pupil's version to look at before approving - with its answers,

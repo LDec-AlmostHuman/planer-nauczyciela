@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { todayIso, type VideoDraft } from '$lib/studio-media';
+	import { t } from '#lib/i18n/translations.ts';
+	import { todayIso, type VideoDraft } from '#lib/studio-media.ts';
 
 	/**
 	 * Phase 12 (CR-03): film details of a link - length, clip start/end ("m:ss") and the date its

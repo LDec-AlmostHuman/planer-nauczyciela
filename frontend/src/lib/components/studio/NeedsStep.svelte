@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { label, LEVELS, type WizardDraft } from '$lib/studio';
-	import { atLeast } from '$lib/studio-level';
-	import type { SourcesMode } from '$lib/studio-types';
-	import { uiLevel } from '$lib/ui-level';
+	import { t } from '#lib/i18n/translations.ts';
+	import { label, LEVELS, type WizardDraft } from '#lib/studio.ts';
+	import { atLeast } from '#lib/studio-level.ts';
+	import type { SourcesMode } from '#lib/studio-types.ts';
+	import { uiLevel } from '#lib/ui-level.ts';
 	import CustomizeSection from './CustomizeSection.svelte';
 	import LessonSettings from './LessonSettings.svelte';
 	import PackHint from './PackHint.svelte';

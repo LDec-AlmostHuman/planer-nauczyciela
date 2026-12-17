@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { itemAnchor } from '$lib/studio-items';
-	import type { NoteContent } from '$lib/studio-types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { itemAnchor } from '#lib/studio-items.ts';
+	import type { NoteContent } from '#lib/studio-types.ts';
 	import ItemTools from '../item/ItemTools.svelte';
 	import Paragraphs from './Paragraphs.svelte';
 

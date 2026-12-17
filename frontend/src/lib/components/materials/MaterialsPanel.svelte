@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { api, ApiError } from '$lib/api';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { failedUnits } from '$lib/programme';
-	import type { MaterialsItem, Programme } from '$lib/types';
+	import { api, ApiError } from '#lib/api.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { failedUnits } from '#lib/programme.ts';
+	import type { MaterialsItem, Programme } from '#lib/types.ts';
 	import UnitMaterialsCard from './UnitMaterialsCard.svelte';
 
 	/**

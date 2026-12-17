@@ -1,6 +1,6 @@
 <script lang="ts">
 	// The freshly created secret: shown once, with a copy button and a "won't be shown again" warning.
-	import { t } from '$lib/i18n/translations';
+	import { t } from '#lib/i18n/translations.ts';
 
 	let { name, secret }: { name: string; secret: string } = $props();
 	let copyMsg = $state('');

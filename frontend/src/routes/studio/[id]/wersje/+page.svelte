@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import VersionPreview from '$lib/components/versions/VersionPreview.svelte';
-	import VersionsList from '$lib/components/versions/VersionsList.svelte';
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import type { VersionsView } from '$lib/versions';
-	import { getVersions, lessonVersions } from '$lib/versions-api';
+	import VersionPreview from '#lib/components/versions/VersionPreview.svelte';
+	import VersionsList from '#lib/components/versions/VersionsList.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import type { VersionsView } from '#lib/versions.ts';
+	import { getVersions, lessonVersions } from '#lib/versions-api.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A3 (the user, 2026-12-12: "one version per pupil"; "the teacher sees

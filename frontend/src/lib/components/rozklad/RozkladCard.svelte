@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/translations';
-	import { planStore } from '$lib/plan.svelte';
-	import { seqRange, topicsOf } from '$lib/plan-topics';
-	import type { Outline } from '$lib/types';
+	import { t } from '#lib/i18n/translations.ts';
+	import { planStore } from '#lib/plan.svelte.ts';
+	import { seqRange, topicsOf } from '#lib/plan-topics.ts';
+	import type { Outline } from '#lib/types.ts';
 	import ClassFiles from './ClassFiles.svelte';
 
 	/**

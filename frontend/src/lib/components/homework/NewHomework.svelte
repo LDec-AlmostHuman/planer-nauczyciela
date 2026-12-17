@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api, apiUpload } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { features } from '$lib/features.svelte';
-	import type { HomeworkPack, HomeworkView } from '$lib/homework';
-	import { t, type TKey } from '$lib/i18n/translations';
+	import { api, apiUpload } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { features } from '#lib/features.svelte.ts';
+	import type { HomeworkPack, HomeworkView } from '#lib/homework.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H3 (the user, 2026-12-11: "From pack + Wczytaj egzamin"): a new

@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { NEEDS, NOTE_MAX, type PupilProfile } from '$lib/adaptation';
-	import { api } from '$lib/api';
-	import { errorText } from '$lib/errors';
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { to } from '$lib/paths';
-	import { PREF_KEYS, type LearnPrefs } from '$lib/pupil-class';
+	import { NEEDS, NOTE_MAX, type PupilProfile } from '#lib/adaptation.ts';
+	import { api } from '#lib/api.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { to } from '#lib/paths.ts';
+	import { PREF_KEYS, type LearnPrefs } from '#lib/pupil-class.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A1 (the pilot teacher's idea; the user, 2026-12-12: the teacher ticks the zalecenia

@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { copyText } from '$lib/copy';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { CHATS } from '$lib/studio-chat';
-	import { inState, type VersionsView } from '$lib/versions';
-	import { pasteVersions, versionsPrompt } from '$lib/versions-api';
+	import { copyText } from '#lib/copy.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { CHATS } from '#lib/studio-chat.ts';
+	import { inState, type VersionsView } from '#lib/versions.ts';
+	import { pasteVersions, versionsPrompt } from '#lib/versions-api.ts';
 
 	/**
 	 * Phase 23 Stage 3, step A3, with the teacher's own ChatGPT or Claude chat: one prompt for every

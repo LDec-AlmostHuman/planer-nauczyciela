@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
-	import { api } from '$lib/api';
-	import CostConfirm from '$lib/components/ai/CostConfirm.svelte';
-	import { CostGate } from '$lib/cost.svelte';
-	import { STATIC_DEMO } from '$lib/demo';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { lines } from '$lib/programme';
-	import { curriculumStore } from '$lib/curriculum.svelte';
-	import { readingOptions, type ReadingOptionGroup } from '$lib/podstawa-readings';
-	import { loadReadings, readingStore } from '$lib/readings.svelte';
-	import type { Lesson, LessonDraft, Req } from '$lib/types';
-	import { newId } from '$lib/uuid';
+	import { api } from '#lib/api.ts';
+	import CostConfirm from '#lib/components/ai/CostConfirm.svelte';
+	import { CostGate } from '#lib/cost.svelte.ts';
+	import { STATIC_DEMO } from '#lib/demo.ts';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { lines } from '#lib/programme.ts';
+	import { curriculumStore } from '#lib/curriculum.svelte.ts';
+	import { readingOptions, type ReadingOptionGroup } from '#lib/podstawa-readings.ts';
+	import { loadReadings, readingStore } from '#lib/readings.svelte.ts';
+	import type { Lesson, LessonDraft, Req } from '#lib/types.ts';
+	import { newId } from '#lib/uuid.ts';
 	import ReqEditor from '../plan/ReqEditor.svelte';
 	import LiveProgress from '../LiveProgress.svelte';
 

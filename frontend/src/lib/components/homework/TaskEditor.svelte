@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { HwKeyItem, HwTask, TaskKind } from '$lib/homework';
-	import { t, type TKey } from '$lib/i18n/translations';
+	import type { HwKeyItem, HwTask, TaskKind } from '#lib/homework.ts';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
 
 	/**
 	 * Phase 23 Stage 2, step H3: one task of a homework with its key, as the teacher checks it

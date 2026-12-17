@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { t, type TKey } from '$lib/i18n/translations';
-	import { REQ_LEVELS } from '$lib/materials';
-	import type { Requirements } from '$lib/types';
+	import { t, type TKey } from '#lib/i18n/translations.ts';
+	import { REQ_LEVELS } from '#lib/materials.ts';
+	import type { Requirements } from '#lib/types.ts';
 
 	/** Plan wynikowy of one unit: five labelled lists, from konieczne to wykraczające. */
 	let { requirements }: { requirements: Requirements } = $props();

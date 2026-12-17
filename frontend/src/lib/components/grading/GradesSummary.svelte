@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { apiHref, STATIC_DEMO } from '$lib/demo';
-	import { fmtNum, gLabel } from '$lib/grading';
-	import type { GradesSummary, ParticipationItem } from '$lib/grading-types';
-	import { t } from '$lib/i18n/translations';
+	import { api } from '#lib/api.ts';
+	import { apiHref, STATIC_DEMO } from '#lib/demo.ts';
+	import { fmtNum, gLabel } from '#lib/grading.ts';
+	import type { GradesSummary, ParticipationItem } from '#lib/grading-types.ts';
+	import { t } from '#lib/i18n/translations.ts';
 
 	/**
 	 * "Podsumowanie": per student the weighted knowledge average over entries with a value (missing

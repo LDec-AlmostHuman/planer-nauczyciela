@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { to } from '$lib/paths';
+	import { to } from '#lib/paths.ts';
 	import { onMount } from 'svelte';
-	import { api } from '$lib/api';
-	import { subjectOf, yearLabel } from '$lib/catalog';
-	import { groupBySchool, splitArchived } from '$lib/class-year';
-	import LockedNotice from '$lib/components/LockedNotice.svelte';
-	import CurriculumBanner from '$lib/components/curriculum/CurriculumBanner.svelte';
-	import { errorText } from '$lib/errors';
-	import { t } from '$lib/i18n/translations';
-	import { session } from '$lib/session.svelte';
-	import { hasAccess } from '$lib/types';
+	import { api } from '#lib/api.ts';
+	import { subjectOf, yearLabel } from '#lib/catalog.ts';
+	import { groupBySchool, splitArchived } from '#lib/class-year.ts';
+	import LockedNotice from '#lib/components/LockedNotice.svelte';
+	import CurriculumBanner from '#lib/components/curriculum/CurriculumBanner.svelte';
+	import { errorText } from '#lib/errors.ts';
+	import { t } from '#lib/i18n/translations.ts';
+	import { session } from '#lib/session.svelte.ts';
+	import { hasAccess } from '#lib/types.ts';
 
 	type Item = {
 		id: string;
